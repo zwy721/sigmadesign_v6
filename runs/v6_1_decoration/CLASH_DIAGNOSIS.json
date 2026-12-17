@@ -1,0 +1,26 @@
+{
+  "id": 9167,
+  "graph": 960,
+  "bare_smiles": "CN(Cc1ccccc1)C(=O)C1=CC2=C(Cc3ccccc3)N=NC2C=C1",
+  "tolerance_A": 1e-06,
+  "candidate_positions": 70,
+  "matches": [
+    {
+      "slot": 17,
+      "anchor": 23,
+      "group": "-CH3",
+      "contact_atom": 22,
+      "contact_element": "C",
+      "path_to_anchor": [
+        23,
+        22
+      ],
+      "angle_deg": 36.05430079047392,
+      "hybridization": "SP3",
+      "neighbor_vector_sum_norm": 0.226568960627289,
+      "original_class": "NONE(-H)",
+      "distance_A": 0.9152778156598543
+    }
+  ],
+  "method": "Enumerate all active substitutions under test C geometry. Match saved minimum to a new-to-scaffold or new-to-new pair. Zero-based bare indices. This is an inference from the distance, not a saved prediction trace."
+}

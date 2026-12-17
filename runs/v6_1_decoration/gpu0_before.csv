@@ -1,0 +1,2 @@
+index, name, uuid, pci.bus_id, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+0, NVIDIA A100-SXM4-80GB, GPU-REDACTED, REDACTED, 1 MiB, 81920 MiB, 0 %

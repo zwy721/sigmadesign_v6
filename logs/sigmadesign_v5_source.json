@@ -1,0 +1,18 @@
+{
+  "sigmadesign5/__init__.py": "51f154254fffe285c83062dbeccdbae8e06a43e7d642ccf64cc623fc63727047",
+  "sigmadesign5/connection_data.py": "783f02f2896d1858090edc849449ede0464ff650ae13d92d016776010bfdc3e6",
+  "sigmadesign5/connection_input.py": "a8f3284c3bfd8d192105465b08a5ce3b1d9715969e81e4f264646cc00beae405",
+  "sigmadesign5/decoding.py": "651d6ab6b74b3b41ff2d20faca87ed9dc50d90d83373add77cfaf57d968c391d",
+  "sigmadesign5/evaluation.py": "b029cbb6d6dea78de4b82dc497634fdb54faaf4114bed92ce6bbabcb47c2f511",
+  "sigmadesign5/formal.py": "3fa3bf0c6547fb1d72ff1592df67536ac19708125dfdbc565ad7d05535443ee4",
+  "sigmadesign5/net/__init__.py": "8fbe43e2e21fd1e93ee06ae42efde142338ed159c53f8896f9528b5b33b3fff9",
+  "sigmadesign5/net/connection_decoder.py": "f6e72f8c76031f0c1bcb6a70b94a98e841d2b27075cdc0a92d6fede9ceeb3432",
+  "sigmadesign5/net/model.py": "979b227cc4b373a6669cacf539ecaf71ea9888f944e7d43390b44879c04d46c6",
+  "sigmadesign5/objective.py": "196548957d8bbdfbe2fc5c19dc60baccc9118c184a5da4f6d30f7cac8ef2e121",
+  "sigmadesign5/official_data.py": "16d66114ee4026d61b18e0cf36e987dbf2935a3a129d3a45e93443aa06ceb2f1",
+  "sigmadesign5/pocket_repair.py": "32522d364a66eca3928e119c40240310cc2757b503ac606ac09235aa0100b069",
+  "sigmadesign5/soft_labels.py": "1bc644a844aabf370c4402382e6dd9e88bef3dee9aea0cd63e965475083a636d",
+  "sigmadesign5/templates.py": "10428d72b8009fedbcf8e35888908ba1876a65ffaa0e887c468452c5f98e7785",
+  "sigmadesign5/train_connection.py": "15533e487b0f82697fb8e27861a8a3444a6cca8bd2e69b24079ee7f43f729801",
+  "sigmadesign5/verification.py": "8a4741a64b438741b48b59a6e66a83d4027f12fbc764f082bf97f3096592683c"
+}

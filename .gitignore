@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.pkl
+*.sqlite*
+*.pem
+*.key
+.env
+.env.*
+.ssh/
+tmp/
+*.tmp

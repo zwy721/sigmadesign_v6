@@ -1,0 +1,15 @@
+{
+  "rows": 12236,
+  "bodies": 3578,
+  "kinds": {
+    "measured": 11974,
+    "legacy": 152,
+    "calculated": 110
+  },
+  "aliases": 19,
+  "override": [
+    "1481/C[P@H2]=O"
+  ],
+  "excluded_parents": 32,
+  "train_only_parents": 8733
+}

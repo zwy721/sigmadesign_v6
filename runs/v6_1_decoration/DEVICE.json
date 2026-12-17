@@ -1,0 +1,14 @@
+{
+  "index": 0,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "uuid": "GPU-REDACTED",
+  "bus": "REDACTED",
+  "used": "1 MiB",
+  "total": "81920 MiB",
+  "util": "0 %",
+  "time": "2026-12-17T09:33:10+08:00",
+  "torch_uuid": "REDACTED",
+  "torch_name": "NVIDIA A100-SXM4-80GB",
+  "torch_version": "2.11.0+cu128",
+  "visible": "0"
+}

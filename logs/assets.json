@@ -1,0 +1,14 @@
+{
+  "sigmadesign_v4": "45c8db64b54c6e8747b5ad5a2cfaa272e4851642e514d8c19181d81956e5376b",
+  "sigmadesign_v5": "8b1a96827b5c88e319f79fb2a4715578ac0f9796b4ba7d694cb547d94fbaf27c",
+  "sigmadesign_fragment_library/releases/r7.2-port-repaired/manifest.json": "40eb3b283d92c3046a2acd885c1639eecf6a32acca5cac0dfaf2cc92351e77e3",
+  "crossdocked_pocket10/index.pkl": "fb8928e511a338d36e61d544bd61dd5d06ace353864b94fa65a80d2e32912b31",
+  "$CROSSDOCKED_SPLIT": "7ba210bc9b8a89034b8e189f26dd055141b0cbcc7aab66898d68e84140ad6e3b",
+  "$SIGMADOCK_CHECKPOINT": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+  "sigmadesign_v5/experiments/2026-12/16/template_mirror_bugfix/run_205327/templates_fix.patch": "2ac6c96f90628aea86246a26cd974a815c9e49b6e136dbc796a456ffb75f2969",
+  "sigmadesign_v5/experiments/2026-12/16/template_mirror_bugfix/run_205327/code/templates_fixed.py": "60fb71bd9821688f63173bc15761d02652085849431be358eaeacef2c48e2bff",
+  "sigmadesign_v5/experiments/2026-12/16/v5_final_milestone_review/run_232038/bodies_clean.pt": "da22528e02402e8c52acd9f60002c2aba7296ba7dc00cd898859c6c2ce500ba2",
+  "sigmadesign_v5/experiments/2026-12/12/library_label_fix/runs/bodies.pt": "3b4f6ec2351063f57f205adf5b98184ded4f50c1e860bc792618bb60fd8b9ab5",
+  "sigmadesign_v5/experiments/2026-12/16/v5_final_milestone_review/run_232038/DELIVERABLES.sha256": "53b221c88b3377367d33028b5c2b31108335dad18c7d1eacde757aa08208aa79",
+  "sigmadesign_v5/experiments/2026-12/16/template_mirror_bugfix/run_205327/DELIVERABLES.sha256": "d6b3cf167aab0fb2c8346a4de1d275891e251079aa54f4f65978a22e0b928cab"
+}

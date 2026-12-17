@@ -1,0 +1,8 @@
+{
+  "stage": "已停止",
+  "step": 0,
+  "started": "2026-12-17T00:57:39+08:00",
+  "time": "2026-12-17T00:57:43+08:00",
+  "elapsed_s": 4.68,
+  "detail": "开训前硬门控，已完成 0 步。AssertionError SE(3) logit error >=2e-4"
+}

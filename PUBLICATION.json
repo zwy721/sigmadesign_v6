@@ -1,0 +1,140 @@
+{
+  "changed": {
+    "MEMORY_V5_TO_V6.md": {
+      "original_sha256": "4c4227e153e7a8a6d5e7c181394a96455c9f4c741938820784c5d0e8c126bf80",
+      "published_sha256": "d0fe3ab1d3edeb9aa91d9fc140858f172e92c4c0167a37afbf090428bb8750ec"
+    },
+    "logs/assets.json": {
+      "original_sha256": "c3d00b89d2932ec8150b05abd87b2c4a08eb928804d4cfbf0f58b235b3a73ab8",
+      "published_sha256": "0f650d24144c3a2ef10f80a28d2a70eaad53e84fc951c7cbe1e43bc6704fe7a5"
+    },
+    "runs/v6_1_decoration/DEVICE.json": {
+      "original_sha256": "88faceac28288b62baf0ea4b0a7e343b2333147c24c83df8b76cfe18c1f2f48e",
+      "published_sha256": "fec373b83f7c875c12e667012155d77f0434e46491e31bda1b9aea9d04cb7bb5"
+    },
+    "runs/v6_1_decoration/SE3_DIAGNOSIS.json": {
+      "original_sha256": "164772379db939300dbb97472b6ae627f3b844bc06b6ed5ac262098558573862",
+      "published_sha256": "67dcae8fcdfcc07a00089cff6dfd154a98d1f51b379ace02f775b2fa05f91ef9"
+    },
+    "runs/v6_1_decoration/SE3_DIAGNOSIS_ZH.md": {
+      "original_sha256": "634810cc54163851e0e84e78c391d9a7ab8af820e4452362974498219c0c22eb",
+      "published_sha256": "5756483e257ce34db8fe9d548cd5eae3dde3c5b9fa93015d348aeb4fcc2b7a8c"
+    },
+    "runs/v6_1_decoration/SPLIT_AUDIT.json": {
+      "original_sha256": "609f7870b96e4885ae6202dd25682897b2efdbee50b921d4c8a59924fa4457e1",
+      "published_sha256": "6345268e4fafec0a65b0b29105bf243f2d1f2c0c88416fb2d805ee1aaa1d57a5"
+    },
+    "runs/v6_1_decoration/cases.zip": {
+      "original_sha256": "eed3266d7cfd43900606c2eed5e7d43cf4bed1664492f82a78b89ae9470b01fd",
+      "published_sha256": "f5216c94eb03fc313ab61fff6ae17fd3b40b09dd0c3661b7c9bd54c4abc8367a"
+    },
+    "runs/v6_1_decoration/cases/15500_prediction.sdf": {
+      "original_sha256": "c1b4807fcaee87f850775df83fe3ce60f77b0bffdf9a980859ae0dd60f788487",
+      "published_sha256": "3a649c7ff3125206b4f8b2869317bfb436b092bcf58b5d2cb0f176050a0e9113"
+    },
+    "runs/v6_1_decoration/cases/15500_reference.sdf": {
+      "original_sha256": "4b290103c0b28a0eb096051d2a45dc4659eb3a59a574001df700c1435b0ece35",
+      "published_sha256": "874f67e899b47d28550f7f96e1cb15e116a1e8ad80280b77e2d4593749cf12ce"
+    },
+    "runs/v6_1_decoration/cases/22235_prediction.sdf": {
+      "original_sha256": "a26860e7255d4e830786587b9862e202a6a231ea36524fae3c98296e26fa54ce",
+      "published_sha256": "a70ffb84925591369ff4d4b691645b0639db97c0db2ec606be87e17aa3c46252"
+    },
+    "runs/v6_1_decoration/cases/22235_reference.sdf": {
+      "original_sha256": "135ffd7c23db3acc8059c7cc7297f8107354b89bf83f50967ddf1cbf5e1aea28",
+      "published_sha256": "dda3cb22a490186bc17965f263deeaa111c8a53b2a7a0494ff748a348d2b4e64"
+    },
+    "runs/v6_1_decoration/cases/25164_prediction.sdf": {
+      "original_sha256": "1af40c5334d78dde16dc5279ce0d3361055ad9c08ac127ea6ba79b17e57c5313",
+      "published_sha256": "1d85ccaab4c9248b05fa8ec22a9d7a38458f76af74efc52c99be13db843319f1"
+    },
+    "runs/v6_1_decoration/cases/25164_reference.sdf": {
+      "original_sha256": "841d414fc4c8b599d1a6984323bb1b709281616a6e0fd6a5b60aaf4357fa482a",
+      "published_sha256": "2c0ed87cc95b721df008668bb3189bb1f25ae1f55e9ad7eef167cb0c00f4a22c"
+    },
+    "runs/v6_1_decoration/cases/39351_prediction.sdf": {
+      "original_sha256": "905f13cd963042eb5901acf6499358de3910aba56d8347a84a4120116b2804c6",
+      "published_sha256": "d6f447e590e761ced0b08cd7ee1d84c46ac5c842999b20722a5b5302e52a5f47"
+    },
+    "runs/v6_1_decoration/cases/39351_reference.sdf": {
+      "original_sha256": "11b88dde57acfe1ead3cabdd970f4d3a55c9d3ca9e775a198a01637069bbef7d",
+      "published_sha256": "00178f8b9a89eb7f30eb61a9b1b39b6d79580c7899376123c74941c348914e88"
+    },
+    "runs/v6_1_decoration/cases/47867_prediction.sdf": {
+      "original_sha256": "7a929fce507889b0f34d1db80d06c78e81d14ce76d50b2caf60037444ad6df58",
+      "published_sha256": "97a7ca008c6407fc43b52a94a271176497e4b195f22d4f3a12fc6d212991d88e"
+    },
+    "runs/v6_1_decoration/cases/47867_reference.sdf": {
+      "original_sha256": "088b7f58b06afed2220a655fdb6ea07a71ddbe20e930c1fa798a8bd13d58deba",
+      "published_sha256": "f549ace5ac51a6b2cf15bb724cd28afab747e5e8f8775d09a8ae20ddbd340578"
+    },
+    "runs/v6_1_decoration/cases/48686_prediction.sdf": {
+      "original_sha256": "8a4d8df6fc3c6748b03e1ebe7c3c3d1b54a277566fa239f6f32258034380be99",
+      "published_sha256": "338c079b9b24a581ba7fc73ae18b05ae43e99003e2118c3144bbc4318c059321"
+    },
+    "runs/v6_1_decoration/cases/48686_reference.sdf": {
+      "original_sha256": "2701dbba7f6be794d6732771cf9ce226f72731925164c2da02767e4f5cf4d396",
+      "published_sha256": "26803bb1ec23e0c3fcc36d305aff6df266c5992c3b04ca638c8facec5aec092e"
+    },
+    "runs/v6_1_decoration/cases/50106_prediction.sdf": {
+      "original_sha256": "eb0d7fb606cf69bda13a7a7401251b6e808e5d0251f68a4c67ea39c8b3bd9cef",
+      "published_sha256": "f7fe9bb33e60cf0ce8780150f4d25fa1daa4247081b59710cfa35b6dd60ddc18"
+    },
+    "runs/v6_1_decoration/cases/50106_reference.sdf": {
+      "original_sha256": "8fc9f00bd76c2551029381740a70219377866cfeea8bbc6daf3cf4a7f719fd20",
+      "published_sha256": "d2b37ab8a92d0ecbeaf11b4658d5e4431682a863d48767ef67ddb162b762b268"
+    },
+    "runs/v6_1_decoration/cases/68416_prediction.sdf": {
+      "original_sha256": "66d35d803e5f57206a4561f288ac6843969583fcac74c42e411671dac4f5d670",
+      "published_sha256": "04eebad39ed15ef96a889022959d5888a7936036004418dd498fa8d8811e544a"
+    },
+    "runs/v6_1_decoration/cases/68416_reference.sdf": {
+      "original_sha256": "19ad383e2ad46bed44b1005b0f5462eebb20bb0102f287a019c94192084d3e4c",
+      "published_sha256": "fbca2895f0140f510c8d234910af05703a36d76a6c64a79df4a3580f5ba5e3b3"
+    },
+    "runs/v6_1_decoration/cases/7371_prediction.sdf": {
+      "original_sha256": "d540d509cc6b5c77403e3112833731c674d4ad5f66f1232ac5a89642cf52e5d2",
+      "published_sha256": "7dc05f08875a8906501c37c39c376190f7477d70a52bad6e56fef5ec00da3290"
+    },
+    "runs/v6_1_decoration/cases/7371_reference.sdf": {
+      "original_sha256": "1641e867fb4f66e3e6b3f1ab4bb36343d072aa7dfe87427a95ad8598339cf32f",
+      "published_sha256": "48de75aed71dc8760b0871347d59f0fc8d35798709b2d47d1cdeb2ae5e5ccab4"
+    },
+    "runs/v6_1_decoration/cases/84521_prediction.sdf": {
+      "original_sha256": "6d9dfb46cb93f271e33b201043eefdc19f983127553c15efb98b7991938ab08a",
+      "published_sha256": "b00f97f43167bb5ef372fd9aea1908bd4141e4dfc9162aede80fe5697ce7cd8e"
+    },
+    "runs/v6_1_decoration/cases/84521_reference.sdf": {
+      "original_sha256": "72e37dc660f8e03f28de49024be6c16d8e9003d72ac38333f2b35a71ee875292",
+      "published_sha256": "7f0ab3f5d7eca01cc06a6982b664f6bce0d925d6f0ef98b893550bcb21397b72"
+    },
+    "runs/v6_1_decoration/cases/index.csv": {
+      "original_sha256": "48d32e6a4505f17957a0f035a99fa9926069cb4688594a7316e4487d46b62d1f",
+      "published_sha256": "66229f39c63b3633b75d12e5874fb39e006d3dee894421ac3c0872cf28650cd1"
+    },
+    "runs/v6_1_decoration/gpu0_before.csv": {
+      "original_sha256": "9ffd982938dbf76cb8ec305c77e1a901f5d6ceff36e16ed69d375f6dccd3bf45",
+      "published_sha256": "27295a85bacbe661f57ddc01c7c59b56e191b11b5b6f74634afc7d31d2945012"
+    },
+    "runs/v6_1_decoration/gpu0_before.json": {
+      "original_sha256": "e3fdb76e9c010f565ab07c49eefe28c5c34a45557f89fb87bd5c4147a239fbdb",
+      "published_sha256": "1d8415daf80a2630bda5614ad2ca34056e962d1d644f0af859af9273a56d9b73"
+    },
+    "runs/v6_1_decoration/parents.csv": {
+      "original_sha256": "c4eab83cfaa6385448939f840d3cc279ab4989b19aef1cdccb8a4aa4bb77d300",
+      "published_sha256": "702c1a13ab9764faaf7c624506d5604c878844b76d23f5ef02ada8d90fd5f05d"
+    },
+    "sigmadesign6/overnight.py": {
+      "original_sha256": "1bf9bd2c3c92b5083165a84ad0c56b63317e1f5fd3c21a7256bb75c056d7038d",
+      "published_sha256": "c1ec4c6a1ee6c10888763063ba6c64dc6193f14b0cb4c2dcd11873e4227da183"
+    }
+  },
+  "not_included": [
+    "cache.pkl",
+    "additional_pockets.sqlite",
+    "raw dataset",
+    "upstream code and pretrained weights",
+    "runtime logs",
+    "local launcher and SSH configuration"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "version": "v6-1",
+  "id_to_label": [
+    "NONE(-H)",
+    "-F",
+    "-Cl",
+    "-CH3",
+    "-OH",
+    "-NH2"
+  ],
+  "label_to_id": {
+    "NONE(-H)": 0,
+    "-F": 1,
+    "-Cl": 2,
+    "-CH3": 3,
+    "-OH": 4,
+    "-NH2": 5
+  },
+  "anchor": "uncharged ring C/N SP2 or SP3, no occupied port",
+  "source": "r7.2 declared terminal mods only, neutral single bond, no isotope",
+  "retained": [
+    "=O (all)",
+    "=S",
+    "=NH",
+    "=CH2",
+    "charged or rare groups",
+    "-Br and -I absent",
+    "-SH",
+    "occupied port",
+    "non-ring"
+  ],
+  "sp3": "two H positions on CH2 ordered by + and - normal of increasing neighbor indices, separate labels; tag parity retained for 2D roundtrip",
+  "candidate_rates": [
+    {
+      "id": "1",
+      "label": "-F",
+      "parents": "840",
+      "occurrences": "1178",
+      "failed": "0",
+      "rate": "1.0"
+    },
+    {
+      "id": "2",
+      "label": "-Cl",
+      "parents": "1166",
+      "occurrences": "1564",
+      "failed": "0",
+      "rate": "1.0"
+    },
+    {
+      "id": "3",
+      "label": "-CH3",
+      "parents": "2378",
+      "occurrences": "3760",
+      "failed": "0",
+      "rate": "1.0"
+    },
+    {
+      "id": "4",
+      "label": "-OH",
+      "parents": "2538",
+      "occurrences": "4920",
+      "failed": "4",
+      "rate": "0.9991869918699187"
+    },
+    {
+      "id": "5",
+      "label": "-NH2",
+      "parents": "1417",
+      "occurrences": "1631",
+      "failed": "0",
+      "rate": "1.0"
+    }
+  ],
+  "qualification": "official train only, exclude canonical test parents; >=99% exact per class",
+  "exceptions": [
+    "105/O[C@H]1[C@@H]2C[C@H]3C[C@@H](C2)C[C@@H]1C3"
+  ],
+  "chemistry_sha256": "eeb50278a62ba080b916e83cf8f9e2c512a240caad469cbd91665ac361caff03"
+}

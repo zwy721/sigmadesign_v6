@@ -1,0 +1,43 @@
+{
+  "pass_gate": true,
+  "rate": 0.9995612110574813,
+  "multi_ring_cores": 437,
+  "multi": {
+    "checked": 2279,
+    "passed": 2278,
+    "stripped": 1771,
+    "stripped_ok": 1770
+  },
+  "ports": {
+    "rows": 12236,
+    "ports": 22407,
+    "ring_port_atoms": 12247,
+    "collisions_prevented": 193,
+    "failures": 0,
+    "synthetic": 4255
+  },
+  "stats": {
+    "mod_atoms": 6155,
+    "mod_sites": 5881,
+    "sp3_sites": 2172,
+    "sp3_stereo": 1785,
+    "sp3_gem": 195,
+    "ring_bodies": 3332,
+    "bodies": 3578,
+    "modified_bodies": 2707,
+    "multi_body": 2279,
+    "carbonyl_bodies": 1200,
+    "stereo_bodies": 817,
+    "gem_bodies": 180
+  },
+  "carbonyl": {
+    "total": 1439,
+    "aromatic": 374,
+    "lactam": 940,
+    "oxo_to_OH": 1251,
+    "aromatic_change_or_invalid": 374,
+    "risk": 1384
+  },
+  "lock_sha256": "4ae3e9ae42af852d6b8170fbddb418b9346fcf1cc3b7e51fb8233c09637aeee4",
+  "date": "2026-12-17T00:40:51+08:00"
+}

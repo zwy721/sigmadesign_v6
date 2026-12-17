@@ -1,0 +1,86 @@
+{
+  "seed": 20261217,
+  "split_sha256": "7ba210bc9b8a89034b8e189f26dd055141b0cbcc7aab66898d68e84140ad6e3b",
+  "frames_sha256": "e41d9bbf71c8e16d7163802408bf25d4bd6e110b409a9d413cc386647ae1558a",
+  "data_root": "crossdocked_pocket10",
+  "official_train": 100000,
+  "official_test": 100,
+  "test_canonical_parents": 96,
+  "excluded_test_graphs": [
+    34,
+    56,
+    77,
+    87,
+    139,
+    165,
+    505,
+    569,
+    1024,
+    1316,
+    1422,
+    1807,
+    1906,
+    2005,
+    2073,
+    2268,
+    2321,
+    2383,
+    2457,
+    2626,
+    4673,
+    4807,
+    5025,
+    5074,
+    5361,
+    5442,
+    5689,
+    5837,
+    6032,
+    6510,
+    6888,
+    8681
+  ],
+  "excluded_pairs": {
+    "no_open_ring_site": 7355,
+    "official_test_parent": 2107,
+    "invalid_pocket": 223,
+    "class_roundtrip_exception": 34,
+    "gate_exception_body": 19
+  },
+  "overlap": {
+    "train_test": 0,
+    "val_test": 0,
+    "train_val": 0
+  },
+  "definition": "Release exact canonical isomeric SMILES, including source aliases. All test SDF canonical identities matched frozen manifest.",
+  "train": {
+    "pairs": 84662,
+    "parents": 7600,
+    "labels": [
+      761353,
+      13413,
+      14101,
+      34861,
+      56541,
+      21474
+    ],
+    "masked": 562350
+  },
+  "val_unseen_parents": {
+    "pairs": 5600,
+    "parents": 512,
+    "labels": [
+      54344,
+      928,
+      768,
+      2328,
+      3655,
+      1116
+    ],
+    "masked": 37064
+  },
+  "lock_sha256": "4ae3e9ae42af852d6b8170fbddb418b9346fcf1cc3b7e51fb8233c09637aeee4",
+  "cache_sha256": "dbabe9053a368ba99011a5dca8ea934bb48d8d279f9e651eab613251b8e2bf9a",
+  "passed": true,
+  "finished": "2026-12-17T00:45:57+08:00"
+}

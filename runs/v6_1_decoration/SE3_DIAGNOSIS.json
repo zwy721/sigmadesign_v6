@@ -1,0 +1,217 @@
+{
+  "ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "seed": 20261217,
+  "transform_seed": 20261228,
+  "device": {
+    "index": 0,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "uuid": "GPU-REDACTED",
+    "bus": "REDACTED",
+    "used": "1 MiB",
+    "total": "81920 MiB",
+    "util": "0 %",
+    "time": "2026-12-17T09:33:10+08:00",
+    "torch_uuid": "REDACTED",
+    "torch_name": "NVIDIA A100-SXM4-80GB",
+    "torch_version": "2.11.0+cu128",
+    "visible": "0"
+  },
+  "original": {
+    "ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "threshold": 0.0002,
+    "passed": false,
+    "training_steps": 0,
+    "batch": 0.00017625093460083008,
+    "se3": 0.00029265880584716797,
+    "se3_trials": [
+      0.00018921494483947754,
+      0.0001207888126373291,
+      0.00029265880584716797
+    ]
+  },
+  "decoder_source_sha256": "33a1c02236dfb94cf9637505d6eedb188b0cf3cc25e163c1f135411938dddfc7",
+  "batch": 0.00017601251602172852,
+  "trials": [
+    {
+      "rotation": [
+        [
+          0.9329726483423073,
+          -0.1240311123499918,
+          0.3379028271772298
+        ],
+        [
+          0.0991933731289635,
+          -0.813812712430293,
+          -0.5725989380134644
+        ],
+        [
+          0.34600969953519994,
+          0.5677368688539373,
+          -0.7469619371637939
+        ]
+      ],
+      "translation": [
+        -7.820252972702642,
+        5.8681070715068415,
+        8.811912866175991
+      ],
+      "canonical_pos_delta": 1.4252038727646929e-15,
+      "canonical_tip_delta": 0.0,
+      "encoder_fp32": 0.005208894610404968,
+      "end_to_end_fp32": 0.00018924474716186523,
+      "logit_per_id": {
+        "0": 0.00018924474716186523,
+        "1": 4.46811318397522e-05,
+        "2": 6.293505430221558e-05,
+        "3": 0.00010485947132110596
+      },
+      "logits_with_changed_h_only": 0.00018924474716186523,
+      "decoder_canonical_fixed_h": 0.0,
+      "fixed_h_decoder_fp32": 1.4901161193847656e-07,
+      "fixed_h_decoder_fp64": 6.106226635438361e-16,
+      "same_input_new_rng_encoder": 0.005208820104598999,
+      "same_input_new_rng_logits": 0.00018924474716186523,
+      "matched_rng_control_difference": 1.7881393432617188e-07,
+      "paired_encoder": 5.364418029785156e-07,
+      "paired_end_to_end": 1.7881393432617188e-07,
+      "unframed_encoder_fp32": 0.007384940981864929,
+      "unframed_end_to_end_fp32": 0.0001620948314666748
+    },
+    {
+      "rotation": [
+        [
+          -0.9230134299055491,
+          0.36946787209847937,
+          -0.1074229942843496
+        ],
+        [
+          0.23841304628256071,
+          0.7683177058798377,
+          0.5940093620422261
+        ],
+        [
+          0.30200236352761095,
+          0.5226675753464763,
+          -0.7972535218518458
+        ]
+      ],
+      "translation": [
+        1.1987759325703244,
+        5.678048560631659,
+        4.632545927040297
+      ],
+      "canonical_pos_delta": 1.5866104477869729e-15,
+      "canonical_tip_delta": 0.0,
+      "encoder_fp32": 0.003593921661376953,
+      "end_to_end_fp32": 0.0001207888126373291,
+      "logit_per_id": {
+        "0": 0.0001207888126373291,
+        "1": 4.675239324569702e-05,
+        "2": 8.399784564971924e-05,
+        "3": 0.0001004338264465332
+      },
+      "logits_with_changed_h_only": 0.0001207888126373291,
+      "decoder_canonical_fixed_h": 0.0,
+      "fixed_h_decoder_fp32": 1.7136335372924805e-07,
+      "fixed_h_decoder_fp64": 6.661338147750939e-16,
+      "same_input_new_rng_encoder": 0.0035937726497650146,
+      "same_input_new_rng_logits": 0.00012090802192687988,
+      "matched_rng_control_difference": 1.7881393432617188e-07,
+      "paired_encoder": 5.066394805908203e-07,
+      "paired_end_to_end": 1.564621925354004e-07,
+      "unframed_encoder_fp32": 0.011914029717445374,
+      "unframed_end_to_end_fp32": 0.00020715594291687012
+    },
+    {
+      "rotation": [
+        [
+          -0.34926649933452997,
+          0.2786930617072882,
+          0.8946189634692644
+        ],
+        [
+          0.7933819994821485,
+          -0.4200293165044339,
+          0.44059093973268093
+        ],
+        [
+          0.49855582971249224,
+          0.8636582371708362,
+          -0.0744078895457511
+        ]
+      ],
+      "translation": [
+        -1.0319917257376539,
+        -2.9785383770901745,
+        0.459161525076068
+      ],
+      "canonical_pos_delta": 1.0402630795005165e-15,
+      "canonical_tip_delta": 0.0,
+      "encoder_fp32": 0.005965568125247955,
+      "end_to_end_fp32": 0.0002925992012023926,
+      "logit_per_id": {
+        "0": 0.0002925992012023926,
+        "1": 3.548711538314819e-05,
+        "2": 7.969141006469727e-05,
+        "3": 4.076957702636719e-05
+      },
+      "logits_with_changed_h_only": 0.0002925992012023926,
+      "decoder_canonical_fixed_h": 0.0,
+      "fixed_h_decoder_fp32": 1.9371509552001953e-07,
+      "fixed_h_decoder_fp64": 6.106226635438361e-16,
+      "same_input_new_rng_encoder": 0.005965724587440491,
+      "same_input_new_rng_logits": 0.0002925395965576172,
+      "matched_rng_control_difference": 2.086162567138672e-07,
+      "paired_encoder": 5.960464477539062e-07,
+      "paired_end_to_end": 1.7881393432617188e-07,
+      "unframed_encoder_fp32": 0.00872395932674408,
+      "unframed_end_to_end_fp32": 0.00020423531532287598
+    }
+  ],
+  "max_abs": {
+    "canonical_pos_delta": 1.5866104477869729e-15,
+    "canonical_tip_delta": 0.0,
+    "encoder_fp32": 0.005965568125247955,
+    "end_to_end_fp32": 0.0002925992012023926,
+    "logits_with_changed_h_only": 0.0002925992012023926,
+    "decoder_canonical_fixed_h": 0.0,
+    "fixed_h_decoder_fp32": 1.9371509552001953e-07,
+    "fixed_h_decoder_fp64": 6.661338147750939e-16,
+    "same_input_new_rng_encoder": 0.005965724587440491,
+    "same_input_new_rng_logits": 0.0002925395965576172,
+    "matched_rng_control_difference": 2.086162567138672e-07,
+    "paired_encoder": 5.960464477539062e-07,
+    "paired_end_to_end": 1.7881393432617188e-07,
+    "unframed_encoder_fp32": 0.011914029717445374,
+    "unframed_end_to_end_fp32": 0.00020715594291687012
+  },
+  "proof": [
+    "Assume fixed scalar node features h, chemistry, token order, graph, masks and weights. Transform all row coordinates X (ring), Y (tips), P (pocket) by g(v)=vR+t, RR^T=I and det R=1.",
+    "||g(u)-g(v)||^2 = (u-v) RR^T (u-v)^T = ||u-v||^2. This also holds for the constructed tips x+1.45d because d transforms as dR.",
+    "The only coordinate inputs to DecorationDecoder are D(X,X), D(Y,Y), D(X,P), D(Y,P) through radial bases. Hence both learned biases are invariant. Same-ring and adjacent flags, site/class inputs, validity and port occupancy are invariant.",
+    "Induction on the three ConnectionLayer blocks: the initial projections are invariant. For invariant states all Q,K,V are invariant. Each head softmax(QK^T/sqrt(d)+bias)V over valid keys is invariant. Residuals, normalization, FFN and readout preserve equality. Therefore for every g in SE(3), logits(gX,gY,gP;h)=logits(X,Y,P;h).",
+    "This proof is for exact arithmetic on real tokens with masked keys excluded. The batched implementation uses -1e6 for padding (softmax underflows to zero at these scales). FP tests check numerical behavior separately. No exact equivariance claim is made for the upstream encoder."
+  ],
+  "attribution": "The original maximum is reproduced by a repeat on unchanged coordinates with the same new RNG states. Restoring the reference RNG suppresses the discrepancy. The changing encoder scalars dominate the old pipeline error.",
+  "scope": "The original pipeline canonicalizes after each world transform. Fixed-h decoder tests rotate all three coordinate arrays directly without canonicalization. Unframed controls additionally rotate FP32 graph inputs directly.",
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "checks": {
+    "decoder_fp64_lt_1e_10": true,
+    "end_to_end_fp32_lt_5e_4": true,
+    "batch_lt_2e_4": true
+  },
+  "passed": true,
+  "seconds": 2.5017089918255806,
+  "finished": "2026-12-17T09:33:22+08:00"
+}

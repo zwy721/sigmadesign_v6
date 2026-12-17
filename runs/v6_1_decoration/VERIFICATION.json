@@ -1,0 +1,18 @@
+{
+  "verified": "2026-12-17T11:18:17+08:00",
+  "frozen_inputs": 24,
+  "same_config": true,
+  "passed": true,
+  "training_steps": 20000,
+  "training_pairs_seen": 84662,
+  "jitter_fraction": 0.49922083333333334,
+  "train_val_overlap": 0,
+  "best_step": 20000,
+  "stale": 0,
+  "heldout_pairs": 5600,
+  "shuffle_size": 5600,
+  "unique_physical_parents": 200,
+  "exported_pairs": 10,
+  "sdf_files_read": 20,
+  "max_reference_position_deviation_A": 0.0
+}
