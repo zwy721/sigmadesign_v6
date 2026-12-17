@@ -1,0 +1,116 @@
+{
+  "source_directory": "geom_split",
+  "files": {
+    "train": {
+      "filename": "train_data.pickle",
+      "bytes": 6940987985,
+      "sha256": "80f1bca6ab93d5c0c7560cffff2cf539e91ed1b103231449dc371e2e895f0802",
+      "access": "SHA256 and opcode schema scan"
+    },
+    "val": {
+      "filename": "val_data.pickle",
+      "bytes": 862550417,
+      "sha256": "af2f20ab719341d95cad4cd3182042a8dc8ed29229cb84e2dd3b8fcb4eacb964",
+      "access": "SHA256 and opcode schema scan"
+    },
+    "test": {
+      "filename": "test_data.pickle",
+      "bytes": 867307835,
+      "sha256": "0dacb73a654ff4a2012e572c98535c47067727ddeef53543b785aa84b56517dc",
+      "access": "bytes for SHA256 only"
+    }
+  },
+  "schemas": {
+    "val": {
+      "protocol": 4,
+      "structure": "list[tuple[str (SMILES), list[rdkit.Chem.rdchem.Mol]]]",
+      "molecules": 30434,
+      "unique_source_strings": 30434,
+      "conformer_entries": 714950,
+      "conformer_count_histogram": {
+        "1": 448,
+        "2": 728,
+        "3": 526,
+        "4": 731,
+        "5": 520,
+        "6": 576,
+        "7": 457,
+        "8": 509,
+        "9": 464,
+        "10": 458,
+        "11": 421,
+        "12": 420,
+        "13": 382,
+        "14": 354,
+        "15": 329,
+        "16": 333,
+        "17": 343,
+        "18": 325,
+        "19": 280,
+        "20": 321,
+        "21": 306,
+        "22": 291,
+        "23": 273,
+        "24": 238,
+        "25": 244,
+        "26": 251,
+        "27": 245,
+        "28": 238,
+        "29": 230,
+        "30": 19193
+      },
+      "seconds": 5.86287484690547
+    },
+    "train": {
+      "protocol": 4,
+      "structure": "list[tuple[str (SMILES), list[rdkit.Chem.rdchem.Mol]]]",
+      "molecules": 243480,
+      "unique_source_strings": 243480,
+      "conformer_entries": 5741535,
+      "conformer_count_histogram": {
+        "1": 3538,
+        "2": 5647,
+        "3": 4018,
+        "4": 5694,
+        "5": 4196,
+        "6": 4321,
+        "7": 3843,
+        "8": 4227,
+        "9": 3699,
+        "10": 3457,
+        "11": 3292,
+        "12": 3263,
+        "13": 2948,
+        "14": 2910,
+        "15": 2846,
+        "16": 2687,
+        "17": 2647,
+        "18": 2589,
+        "19": 2371,
+        "20": 2365,
+        "21": 2283,
+        "22": 2275,
+        "23": 2075,
+        "24": 2018,
+        "25": 2050,
+        "26": 2060,
+        "27": 1911,
+        "28": 1925,
+        "29": 1882,
+        "30": 154443
+      },
+      "seconds": 44.297792728990316
+    }
+  },
+  "sampling": {
+    "seed": 62002,
+    "n": 5000,
+    "algorithm": "sorted(random.Random(seed).sample(range(train_rows), n)), zero-based",
+    "index_sha256": "7de6e4b33a7eb158945938ec5b6829f247cbf1d2e5b0bf225b1804e84adafb5d",
+    "conformer_index": 0,
+    "hydrogen": "Chem.RemoveHs",
+    "python": "3.12.13"
+  },
+  "test_deserialized": false,
+  "scan_and_sha_s": 50.210807889699936
+}
