@@ -1,0 +1,65 @@
+{
+  "train": {
+    "counts": {
+      "retained": 227071,
+      "excluded_identity": 14092,
+      "size": 533,
+      "explicit_H": 1357,
+      "STEREOCHEMISTRY_MISMATCH": 15,
+      "disconnected": 364,
+      "error_decode_AtomValenceException": 26,
+      "element": 20,
+      "v60_exception": 1,
+      "roundtrip": 1
+    },
+    "excluded_by_key": {
+      "official100_murcko": 8752,
+      "val512_murcko": 13102,
+      "val512_smiles": 41,
+      "val512_inchi14": 54,
+      "official100_inchi14": 28,
+      "official100_smiles": 18
+    },
+    "exceptions": 44,
+    "seconds": 91.00389976426959
+  },
+  "val": {
+    "counts": {
+      "retained": 4000,
+      "train_key": 763,
+      "excluded_identity": 1773,
+      "disconnected": 41,
+      "explicit_H": 141,
+      "STEREOCHEMISTRY_MISMATCH": 2,
+      "size": 67,
+      "val_duplicate_ik": 35,
+      "val_not_drawn": 23610,
+      "error_decode_AtomValenceException": 2
+    },
+    "excluded_by_key": {
+      "val512_murcko": 1645,
+      "official100_murcko": 1081,
+      "val512_smiles": 10,
+      "val512_inchi14": 10,
+      "official100_smiles": 1,
+      "official100_inchi14": 1
+    },
+    "exceptions": 4,
+    "seconds": 11.785896141082048
+  },
+  "workers": 40,
+  "seed": 620230,
+  "train_inchi14": 224033,
+  "train_murcko": 81031,
+  "val_inchi14": 4000,
+  "val_murcko": 3644,
+  "overlap_inchi14": 0,
+  "overlap_murcko": 2862,
+  "val_molecules_seen_murcko": 3211,
+  "elapsed_s": 103.15934304520488,
+  "recovered_deco_only": [
+    40307,
+    47217,
+    233474
+  ]
+}

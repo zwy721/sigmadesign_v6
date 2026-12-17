@@ -1,0 +1,13 @@
+{
+  "test_sha256_from_probe_only": "0dacb73a654ff4a2012e572c98535c47067727ddeef53543b785aa84b56517dc",
+  "train": {
+    "molecules": 243480,
+    "sha256": "80f1bca6ab93d5c0c7560cffff2cf539e91ed1b103231449dc371e2e895f0802",
+    "offsets_sha256": "4f36b712df667eed32dd04ae1c571a7a3dadaac86565789c8a47eb562560c03f"
+  },
+  "val": {
+    "molecules": 30434,
+    "sha256": "af2f20ab719341d95cad4cd3182042a8dc8ed29229cb84e2dd3b8fcb4eacb964",
+    "offsets_sha256": "950b5167c2602eaaed60c21121fb6f6d528df1960e4ed5bf422c859cb7b8d910"
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "training_only": true,
+  "donors": 137354,
+  "projected": {
+    "instances": 733578,
+    "alignments": 2852678,
+    "accepted": 2715690,
+    "m2_rejected": 91657,
+    "alternate_fit_rejected": 45331,
+    "instances_no_alignment": 2348
+  },
+  "old": {
+    "bodies": 2184,
+    "sites": 4451,
+    "directions": 17293,
+    "patterns": 19814,
+    "max_directions": 924,
+    "max_patterns": 3760,
+    "static_official": {
+      "max_layout_s": 0.08088900148868561,
+      "total_layout_s": 0.6463752947747707,
+      "max_options": 74429,
+      "unlocked": {
+        "total": 6,
+        "pairs": 4,
+        "trees": 2,
+        "recovered": []
+      },
+      "subset": {
+        "total": 42,
+        "pairs": 38,
+        "trees": 36,
+        "recovered": []
+      }
+    }
+  },
+  "old_conditions": 23,
+  "conditions": 29,
+  "single_support": "unique (train row, fragment slot) per direction, singleton is a projection of an observed donor",
+  "joint_support_min": 2,
+  "fit_cutoff_A": 0.35,
+  "merge_A": 0.2,
+  "new_short_contacts": 0,
+  "retained_old_patterns": true,
+  "retained_old_representatives": true,
+  "quarantined": "920/C1CCCCCCCCC1",
+  "geometric_reference_unchanged": true,
+  "support2": {
+    "bodies": 2184,
+    "sites": 4805,
+    "directions": 32886,
+    "patterns": 69054,
+    "max_directions": 1813,
+    "max_patterns": 10668,
+    "most_patterns": "0/c1ccccc1",
+    "most_directions": "1020/C",
+    "singleton_projections": 3422,
+    "new_observed_patterns": 45818,
+    "sha256": "591bd860759e32d6b0c255e4a25fa27d6e2ce5ca6000043334be22aba189f4bc",
+    "bytes": 14380179,
+    "static_official": {
+      "max_layout_s": 0.13548647239804268,
+      "total_layout_s": 0.9724972397089005,
+      "max_options": 254307,
+      "unlocked": {
+        "total": 6,
+        "pairs": 5,
+        "trees": 2,
+        "recovered": []
+      },
+      "subset": {
+        "total": 42,
+        "pairs": 39,
+        "trees": 38,
+        "recovered": [
+          32,
+          70
+        ]
+      }
+    }
+  },
+  "support3": {
+    "bodies": 2184,
+    "sites": 4724,
+    "directions": 29692,
+    "patterns": 66079,
+    "max_directions": 1582,
+    "max_patterns": 10668,
+    "most_patterns": "0/c1ccccc1",
+    "most_directions": "1020/C",
+    "singleton_projections": 1813,
+    "new_observed_patterns": 44452,
+    "sha256": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05",
+    "bytes": 13833937,
+    "static_official": {
+      "max_layout_s": 0.06770963966846466,
+      "total_layout_s": 0.8219828233122826,
+      "max_options": 203385,
+      "unlocked": {
+        "total": 6,
+        "pairs": 4,
+        "trees": 2,
+        "recovered": []
+      },
+      "subset": {
+        "total": 42,
+        "pairs": 39,
+        "trees": 38,
+        "recovered": [
+          32,
+          70
+        ]
+      }
+    }
+  },
+  "elapsed_s": 94.39319337159395,
+  "coverage": {
+    "geom": {
+      "train": {
+        "total": 227071,
+        "parents": 227071,
+        "full": 159586,
+        "chemical_candidates": 154721,
+        "fit_candidates": 142774,
+        "chemical_parents": 154721,
+        "fit_parents": 142774,
+        "old": {
+          "static_parents": {
+            "n": 74425,
+            "total": 227071,
+            "rate": 0.32776092059311845
+          },
+          "static_among_eligible_parents": {
+            "n": 74425,
+            "total": 154721,
+            "rate": 0.4810271391730922
+          },
+          "static_records": {
+            "n": 74425,
+            "total": 227071,
+            "rate": 0.32776092059311845
+          },
+          "usable": {
+            "n": 68533,
+            "total": 227071,
+            "rate": 0.30181308929806094
+          },
+          "usable_parents": 68533,
+          "static_and_min_fit": 68736,
+          "fit_symmetry_conflicts": 203
+        },
+        "s2": {
+          "static_parents": {
+            "n": 149046,
+            "total": 227071,
+            "rate": 0.6563850073325084
+          },
+          "static_among_eligible_parents": {
+            "n": 149046,
+            "total": 154721,
+            "rate": 0.9633210747086691
+          },
+          "static_records": {
+            "n": 149046,
+            "total": 227071,
+            "rate": 0.6563850073325084
+          },
+          "usable": {
+            "n": 138184,
+            "total": 227071,
+            "rate": 0.6085497487569967
+          },
+          "usable_parents": 138184,
+          "static_and_min_fit": 138239,
+          "fit_symmetry_conflicts": 55
+        },
+        "s3": {
+          "static_parents": {
+            "n": 148082,
+            "total": 227071,
+            "rate": 0.652139639143704
+          },
+          "static_among_eligible_parents": {
+            "n": 148082,
+            "total": 154721,
+            "rate": 0.9570905048442034
+          },
+          "static_records": {
+            "n": 148082,
+            "total": 227071,
+            "rate": 0.652139639143704
+          },
+          "usable": {
+            "n": 137260,
+            "total": 227071,
+            "rate": 0.6044805369245743
+          },
+          "usable_parents": 137260,
+          "static_and_min_fit": 137318,
+          "fit_symmetry_conflicts": 58
+        }
+      },
+      "val": {
+        "total": 4000,
+        "parents": 4000,
+        "full": 2850,
+        "chemical_candidates": 2760,
+        "fit_candidates": 2546,
+        "chemical_parents": 2760,
+        "fit_parents": 2546,
+        "old": {
+          "static_parents": {
+            "n": 1358,
+            "total": 4000,
+            "rate": 0.3395
+          },
+          "static_among_eligible_parents": {
+            "n": 1358,
+            "total": 2760,
+            "rate": 0.4920289855072464
+          },
+          "static_records": {
+            "n": 1358,
+            "total": 4000,
+            "rate": 0.3395
+          },
+          "usable": {
+            "n": 1235,
+            "total": 4000,
+            "rate": 0.30875
+          },
+          "usable_parents": 1235,
+          "static_and_min_fit": 1242,
+          "fit_symmetry_conflicts": 7
+        },
+        "s2": {
+          "static_parents": {
+            "n": 2630,
+            "total": 4000,
+            "rate": 0.6575
+          },
+          "static_among_eligible_parents": {
+            "n": 2630,
+            "total": 2760,
+            "rate": 0.9528985507246377
+          },
+          "static_records": {
+            "n": 2630,
+            "total": 4000,
+            "rate": 0.6575
+          },
+          "usable": {
+            "n": 2426,
+            "total": 4000,
+            "rate": 0.6065
+          },
+          "usable_parents": 2426,
+          "static_and_min_fit": 2427,
+          "fit_symmetry_conflicts": 1
+        },
+        "s3": {
+          "static_parents": {
+            "n": 2612,
+            "total": 4000,
+            "rate": 0.653
+          },
+          "static_among_eligible_parents": {
+            "n": 2612,
+            "total": 2760,
+            "rate": 0.946376811594203
+          },
+          "static_records": {
+            "n": 2612,
+            "total": 4000,
+            "rate": 0.653
+          },
+          "usable": {
+            "n": 2409,
+            "total": 4000,
+            "rate": 0.60225
+          },
+          "usable_parents": 2409,
+          "static_and_min_fit": 2410,
+          "fit_symmetry_conflicts": 1
+        }
+      }
+    },
+    "cd": {
+      "train": {
+        "total": 84662,
+        "parents": 7600,
+        "full": 84523,
+        "chemical_candidates": 79726,
+        "fit_candidates": 77385,
+        "chemical_parents": 7233,
+        "fit_parents": 6978,
+        "old": {
+          "static_parents": {
+            "n": 7174,
+            "total": 7600,
+            "rate": 0.9439473684210526
+          },
+          "static_among_eligible_parents": {
+            "n": 7174,
+            "total": 7233,
+            "rate": 0.9918429420710632
+          },
+          "static_records": {
+            "n": 79399,
+            "total": 84662,
+            "rate": 0.9378351562684557
+          },
+          "usable": {
+            "n": 77224,
+            "total": 84662,
+            "rate": 0.9121447638846235
+          },
+          "usable_parents": 6950,
+          "static_and_min_fit": 77237,
+          "fit_symmetry_conflicts": 13
+        },
+        "s2": {
+          "static_parents": {
+            "n": 7186,
+            "total": 7600,
+            "rate": 0.9455263157894737
+          },
+          "static_among_eligible_parents": {
+            "n": 7186,
+            "total": 7233,
+            "rate": 0.9935020047006774
+          },
+          "static_records": {
+            "n": 79475,
+            "total": 84662,
+            "rate": 0.9387328435425575
+          },
+          "usable": {
+            "n": 77279,
+            "total": 84662,
+            "rate": 0.9127944059908814
+          },
+          "usable_parents": 6959,
+          "static_and_min_fit": 77292,
+          "fit_symmetry_conflicts": 13
+        },
+        "s3": {
+          "static_parents": {
+            "n": 7186,
+            "total": 7600,
+            "rate": 0.9455263157894737
+          },
+          "static_among_eligible_parents": {
+            "n": 7186,
+            "total": 7233,
+            "rate": 0.9935020047006774
+          },
+          "static_records": {
+            "n": 79475,
+            "total": 84662,
+            "rate": 0.9387328435425575
+          },
+          "usable": {
+            "n": 77279,
+            "total": 84662,
+            "rate": 0.9127944059908814
+          },
+          "usable_parents": 6959,
+          "static_and_min_fit": 77292,
+          "fit_symmetry_conflicts": 13
+        }
+      },
+      "val": {
+        "total": 5600,
+        "parents": 512,
+        "full": 5577,
+        "chemical_candidates": 5402,
+        "fit_candidates": 5224,
+        "chemical_parents": 494,
+        "fit_parents": 476,
+        "old": {
+          "static_parents": {
+            "n": 488,
+            "total": 512,
+            "rate": 0.953125
+          },
+          "static_among_eligible_parents": {
+            "n": 488,
+            "total": 494,
+            "rate": 0.9878542510121457
+          },
+          "static_records": {
+            "n": 5287,
+            "total": 5600,
+            "rate": 0.9441071428571428
+          },
+          "usable": {
+            "n": 5189,
+            "total": 5600,
+            "rate": 0.9266071428571429
+          },
+          "usable_parents": 474,
+          "static_and_min_fit": 5189,
+          "fit_symmetry_conflicts": 0
+        },
+        "s2": {
+          "static_parents": {
+            "n": 490,
+            "total": 512,
+            "rate": 0.95703125
+          },
+          "static_among_eligible_parents": {
+            "n": 490,
+            "total": 494,
+            "rate": 0.9919028340080972
+          },
+          "static_records": {
+            "n": 5301,
+            "total": 5600,
+            "rate": 0.9466071428571429
+          },
+          "usable": {
+            "n": 5197,
+            "total": 5600,
+            "rate": 0.9280357142857143
+          },
+          "usable_parents": 475,
+          "static_and_min_fit": 5197,
+          "fit_symmetry_conflicts": 0
+        },
+        "s3": {
+          "static_parents": {
+            "n": 490,
+            "total": 512,
+            "rate": 0.95703125
+          },
+          "static_among_eligible_parents": {
+            "n": 490,
+            "total": 494,
+            "rate": 0.9919028340080972
+          },
+          "static_records": {
+            "n": 5301,
+            "total": 5600,
+            "rate": 0.9466071428571429
+          },
+          "usable": {
+            "n": 5197,
+            "total": 5600,
+            "rate": 0.9280357142857143
+          },
+          "usable_parents": 475,
+          "static_and_min_fit": 5197,
+          "fit_symmetry_conflicts": 0
+        }
+      }
+    }
+  }
+}

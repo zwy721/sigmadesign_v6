@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "geom_deco_train": 226752,
+    "geom_linker_train": 137260,
+    "geom_deco_val": 3992,
+    "geom_linker_val": 2409
+  },
+  "elapsed_s": 51.05455398932099,
+  "workers": 32
+}

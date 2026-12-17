@@ -1,0 +1,163 @@
+{
+  "seed": 620231,
+  "cuda_visible_devices": "",
+  "training_steps": 0,
+  "leakage": {
+    "train": {
+      "rows": 227071,
+      "distinct": {
+        "smiles": 225308,
+        "inchi14": 224033,
+        "murcko": 81031
+      },
+      "official100": {
+        "smiles": 0,
+        "inchi14": 0,
+        "murcko": 0
+      },
+      "val512": {
+        "smiles": 0,
+        "inchi14": 0,
+        "murcko": 0
+      }
+    },
+    "val": {
+      "rows": 4000,
+      "distinct": {
+        "smiles": 4000,
+        "inchi14": 4000,
+        "murcko": 3644
+      },
+      "official100": {
+        "smiles": 0,
+        "inchi14": 0,
+        "murcko": 0
+      },
+      "val512": {
+        "smiles": 0,
+        "inchi14": 0,
+        "murcko": 0
+      }
+    },
+    "train_val": {
+      "smiles": 0,
+      "inchi14": 0,
+      "murcko": 2862
+    }
+  },
+  "samples": {
+    "geom_deco": {
+      "sampled": 500,
+      "layout_assign_passed": 0,
+      "sqlite_integrity": true,
+      "cap": 15,
+      "weights_ok": true,
+      "chiral_nonzeros": 0,
+      "nonfinite": 0,
+      "occupied_target_violations": 0,
+      "max_tip_error": 4.9891080037260846e-08,
+      "near_planar_reversed": 0
+    },
+    "geom_linker": {
+      "sampled": 500,
+      "layout_assign_passed": 50,
+      "sqlite_integrity": true,
+      "cap": 5,
+      "weights_ok": true,
+      "chiral_nonzeros": 0,
+      "nonfinite": 0,
+      "max_replayed_rmsd_A": 0.4697891091066157,
+      "quarantined_920": 0
+    },
+    "cd_deco_clean": {
+      "sampled": 200,
+      "layout_assign_passed": 0,
+      "sqlite_integrity": true,
+      "cap": 15,
+      "weights_ok": true,
+      "chiral_nonzeros": 0,
+      "nonfinite": 0,
+      "occupied_target_violations": 0,
+      "max_tip_error": 4.395291168944461e-08,
+      "near_planar_reversed": 0
+    },
+    "cd_linker_bare": {
+      "sampled": 200,
+      "layout_assign_passed": 50,
+      "sqlite_integrity": true,
+      "cap": 5,
+      "weights_ok": true,
+      "chiral_nonzeros": 0,
+      "nonfinite": 0,
+      "max_replayed_rmsd_A": 0.42818944757127897,
+      "quarantined_920": 0
+    }
+  },
+  "cd_val_masks": {
+    "seen": 266,
+    "strict": 246
+  },
+  "frozen_assign": "tree_decode.assign + explicit saved directions + tree_dp.solve",
+  "passed": true,
+  "full_readback": {
+    "banks": {
+      "support2": {
+        "keys": 2184,
+        "added_directions": 15593,
+        "added_short": 0,
+        "legacy_short": {
+          "920/C1CCCCCCCCC1": 4
+        },
+        "original_geometries_and_ports": true,
+        "unchanged_old_patterns": true,
+        "active_short": 0,
+        "nonfinite": 0,
+        "chiral_nonzeros": 0
+      },
+      "support3": {
+        "keys": 2184,
+        "added_directions": 12399,
+        "added_short": 0,
+        "legacy_short": {
+          "920/C1CCCCCCCCC1": 4
+        },
+        "original_geometries_and_ports": true,
+        "unchanged_old_patterns": true,
+        "active_short": 0,
+        "nonfinite": 0,
+        "chiral_nonzeros": 0
+      }
+    },
+    "rows": 543151,
+    "counts": {
+      "geom_deco": {
+        "train": 226752,
+        "val": 3992
+      },
+      "geom_linker": {
+        "train": 137260,
+        "val": 2409
+      },
+      "cd_deco_clean": {
+        "train": 84662,
+        "val": 5600,
+        "quarantined_val": 17
+      },
+      "cd_linker_bare": {
+        "train": 77279,
+        "val": 5197
+      }
+    },
+    "unique_cd_pockets": 89707,
+    "missing_cd_pockets": 0,
+    "max_linker_replayed_rmsd_A": {
+      "geom_linker": 0.49997718945972214,
+      "cd_linker_bare": 0.4995636726103751
+    },
+    "chiral_nonzeros": 0,
+    "nonfinite": 0,
+    "occupied_target_violations": 0,
+    "linker_920": 0,
+    "deco_labels_match": true
+  }
+}

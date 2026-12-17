@@ -1,0 +1,114 @@
+{
+  "root": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache",
+  "files": [
+    {
+      "role": "aborted",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/aborted/cd_deco_clean.incomplete_1797516000699914852",
+      "bytes": 65183744,
+      "sha256": "24fdbc2bc31d1b5de207db4aae23b32644c5081b9417a39ad30fa55486b8b858"
+    },
+    {
+      "role": "aborted",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/aborted/cd_linker_bare.incomplete_1797516000701056570",
+      "bytes": 96833536,
+      "sha256": "e05a381d82ce7bbf4e944b82d782c33f97751c9a0c7c4bf214acc0b1263e449d"
+    },
+    {
+      "role": "ablation",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/bodies_bare_geom_support2.pt",
+      "bytes": 14380179,
+      "sha256": "591bd860759e32d6b0c255e4a25fa27d6e2ce5ca6000043334be22aba189f4bc"
+    },
+    {
+      "role": "bank",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/bodies_bare_geom_union.pt",
+      "bytes": 13833937,
+      "sha256": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05"
+    },
+    {
+      "role": "index",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/cd_coverage.csv",
+      "bytes": 9376552,
+      "sha256": "02651624591d31cfb7d5e60d41be2745e2b14e08d92ec4a63b0d9b3cde66818e"
+    },
+    {
+      "role": "dataset",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/cd_deco_clean.sqlite",
+      "bytes": 237137920,
+      "sha256": "7b17a755da7f7e8715333a021eb96079891b03476454c31b808ceab1eead223a"
+    },
+    {
+      "role": "dataset",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/cd_linker_bare.sqlite",
+      "bytes": 344981504,
+      "sha256": "39e14d50dde38dc4e5f0b88389ea5892556ddff095e54489d8de9af7cc0d77df"
+    },
+    {
+      "role": "index",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/condition_ids.pkl",
+      "bytes": 925,
+      "sha256": "7e6da71aad9e4cc964f02046178899d613f6d49377c7c2abed7eb4b544dffd66"
+    },
+    {
+      "role": "index",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/geom_coverage.csv",
+      "bytes": 25878286,
+      "sha256": "e17f0584eb9a40e790d2527fac8a1d11602b84458f7fe5af15f3d85724e08793"
+    },
+    {
+      "role": "dataset",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/geom_deco.sqlite",
+      "bytes": 595550208,
+      "sha256": "58c59ba8cff3c0f2b3d9f957e24ef8cfcfbc31adb5912478a2136fd54c63203a"
+    },
+    {
+      "role": "dataset",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/geom_linker.sqlite",
+      "bytes": 730705920,
+      "sha256": "1997d7878ae25e67be603fcdfeec5e01d32df39937d7a9902c6fee2e29948adb"
+    },
+    {
+      "role": "index",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/geom_split_overlap.csv",
+      "bytes": 110903,
+      "sha256": "c0ed042bc4c4726d1c230aebabd7c446ae5568217a1c37bc9719ea914dc81dd4"
+    },
+    {
+      "role": "intermediate",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/geom_train.partitions",
+      "bytes": 528679871,
+      "sha256": "d80fc556711e1d6b8f8ba73ecea3688e5212ac90a78179aa54c6286d67e749e1"
+    },
+    {
+      "role": "intermediate",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/geom_val.partitions",
+      "bytes": 7503621,
+      "sha256": "fa6caacbce098f2981e5a377c4ebf3f75957b6fdd1901ac1adb1bc68bf772f14"
+    },
+    {
+      "role": "index",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/support2_directions.pkl",
+      "bytes": 105723,
+      "sha256": "ea029b2efeed19808db865e3b4046458f5c5a8b0ef236a1cd9602d3d5bb17e95"
+    },
+    {
+      "role": "index",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/support3_directions.pkl",
+      "bytes": 105601,
+      "sha256": "21f42031d81d9ee2c1b735520d2862e10283cad89393f88983fde307a00cb222"
+    },
+    {
+      "role": "diagnostics",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/train_exceptions.pkl",
+      "bytes": 16117,
+      "sha256": "f0b53ce920e393c366a1a2cb2e6e77b2428b8523582a5eca60913c6ba6003b72"
+    },
+    {
+      "role": "diagnostics",
+      "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/val_exceptions.pkl",
+      "bytes": 859,
+      "sha256": "a949d4ec05aecdee26f54a192f1b499532818743a47f20f84376d73ee9ca4abf"
+    }
+  ],
+  "training_databases_bytes": 1908375552
+}

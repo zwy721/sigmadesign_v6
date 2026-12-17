@@ -1,0 +1,15 @@
+/cache/
+/tmp/
+/logs/
+__pycache__/
+*.pt
+*.db*
+*.pkl*
+*.sqlite*
+*.npz
+*.bin
+*.partial
+*.partitions
+*.incomplete_*
+*.npy
+*.tmp

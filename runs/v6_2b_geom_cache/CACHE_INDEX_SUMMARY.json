@@ -1,0 +1,1909 @@
+{
+  "caches": {
+    "geom_deco": {
+      "train": {
+        "records": 226752,
+        "parents": 226752,
+        "scaffolds": 81011,
+        "band": {
+          "1": 1548,
+          "2-3": 31555,
+          "4-6": 149830,
+          "7+": 43819
+        },
+        "labels": {
+          "NONE(-H)": 2465071,
+          "-F": 24413,
+          "-Cl": 39012,
+          "-CH3": 133584,
+          "-OH": 15701,
+          "-NH2": 10325
+        },
+        "seen_murcko": 0,
+        "unseen_murcko": 0,
+        "full": 159424
+      },
+      "val": {
+        "records": 3992,
+        "parents": 3992,
+        "scaffolds": 3638,
+        "band": {
+          "1": 24,
+          "2-3": 538,
+          "4-6": 2668,
+          "7+": 762
+        },
+        "labels": {
+          "NONE(-H)": 43380,
+          "-F": 443,
+          "-Cl": 735,
+          "-CH3": 2300,
+          "-OH": 240,
+          "-NH2": 169
+        },
+        "seen_murcko": 3204,
+        "unseen_murcko": 788,
+        "full": 2847
+      }
+    },
+    "geom_linker": {
+      "train": {
+        "records": 137260,
+        "parents": 137260,
+        "scaffolds": 46058,
+        "band": {
+          "2-3": 14020,
+          "4-6": 93534,
+          "7+": 29706
+        },
+        "labels": {
+          "NONE(-H)": 1451687,
+          "-F": 16134,
+          "-Cl": 26889,
+          "-CH3": 80115,
+          "-OH": 8506,
+          "-NH2": 5152
+        },
+        "seen_murcko": 0,
+        "unseen_murcko": 0,
+        "full": 137260
+      },
+      "val": {
+        "records": 2409,
+        "parents": 2409,
+        "scaffolds": 2179,
+        "band": {
+          "2-3": 250,
+          "4-6": 1644,
+          "7+": 515
+        },
+        "labels": {
+          "NONE(-H)": 25340,
+          "-F": 294,
+          "-Cl": 501,
+          "-CH3": 1397,
+          "-OH": 126,
+          "-NH2": 81
+        },
+        "seen_murcko": 2030,
+        "unseen_murcko": 379,
+        "full": 2409
+      }
+    },
+    "cd_deco_clean": {
+      "train": {
+        "records": 84662,
+        "parents": 7600,
+        "scaffolds": 4563,
+        "band": {
+          "1": 4836,
+          "2-3": 20679,
+          "4-6": 43197,
+          "7+": 15950
+        },
+        "labels": {
+          "NONE(-H)": 761353,
+          "-F": 13413,
+          "-Cl": 14101,
+          "-CH3": 34861,
+          "-OH": 56541,
+          "-NH2": 21474
+        },
+        "seen_murcko": 0,
+        "unseen_murcko": 0,
+        "full": 84523
+      },
+      "val": {
+        "records": 5600,
+        "parents": 512,
+        "scaffolds": 423,
+        "band": {
+          "1": 175,
+          "2-3": 1547,
+          "4-6": 2873,
+          "7+": 1005
+        },
+        "labels": {
+          "NONE(-H)": 54344,
+          "-F": 928,
+          "-Cl": 768,
+          "-CH3": 2328,
+          "-OH": 3655,
+          "-NH2": 1116
+        },
+        "seen_murcko": 2960,
+        "unseen_murcko": 2640,
+        "full": 5577
+      }
+    },
+    "cd_linker_bare": {
+      "train": {
+        "records": 77279,
+        "parents": 6959,
+        "scaffolds": 4212,
+        "band": {
+          "2-3": 20379,
+          "4-6": 42220,
+          "7+": 14680
+        },
+        "labels": {
+          "NONE(-H)": 690482,
+          "-F": 12631,
+          "-Cl": 12898,
+          "-CH3": 30966,
+          "-OH": 50962,
+          "-NH2": 19543
+        },
+        "seen_murcko": 0,
+        "unseen_murcko": 0,
+        "full": 77279
+      },
+      "val": {
+        "records": 5197,
+        "parents": 475,
+        "scaffolds": 392,
+        "band": {
+          "2-3": 1470,
+          "4-6": 2794,
+          "7+": 933
+        },
+        "labels": {
+          "NONE(-H)": 50467,
+          "-F": 884,
+          "-Cl": 655,
+          "-CH3": 1961,
+          "-OH": 3529,
+          "-NH2": 1068
+        },
+        "seen_murcko": 2814,
+        "unseen_murcko": 2383,
+        "full": 5197
+      }
+    }
+  },
+  "coverage": {
+    "geom": {
+      "train": {
+        "overall": {
+          "total": 227071,
+          "parents": 227071,
+          "full": 159586,
+          "chemical_candidates": 154721,
+          "fit_candidates": 142774,
+          "chemical_parents": 154721,
+          "fit_parents": 142774,
+          "old": {
+            "static_parents": {
+              "n": 74425,
+              "total": 227071,
+              "rate": 0.32776092059311845
+            },
+            "static_among_eligible_parents": {
+              "n": 74425,
+              "total": 154721,
+              "rate": 0.4810271391730922
+            },
+            "static_records": {
+              "n": 74425,
+              "total": 227071,
+              "rate": 0.32776092059311845
+            },
+            "usable": {
+              "n": 68533,
+              "total": 227071,
+              "rate": 0.30181308929806094
+            },
+            "usable_parents": 68533,
+            "static_and_min_fit": 68736,
+            "fit_symmetry_conflicts": 203
+          },
+          "s2": {
+            "static_parents": {
+              "n": 149046,
+              "total": 227071,
+              "rate": 0.6563850073325084
+            },
+            "static_among_eligible_parents": {
+              "n": 149046,
+              "total": 154721,
+              "rate": 0.9633210747086691
+            },
+            "static_records": {
+              "n": 149046,
+              "total": 227071,
+              "rate": 0.6563850073325084
+            },
+            "usable": {
+              "n": 138184,
+              "total": 227071,
+              "rate": 0.6085497487569967
+            },
+            "usable_parents": 138184,
+            "static_and_min_fit": 138239,
+            "fit_symmetry_conflicts": 55
+          },
+          "s3": {
+            "static_parents": {
+              "n": 148082,
+              "total": 227071,
+              "rate": 0.652139639143704
+            },
+            "static_among_eligible_parents": {
+              "n": 148082,
+              "total": 154721,
+              "rate": 0.9570905048442034
+            },
+            "static_records": {
+              "n": 148082,
+              "total": 227071,
+              "rate": 0.652139639143704
+            },
+            "usable": {
+              "n": 137260,
+              "total": 227071,
+              "rate": 0.6044805369245743
+            },
+            "usable_parents": 137260,
+            "static_and_min_fit": 137318,
+            "fit_symmetry_conflicts": 58
+          }
+        },
+        "strata": {
+          "1": {
+            "total": 1548,
+            "parents": 1548,
+            "full": 221,
+            "chemical_candidates": 0,
+            "fit_candidates": 0,
+            "chemical_parents": 0,
+            "fit_parents": 0,
+            "old": {
+              "static_parents": {
+                "n": 0,
+                "total": 1548,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 1548,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 1548,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            },
+            "s2": {
+              "static_parents": {
+                "n": 0,
+                "total": 1548,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 1548,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 1548,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 0,
+                "total": 1548,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 1548,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 1548,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            }
+          },
+          "2-3": {
+            "total": 31573,
+            "parents": 31573,
+            "full": 16795,
+            "chemical_candidates": 16269,
+            "fit_candidates": 14892,
+            "chemical_parents": 16269,
+            "fit_parents": 14892,
+            "old": {
+              "static_parents": {
+                "n": 9480,
+                "total": 31573,
+                "rate": 0.30025654831659965
+              },
+              "static_among_eligible_parents": {
+                "n": 9480,
+                "total": 16269,
+                "rate": 0.582703300756039
+              },
+              "static_records": {
+                "n": 9480,
+                "total": 31573,
+                "rate": 0.30025654831659965
+              },
+              "usable": {
+                "n": 8653,
+                "total": 31573,
+                "rate": 0.2740632819180946
+              },
+              "usable_parents": 8653,
+              "static_and_min_fit": 8655,
+              "fit_symmetry_conflicts": 2
+            },
+            "s2": {
+              "static_parents": {
+                "n": 15419,
+                "total": 31573,
+                "rate": 0.4883603078579799
+              },
+              "static_among_eligible_parents": {
+                "n": 15419,
+                "total": 16269,
+                "rate": 0.9477533960292581
+              },
+              "static_records": {
+                "n": 15419,
+                "total": 31573,
+                "rate": 0.4883603078579799
+              },
+              "usable": {
+                "n": 14231,
+                "total": 31573,
+                "rate": 0.4507332214233681
+              },
+              "usable_parents": 14231,
+              "static_and_min_fit": 14231,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 15206,
+                "total": 31573,
+                "rate": 0.4816140373103601
+              },
+              "static_among_eligible_parents": {
+                "n": 15206,
+                "total": 16269,
+                "rate": 0.9346610117401193
+              },
+              "static_records": {
+                "n": 15206,
+                "total": 31573,
+                "rate": 0.4816140373103601
+              },
+              "usable": {
+                "n": 14020,
+                "total": 31573,
+                "rate": 0.4440502961391062
+              },
+              "usable_parents": 14020,
+              "static_and_min_fit": 14021,
+              "fit_symmetry_conflicts": 1
+            }
+          },
+          "4-6": {
+            "total": 150062,
+            "parents": 150062,
+            "full": 108739,
+            "chemical_candidates": 105514,
+            "fit_candidates": 96973,
+            "chemical_parents": 105514,
+            "fit_parents": 96973,
+            "old": {
+              "static_parents": {
+                "n": 51467,
+                "total": 150062,
+                "rate": 0.3429715717503432
+              },
+              "static_among_eligible_parents": {
+                "n": 51467,
+                "total": 105514,
+                "rate": 0.48777413423811056
+              },
+              "static_records": {
+                "n": 51467,
+                "total": 150062,
+                "rate": 0.3429715717503432
+              },
+              "usable": {
+                "n": 47299,
+                "total": 150062,
+                "rate": 0.3151963854939958
+              },
+              "usable_parents": 47299,
+              "static_and_min_fit": 47403,
+              "fit_symmetry_conflicts": 104
+            },
+            "s2": {
+              "static_parents": {
+                "n": 101923,
+                "total": 150062,
+                "rate": 0.6792059282163373
+              },
+              "static_among_eligible_parents": {
+                "n": 101923,
+                "total": 105514,
+                "rate": 0.9659666015884149
+              },
+              "static_records": {
+                "n": 101923,
+                "total": 150062,
+                "rate": 0.6792059282163373
+              },
+              "usable": {
+                "n": 94126,
+                "total": 150062,
+                "rate": 0.6272474044061788
+              },
+              "usable_parents": 94126,
+              "static_and_min_fit": 94159,
+              "fit_symmetry_conflicts": 33
+            },
+            "s3": {
+              "static_parents": {
+                "n": 101297,
+                "total": 150062,
+                "rate": 0.6750343191480854
+              },
+              "static_among_eligible_parents": {
+                "n": 101297,
+                "total": 105514,
+                "rate": 0.9600337395985367
+              },
+              "static_records": {
+                "n": 101297,
+                "total": 150062,
+                "rate": 0.6750343191480854
+              },
+              "usable": {
+                "n": 93534,
+                "total": 150062,
+                "rate": 0.6233023683544135
+              },
+              "usable_parents": 93534,
+              "static_and_min_fit": 93568,
+              "fit_symmetry_conflicts": 34
+            }
+          },
+          "7+": {
+            "total": 43888,
+            "parents": 43888,
+            "full": 33831,
+            "chemical_candidates": 32938,
+            "fit_candidates": 30909,
+            "chemical_parents": 32938,
+            "fit_parents": 30909,
+            "old": {
+              "static_parents": {
+                "n": 13478,
+                "total": 43888,
+                "rate": 0.3070998906306963
+              },
+              "static_among_eligible_parents": {
+                "n": 13478,
+                "total": 32938,
+                "rate": 0.40919302932782803
+              },
+              "static_records": {
+                "n": 13478,
+                "total": 43888,
+                "rate": 0.3070998906306963
+              },
+              "usable": {
+                "n": 12581,
+                "total": 43888,
+                "rate": 0.2866615020051039
+              },
+              "usable_parents": 12581,
+              "static_and_min_fit": 12678,
+              "fit_symmetry_conflicts": 97
+            },
+            "s2": {
+              "static_parents": {
+                "n": 31704,
+                "total": 43888,
+                "rate": 0.7223842508202698
+              },
+              "static_among_eligible_parents": {
+                "n": 31704,
+                "total": 32938,
+                "rate": 0.9625356730827616
+              },
+              "static_records": {
+                "n": 31704,
+                "total": 43888,
+                "rate": 0.7223842508202698
+              },
+              "usable": {
+                "n": 29827,
+                "total": 43888,
+                "rate": 0.6796162960262486
+              },
+              "usable_parents": 29827,
+              "static_and_min_fit": 29849,
+              "fit_symmetry_conflicts": 22
+            },
+            "s3": {
+              "static_parents": {
+                "n": 31579,
+                "total": 43888,
+                "rate": 0.719536091870215
+              },
+              "static_among_eligible_parents": {
+                "n": 31579,
+                "total": 32938,
+                "rate": 0.9587406642783411
+              },
+              "static_records": {
+                "n": 31579,
+                "total": 43888,
+                "rate": 0.719536091870215
+              },
+              "usable": {
+                "n": 29706,
+                "total": 43888,
+                "rate": 0.6768592781625957
+              },
+              "usable_parents": 29706,
+              "static_and_min_fit": 29729,
+              "fit_symmetry_conflicts": 23
+            }
+          }
+        },
+        "missing": {
+          "missing_bare_body": 30926,
+          "missing_bare_body|unknown_core": 5373,
+          "unknown_core": 31186
+        },
+        "direction_rejected": {}
+      },
+      "val": {
+        "overall": {
+          "total": 4000,
+          "parents": 4000,
+          "full": 2850,
+          "chemical_candidates": 2760,
+          "fit_candidates": 2546,
+          "chemical_parents": 2760,
+          "fit_parents": 2546,
+          "old": {
+            "static_parents": {
+              "n": 1358,
+              "total": 4000,
+              "rate": 0.3395
+            },
+            "static_among_eligible_parents": {
+              "n": 1358,
+              "total": 2760,
+              "rate": 0.4920289855072464
+            },
+            "static_records": {
+              "n": 1358,
+              "total": 4000,
+              "rate": 0.3395
+            },
+            "usable": {
+              "n": 1235,
+              "total": 4000,
+              "rate": 0.30875
+            },
+            "usable_parents": 1235,
+            "static_and_min_fit": 1242,
+            "fit_symmetry_conflicts": 7
+          },
+          "s2": {
+            "static_parents": {
+              "n": 2630,
+              "total": 4000,
+              "rate": 0.6575
+            },
+            "static_among_eligible_parents": {
+              "n": 2630,
+              "total": 2760,
+              "rate": 0.9528985507246377
+            },
+            "static_records": {
+              "n": 2630,
+              "total": 4000,
+              "rate": 0.6575
+            },
+            "usable": {
+              "n": 2426,
+              "total": 4000,
+              "rate": 0.6065
+            },
+            "usable_parents": 2426,
+            "static_and_min_fit": 2427,
+            "fit_symmetry_conflicts": 1
+          },
+          "s3": {
+            "static_parents": {
+              "n": 2612,
+              "total": 4000,
+              "rate": 0.653
+            },
+            "static_among_eligible_parents": {
+              "n": 2612,
+              "total": 2760,
+              "rate": 0.946376811594203
+            },
+            "static_records": {
+              "n": 2612,
+              "total": 4000,
+              "rate": 0.653
+            },
+            "usable": {
+              "n": 2409,
+              "total": 4000,
+              "rate": 0.60225
+            },
+            "usable_parents": 2409,
+            "static_and_min_fit": 2410,
+            "fit_symmetry_conflicts": 1
+          }
+        },
+        "strata": {
+          "1": {
+            "total": 24,
+            "parents": 24,
+            "full": 5,
+            "chemical_candidates": 0,
+            "fit_candidates": 0,
+            "chemical_parents": 0,
+            "fit_parents": 0,
+            "old": {
+              "static_parents": {
+                "n": 0,
+                "total": 24,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 24,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 24,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            },
+            "s2": {
+              "static_parents": {
+                "n": 0,
+                "total": 24,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 24,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 24,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 0,
+                "total": 24,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 24,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 24,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            }
+          },
+          "2-3": {
+            "total": 538,
+            "parents": 538,
+            "full": 307,
+            "chemical_candidates": 291,
+            "fit_candidates": 264,
+            "chemical_parents": 291,
+            "fit_parents": 264,
+            "old": {
+              "static_parents": {
+                "n": 177,
+                "total": 538,
+                "rate": 0.32899628252788105
+              },
+              "static_among_eligible_parents": {
+                "n": 177,
+                "total": 291,
+                "rate": 0.6082474226804123
+              },
+              "static_records": {
+                "n": 177,
+                "total": 538,
+                "rate": 0.32899628252788105
+              },
+              "usable": {
+                "n": 159,
+                "total": 538,
+                "rate": 0.2955390334572491
+              },
+              "usable_parents": 159,
+              "static_and_min_fit": 159,
+              "fit_symmetry_conflicts": 0
+            },
+            "s2": {
+              "static_parents": {
+                "n": 279,
+                "total": 538,
+                "rate": 0.5185873605947955
+              },
+              "static_among_eligible_parents": {
+                "n": 279,
+                "total": 291,
+                "rate": 0.9587628865979382
+              },
+              "static_records": {
+                "n": 279,
+                "total": 538,
+                "rate": 0.5185873605947955
+              },
+              "usable": {
+                "n": 253,
+                "total": 538,
+                "rate": 0.47026022304832715
+              },
+              "usable_parents": 253,
+              "static_and_min_fit": 253,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 275,
+                "total": 538,
+                "rate": 0.5111524163568774
+              },
+              "static_among_eligible_parents": {
+                "n": 275,
+                "total": 291,
+                "rate": 0.9450171821305842
+              },
+              "static_records": {
+                "n": 275,
+                "total": 538,
+                "rate": 0.5111524163568774
+              },
+              "usable": {
+                "n": 250,
+                "total": 538,
+                "rate": 0.4646840148698885
+              },
+              "usable_parents": 250,
+              "static_and_min_fit": 250,
+              "fit_symmetry_conflicts": 0
+            }
+          },
+          "4-6": {
+            "total": 2675,
+            "parents": 2675,
+            "full": 1939,
+            "chemical_candidates": 1882,
+            "fit_candidates": 1736,
+            "chemical_parents": 1882,
+            "fit_parents": 1736,
+            "old": {
+              "static_parents": {
+                "n": 931,
+                "total": 2675,
+                "rate": 0.3480373831775701
+              },
+              "static_among_eligible_parents": {
+                "n": 931,
+                "total": 1882,
+                "rate": 0.4946865037194474
+              },
+              "static_records": {
+                "n": 931,
+                "total": 2675,
+                "rate": 0.3480373831775701
+              },
+              "usable": {
+                "n": 847,
+                "total": 2675,
+                "rate": 0.3166355140186916
+              },
+              "usable_parents": 847,
+              "static_and_min_fit": 850,
+              "fit_symmetry_conflicts": 3
+            },
+            "s2": {
+              "static_parents": {
+                "n": 1794,
+                "total": 2675,
+                "rate": 0.6706542056074767
+              },
+              "static_among_eligible_parents": {
+                "n": 1794,
+                "total": 1882,
+                "rate": 0.953241232731137
+              },
+              "static_records": {
+                "n": 1794,
+                "total": 2675,
+                "rate": 0.6706542056074767
+              },
+              "usable": {
+                "n": 1655,
+                "total": 2675,
+                "rate": 0.6186915887850467
+              },
+              "usable_parents": 1655,
+              "static_and_min_fit": 1656,
+              "fit_symmetry_conflicts": 1
+            },
+            "s3": {
+              "static_parents": {
+                "n": 1783,
+                "total": 2675,
+                "rate": 0.6665420560747664
+              },
+              "static_among_eligible_parents": {
+                "n": 1783,
+                "total": 1882,
+                "rate": 0.9473963868225292
+              },
+              "static_records": {
+                "n": 1783,
+                "total": 2675,
+                "rate": 0.6665420560747664
+              },
+              "usable": {
+                "n": 1644,
+                "total": 2675,
+                "rate": 0.6145794392523365
+              },
+              "usable_parents": 1644,
+              "static_and_min_fit": 1645,
+              "fit_symmetry_conflicts": 1
+            }
+          },
+          "7+": {
+            "total": 763,
+            "parents": 763,
+            "full": 599,
+            "chemical_candidates": 587,
+            "fit_candidates": 546,
+            "chemical_parents": 587,
+            "fit_parents": 546,
+            "old": {
+              "static_parents": {
+                "n": 250,
+                "total": 763,
+                "rate": 0.32765399737876805
+              },
+              "static_among_eligible_parents": {
+                "n": 250,
+                "total": 587,
+                "rate": 0.42589437819420783
+              },
+              "static_records": {
+                "n": 250,
+                "total": 763,
+                "rate": 0.32765399737876805
+              },
+              "usable": {
+                "n": 229,
+                "total": 763,
+                "rate": 0.30013106159895153
+              },
+              "usable_parents": 229,
+              "static_and_min_fit": 233,
+              "fit_symmetry_conflicts": 4
+            },
+            "s2": {
+              "static_parents": {
+                "n": 557,
+                "total": 763,
+                "rate": 0.7300131061598951
+              },
+              "static_among_eligible_parents": {
+                "n": 557,
+                "total": 587,
+                "rate": 0.948892674616695
+              },
+              "static_records": {
+                "n": 557,
+                "total": 763,
+                "rate": 0.7300131061598951
+              },
+              "usable": {
+                "n": 518,
+                "total": 763,
+                "rate": 0.6788990825688074
+              },
+              "usable_parents": 518,
+              "static_and_min_fit": 518,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 554,
+                "total": 763,
+                "rate": 0.7260812581913499
+              },
+              "static_among_eligible_parents": {
+                "n": 554,
+                "total": 587,
+                "rate": 0.9437819420783645
+              },
+              "static_records": {
+                "n": 554,
+                "total": 763,
+                "rate": 0.7260812581913499
+              },
+              "usable": {
+                "n": 515,
+                "total": 763,
+                "rate": 0.6749672346002621
+              },
+              "usable_parents": 515,
+              "static_and_min_fit": 515,
+              "fit_symmetry_conflicts": 0
+            }
+          }
+        },
+        "missing": {
+          "missing_bare_body": 493,
+          "missing_bare_body|unknown_core": 92,
+          "unknown_core": 565
+        },
+        "direction_rejected": {}
+      }
+    },
+    "cd": {
+      "train": {
+        "overall": {
+          "total": 84662,
+          "parents": 7600,
+          "full": 84523,
+          "chemical_candidates": 79726,
+          "fit_candidates": 77385,
+          "chemical_parents": 7233,
+          "fit_parents": 6978,
+          "old": {
+            "static_parents": {
+              "n": 7174,
+              "total": 7600,
+              "rate": 0.9439473684210526
+            },
+            "static_among_eligible_parents": {
+              "n": 7174,
+              "total": 7233,
+              "rate": 0.9918429420710632
+            },
+            "static_records": {
+              "n": 79399,
+              "total": 84662,
+              "rate": 0.9378351562684557
+            },
+            "usable": {
+              "n": 77224,
+              "total": 84662,
+              "rate": 0.9121447638846235
+            },
+            "usable_parents": 6950,
+            "static_and_min_fit": 77237,
+            "fit_symmetry_conflicts": 13
+          },
+          "s2": {
+            "static_parents": {
+              "n": 7186,
+              "total": 7600,
+              "rate": 0.9455263157894737
+            },
+            "static_among_eligible_parents": {
+              "n": 7186,
+              "total": 7233,
+              "rate": 0.9935020047006774
+            },
+            "static_records": {
+              "n": 79475,
+              "total": 84662,
+              "rate": 0.9387328435425575
+            },
+            "usable": {
+              "n": 77279,
+              "total": 84662,
+              "rate": 0.9127944059908814
+            },
+            "usable_parents": 6959,
+            "static_and_min_fit": 77292,
+            "fit_symmetry_conflicts": 13
+          },
+          "s3": {
+            "static_parents": {
+              "n": 7186,
+              "total": 7600,
+              "rate": 0.9455263157894737
+            },
+            "static_among_eligible_parents": {
+              "n": 7186,
+              "total": 7233,
+              "rate": 0.9935020047006774
+            },
+            "static_records": {
+              "n": 79475,
+              "total": 84662,
+              "rate": 0.9387328435425575
+            },
+            "usable": {
+              "n": 77279,
+              "total": 84662,
+              "rate": 0.9127944059908814
+            },
+            "usable_parents": 6959,
+            "static_and_min_fit": 77292,
+            "fit_symmetry_conflicts": 13
+          }
+        },
+        "strata": {
+          "1": {
+            "total": 4836,
+            "parents": 354,
+            "full": 4748,
+            "chemical_candidates": 0,
+            "fit_candidates": 0,
+            "chemical_parents": 0,
+            "fit_parents": 0,
+            "old": {
+              "static_parents": {
+                "n": 0,
+                "total": 354,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 4836,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 4836,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            },
+            "s2": {
+              "static_parents": {
+                "n": 0,
+                "total": 354,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 4836,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 4836,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 0,
+                "total": 354,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 4836,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 4836,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            }
+          },
+          "2-3": {
+            "total": 20679,
+            "parents": 1695,
+            "full": 20674,
+            "chemical_candidates": 20674,
+            "fit_candidates": 20391,
+            "chemical_parents": 1694,
+            "fit_parents": 1670,
+            "old": {
+              "static_parents": {
+                "n": 1690,
+                "total": 1695,
+                "rate": 0.9970501474926253
+              },
+              "static_among_eligible_parents": {
+                "n": 1690,
+                "total": 1694,
+                "rate": 0.9976387249114522
+              },
+              "static_records": {
+                "n": 20654,
+                "total": 20679,
+                "rate": 0.9987910440543547
+              },
+              "usable": {
+                "n": 20372,
+                "total": 20679,
+                "rate": 0.9851540209874752
+              },
+              "usable_parents": 1667,
+              "static_and_min_fit": 20372,
+              "fit_symmetry_conflicts": 0
+            },
+            "s2": {
+              "static_parents": {
+                "n": 1691,
+                "total": 1695,
+                "rate": 0.9976401179941002
+              },
+              "static_among_eligible_parents": {
+                "n": 1691,
+                "total": 1694,
+                "rate": 0.9982290436835891
+              },
+              "static_records": {
+                "n": 20661,
+                "total": 20679,
+                "rate": 0.9991295517191353
+              },
+              "usable": {
+                "n": 20379,
+                "total": 20679,
+                "rate": 0.9854925286522559
+              },
+              "usable_parents": 1668,
+              "static_and_min_fit": 20379,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 1691,
+                "total": 1695,
+                "rate": 0.9976401179941002
+              },
+              "static_among_eligible_parents": {
+                "n": 1691,
+                "total": 1694,
+                "rate": 0.9982290436835891
+              },
+              "static_records": {
+                "n": 20661,
+                "total": 20679,
+                "rate": 0.9991295517191353
+              },
+              "usable": {
+                "n": 20379,
+                "total": 20679,
+                "rate": 0.9854925286522559
+              },
+              "usable_parents": 1668,
+              "static_and_min_fit": 20379,
+              "fit_symmetry_conflicts": 0
+            }
+          },
+          "4-6": {
+            "total": 43197,
+            "parents": 3689,
+            "full": 43159,
+            "chemical_candidates": 43110,
+            "fit_candidates": 42279,
+            "chemical_parents": 3681,
+            "fit_parents": 3588,
+            "old": {
+              "static_parents": {
+                "n": 3654,
+                "total": 3689,
+                "rate": 0.9905123339658444
+              },
+              "static_among_eligible_parents": {
+                "n": 3654,
+                "total": 3681,
+                "rate": 0.9926650366748166
+              },
+              "static_records": {
+                "n": 42945,
+                "total": 43197,
+                "rate": 0.9941662615459407
+              },
+              "usable": {
+                "n": 42192,
+                "total": 43197,
+                "rate": 0.9767344954510729
+              },
+              "usable_parents": 3572,
+              "static_and_min_fit": 42192,
+              "fit_symmetry_conflicts": 0
+            },
+            "s2": {
+              "static_parents": {
+                "n": 3660,
+                "total": 3689,
+                "rate": 0.992138791000271
+              },
+              "static_among_eligible_parents": {
+                "n": 3660,
+                "total": 3681,
+                "rate": 0.9942950285248574
+              },
+              "static_records": {
+                "n": 42978,
+                "total": 43197,
+                "rate": 0.9949302034863532
+              },
+              "usable": {
+                "n": 42220,
+                "total": 43197,
+                "rate": 0.9773826886126351
+              },
+              "usable_parents": 3577,
+              "static_and_min_fit": 42220,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 3660,
+                "total": 3689,
+                "rate": 0.992138791000271
+              },
+              "static_among_eligible_parents": {
+                "n": 3660,
+                "total": 3681,
+                "rate": 0.9942950285248574
+              },
+              "static_records": {
+                "n": 42978,
+                "total": 43197,
+                "rate": 0.9949302034863532
+              },
+              "usable": {
+                "n": 42220,
+                "total": 43197,
+                "rate": 0.9773826886126351
+              },
+              "usable_parents": 3577,
+              "static_and_min_fit": 42220,
+              "fit_symmetry_conflicts": 0
+            }
+          },
+          "7+": {
+            "total": 15950,
+            "parents": 1862,
+            "full": 15942,
+            "chemical_candidates": 15942,
+            "fit_candidates": 14715,
+            "chemical_parents": 1858,
+            "fit_parents": 1720,
+            "old": {
+              "static_parents": {
+                "n": 1830,
+                "total": 1862,
+                "rate": 0.9828141783029001
+              },
+              "static_among_eligible_parents": {
+                "n": 1830,
+                "total": 1858,
+                "rate": 0.984930032292788
+              },
+              "static_records": {
+                "n": 15800,
+                "total": 15950,
+                "rate": 0.9905956112852664
+              },
+              "usable": {
+                "n": 14660,
+                "total": 15950,
+                "rate": 0.9191222570532915
+              },
+              "usable_parents": 1711,
+              "static_and_min_fit": 14673,
+              "fit_symmetry_conflicts": 13
+            },
+            "s2": {
+              "static_parents": {
+                "n": 1835,
+                "total": 1862,
+                "rate": 0.985499462943072
+              },
+              "static_among_eligible_parents": {
+                "n": 1835,
+                "total": 1858,
+                "rate": 0.9876210979547901
+              },
+              "static_records": {
+                "n": 15836,
+                "total": 15950,
+                "rate": 0.9928526645768025
+              },
+              "usable": {
+                "n": 14680,
+                "total": 15950,
+                "rate": 0.9203761755485893
+              },
+              "usable_parents": 1714,
+              "static_and_min_fit": 14693,
+              "fit_symmetry_conflicts": 13
+            },
+            "s3": {
+              "static_parents": {
+                "n": 1835,
+                "total": 1862,
+                "rate": 0.985499462943072
+              },
+              "static_among_eligible_parents": {
+                "n": 1835,
+                "total": 1858,
+                "rate": 0.9876210979547901
+              },
+              "static_records": {
+                "n": 15836,
+                "total": 15950,
+                "rate": 0.9928526645768025
+              },
+              "usable": {
+                "n": 14680,
+                "total": 15950,
+                "rate": 0.9203761755485893
+              },
+              "usable_parents": 1714,
+              "static_and_min_fit": 14693,
+              "fit_symmetry_conflicts": 13
+            }
+          }
+        },
+        "missing": {
+          "missing_bare_body": 26,
+          "octahedral_S6_cap": 5,
+          "unknown_core": 108
+        },
+        "direction_rejected": {}
+      },
+      "val": {
+        "overall": {
+          "total": 5600,
+          "parents": 512,
+          "full": 5577,
+          "chemical_candidates": 5402,
+          "fit_candidates": 5224,
+          "chemical_parents": 494,
+          "fit_parents": 476,
+          "old": {
+            "static_parents": {
+              "n": 488,
+              "total": 512,
+              "rate": 0.953125
+            },
+            "static_among_eligible_parents": {
+              "n": 488,
+              "total": 494,
+              "rate": 0.9878542510121457
+            },
+            "static_records": {
+              "n": 5287,
+              "total": 5600,
+              "rate": 0.9441071428571428
+            },
+            "usable": {
+              "n": 5189,
+              "total": 5600,
+              "rate": 0.9266071428571429
+            },
+            "usable_parents": 474,
+            "static_and_min_fit": 5189,
+            "fit_symmetry_conflicts": 0
+          },
+          "s2": {
+            "static_parents": {
+              "n": 490,
+              "total": 512,
+              "rate": 0.95703125
+            },
+            "static_among_eligible_parents": {
+              "n": 490,
+              "total": 494,
+              "rate": 0.9919028340080972
+            },
+            "static_records": {
+              "n": 5301,
+              "total": 5600,
+              "rate": 0.9466071428571429
+            },
+            "usable": {
+              "n": 5197,
+              "total": 5600,
+              "rate": 0.9280357142857143
+            },
+            "usable_parents": 475,
+            "static_and_min_fit": 5197,
+            "fit_symmetry_conflicts": 0
+          },
+          "s3": {
+            "static_parents": {
+              "n": 490,
+              "total": 512,
+              "rate": 0.95703125
+            },
+            "static_among_eligible_parents": {
+              "n": 490,
+              "total": 494,
+              "rate": 0.9919028340080972
+            },
+            "static_records": {
+              "n": 5301,
+              "total": 5600,
+              "rate": 0.9466071428571429
+            },
+            "usable": {
+              "n": 5197,
+              "total": 5600,
+              "rate": 0.9280357142857143
+            },
+            "usable_parents": 475,
+            "static_and_min_fit": 5197,
+            "fit_symmetry_conflicts": 0
+          }
+        },
+        "strata": {
+          "1": {
+            "total": 175,
+            "parents": 16,
+            "full": 175,
+            "chemical_candidates": 0,
+            "fit_candidates": 0,
+            "chemical_parents": 0,
+            "fit_parents": 0,
+            "old": {
+              "static_parents": {
+                "n": 0,
+                "total": 16,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 175,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 175,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            },
+            "s2": {
+              "static_parents": {
+                "n": 0,
+                "total": 16,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 175,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 175,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 0,
+                "total": 16,
+                "rate": 0.0
+              },
+              "static_among_eligible_parents": {
+                "n": 0,
+                "total": 0,
+                "rate": null
+              },
+              "static_records": {
+                "n": 0,
+                "total": 175,
+                "rate": 0.0
+              },
+              "usable": {
+                "n": 0,
+                "total": 175,
+                "rate": 0.0
+              },
+              "usable_parents": 0,
+              "static_and_min_fit": 0,
+              "fit_symmetry_conflicts": 0
+            }
+          },
+          "2-3": {
+            "total": 1547,
+            "parents": 131,
+            "full": 1530,
+            "chemical_candidates": 1530,
+            "fit_candidates": 1497,
+            "chemical_parents": 130,
+            "fit_parents": 128,
+            "old": {
+              "static_parents": {
+                "n": 128,
+                "total": 131,
+                "rate": 0.9770992366412213
+              },
+              "static_among_eligible_parents": {
+                "n": 128,
+                "total": 130,
+                "rate": 0.9846153846153847
+              },
+              "static_records": {
+                "n": 1497,
+                "total": 1547,
+                "rate": 0.9676793794440853
+              },
+              "usable": {
+                "n": 1470,
+                "total": 1547,
+                "rate": 0.9502262443438914
+              },
+              "usable_parents": 127,
+              "static_and_min_fit": 1470,
+              "fit_symmetry_conflicts": 0
+            },
+            "s2": {
+              "static_parents": {
+                "n": 129,
+                "total": 131,
+                "rate": 0.9847328244274809
+              },
+              "static_among_eligible_parents": {
+                "n": 129,
+                "total": 130,
+                "rate": 0.9923076923076923
+              },
+              "static_records": {
+                "n": 1503,
+                "total": 1547,
+                "rate": 0.9715578539107951
+              },
+              "usable": {
+                "n": 1470,
+                "total": 1547,
+                "rate": 0.9502262443438914
+              },
+              "usable_parents": 127,
+              "static_and_min_fit": 1470,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 129,
+                "total": 131,
+                "rate": 0.9847328244274809
+              },
+              "static_among_eligible_parents": {
+                "n": 129,
+                "total": 130,
+                "rate": 0.9923076923076923
+              },
+              "static_records": {
+                "n": 1503,
+                "total": 1547,
+                "rate": 0.9715578539107951
+              },
+              "usable": {
+                "n": 1470,
+                "total": 1547,
+                "rate": 0.9502262443438914
+              },
+              "usable_parents": 127,
+              "static_and_min_fit": 1470,
+              "fit_symmetry_conflicts": 0
+            }
+          },
+          "4-6": {
+            "total": 2873,
+            "parents": 247,
+            "full": 2873,
+            "chemical_candidates": 2873,
+            "fit_candidates": 2794,
+            "chemical_parents": 247,
+            "fit_parents": 241,
+            "old": {
+              "static_parents": {
+                "n": 246,
+                "total": 247,
+                "rate": 0.9959514170040485
+              },
+              "static_among_eligible_parents": {
+                "n": 246,
+                "total": 247,
+                "rate": 0.9959514170040485
+              },
+              "static_records": {
+                "n": 2814,
+                "total": 2873,
+                "rate": 0.9794639749390881
+              },
+              "usable": {
+                "n": 2794,
+                "total": 2873,
+                "rate": 0.9725026105116603
+              },
+              "usable_parents": 241,
+              "static_and_min_fit": 2794,
+              "fit_symmetry_conflicts": 0
+            },
+            "s2": {
+              "static_parents": {
+                "n": 246,
+                "total": 247,
+                "rate": 0.9959514170040485
+              },
+              "static_among_eligible_parents": {
+                "n": 246,
+                "total": 247,
+                "rate": 0.9959514170040485
+              },
+              "static_records": {
+                "n": 2814,
+                "total": 2873,
+                "rate": 0.9794639749390881
+              },
+              "usable": {
+                "n": 2794,
+                "total": 2873,
+                "rate": 0.9725026105116603
+              },
+              "usable_parents": 241,
+              "static_and_min_fit": 2794,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 246,
+                "total": 247,
+                "rate": 0.9959514170040485
+              },
+              "static_among_eligible_parents": {
+                "n": 246,
+                "total": 247,
+                "rate": 0.9959514170040485
+              },
+              "static_records": {
+                "n": 2814,
+                "total": 2873,
+                "rate": 0.9794639749390881
+              },
+              "usable": {
+                "n": 2794,
+                "total": 2873,
+                "rate": 0.9725026105116603
+              },
+              "usable_parents": 241,
+              "static_and_min_fit": 2794,
+              "fit_symmetry_conflicts": 0
+            }
+          },
+          "7+": {
+            "total": 1005,
+            "parents": 118,
+            "full": 999,
+            "chemical_candidates": 999,
+            "fit_candidates": 933,
+            "chemical_parents": 117,
+            "fit_parents": 107,
+            "old": {
+              "static_parents": {
+                "n": 114,
+                "total": 118,
+                "rate": 0.9661016949152542
+              },
+              "static_among_eligible_parents": {
+                "n": 114,
+                "total": 117,
+                "rate": 0.9743589743589743
+              },
+              "static_records": {
+                "n": 976,
+                "total": 1005,
+                "rate": 0.9711442786069652
+              },
+              "usable": {
+                "n": 925,
+                "total": 1005,
+                "rate": 0.9203980099502488
+              },
+              "usable_parents": 106,
+              "static_and_min_fit": 925,
+              "fit_symmetry_conflicts": 0
+            },
+            "s2": {
+              "static_parents": {
+                "n": 115,
+                "total": 118,
+                "rate": 0.9745762711864406
+              },
+              "static_among_eligible_parents": {
+                "n": 115,
+                "total": 117,
+                "rate": 0.9829059829059829
+              },
+              "static_records": {
+                "n": 984,
+                "total": 1005,
+                "rate": 0.9791044776119403
+              },
+              "usable": {
+                "n": 933,
+                "total": 1005,
+                "rate": 0.9283582089552239
+              },
+              "usable_parents": 107,
+              "static_and_min_fit": 933,
+              "fit_symmetry_conflicts": 0
+            },
+            "s3": {
+              "static_parents": {
+                "n": 115,
+                "total": 118,
+                "rate": 0.9745762711864406
+              },
+              "static_among_eligible_parents": {
+                "n": 115,
+                "total": 117,
+                "rate": 0.9829059829059829
+              },
+              "static_records": {
+                "n": 984,
+                "total": 1005,
+                "rate": 0.9791044776119403
+              },
+              "usable": {
+                "n": 933,
+                "total": 1005,
+                "rate": 0.9283582089552239
+              },
+              "usable_parents": 107,
+              "static_and_min_fit": 933,
+              "fit_symmetry_conflicts": 0
+            }
+          }
+        },
+        "missing": {
+          "isolated_920|quarantined_920": 17,
+          "unknown_core": 6
+        },
+        "direction_rejected": {}
+      }
+    }
+  }
+}

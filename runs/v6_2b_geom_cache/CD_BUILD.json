@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "cd_deco_clean_train": 84662,
+    "cd_linker_bare_train": 77279,
+    "cd_deco_clean_val": 5600,
+    "cd_linker_bare_val": 5197
+  },
+  "elapsed_s": 16.829341802746058,
+  "workers": 32
+}

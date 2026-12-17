@@ -1,0 +1,60 @@
+{
+  "training_only": true,
+  "donors": 137354,
+  "projected": {
+    "instances": 733578,
+    "alignments": 2852678,
+    "accepted": 2715690,
+    "m2_rejected": 91657,
+    "alternate_fit_rejected": 45331,
+    "instances_no_alignment": 2348
+  },
+  "old": {
+    "bodies": 2184,
+    "sites": 4451,
+    "directions": 17293,
+    "patterns": 19814,
+    "max_directions": 924,
+    "max_patterns": 3760
+  },
+  "old_conditions": 23,
+  "conditions": 29,
+  "single_support": "unique (train row, fragment slot) per direction, singleton is a projection of an observed donor",
+  "joint_support_min": 2,
+  "fit_cutoff_A": 0.35,
+  "merge_A": 0.2,
+  "new_short_contacts": 0,
+  "retained_old_patterns": true,
+  "retained_old_representatives": true,
+  "quarantined": "920/C1CCCCCCCCC1",
+  "geometric_reference_unchanged": true,
+  "support2": {
+    "bodies": 2184,
+    "sites": 4805,
+    "directions": 32886,
+    "patterns": 69054,
+    "max_directions": 1813,
+    "max_patterns": 10668,
+    "most_patterns": "0/c1ccccc1",
+    "most_directions": "1020/C",
+    "singleton_projections": 3422,
+    "new_observed_patterns": 45818,
+    "sha256": "591bd860759e32d6b0c255e4a25fa27d6e2ce5ca6000043334be22aba189f4bc",
+    "bytes": 14380179
+  },
+  "support3": {
+    "bodies": 2184,
+    "sites": 4724,
+    "directions": 29692,
+    "patterns": 66079,
+    "max_directions": 1582,
+    "max_patterns": 10668,
+    "most_patterns": "0/c1ccccc1",
+    "most_directions": "1020/C",
+    "singleton_projections": 1813,
+    "new_observed_patterns": 44452,
+    "sha256": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05",
+    "bytes": 13833937
+  },
+  "elapsed_s": 94.39319337159395
+}
