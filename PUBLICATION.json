@@ -127,6 +127,18 @@
     "sigmadesign6/overnight.py": {
       "original_sha256": "1bf9bd2c3c92b5083165a84ad0c56b63317e1f5fd3c21a7256bb75c056d7038d",
       "published_sha256": "c1ec4c6a1ee6c10888763063ba6c64dc6193f14b0cb4c2dcd11873e4227da183"
+    },
+    "runs/v6_1a_geom_and_e2e/murcko_val.csv": {
+      "original_sha256": "94cb5340fdaf6f511e07329f726c716580cf4c2b08f0521ef796c59e88710444",
+      "published_sha256": "f6971c78d06592ed01f370cef932f3cc783e719e64cdf3340d86c95cf420aaa2"
+    },
+    "runs/v6_1a_geom_and_e2e/ARTIFACTS.sha256": {
+      "original_sha256": "26a47ffd4ffc987f31af774d56c4b01e53ba60c3828f56acf164f3bda0140cbd",
+      "published_sha256": "7851cf6445a1aa389839ef4a62ba1e7013d65ff3f1f7c90ee18054eaed1f4e87"
+    },
+    "runs/v6_1a_geom_and_e2e/code/runtime_v6a.py": {
+      "original_sha256": "f99713af3d0585ae9d36a6dc59d27064e1400ef8a19438cf2c938e3ebdb1d2a2",
+      "published_sha256": "03aa4f3c4f4e884bc69cbca193dd11a4f830a591eede4e06bc7e7028674f6470"
     }
   },
   "not_included": [

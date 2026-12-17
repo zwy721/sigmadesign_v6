@@ -1,3 +1,4 @@
 * -text
 *.pt binary
 *.zip binary
+runs/v6_1a_geom_and_e2e/**/*.csv whitespace=cr-at-eol

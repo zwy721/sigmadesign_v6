@@ -4,6 +4,12 @@
 
 [中文晨报](MORNING_REPORT_ZH.md) · [v6-0 化学审计](runs/v6_0_audit/V6_0_AUDIT_ZH.md) · [v6-1 权重](runs/v6_1_decoration/best_decoration.pt) · [10 组 SDF](runs/v6_1_decoration/cases.zip)
 
+## v6-1a 几何修复与官方串联
+
+[中文报告](runs/v6_1a_geom_and_e2e/REPORT_V6_1A_ZH.md) · [验证审计](runs/v6_1a_geom_and_e2e/DEEP_AUDIT.json) · [7 例新解锁](runs/v6_1a_geom_and_e2e/official_7_unlocked.csv) · [42 例对照](runs/v6_1a_geom_and_e2e/official_bare_subset.csv) · [7 组 SDF](runs/v6_1a_geom_and_e2e/cases/) · [复核说明](runs/v6_1a_geom_and_e2e/REPLAY_ZH.md)
+
+冻结权重后，桥头方向修复消除了原 200 例回放中的碰撞。清除全部手性标记后，桥头非氢 PR-AUC 从 0.9963 降至 0.7161，原验证分数受到标签相关特征影响。官方 100 例按预定条件筛出 49 例，三种子共 147 条轨迹。42 例多片段对照中，安全预检后全流程通过 103/126，含立体精确还原 2/126。以下 v6-1 部分保留修复前的封存记录。
+
 ## 未见父体验证
 
 训练使用 7,600 个规范父体，验证使用另外 512 个父体、5,600 个复合物。两组均已剔除 CrossDocked2020 官方测试集的全部规范父体。以下结果来自参与早停和选模的验证集，统计 63,139 个可替换方向。最佳权重来自第 20,000 步。

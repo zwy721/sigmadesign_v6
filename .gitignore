@@ -9,3 +9,6 @@ __pycache__/
 .ssh/
 tmp/
 *.tmp
+/runs/v6_1a_geom_and_e2e/logs/
+/runs/v6_1a_geom_and_e2e/tmp/
+*.npz

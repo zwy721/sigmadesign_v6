@@ -109,3 +109,24 @@ def sites(m,ports):
         n=a.GetTotalNumHs() if eligible(a,ports) else 0
         out.append((i,int(i in ports),n,sorted(v.GetIdx() for v in a.GetNeighbors())))
     return out
+
+def bridge_normal(xyz,i,neighbors):
+    """Return the outward unit normal, ambiguity flag and triangle area factor."""
+    v=np.asarray(xyz,dtype=np.float64)[list(neighbors)]-xyz[i]
+    lengths=np.linalg.norm(v,axis=1,keepdims=True)
+    if not np.isfinite(lengths).all(): raise FloatingPointError('nonfinite neighbor')
+    if np.any(lengths<1e-7): raise ValueError('coincident neighbor')
+    v=v/lengths
+    raw=np.cross(v[1]-v[0],v[2]-v[0])
+    norm=float(np.linalg.norm(raw))
+    if norm<=1e-6:
+        return directions(xyz,i,neighbors,1)[0],False,norm
+    n=raw/norm
+    dot=float(n@(-v.sum(0)))
+    return (n if dot>=0 else -n),abs(dot)<1e-4,norm
+
+def directions_v2(xyz,i,neighbors,count):
+    """Two-neighbor ordering is identical to v1. Resolve planar signs during placement."""
+    if len(neighbors)==3 and count==1:
+        return bridge_normal(xyz,i,neighbors)[0][None,:]
+    return directions(xyz,i,neighbors,count)

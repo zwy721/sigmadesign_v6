@@ -83,6 +83,23 @@ def main():
             for tag in ('prediction', 'reference'):
                 name = 'cases/{}_{}.sdf'.format(r['id'], tag)
                 require(archive.read(name) == (RUN / name).read_bytes(), name)
+    stage = ROOT / 'runs/v6_1a_geom_and_e2e'
+    for line in (stage / 'ARTIFACTS.sha256').read_text().splitlines():
+        expected, name = line.split('  ', 1)
+        require(digest(stage / name) == expected, name)
+    require(digest(ROOT / 'sigmadesign6/chemistry.py') == load(stage / 'VERIFICATION.json')['chemistry_sha256'], 'chemistry v2')
+    trajectories = load(stage / 'E2E_TRAJECTORIES.json')['trajectories']
+    samples = {(r['id'], r['seed']) for r in trajectories}
+    require(len(samples) == len(trajectories) == 147, 'official trajectories')
+    for panel, name, count in [('unlocked', '7_UNLOCKED', 21), ('subset', 'BARE_SUBSET', 126)]:
+        part = [r for r in trajectories if r['panel'] == panel]
+        total = load(stage / ('E2E_OFFICIAL_' + name + '.json'))['total']
+        require(len(part) == total['n'] == count, panel)
+        for mode in ('raw', 'gated'):
+            passed = [r for r in part if r[mode]['e2e_success']]
+            require(len(passed) == total[mode]['e2e_success'], mode)
+            require(len({r['id'] for r in passed}) == total[mode]['pass3'], mode)
+    print('OK: v6-1a, 147 trajectories, paired raw/gated scores and case checksums.')
     print(f'OK: {len(manifest)} files, {n} training steps, {len(val)} validation pairs, 200 parents, 10 SDF pairs.')
 
 

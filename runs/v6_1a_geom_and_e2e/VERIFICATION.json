@@ -1,0 +1,13 @@
+{
+  "validation_pairs": 5600,
+  "active": 63139,
+  "physical_pairs_checked": 200,
+  "official_screened": 100,
+  "trajectory_keys": 147,
+  "unscored_failures": 14,
+  "sdf_checked": 21,
+  "max_error_A": 7.983348542917546e-05,
+  "pass_checks": true,
+  "checkpoint_sha256": "4462b1380b7e6aec458a0d1f872a52fcb12680ba3448b76122437fd8cea037bc",
+  "chemistry_sha256": "645ed9e646ce6c74a68338a3652484ea026f333cc35a15fcef9d5b563670e693"
+}

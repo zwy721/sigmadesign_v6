@@ -1,0 +1,6 @@
+/tmp/
+/logs/
+*.npz
+*.pkl
+*.pt
+__pycache__/
