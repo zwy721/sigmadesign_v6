@@ -1,0 +1,105 @@
+{
+  "external_GEOM_used": false,
+  "model_calls": 0,
+  "examples": [
+    {
+      "smiles": "Fc1ccccc1",
+      "key": "0/c1ccccc1",
+      "orders": 12,
+      "kept": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "occupied": [
+        2
+      ]
+    },
+    {
+      "smiles": "Clc1ccccc1",
+      "key": "0/c1ccccc1",
+      "orders": 12,
+      "kept": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "occupied": [
+        2
+      ]
+    },
+    {
+      "smiles": "Cc1ccccc1",
+      "key": "0/c1ccccc1",
+      "orders": 12,
+      "kept": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "occupied": [
+        2
+      ]
+    },
+    {
+      "smiles": "Oc1ccccc1",
+      "key": "0/c1ccccc1",
+      "orders": 12,
+      "kept": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "occupied": [
+        2
+      ]
+    },
+    {
+      "smiles": "Nc1ccccc1",
+      "key": "0/c1ccccc1",
+      "orders": 12,
+      "kept": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "occupied": [
+        2
+      ]
+    }
+  ],
+  "blocked_key": "0/Fc1ccccc1",
+  "layout": [
+    "0/c1ccccc1",
+    "30/C1CCOCC1",
+    "27/C1CCOC1",
+    "5/CCC"
+  ],
+  "pairs": 95,
+  "options": 26406,
+  "accounting": {
+    "unblocked_ring_keys": 1866,
+    "nonring_keys": 246,
+    "added_keys": 124,
+    "absent_keys": 52,
+    "occupied_union": 2184,
+    "zero_directions": 130,
+    "patterns_before_exact_dedup": 30975
+  },
+  "actual_fragmentation_required": true
+}

@@ -1,0 +1,39 @@
+{
+  "v5_review_hashes": {
+    "bodies_clean.pt": "da22528e02402e8c52acd9f60002c2aba7296ba7dc00cd898859c6c2ce500ba2",
+    "DELIVERABLES.sha256": "53b221c88b3377367d33028b5c2b31108335dad18c7d1eacde757aa08208aa79",
+    "official/PROTOCOL.json": "0e7f9c237bd328350a9813f16aa87cc6aa54e00394295ea134fbfaea7d8abe76",
+    "official/PER_TRAJECTORY_RESULTS.csv": "737e2fb2ed5ac9f0ae43ff1940f3d1db0b3cfa20befd35305e2f7fdc89fafec4",
+    "code/probe.py": "f4ea87f1b1c7f531ab83dd8a2ad37ac502fae697d32d76970e8006589552c57a",
+    "code/pathway.py": "0d47b6778c1e4ea7dd4dfd1ff26dc694d5c7233e280655f8c6504f3d2aba4e36",
+    "code/tree_decode.py": "474a6d4c71a7b6c0be533b6b6f15643d166956bd95413032c20b843493dc8f11",
+    "code/tree_dp.py": "774c5f0b4ac31a03bb40d6cefb350c390d6572053525d2952a7488be64a0eb05",
+    "patch/sigmadesign5/templates.py": "60fb71bd9821688f63173bc15761d02652085849431be358eaeacef2c48e2bff"
+  },
+  "model_assets": {
+    "checkpoint.pt": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+    "sample_checkpoint_0.ckpt": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "bodies.pt": "3b4f6ec2351063f57f205adf5b98184ded4f50c1e860bc792618bb60fd8b9ab5"
+  },
+  "v6_1a": {
+    "ARTIFACTS.sha256": "26a47ffd4ffc987f31af774d56c4b01e53ba60c3828f56acf164f3bda0140cbd",
+    "ASSEMBLY.json": "5bb5316486cc6160200aac6ebb422675ce18481728b8f4cccf8185f5e79489e4",
+    "E2E_TRAJECTORIES.json": "280543af81b70c88b38e001841206e52065dd97d3e8621ac7ce0581e69bdca19",
+    "TEMPLATE_MAPPING.json": "548f4164d894ec9f46af7e7659bdd8c99bb4ed961c974abb08d1dfbcc8ebce03",
+    "code/assembly.py": "0f905c78eff0f856142e4725ea629a342e8271b20910b5da3c1be3a9491aae70",
+    "code/decorate.py": "250b40d0dba7a03fdc72f795913869cb7296889f087732673f073bcea74a814b",
+    "code/placement.py": "e9c86b04a627f121ddb0f8886b88828e4acff48ff8c6e391a328f9ce7257438c",
+    "code/scores.py": "afe459324ad8f03e45022f54c777f69602c4eb07e91bd4d3df01238ead09a269"
+  },
+  "unchanged_sealed_files": {
+    "v5_review": 6375,
+    "v6_0_and_v6_1": 77,
+    "v6_1a": 66,
+    "v6_1a_scratch": 434
+  },
+  "samples_same_bytes": 49,
+  "best_decoration_sha256": "4462b1380b7e6aec458a0d1f872a52fcb12680ba3448b76122437fd8cea037bc",
+  "frozen_chemistry_sha256": "645ed9e646ce6c74a68338a3652484ea026f333cc35a15fcef9d5b563670e693",
+  "v5_review": "run_232038",
+  "mirror": "run_205327"
+}

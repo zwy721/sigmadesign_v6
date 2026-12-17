@@ -1,0 +1,163 @@
+{
+  "pilot_sha256": "acb2e61a5b781925b431f7e4d3fce04f86d59c63b82f9d109a92f78521192f60",
+  "release": "dataverse:10.7910/DVN/JNGTDF:v4.0:file4327252",
+  "parents": 16,
+  "status": {
+    "complete": 13,
+    "partial": 3
+  },
+  "pairs_with_official_overlap": 0,
+  "mapped_fragments": 78,
+  "failure_counts": {
+    "unknown_core": 2,
+    "missing_bare_body": 1
+  },
+  "model_calls": 0,
+  "pocket_used": false,
+  "readback_source_atom_indices_verified": true,
+  "records": [
+    {
+      "index": 0,
+      "sha256": "3788c7c85476acd53cc64cc4980fbbfd357c02f2764febf7404d6154350ac38b",
+      "status": "complete",
+      "mapped": 5,
+      "unmapped": [],
+      "fit_max_A": 0.13730730256498488
+    },
+    {
+      "index": 1,
+      "sha256": "e70a5a77ae89a68ddcaa7822cd61af32bb0422da7e4c6a582bed73fb112f434f",
+      "status": "partial",
+      "mapped": 8,
+      "unmapped": [
+        [
+          4,
+          "unknown_core"
+        ]
+      ],
+      "fit_max_A": 0.030444735336083415
+    },
+    {
+      "index": 2,
+      "sha256": "4f70646c12006162586417ff3e1e7e1e76e72d6c75c41f9ad3741cb76b993bc1",
+      "status": "complete",
+      "mapped": 7,
+      "unmapped": [],
+      "fit_max_A": 0.12626844727287267
+    },
+    {
+      "index": 3,
+      "sha256": "f0c62c91c8c8a25bc89dfd94b04519d361f62c05dbe24915a9cbb265db96d0fb",
+      "status": "complete",
+      "mapped": 6,
+      "unmapped": [],
+      "fit_max_A": 0.14143234786931766
+    },
+    {
+      "index": 4,
+      "sha256": "7a44f8aa8b4f98081de33dd6480a5d31ed4d8a684bd927a8f86119afb375f2eb",
+      "status": "complete",
+      "mapped": 3,
+      "unmapped": [],
+      "fit_max_A": 0.07578055094395536
+    },
+    {
+      "index": 5,
+      "sha256": "2a1a7f81d7e570a81e1bdf5e1f131e3b1d85220ee575b6970dd382d4133a413a",
+      "status": "complete",
+      "mapped": 9,
+      "unmapped": [],
+      "fit_max_A": 0.04254131505247763
+    },
+    {
+      "index": 6,
+      "sha256": "d3d60f8458c93769153d6f7d7ed5e1d309e7c2d9a5dc5bf60c2b08167f890504",
+      "status": "complete",
+      "mapped": 4,
+      "unmapped": [],
+      "fit_max_A": 0.04309618761492498
+    },
+    {
+      "index": 7,
+      "sha256": "08cbccf3922b5ae7666739b8aaa9fa71faa8a5211b5442dccf2f979db8741026",
+      "status": "complete",
+      "mapped": 5,
+      "unmapped": [],
+      "fit_max_A": 0.07093435186861491
+    },
+    {
+      "index": 8,
+      "sha256": "24083a90f6cfca6c7ea6897fb9f3ad56d9134cdedfd6f571ea1db821a1848174",
+      "status": "partial",
+      "mapped": 5,
+      "unmapped": [
+        [
+          4,
+          "missing_bare_body"
+        ]
+      ],
+      "fit_max_A": 0.7731915670989115
+    },
+    {
+      "index": 9,
+      "sha256": "c065b0833f0bf3084a5a1fd4daa564eb1d25c8b25c9720bc8a61ededea3fa183",
+      "status": "complete",
+      "mapped": 2,
+      "unmapped": [],
+      "fit_max_A": 1.4749977846371483
+    },
+    {
+      "index": 10,
+      "sha256": "32d280c20900d2d5ac71d407bb45be5ce3f4d02081907f70a1fc807ed047c533",
+      "status": "complete",
+      "mapped": 4,
+      "unmapped": [],
+      "fit_max_A": 0.050716936624206586
+    },
+    {
+      "index": 11,
+      "sha256": "ec81e7ae2d04c3f44dab6d3b7b43c003c1d3f4eb1dbe7ad775df03c0f93ab4d2",
+      "status": "complete",
+      "mapped": 6,
+      "unmapped": [],
+      "fit_max_A": 0.039354318223946555
+    },
+    {
+      "index": 12,
+      "sha256": "b6f61a9a26ad6dd115d8f67f22e03b88de409d1f768859d8881ff5e0b573b8c9",
+      "status": "partial",
+      "mapped": 1,
+      "unmapped": [
+        [
+          1,
+          "unknown_core"
+        ]
+      ],
+      "fit_max_A": 0.02975226108196504
+    },
+    {
+      "index": 13,
+      "sha256": "0bbbbcbbc35b540b98befb56f37b9466a6736aea2ea57ecfcda6dabed5e1e121",
+      "status": "complete",
+      "mapped": 3,
+      "unmapped": [],
+      "fit_max_A": 0.31415082910872266
+    },
+    {
+      "index": 14,
+      "sha256": "669bfd782841f305da34b2fa06490426f63ae65b3a63834d63f0ad7ba26fc29b",
+      "status": "complete",
+      "mapped": 3,
+      "unmapped": [],
+      "fit_max_A": 0.7308779738262482
+    },
+    {
+      "index": 15,
+      "sha256": "93e2daa0427ef43e0eb7d1bb9efecd304cf63085318d984094cc39aaf1ae8717",
+      "status": "complete",
+      "mapped": 7,
+      "unmapped": [],
+      "fit_max_A": 0.10062104738973932
+    }
+  ]
+}

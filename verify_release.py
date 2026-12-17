@@ -100,6 +100,28 @@ def main():
             require(len(passed) == total[mode]['e2e_success'], mode)
             require(len({r['id'] for r in passed}) == total[mode]['pass3'], mode)
     print('OK: v6-1a, 147 trajectories, paired raw/gated scores and case checksums.')
+    union = ROOT / 'runs/v6_2a_bare_port_union'
+    for line in (union / 'ARTIFACTS.sha256').read_text().splitlines():
+        expected, name = line.split('  ', 1)
+        require(digest(union / name) == expected, name)
+    bank = load(union / 'BANK_AUDIT.json')
+    require(bank['static_gate'] and bank['chemistry_gate'] and not bank['new_clashes'], 'bank gate')
+    require(digest(ROOT / 'sigmadesign6/bare_bank.py') == bank['inputs']['bare_bank.py'], 'bank source')
+    for name, expected in bank['files'].items():
+        require(digest(union / name) == expected, name)
+    current = load(union / 'E2E_TRAJECTORIES.json')['trajectories']
+    require([(r['id'], r['seed']) for r in current] ==
+            [(r['id'], r['seed']) for r in trajectories], 'v6-2a pairing')
+    paired = load(union / 'PAIRED_COMPARE_V6_1A_VS_V6_2A.json')['groups']
+    for group in paired.values():
+        for label, data in [('v6_1a', trajectories), ('v6_2a', current)]:
+            part = [r for r in data if r['id'] in group['ids']]
+            require(len(part) == group['trajectories'] == 3 * group['complexes'], 'denominator')
+            for mode in ('raw', 'gated'):
+                hits = [r for r in part if r[mode]['e2e_success']]
+                require(len(hits) == group[label][mode]['success'], label)
+                require(len({r['id'] for r in hits}) == group[label][mode]['pass3'], mode)
+    print('OK: v6-2a, bare bank, 147 paired trajectories and raw/gated subgroups.')
     print(f'OK: {len(manifest)} files, {n} training steps, {len(val)} validation pairs, 200 parents, 10 SDF pairs.')
 
 

@@ -1,0 +1,17 @@
+{
+  "physical_index": 0,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "uuid_matches_v61_and_runtime": true,
+  "visible": "0",
+  "torch": "2.11.0+cu128",
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "dtype": "float32",
+  "training_steps": 0,
+  "checkpoint_sha256": "4462b1380b7e6aec458a0d1f872a52fcb12680ba3448b76122437fd8cea037bc",
+  "template_sha256": "60fb71bd9821688f63173bc15761d02652085849431be358eaeacef2c48e2bff",
+  "split_audit_sha256": "609f7870b96e4885ae6202dd25682897b2efdbee50b921d4c8a59924fa4457e1",
+  "vocab_sha256": "4ae3e9ae42af852d6b8170fbddb418b9346fcf1cc3b7e51fb8233c09637aeee4",
+  "chemistry_sha256": "645ed9e646ce6c74a68338a3652484ea026f333cc35a15fcef9d5b563670e693",
+  "started": "2026-12-17T16:06:41+08:00"
+}

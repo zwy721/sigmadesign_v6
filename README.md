@@ -4,6 +4,12 @@
 
 [中文晨报](MORNING_REPORT_ZH.md) · [v6-0 化学审计](runs/v6_0_audit/V6_0_AUDIT_ZH.md) · [v6-1 权重](runs/v6_1_decoration/best_decoration.pt) · [10 组 SDF](runs/v6_1_decoration/cases.zip)
 
+## v6-2a 裸核端口并集与官方配对复测
+
+[中文报告](runs/v6_2a_bare_port_union/REPORT_V6_2A_ZH.md) · [裸核库接口](sigmadesign6/bare_bank.py) · [构库审计](runs/v6_2a_bare_port_union/BANK_AUDIT.json) · [参考树可达性](runs/v6_2a_bare_port_union/reachability_compare.csv) · [147 条配对记录](runs/v6_2a_bare_port_union/paired_147.csv) · [8 组 SDF](runs/v6_2a_bare_port_union/cases/) · [读取与复现](runs/v6_2a_bare_port_union/REPLAY_ZH.md)
+
+冻结模型与刚体初态，切换至 2,184 个裸核模板的端口并集库。48 例多片段的参考树可达数从 31 增至 38。7 例原缺库面板的端到端 Pass@3 从 4/7 升至 6/7。42 例对照中，裸核二维正确数从 29/119 增至 32/125，门控后端到端成功数从 103/126 降至 94/126。
+
 ## v6-1a 几何修复与官方串联
 
 [中文报告](runs/v6_1a_geom_and_e2e/REPORT_V6_1A_ZH.md) · [验证审计](runs/v6_1a_geom_and_e2e/DEEP_AUDIT.json) · [7 例新解锁](runs/v6_1a_geom_and_e2e/official_7_unlocked.csv) · [42 例对照](runs/v6_1a_geom_and_e2e/official_bare_subset.csv) · [7 组 SDF](runs/v6_1a_geom_and_e2e/cases/) · [复核说明](runs/v6_1a_geom_and_e2e/REPLAY_ZH.md)

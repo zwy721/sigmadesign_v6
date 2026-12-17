@@ -1,0 +1,23 @@
+{
+  "old_dirs": 5704,
+  "union_dirs": 6542,
+  "old_codes": 855,
+  "union_codes": 979,
+  "lost_codes": 0,
+  "missing_code_dirs": 0,
+  "not_within_radius": 0,
+  "old_patterns": 8750,
+  "union_patterns": 10824,
+  "used_keys": 65,
+  "max_same_code_distance": 0.05183424527980497,
+  "old_feasible": 1166,
+  "union_feasible": 1222,
+  "removed_reference_sets": 0,
+  "old_pairs": 3327,
+  "union_pairs": 3744,
+  "lost_pairs": 0,
+  "old_options": 316846,
+  "union_options": 545202,
+  "inherited_short_contact_bodies_in_panel": [],
+  "zero_pattern_bodies_in_panel": []
+}

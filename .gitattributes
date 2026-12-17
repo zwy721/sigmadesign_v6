@@ -2,3 +2,4 @@
 *.pt binary
 *.zip binary
 runs/v6_1a_geom_and_e2e/**/*.csv whitespace=cr-at-eol
+runs/v6_2a_bare_port_union/**/*.csv whitespace=cr-at-eol

@@ -1,0 +1,7763 @@
+{
+  "groups": {
+    "unlocked": {
+      "ids": [
+        0,
+        3,
+        7,
+        8,
+        41,
+        72,
+        88
+      ],
+      "complexes": 7,
+      "trajectories": 21,
+      "v6_1a": {
+        "base": {
+          "success": 8,
+          "rate": 0.38095238095238093,
+          "pass3": 4,
+          "pass3_rate": 0.5714285714285714,
+          "connected": 14,
+          "connected_rate": 0.6666666666666666,
+          "physical": 5,
+          "physical_rate": 0.23809523809523808
+        },
+        "W1": {
+          "success": 8,
+          "rate": 0.38095238095238093,
+          "pass3": 4,
+          "pass3_rate": 0.5714285714285714,
+          "connected": 14,
+          "connected_rate": 0.6666666666666666,
+          "physical": 6,
+          "physical_rate": 0.2857142857142857
+        },
+        "scored": 14,
+        "topology_2d": 3,
+        "topology_rate": 0.21428571428571427,
+        "topology_rate_all": 0.14285714285714285,
+        "triggered": 6,
+        "adopted": 6,
+        "same_topology_pass3": 1,
+        "raw": {
+          "success": 8,
+          "rate": 0.38095238095238093,
+          "pass3": 4,
+          "pass3_rate": 0.5714285714285714,
+          "chemistry": {
+            "n": 14,
+            "tanimoto": 0.27436921360350214,
+            "qed": 0.44983700196630083,
+            "sa": 3.6389634380363582,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 8,
+            "tanimoto": 0.29989707843326263,
+            "qed": 0.5851591488918915,
+            "sa": 2.9877512979747785,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 14,
+          "attached": 24,
+          "protein_clash": 1,
+          "intra_clash": 4,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 7,
+            "rate": 0.3333333333333333,
+            "pass3": 3,
+            "pass3_rate": 0.42857142857142855
+          }
+        },
+        "gated": {
+          "success": 8,
+          "rate": 0.38095238095238093,
+          "pass3": 4,
+          "pass3_rate": 0.5714285714285714,
+          "chemistry": {
+            "n": 14,
+            "tanimoto": 0.27436921360350214,
+            "qed": 0.44983700196630083,
+            "sa": 3.6389634380363582,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 8,
+            "tanimoto": 0.29989707843326263,
+            "qed": 0.5851591488918915,
+            "sa": 2.9877512979747785,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 14,
+          "attached": 24,
+          "protein_clash": 1,
+          "intra_clash": 4,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 7,
+            "rate": 0.3333333333333333,
+            "pass3": 3,
+            "pass3_rate": 0.42857142857142855
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 13,
+          "rate": 0.6190476190476191,
+          "pass3": 6,
+          "pass3_rate": 0.8571428571428571,
+          "connected": 17,
+          "connected_rate": 0.8095238095238095,
+          "physical": 10,
+          "physical_rate": 0.47619047619047616
+        },
+        "W1": {
+          "success": 13,
+          "rate": 0.6190476190476191,
+          "pass3": 6,
+          "pass3_rate": 0.8571428571428571,
+          "connected": 17,
+          "connected_rate": 0.8095238095238095,
+          "physical": 12,
+          "physical_rate": 0.5714285714285714
+        },
+        "scored": 17,
+        "topology_2d": 6,
+        "topology_rate": 0.35294117647058826,
+        "topology_rate_all": 0.2857142857142857,
+        "triggered": 4,
+        "adopted": 4,
+        "same_topology_pass3": 2,
+        "raw": {
+          "success": 13,
+          "rate": 0.6190476190476191,
+          "pass3": 6,
+          "pass3_rate": 0.8571428571428571,
+          "chemistry": {
+            "n": 17,
+            "tanimoto": 0.2964321074456676,
+            "qed": 0.5236432745020825,
+            "sa": 3.2520202049965845,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 13,
+            "tanimoto": 0.31577593832308265,
+            "qed": 0.6135220175703231,
+            "sa": 2.8288477572083077,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 1,
+          "valid": 17,
+          "attached": 21,
+          "protein_clash": 1,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 10,
+            "rate": 0.47619047619047616,
+            "pass3": 5,
+            "pass3_rate": 0.7142857142857143
+          }
+        },
+        "gated": {
+          "success": 13,
+          "rate": 0.6190476190476191,
+          "pass3": 6,
+          "pass3_rate": 0.8571428571428571,
+          "chemistry": {
+            "n": 17,
+            "tanimoto": 0.2966168577653343,
+            "qed": 0.523559639204463,
+            "sa": 3.2354156721506655,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 13,
+            "tanimoto": 0.31577593832308265,
+            "qed": 0.6135220175703231,
+            "sa": 2.8288477572083077,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 17,
+          "attached": 20,
+          "protein_clash": 1,
+          "intra_clash": 0,
+          "fallbacks": 1,
+          "with_addition": {
+            "success": 10,
+            "rate": 0.47619047619047616,
+            "pass3": 5,
+            "pass3_rate": 0.7142857142857143
+          }
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            3,
+            14317
+          ],
+          [
+            3,
+            28109
+          ],
+          [
+            3,
+            46703
+          ],
+          [
+            41,
+            28109
+          ],
+          [
+            72,
+            28109
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          3,
+          41
+        ],
+        "pass3_lost": []
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            3,
+            14317
+          ],
+          [
+            3,
+            28109
+          ],
+          [
+            3,
+            46703
+          ],
+          [
+            41,
+            28109
+          ],
+          [
+            72,
+            28109
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          3,
+          41
+        ],
+        "pass3_lost": []
+      },
+      "flips_topology": {
+        "gained": [
+          [
+            3,
+            14317
+          ],
+          [
+            3,
+            28109
+          ],
+          [
+            3,
+            46703
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          3
+        ],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 13,
+        "v6_1a": {
+          "correct": 3,
+          "n": 13,
+          "tanimoto": 0.27555695530926605,
+          "qed": 0.4540152699611739,
+          "sa": 3.5369760844634355,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 3,
+          "n": 13,
+          "tanimoto": 0.2768351483545297,
+          "qed": 0.47383567222728584,
+          "sa": 3.4151119703071577,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 18,
+        "single": 3
+      },
+      "C0_union": {
+        "missing_candidate_edge": 6,
+        "reference_endpoints": 3,
+        "joint_pattern_infeasible": 6,
+        "single": 3,
+        "C0_threshold_blocks_all_reference_trees": 3
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 6,
+          "v6_1a": {
+            "connected": 4,
+            "success": 4,
+            "correct": 3,
+            "raw": 4,
+            "gated": 4
+          },
+          "v6_2a": {
+            "connected": 4,
+            "success": 4,
+            "correct": 3,
+            "raw": 4,
+            "gated": 4
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 6,
+          "v6_1a": {
+            "connected": 6,
+            "success": 3,
+            "correct": 0,
+            "raw": 3,
+            "gated": 3
+          },
+          "v6_2a": {
+            "connected": 5,
+            "success": 4,
+            "correct": 0,
+            "raw": 4,
+            "gated": 4
+          },
+          "gains": 1,
+          "losses": 0
+        },
+        "uses_new_edge": {
+          "n": 9,
+          "v6_1a": {
+            "connected": 4,
+            "success": 1,
+            "correct": 0,
+            "raw": 1,
+            "gated": 1
+          },
+          "v6_2a": {
+            "connected": 8,
+            "success": 5,
+            "correct": 3,
+            "raw": 5,
+            "gated": 5
+          },
+          "gains": 4,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {}
+    },
+    "subset": {
+      "ids": [
+        2,
+        9,
+        11,
+        13,
+        16,
+        17,
+        18,
+        23,
+        24,
+        26,
+        28,
+        29,
+        32,
+        37,
+        38,
+        44,
+        46,
+        51,
+        52,
+        53,
+        54,
+        57,
+        58,
+        59,
+        60,
+        61,
+        64,
+        67,
+        69,
+        70,
+        73,
+        75,
+        76,
+        78,
+        79,
+        81,
+        82,
+        84,
+        85,
+        91,
+        93,
+        94
+      ],
+      "complexes": 42,
+      "trajectories": 126,
+      "v6_1a": {
+        "base": {
+          "success": 93,
+          "rate": 0.7380952380952381,
+          "pass3": 37,
+          "pass3_rate": 0.8809523809523809,
+          "connected": 119,
+          "connected_rate": 0.9444444444444444,
+          "physical": 102,
+          "physical_rate": 0.8095238095238095
+        },
+        "W1": {
+          "success": 103,
+          "rate": 0.8174603174603174,
+          "pass3": 40,
+          "pass3_rate": 0.9523809523809523,
+          "connected": 119,
+          "connected_rate": 0.9444444444444444,
+          "physical": 110,
+          "physical_rate": 0.873015873015873
+        },
+        "scored": 119,
+        "topology_2d": 29,
+        "topology_rate": 0.24369747899159663,
+        "topology_rate_all": 0.23015873015873015,
+        "triggered": 26,
+        "adopted": 24,
+        "same_topology_pass3": 13,
+        "raw": {
+          "success": 100,
+          "rate": 0.7936507936507936,
+          "pass3": 40,
+          "pass3_rate": 0.9523809523809523,
+          "chemistry": {
+            "n": 119,
+            "tanimoto": 0.34778177065285887,
+            "qed": 0.5266910524639636,
+            "sa": 3.6700093109965497,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "successful_chemistry": {
+            "n": 100,
+            "tanimoto": 0.35368293886575886,
+            "qed": 0.5284934118761788,
+            "sa": 3.655299450525054,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 3,
+          "valid": 119,
+          "attached": 166,
+          "protein_clash": 1,
+          "intra_clash": 4,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 66,
+            "rate": 0.5238095238095238,
+            "pass3": 30,
+            "pass3_rate": 0.7142857142857143
+          }
+        },
+        "gated": {
+          "success": 103,
+          "rate": 0.8174603174603174,
+          "pass3": 40,
+          "pass3_rate": 0.9523809523809523,
+          "chemistry": {
+            "n": 119,
+            "tanimoto": 0.3458752099078483,
+            "qed": 0.5279305048831407,
+            "sa": 3.668135992982538,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "successful_chemistry": {
+            "n": 103,
+            "tanimoto": 0.35290759025348306,
+            "qed": 0.522959365377753,
+            "sa": 3.69840359984346,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 119,
+          "attached": 162,
+          "protein_clash": 1,
+          "intra_clash": 1,
+          "fallbacks": 4,
+          "with_addition": {
+            "success": 68,
+            "rate": 0.5396825396825397,
+            "pass3": 30,
+            "pass3_rate": 0.7142857142857143
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 88,
+          "rate": 0.6984126984126984,
+          "pass3": 35,
+          "pass3_rate": 0.8333333333333334,
+          "connected": 125,
+          "connected_rate": 0.9920634920634921,
+          "physical": 106,
+          "physical_rate": 0.8412698412698413
+        },
+        "W1": {
+          "success": 94,
+          "rate": 0.746031746031746,
+          "pass3": 37,
+          "pass3_rate": 0.8809523809523809,
+          "connected": 125,
+          "connected_rate": 0.9920634920634921,
+          "physical": 112,
+          "physical_rate": 0.8888888888888888
+        },
+        "scored": 125,
+        "topology_2d": 32,
+        "topology_rate": 0.256,
+        "topology_rate_all": 0.25396825396825395,
+        "triggered": 37,
+        "adopted": 33,
+        "same_topology_pass3": 14,
+        "raw": {
+          "success": 92,
+          "rate": 0.7301587301587301,
+          "pass3": 36,
+          "pass3_rate": 0.8571428571428571,
+          "chemistry": {
+            "n": 125,
+            "tanimoto": 0.37103512938921224,
+            "qed": 0.5099049417139031,
+            "sa": 3.7529180749159865,
+            "exact_2d": 3,
+            "exact": 1
+          },
+          "successful_chemistry": {
+            "n": 92,
+            "tanimoto": 0.3802642844202179,
+            "qed": 0.531054194113057,
+            "sa": 3.6470811745287315,
+            "exact_2d": 3,
+            "exact": 1
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 3,
+          "valid": 125,
+          "attached": 184,
+          "protein_clash": 1,
+          "intra_clash": 7,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 66,
+            "rate": 0.5238095238095238,
+            "pass3": 29,
+            "pass3_rate": 0.6904761904761905
+          }
+        },
+        "gated": {
+          "success": 94,
+          "rate": 0.746031746031746,
+          "pass3": 37,
+          "pass3_rate": 0.8809523809523809,
+          "chemistry": {
+            "n": 125,
+            "tanimoto": 0.3703187726380624,
+            "qed": 0.511674927620574,
+            "sa": 3.749355787881707,
+            "exact_2d": 3,
+            "exact": 1
+          },
+          "successful_chemistry": {
+            "n": 94,
+            "tanimoto": 0.38018712511391983,
+            "qed": 0.5274770723978238,
+            "sa": 3.671679984604924,
+            "exact_2d": 3,
+            "exact": 1
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 125,
+          "attached": 180,
+          "protein_clash": 1,
+          "intra_clash": 5,
+          "fallbacks": 4,
+          "with_addition": {
+            "success": 67,
+            "rate": 0.5317460317460317,
+            "pass3": 30,
+            "pass3_rate": 0.7142857142857143
+          }
+        }
+      },
+      "v5": {
+        "base": {
+          "success": 78,
+          "rate": 0.6190476190476191,
+          "pass3": 31,
+          "pass3_rate": 0.7380952380952381,
+          "connected": 107,
+          "connected_rate": 0.8492063492063492,
+          "physical": 82,
+          "physical_rate": 0.6507936507936508
+        },
+        "W1": {
+          "success": 88,
+          "rate": 0.6984126984126984,
+          "pass3": 33,
+          "pass3_rate": 0.7857142857142857,
+          "connected": 107,
+          "connected_rate": 0.8492063492063492,
+          "physical": 94,
+          "physical_rate": 0.746031746031746
+        },
+        "chemistry": {
+          "n": 107,
+          "tanimoto": 0.7664115853204334,
+          "qed": 0.4098183307923115,
+          "sa": 3.790829723502663,
+          "exact_2d": 62,
+          "exact": 25
+        },
+        "separate_decoration": false,
+        "final": {
+          "success": 88,
+          "rate": 0.6984126984126984,
+          "pass3": 33,
+          "pass3_rate": 0.7857142857142857
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            16,
+            28109
+          ],
+          [
+            67,
+            28109
+          ],
+          [
+            67,
+            46703
+          ],
+          [
+            73,
+            28109
+          ],
+          [
+            78,
+            28109
+          ],
+          [
+            82,
+            46703
+          ],
+          [
+            85,
+            14317
+          ],
+          [
+            85,
+            46703
+          ],
+          [
+            93,
+            14317
+          ],
+          [
+            94,
+            28109
+          ]
+        ],
+        "lost": [
+          [
+            9,
+            46703
+          ],
+          [
+            16,
+            14317
+          ],
+          [
+            18,
+            28109
+          ],
+          [
+            18,
+            46703
+          ],
+          [
+            26,
+            46703
+          ],
+          [
+            32,
+            14317
+          ],
+          [
+            32,
+            28109
+          ],
+          [
+            32,
+            46703
+          ],
+          [
+            37,
+            14317
+          ],
+          [
+            37,
+            28109
+          ],
+          [
+            51,
+            14317
+          ],
+          [
+            51,
+            28109
+          ],
+          [
+            51,
+            46703
+          ],
+          [
+            60,
+            28109
+          ],
+          [
+            70,
+            46703
+          ],
+          [
+            81,
+            14317
+          ],
+          [
+            81,
+            46703
+          ],
+          [
+            84,
+            46703
+          ],
+          [
+            94,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          67,
+          85
+        ],
+        "pass3_lost": [
+          18,
+          32,
+          51,
+          60,
+          70
+        ]
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            16,
+            28109
+          ],
+          [
+            24,
+            46703
+          ],
+          [
+            67,
+            28109
+          ],
+          [
+            67,
+            46703
+          ],
+          [
+            73,
+            28109
+          ],
+          [
+            78,
+            28109
+          ],
+          [
+            82,
+            46703
+          ],
+          [
+            85,
+            14317
+          ],
+          [
+            85,
+            46703
+          ],
+          [
+            93,
+            14317
+          ],
+          [
+            94,
+            28109
+          ]
+        ],
+        "lost": [
+          [
+            9,
+            46703
+          ],
+          [
+            16,
+            14317
+          ],
+          [
+            18,
+            28109
+          ],
+          [
+            18,
+            46703
+          ],
+          [
+            26,
+            46703
+          ],
+          [
+            32,
+            14317
+          ],
+          [
+            32,
+            28109
+          ],
+          [
+            32,
+            46703
+          ],
+          [
+            37,
+            14317
+          ],
+          [
+            37,
+            28109
+          ],
+          [
+            51,
+            14317
+          ],
+          [
+            51,
+            28109
+          ],
+          [
+            51,
+            46703
+          ],
+          [
+            60,
+            28109
+          ],
+          [
+            70,
+            46703
+          ],
+          [
+            81,
+            14317
+          ],
+          [
+            81,
+            28109
+          ],
+          [
+            84,
+            46703
+          ],
+          [
+            94,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          67,
+          85
+        ],
+        "pass3_lost": [
+          18,
+          32,
+          51,
+          60,
+          70,
+          81
+        ]
+      },
+      "flips_topology": {
+        "gained": [
+          [
+            2,
+            14317
+          ],
+          [
+            11,
+            14317
+          ],
+          [
+            11,
+            28109
+          ],
+          [
+            11,
+            46703
+          ],
+          [
+            37,
+            14317
+          ],
+          [
+            44,
+            46703
+          ],
+          [
+            75,
+            14317
+          ],
+          [
+            75,
+            46703
+          ],
+          [
+            94,
+            14317
+          ]
+        ],
+        "lost": [
+          [
+            13,
+            28109
+          ],
+          [
+            37,
+            28109
+          ],
+          [
+            59,
+            46703
+          ],
+          [
+            61,
+            46703
+          ],
+          [
+            75,
+            28109
+          ],
+          [
+            93,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          2,
+          11,
+          44,
+          94
+        ],
+        "pass3_lost": [
+          13,
+          59,
+          61
+        ]
+      },
+      "both_scored": {
+        "n": 118,
+        "v6_1a": {
+          "correct": 29,
+          "n": 118,
+          "tanimoto": 0.34732330490706737,
+          "qed": 0.5313308984024344,
+          "sa": 3.649031075790208,
+          "exact_2d": 3,
+          "exact": 2
+        },
+        "v6_2a": {
+          "correct": 32,
+          "n": 118,
+          "tanimoto": 0.3673076916244275,
+          "qed": 0.5197555581206573,
+          "sa": 3.710788384003163,
+          "exact_2d": 3,
+          "exact": 1
+        }
+      },
+      "all_three_scored": {
+        "n": 102,
+        "v5": {
+          "n": 102,
+          "tanimoto": 0.7556147676073828,
+          "qed": 0.41997753028677554,
+          "sa": 3.7573233062622267,
+          "exact_2d": 58,
+          "exact": 24
+        },
+        "v6_1a": {
+          "n": 102,
+          "tanimoto": 0.3716207691100579,
+          "qed": 0.5070695576274878,
+          "sa": 3.7333404504987646,
+          "exact_2d": 3,
+          "exact": 2
+        },
+        "v6_2a": {
+          "n": 102,
+          "tanimoto": 0.39605433511838684,
+          "qed": 0.4921028206191422,
+          "sa": 3.804588107036776,
+          "exact_2d": 3,
+          "exact": 1
+        }
+      },
+      "C0_control": {
+        "C0_threshold_blocks_all_reference_trees": 67,
+        "reference_endpoints": 25,
+        "missing_candidate_edge": 21,
+        "joint_pattern_infeasible": 12,
+        "other_edges_despite_feasible_nonnegative_reference": 1
+      },
+      "C0_union": {
+        "reference_endpoints": 27,
+        "C0_threshold_blocks_all_reference_trees": 81,
+        "missing_candidate_edge": 12,
+        "joint_pattern_infeasible": 6
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 24,
+          "v6_1a": {
+            "connected": 24,
+            "success": 23,
+            "correct": 12,
+            "raw": 23,
+            "gated": 23
+          },
+          "v6_2a": {
+            "connected": 24,
+            "success": 20,
+            "correct": 12,
+            "raw": 20,
+            "gated": 20
+          },
+          "gains": 1,
+          "losses": 4
+        },
+        "changed_within_old_edges": {
+          "n": 92,
+          "v6_1a": {
+            "connected": 88,
+            "success": 76,
+            "correct": 17,
+            "raw": 74,
+            "gated": 76
+          },
+          "v6_2a": {
+            "connected": 91,
+            "success": 69,
+            "correct": 20,
+            "raw": 67,
+            "gated": 69
+          },
+          "gains": 6,
+          "losses": 13
+        },
+        "uses_new_edge": {
+          "n": 10,
+          "v6_1a": {
+            "connected": 7,
+            "success": 4,
+            "correct": 0,
+            "raw": 3,
+            "gated": 4
+          },
+          "v6_2a": {
+            "connected": 10,
+            "success": 5,
+            "correct": 0,
+            "raw": 5,
+            "gated": 5
+          },
+          "gains": 3,
+          "losses": 2
+        }
+      },
+      "gated_loss_reasons": {
+        "pocket_clashes": 1,
+        "bad_direction": 10,
+        "bad_length": 3,
+        "bad_direction,nonbond_clashes": 2,
+        "bad_length,bad_direction,nonbond_clashes": 1,
+        "disconnected": 1,
+        "nonbond_clashes,region": 1
+      }
+    },
+    "strict": {
+      "ids": [
+        16,
+        53,
+        54,
+        57,
+        70,
+        73,
+        75,
+        79,
+        82
+      ],
+      "complexes": 9,
+      "trajectories": 27,
+      "v6_1a": {
+        "base": {
+          "success": 19,
+          "rate": 0.7037037037037037,
+          "pass3": 8,
+          "pass3_rate": 0.8888888888888888,
+          "connected": 27,
+          "connected_rate": 1.0,
+          "physical": 23,
+          "physical_rate": 0.8518518518518519
+        },
+        "W1": {
+          "success": 20,
+          "rate": 0.7407407407407407,
+          "pass3": 9,
+          "pass3_rate": 1.0,
+          "connected": 27,
+          "connected_rate": 1.0,
+          "physical": 24,
+          "physical_rate": 0.8888888888888888
+        },
+        "scored": 27,
+        "topology_2d": 1,
+        "topology_rate": 0.037037037037037035,
+        "topology_rate_all": 0.037037037037037035,
+        "triggered": 8,
+        "adopted": 7,
+        "same_topology_pass3": 1,
+        "raw": {
+          "success": 20,
+          "rate": 0.7407407407407407,
+          "pass3": 9,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 27,
+            "tanimoto": 0.232549013167597,
+            "qed": 0.650071242610207,
+            "sa": 2.835980784225944,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 20,
+            "tanimoto": 0.21467591763091273,
+            "qed": 0.6602819399303769,
+            "sa": 2.7698076261067124,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 27,
+          "attached": 30,
+          "protein_clash": 1,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 13,
+            "rate": 0.48148148148148145,
+            "pass3": 6,
+            "pass3_rate": 0.6666666666666666
+          }
+        },
+        "gated": {
+          "success": 20,
+          "rate": 0.7407407407407407,
+          "pass3": 9,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 27,
+            "tanimoto": 0.232549013167597,
+            "qed": 0.650071242610207,
+            "sa": 2.835980784225944,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 20,
+            "tanimoto": 0.21467591763091273,
+            "qed": 0.6602819399303769,
+            "sa": 2.7698076261067124,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 27,
+          "attached": 30,
+          "protein_clash": 1,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 13,
+            "rate": 0.48148148148148145,
+            "pass3": 6,
+            "pass3_rate": 0.6666666666666666
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 19,
+          "rate": 0.7037037037037037,
+          "pass3": 8,
+          "pass3_rate": 0.8888888888888888,
+          "connected": 27,
+          "connected_rate": 1.0,
+          "physical": 24,
+          "physical_rate": 0.8888888888888888
+        },
+        "W1": {
+          "success": 21,
+          "rate": 0.7777777777777778,
+          "pass3": 8,
+          "pass3_rate": 0.8888888888888888,
+          "connected": 27,
+          "connected_rate": 1.0,
+          "physical": 25,
+          "physical_rate": 0.9259259259259259
+        },
+        "scored": 27,
+        "topology_2d": 2,
+        "topology_rate": 0.07407407407407407,
+        "topology_rate_all": 0.07407407407407407,
+        "triggered": 8,
+        "adopted": 7,
+        "same_topology_pass3": 1,
+        "raw": {
+          "success": 21,
+          "rate": 0.7777777777777778,
+          "pass3": 8,
+          "pass3_rate": 0.8888888888888888,
+          "chemistry": {
+            "n": 27,
+            "tanimoto": 0.2365883924058366,
+            "qed": 0.662423725859764,
+            "sa": 2.8725735847600755,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 21,
+            "tanimoto": 0.2188807104059783,
+            "qed": 0.6684548520813884,
+            "sa": 2.7047121912375047,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 27,
+          "attached": 30,
+          "protein_clash": 0,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 12,
+            "rate": 0.4444444444444444,
+            "pass3": 5,
+            "pass3_rate": 0.5555555555555556
+          }
+        },
+        "gated": {
+          "success": 21,
+          "rate": 0.7777777777777778,
+          "pass3": 8,
+          "pass3_rate": 0.8888888888888888,
+          "chemistry": {
+            "n": 27,
+            "tanimoto": 0.2365883924058366,
+            "qed": 0.662423725859764,
+            "sa": 2.8725735847600755,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 21,
+            "tanimoto": 0.2188807104059783,
+            "qed": 0.6684548520813884,
+            "sa": 2.7047121912375047,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 27,
+          "attached": 30,
+          "protein_clash": 0,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 12,
+            "rate": 0.4444444444444444,
+            "pass3": 5,
+            "pass3_rate": 0.5555555555555556
+          }
+        }
+      },
+      "v5": {
+        "base": {
+          "success": 10,
+          "rate": 0.37037037037037035,
+          "pass3": 4,
+          "pass3_rate": 0.4444444444444444,
+          "connected": 15,
+          "connected_rate": 0.5555555555555556,
+          "physical": 10,
+          "physical_rate": 0.37037037037037035
+        },
+        "W1": {
+          "success": 10,
+          "rate": 0.37037037037037035,
+          "pass3": 4,
+          "pass3_rate": 0.4444444444444444,
+          "connected": 15,
+          "connected_rate": 0.5555555555555556,
+          "physical": 13,
+          "physical_rate": 0.48148148148148145
+        },
+        "chemistry": {
+          "n": 15,
+          "tanimoto": 0.4006249048530313,
+          "qed": 0.5267517183952225,
+          "sa": 2.7117764208143442,
+          "exact_2d": 1,
+          "exact": 0
+        },
+        "separate_decoration": false,
+        "final": {
+          "success": 10,
+          "rate": 0.37037037037037035,
+          "pass3": 4,
+          "pass3_rate": 0.4444444444444444
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            16,
+            28109
+          ],
+          [
+            73,
+            28109
+          ],
+          [
+            82,
+            46703
+          ]
+        ],
+        "lost": [
+          [
+            16,
+            14317
+          ],
+          [
+            70,
+            46703
+          ]
+        ],
+        "pass3_gained": [],
+        "pass3_lost": [
+          70
+        ]
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            16,
+            28109
+          ],
+          [
+            73,
+            28109
+          ],
+          [
+            82,
+            46703
+          ]
+        ],
+        "lost": [
+          [
+            16,
+            14317
+          ],
+          [
+            70,
+            46703
+          ]
+        ],
+        "pass3_gained": [],
+        "pass3_lost": [
+          70
+        ]
+      },
+      "flips_topology": {
+        "gained": [
+          [
+            75,
+            14317
+          ],
+          [
+            75,
+            46703
+          ]
+        ],
+        "lost": [
+          [
+            75,
+            28109
+          ]
+        ],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 27,
+        "v6_1a": {
+          "correct": 1,
+          "n": 27,
+          "tanimoto": 0.232549013167597,
+          "qed": 0.650071242610207,
+          "sa": 2.835980784225944,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 2,
+          "n": 27,
+          "tanimoto": 0.2365883924058366,
+          "qed": 0.662423725859764,
+          "sa": 2.8725735847600755,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "all_three_scored": {
+        "n": 15,
+        "v5": {
+          "n": 15,
+          "tanimoto": 0.4006249048530313,
+          "qed": 0.5267517183952225,
+          "sa": 2.7117764208143442,
+          "exact_2d": 1,
+          "exact": 0
+        },
+        "v6_1a": {
+          "n": 15,
+          "tanimoto": 0.2684861957200221,
+          "qed": 0.5910262402815987,
+          "sa": 2.555589262323981,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "n": 15,
+          "tanimoto": 0.2820121171596668,
+          "qed": 0.6012854765582708,
+          "sa": 2.585979870941493,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 6,
+        "C0_threshold_blocks_all_reference_trees": 16,
+        "joint_pattern_infeasible": 3,
+        "reference_endpoints": 1,
+        "other_edges_despite_feasible_nonnegative_reference": 1
+      },
+      "C0_union": {
+        "missing_candidate_edge": 6,
+        "C0_threshold_blocks_all_reference_trees": 17,
+        "joint_pattern_infeasible": 3,
+        "reference_endpoints": 1
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 2,
+          "v6_1a": {
+            "connected": 2,
+            "success": 2,
+            "correct": 0,
+            "raw": 2,
+            "gated": 2
+          },
+          "v6_2a": {
+            "connected": 2,
+            "success": 1,
+            "correct": 0,
+            "raw": 1,
+            "gated": 1
+          },
+          "gains": 0,
+          "losses": 1
+        },
+        "changed_within_old_edges": {
+          "n": 24,
+          "v6_1a": {
+            "connected": 24,
+            "success": 18,
+            "correct": 1,
+            "raw": 18,
+            "gated": 18
+          },
+          "v6_2a": {
+            "connected": 24,
+            "success": 19,
+            "correct": 2,
+            "raw": 19,
+            "gated": 19
+          },
+          "gains": 2,
+          "losses": 1
+        },
+        "uses_new_edge": {
+          "n": 1,
+          "v6_1a": {
+            "connected": 1,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 1,
+            "success": 1,
+            "correct": 0,
+            "raw": 1,
+            "gated": 1
+          },
+          "gains": 1,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {
+        "bad_direction": 1,
+        "bad_length,bad_direction,nonbond_clashes": 1
+      }
+    },
+    "2-3": {
+      "ids": [
+        13,
+        29,
+        58,
+        61,
+        64,
+        69,
+        91
+      ],
+      "complexes": 7,
+      "trajectories": 21,
+      "v6_1a": {
+        "base": {
+          "success": 21,
+          "rate": 1.0,
+          "pass3": 7,
+          "pass3_rate": 1.0,
+          "connected": 21,
+          "connected_rate": 1.0,
+          "physical": 21,
+          "physical_rate": 1.0
+        },
+        "W1": {
+          "success": 21,
+          "rate": 1.0,
+          "pass3": 7,
+          "pass3_rate": 1.0,
+          "connected": 21,
+          "connected_rate": 1.0,
+          "physical": 21,
+          "physical_rate": 1.0
+        },
+        "scored": 21,
+        "topology_2d": 8,
+        "topology_rate": 0.38095238095238093,
+        "topology_rate_all": 0.38095238095238093,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 4,
+        "raw": {
+          "success": 21,
+          "rate": 1.0,
+          "pass3": 7,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 21,
+            "tanimoto": 0.3040905148393418,
+            "qed": 0.5975803086078065,
+            "sa": 3.414973502846856,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 21,
+            "tanimoto": 0.3040905148393418,
+            "qed": 0.5975803086078065,
+            "sa": 3.414973502846856,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 21,
+          "attached": 24,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 14,
+            "rate": 0.6666666666666666,
+            "pass3": 5,
+            "pass3_rate": 0.7142857142857143
+          }
+        },
+        "gated": {
+          "success": 21,
+          "rate": 1.0,
+          "pass3": 7,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 21,
+            "tanimoto": 0.3040905148393418,
+            "qed": 0.5975803086078065,
+            "sa": 3.414973502846856,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 21,
+            "tanimoto": 0.3040905148393418,
+            "qed": 0.5975803086078065,
+            "sa": 3.414973502846856,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 21,
+          "attached": 24,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 14,
+            "rate": 0.6666666666666666,
+            "pass3": 5,
+            "pass3_rate": 0.7142857142857143
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 21,
+          "rate": 1.0,
+          "pass3": 7,
+          "pass3_rate": 1.0,
+          "connected": 21,
+          "connected_rate": 1.0,
+          "physical": 21,
+          "physical_rate": 1.0
+        },
+        "W1": {
+          "success": 21,
+          "rate": 1.0,
+          "pass3": 7,
+          "pass3_rate": 1.0,
+          "connected": 21,
+          "connected_rate": 1.0,
+          "physical": 21,
+          "physical_rate": 1.0
+        },
+        "scored": 21,
+        "topology_2d": 6,
+        "topology_rate": 0.2857142857142857,
+        "topology_rate_all": 0.2857142857142857,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 2,
+        "raw": {
+          "success": 21,
+          "rate": 1.0,
+          "pass3": 7,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 21,
+            "tanimoto": 0.32984245212653324,
+            "qed": 0.5906802871411398,
+            "sa": 3.439951338229468,
+            "exact_2d": 1,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 21,
+            "tanimoto": 0.32984245212653324,
+            "qed": 0.5906802871411398,
+            "sa": 3.439951338229468,
+            "exact_2d": 1,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 21,
+          "attached": 26,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 14,
+            "rate": 0.6666666666666666,
+            "pass3": 6,
+            "pass3_rate": 0.8571428571428571
+          }
+        },
+        "gated": {
+          "success": 21,
+          "rate": 1.0,
+          "pass3": 7,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 21,
+            "tanimoto": 0.32984245212653324,
+            "qed": 0.5906802871411398,
+            "sa": 3.439951338229468,
+            "exact_2d": 1,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 21,
+            "tanimoto": 0.32984245212653324,
+            "qed": 0.5906802871411398,
+            "sa": 3.439951338229468,
+            "exact_2d": 1,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 21,
+          "attached": 26,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 14,
+            "rate": 0.6666666666666666,
+            "pass3": 6,
+            "pass3_rate": 0.8571428571428571
+          }
+        }
+      },
+      "v5": {
+        "base": {
+          "success": 17,
+          "rate": 0.8095238095238095,
+          "pass3": 6,
+          "pass3_rate": 0.8571428571428571,
+          "connected": 18,
+          "connected_rate": 0.8571428571428571,
+          "physical": 17,
+          "physical_rate": 0.8095238095238095
+        },
+        "W1": {
+          "success": 18,
+          "rate": 0.8571428571428571,
+          "pass3": 6,
+          "pass3_rate": 0.8571428571428571,
+          "connected": 18,
+          "connected_rate": 0.8571428571428571,
+          "physical": 18,
+          "physical_rate": 0.8571428571428571
+        },
+        "chemistry": {
+          "n": 18,
+          "tanimoto": 0.8054545454545454,
+          "qed": 0.5436931830648271,
+          "sa": 3.6149341698933894,
+          "exact_2d": 12,
+          "exact": 12
+        },
+        "separate_decoration": false,
+        "final": {
+          "success": 18,
+          "rate": 0.8571428571428571,
+          "pass3": 6,
+          "pass3_rate": 0.8571428571428571
+        }
+      },
+      "flips_gated": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_raw": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_topology": {
+        "gained": [],
+        "lost": [
+          [
+            13,
+            28109
+          ],
+          [
+            61,
+            46703
+          ]
+        ],
+        "pass3_gained": [],
+        "pass3_lost": [
+          13,
+          61
+        ]
+      },
+      "both_scored": {
+        "n": 21,
+        "v6_1a": {
+          "correct": 8,
+          "n": 21,
+          "tanimoto": 0.3040905148393418,
+          "qed": 0.5975803086078065,
+          "sa": 3.414973502846856,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 6,
+          "n": 21,
+          "tanimoto": 0.32984245212653324,
+          "qed": 0.5906802871411398,
+          "sa": 3.439951338229468,
+          "exact_2d": 1,
+          "exact": 0
+        }
+      },
+      "all_three_scored": {
+        "n": 18,
+        "v5": {
+          "n": 18,
+          "tanimoto": 0.8054545454545454,
+          "qed": 0.5436931830648271,
+          "sa": 3.6149341698933894,
+          "exact_2d": 12,
+          "exact": 12
+        },
+        "v6_1a": {
+          "n": 18,
+          "tanimoto": 0.3261722056412734,
+          "qed": 0.5956061413782325,
+          "sa": 3.568001536808601,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "n": 18,
+          "tanimoto": 0.3584517168118219,
+          "qed": 0.5886067542219202,
+          "sa": 3.625589293805389,
+          "exact_2d": 1,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "C0_threshold_blocks_all_reference_trees": 10,
+        "reference_endpoints": 8,
+        "missing_candidate_edge": 3
+      },
+      "C0_union": {
+        "C0_threshold_blocks_all_reference_trees": 12,
+        "missing_candidate_edge": 3,
+        "reference_endpoints": 6
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 10,
+          "v6_1a": {
+            "connected": 10,
+            "success": 10,
+            "correct": 3,
+            "raw": 10,
+            "gated": 10
+          },
+          "v6_2a": {
+            "connected": 10,
+            "success": 10,
+            "correct": 3,
+            "raw": 10,
+            "gated": 10
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 11,
+          "v6_1a": {
+            "connected": 11,
+            "success": 11,
+            "correct": 5,
+            "raw": 11,
+            "gated": 11
+          },
+          "v6_2a": {
+            "connected": 11,
+            "success": 11,
+            "correct": 3,
+            "raw": 11,
+            "gated": 11
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "uses_new_edge": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {}
+    },
+    "4-6": {
+      "ids": [
+        2,
+        9,
+        16,
+        17,
+        18,
+        23,
+        24,
+        26,
+        28,
+        32,
+        37,
+        38,
+        44,
+        46,
+        52,
+        53,
+        54,
+        57,
+        59,
+        60,
+        67,
+        70,
+        75,
+        78,
+        79,
+        82,
+        84,
+        85,
+        93,
+        94
+      ],
+      "complexes": 30,
+      "trajectories": 90,
+      "v6_1a": {
+        "base": {
+          "success": 61,
+          "rate": 0.6777777777777778,
+          "pass3": 25,
+          "pass3_rate": 0.8333333333333334,
+          "connected": 83,
+          "connected_rate": 0.9222222222222223,
+          "physical": 68,
+          "physical_rate": 0.7555555555555555
+        },
+        "W1": {
+          "success": 69,
+          "rate": 0.7666666666666667,
+          "pass3": 28,
+          "pass3_rate": 0.9333333333333333,
+          "connected": 83,
+          "connected_rate": 0.9222222222222223,
+          "physical": 75,
+          "physical_rate": 0.8333333333333334
+        },
+        "scored": 83,
+        "topology_2d": 21,
+        "topology_rate": 0.25301204819277107,
+        "topology_rate_all": 0.23333333333333334,
+        "triggered": 22,
+        "adopted": 20,
+        "same_topology_pass3": 9,
+        "raw": {
+          "success": 67,
+          "rate": 0.7444444444444445,
+          "pass3": 28,
+          "pass3_rate": 0.9333333333333333,
+          "chemistry": {
+            "n": 83,
+            "tanimoto": 0.3700662219528984,
+            "qed": 0.5484655137958463,
+            "sa": 3.644339262726897,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "successful_chemistry": {
+            "n": 67,
+            "tanimoto": 0.3801137754348357,
+            "qed": 0.5473589791684862,
+            "sa": 3.6196225216006868,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 2,
+          "valid": 83,
+          "attached": 102,
+          "protein_clash": 1,
+          "intra_clash": 3,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 45,
+            "rate": 0.5,
+            "pass3": 21,
+            "pass3_rate": 0.7
+          }
+        },
+        "gated": {
+          "success": 69,
+          "rate": 0.7666666666666667,
+          "pass3": 28,
+          "pass3_rate": 0.9333333333333333,
+          "chemistry": {
+            "n": 83,
+            "tanimoto": 0.3689948701943336,
+            "qed": 0.5502153123610233,
+            "sa": 3.6414323344859842,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "successful_chemistry": {
+            "n": 69,
+            "tanimoto": 0.38026499344749837,
+            "qed": 0.5448117357704352,
+            "sa": 3.6487736787551195,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 83,
+          "attached": 100,
+          "protein_clash": 1,
+          "intra_clash": 1,
+          "fallbacks": 2,
+          "with_addition": {
+            "success": 46,
+            "rate": 0.5111111111111111,
+            "pass3": 21,
+            "pass3_rate": 0.7
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 59,
+          "rate": 0.6555555555555556,
+          "pass3": 25,
+          "pass3_rate": 0.8333333333333334,
+          "connected": 90,
+          "connected_rate": 1.0,
+          "physical": 74,
+          "physical_rate": 0.8222222222222222
+        },
+        "W1": {
+          "success": 64,
+          "rate": 0.7111111111111111,
+          "pass3": 26,
+          "pass3_rate": 0.8666666666666667,
+          "connected": 90,
+          "connected_rate": 1.0,
+          "physical": 79,
+          "physical_rate": 0.8777777777777778
+        },
+        "scored": 90,
+        "topology_2d": 23,
+        "topology_rate": 0.25555555555555554,
+        "topology_rate_all": 0.25555555555555554,
+        "triggered": 31,
+        "adopted": 27,
+        "same_topology_pass3": 11,
+        "raw": {
+          "success": 63,
+          "rate": 0.7,
+          "pass3": 26,
+          "pass3_rate": 0.8666666666666667,
+          "chemistry": {
+            "n": 90,
+            "tanimoto": 0.38190656661021605,
+            "qed": 0.5218002634168109,
+            "sa": 3.7895251792336535,
+            "exact_2d": 2,
+            "exact": 1
+          },
+          "successful_chemistry": {
+            "n": 63,
+            "tanimoto": 0.39406056840290904,
+            "qed": 0.5315306023939941,
+            "sa": 3.744951828633626,
+            "exact_2d": 2,
+            "exact": 1
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 2,
+          "valid": 90,
+          "attached": 125,
+          "protein_clash": 1,
+          "intra_clash": 6,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 47,
+            "rate": 0.5222222222222223,
+            "pass3": 21,
+            "pass3_rate": 0.7
+          }
+        },
+        "gated": {
+          "success": 64,
+          "rate": 0.7111111111111111,
+          "pass3": 26,
+          "pass3_rate": 0.8666666666666667,
+          "chemistry": {
+            "n": 90,
+            "tanimoto": 0.3813847119612754,
+            "qed": 0.5230506603441687,
+            "sa": 3.7866903564020453,
+            "exact_2d": 2,
+            "exact": 1
+          },
+          "successful_chemistry": {
+            "n": 64,
+            "tanimoto": 0.3974976702672276,
+            "qed": 0.5306189959458456,
+            "sa": 3.748291267867889,
+            "exact_2d": 2,
+            "exact": 1
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 90,
+          "attached": 123,
+          "protein_clash": 1,
+          "intra_clash": 5,
+          "fallbacks": 2,
+          "with_addition": {
+            "success": 47,
+            "rate": 0.5222222222222223,
+            "pass3": 21,
+            "pass3_rate": 0.7
+          }
+        }
+      },
+      "v5": {
+        "base": {
+          "success": 54,
+          "rate": 0.6,
+          "pass3": 22,
+          "pass3_rate": 0.7333333333333333,
+          "connected": 74,
+          "connected_rate": 0.8222222222222222,
+          "physical": 57,
+          "physical_rate": 0.6333333333333333
+        },
+        "W1": {
+          "success": 59,
+          "rate": 0.6555555555555556,
+          "pass3": 22,
+          "pass3_rate": 0.7333333333333333,
+          "connected": 74,
+          "connected_rate": 0.8222222222222222,
+          "physical": 64,
+          "physical_rate": 0.7111111111111111
+        },
+        "chemistry": {
+          "n": 74,
+          "tanimoto": 0.7798681861794758,
+          "qed": 0.40791520078050947,
+          "sa": 3.764910744144846,
+          "exact_2d": 46,
+          "exact": 12
+        },
+        "separate_decoration": false,
+        "final": {
+          "success": 59,
+          "rate": 0.6555555555555556,
+          "pass3": 22,
+          "pass3_rate": 0.7333333333333333
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            16,
+            28109
+          ],
+          [
+            67,
+            28109
+          ],
+          [
+            67,
+            46703
+          ],
+          [
+            78,
+            28109
+          ],
+          [
+            82,
+            46703
+          ],
+          [
+            85,
+            14317
+          ],
+          [
+            85,
+            46703
+          ],
+          [
+            93,
+            14317
+          ],
+          [
+            94,
+            28109
+          ]
+        ],
+        "lost": [
+          [
+            9,
+            46703
+          ],
+          [
+            16,
+            14317
+          ],
+          [
+            18,
+            28109
+          ],
+          [
+            18,
+            46703
+          ],
+          [
+            26,
+            46703
+          ],
+          [
+            32,
+            14317
+          ],
+          [
+            32,
+            28109
+          ],
+          [
+            32,
+            46703
+          ],
+          [
+            37,
+            14317
+          ],
+          [
+            37,
+            28109
+          ],
+          [
+            60,
+            28109
+          ],
+          [
+            70,
+            46703
+          ],
+          [
+            84,
+            46703
+          ],
+          [
+            94,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          67,
+          85
+        ],
+        "pass3_lost": [
+          18,
+          32,
+          60,
+          70
+        ]
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            16,
+            28109
+          ],
+          [
+            24,
+            46703
+          ],
+          [
+            67,
+            28109
+          ],
+          [
+            67,
+            46703
+          ],
+          [
+            78,
+            28109
+          ],
+          [
+            82,
+            46703
+          ],
+          [
+            85,
+            14317
+          ],
+          [
+            85,
+            46703
+          ],
+          [
+            93,
+            14317
+          ],
+          [
+            94,
+            28109
+          ]
+        ],
+        "lost": [
+          [
+            9,
+            46703
+          ],
+          [
+            16,
+            14317
+          ],
+          [
+            18,
+            28109
+          ],
+          [
+            18,
+            46703
+          ],
+          [
+            26,
+            46703
+          ],
+          [
+            32,
+            14317
+          ],
+          [
+            32,
+            28109
+          ],
+          [
+            32,
+            46703
+          ],
+          [
+            37,
+            14317
+          ],
+          [
+            37,
+            28109
+          ],
+          [
+            60,
+            28109
+          ],
+          [
+            70,
+            46703
+          ],
+          [
+            84,
+            46703
+          ],
+          [
+            94,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          67,
+          85
+        ],
+        "pass3_lost": [
+          18,
+          32,
+          60,
+          70
+        ]
+      },
+      "flips_topology": {
+        "gained": [
+          [
+            2,
+            14317
+          ],
+          [
+            37,
+            14317
+          ],
+          [
+            44,
+            46703
+          ],
+          [
+            75,
+            14317
+          ],
+          [
+            75,
+            46703
+          ],
+          [
+            94,
+            14317
+          ]
+        ],
+        "lost": [
+          [
+            37,
+            28109
+          ],
+          [
+            59,
+            46703
+          ],
+          [
+            75,
+            28109
+          ],
+          [
+            93,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          2,
+          44,
+          94
+        ],
+        "pass3_lost": [
+          59
+        ]
+      },
+      "both_scored": {
+        "n": 83,
+        "v6_1a": {
+          "correct": 21,
+          "n": 83,
+          "tanimoto": 0.3689948701943336,
+          "qed": 0.5502153123610233,
+          "sa": 3.6414323344859842,
+          "exact_2d": 3,
+          "exact": 2
+        },
+        "v6_2a": {
+          "correct": 23,
+          "n": 83,
+          "tanimoto": 0.37803716998119796,
+          "qed": 0.5354981847788073,
+          "sa": 3.735008287992096,
+          "exact_2d": 2,
+          "exact": 1
+        }
+      },
+      "all_three_scored": {
+        "n": 70,
+        "v5": {
+          "n": 70,
+          "tanimoto": 0.7672892253897317,
+          "qed": 0.41822439235491976,
+          "sa": 3.7342614648897348,
+          "exact_2d": 42,
+          "exact": 11
+        },
+        "v6_1a": {
+          "n": 70,
+          "tanimoto": 0.40089348294864147,
+          "qed": 0.521717081834817,
+          "sa": 3.7134908381027896,
+          "exact_2d": 3,
+          "exact": 2
+        },
+        "v6_2a": {
+          "n": 70,
+          "tanimoto": 0.4129554324410978,
+          "qed": 0.5017006519360758,
+          "sa": 3.8168430903291957,
+          "exact_2d": 2,
+          "exact": 1
+        }
+      },
+      "C0_control": {
+        "C0_threshold_blocks_all_reference_trees": 42,
+        "missing_candidate_edge": 18,
+        "reference_endpoints": 17,
+        "joint_pattern_infeasible": 12,
+        "other_edges_despite_feasible_nonnegative_reference": 1
+      },
+      "C0_union": {
+        "reference_endpoints": 19,
+        "C0_threshold_blocks_all_reference_trees": 56,
+        "missing_candidate_edge": 9,
+        "joint_pattern_infeasible": 6
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 14,
+          "v6_1a": {
+            "connected": 14,
+            "success": 13,
+            "correct": 9,
+            "raw": 13,
+            "gated": 13
+          },
+          "v6_2a": {
+            "connected": 14,
+            "success": 10,
+            "correct": 9,
+            "raw": 10,
+            "gated": 10
+          },
+          "gains": 1,
+          "losses": 4
+        },
+        "changed_within_old_edges": {
+          "n": 66,
+          "v6_1a": {
+            "connected": 62,
+            "success": 52,
+            "correct": 12,
+            "raw": 51,
+            "gated": 52
+          },
+          "v6_2a": {
+            "connected": 66,
+            "success": 49,
+            "correct": 14,
+            "raw": 48,
+            "gated": 49
+          },
+          "gains": 5,
+          "losses": 8
+        },
+        "uses_new_edge": {
+          "n": 10,
+          "v6_1a": {
+            "connected": 7,
+            "success": 4,
+            "correct": 0,
+            "raw": 3,
+            "gated": 4
+          },
+          "v6_2a": {
+            "connected": 10,
+            "success": 5,
+            "correct": 0,
+            "raw": 5,
+            "gated": 5
+          },
+          "gains": 3,
+          "losses": 2
+        }
+      },
+      "gated_loss_reasons": {
+        "pocket_clashes": 1,
+        "bad_direction": 7,
+        "bad_length": 2,
+        "bad_direction,nonbond_clashes": 2,
+        "bad_length,bad_direction,nonbond_clashes": 1,
+        "nonbond_clashes,region": 1
+      }
+    },
+    "7+": {
+      "ids": [
+        11,
+        51,
+        73,
+        76,
+        81
+      ],
+      "complexes": 5,
+      "trajectories": 15,
+      "v6_1a": {
+        "base": {
+          "success": 11,
+          "rate": 0.7333333333333333,
+          "pass3": 5,
+          "pass3_rate": 1.0,
+          "connected": 15,
+          "connected_rate": 1.0,
+          "physical": 13,
+          "physical_rate": 0.8666666666666667
+        },
+        "W1": {
+          "success": 13,
+          "rate": 0.8666666666666667,
+          "pass3": 5,
+          "pass3_rate": 1.0,
+          "connected": 15,
+          "connected_rate": 1.0,
+          "physical": 14,
+          "physical_rate": 0.9333333333333333
+        },
+        "scored": 15,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 4,
+        "adopted": 4,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 12,
+          "rate": 0.8,
+          "pass3": 5,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 15,
+            "tanimoto": 0.28564223159823066,
+            "qed": 0.30696074115949956,
+            "sa": 4.169100376164867,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 12,
+            "tanimoto": 0.29289751006797615,
+            "qed": 0.30225859188044757,
+            "sa": 4.275066045456283,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 1,
+          "valid": 15,
+          "attached": 40,
+          "protein_clash": 0,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 7,
+            "rate": 0.4666666666666667,
+            "pass3": 4,
+            "pass3_rate": 0.8
+          }
+        },
+        "gated": {
+          "success": 13,
+          "rate": 0.8666666666666667,
+          "pass3": 5,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 15,
+            "tanimoto": 0.2764449960852057,
+            "qed": 0.30711151162432476,
+            "sa": 4.170323722853424,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 13,
+            "tanimoto": 0.28656126435424517,
+            "qed": 0.28643218346035315,
+            "sa": 4.4196725684607046,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 15,
+          "attached": 38,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 2,
+          "with_addition": {
+            "success": 8,
+            "rate": 0.5333333333333333,
+            "pass3": 4,
+            "pass3_rate": 0.8
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 8,
+          "rate": 0.5333333333333333,
+          "pass3": 3,
+          "pass3_rate": 0.6,
+          "connected": 14,
+          "connected_rate": 0.9333333333333333,
+          "physical": 11,
+          "physical_rate": 0.7333333333333333
+        },
+        "W1": {
+          "success": 9,
+          "rate": 0.6,
+          "pass3": 4,
+          "pass3_rate": 0.8,
+          "connected": 14,
+          "connected_rate": 0.9333333333333333,
+          "physical": 12,
+          "physical_rate": 0.8
+        },
+        "scored": 14,
+        "topology_2d": 3,
+        "topology_rate": 0.21428571428571427,
+        "topology_rate_all": 0.2,
+        "triggered": 6,
+        "adopted": 6,
+        "same_topology_pass3": 1,
+        "raw": {
+          "success": 8,
+          "rate": 0.5333333333333333,
+          "pass3": 3,
+          "pass3_rate": 0.6,
+          "chemistry": {
+            "n": 14,
+            "tanimoto": 0.36293633457677754,
+            "qed": 0.3122719983400695,
+            "sa": 3.9870367950464773,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 8,
+            "tanimoto": 0.403975857827448,
+            "qed": 0.3707839847019599,
+            "sa": 3.420065593738255,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 1,
+          "valid": 14,
+          "attached": 33,
+          "protein_clash": 0,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 5,
+            "rate": 0.3333333333333333,
+            "pass3": 2,
+            "pass3_rate": 0.4
+          }
+        },
+        "gated": {
+          "success": 9,
+          "rate": 0.6,
+          "pass3": 4,
+          "pass3_rate": 0.8,
+          "chemistry": {
+            "n": 14,
+            "tanimoto": 0.3598950720418441,
+            "qed": 0.32003717797375936,
+            "sa": 3.9734545218721755,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 9,
+            "tanimoto": 0.37456081877207753,
+            "qed": 0.3576603372108196,
+            "sa": 3.667588811833236,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 14,
+          "attached": 31,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 2,
+          "with_addition": {
+            "success": 6,
+            "rate": 0.4,
+            "pass3": 3,
+            "pass3_rate": 0.6
+          }
+        }
+      },
+      "v5": {
+        "base": {
+          "success": 7,
+          "rate": 0.4666666666666667,
+          "pass3": 3,
+          "pass3_rate": 0.6,
+          "connected": 15,
+          "connected_rate": 1.0,
+          "physical": 8,
+          "physical_rate": 0.5333333333333333
+        },
+        "W1": {
+          "success": 11,
+          "rate": 0.7333333333333333,
+          "pass3": 5,
+          "pass3_rate": 1.0,
+          "connected": 15,
+          "connected_rate": 1.0,
+          "physical": 12,
+          "physical_rate": 0.8
+        },
+        "chemistry": {
+          "n": 15,
+          "tanimoto": 0.6531741355882229,
+          "qed": 0.2585572827901827,
+          "sa": 4.1297713526656885,
+          "exact_2d": 4,
+          "exact": 1
+        },
+        "separate_decoration": false,
+        "final": {
+          "success": 11,
+          "rate": 0.7333333333333333,
+          "pass3": 5,
+          "pass3_rate": 1.0
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            73,
+            28109
+          ]
+        ],
+        "lost": [
+          [
+            51,
+            14317
+          ],
+          [
+            51,
+            28109
+          ],
+          [
+            51,
+            46703
+          ],
+          [
+            81,
+            14317
+          ],
+          [
+            81,
+            46703
+          ]
+        ],
+        "pass3_gained": [],
+        "pass3_lost": [
+          51
+        ]
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            73,
+            28109
+          ]
+        ],
+        "lost": [
+          [
+            51,
+            14317
+          ],
+          [
+            51,
+            28109
+          ],
+          [
+            51,
+            46703
+          ],
+          [
+            81,
+            14317
+          ],
+          [
+            81,
+            28109
+          ]
+        ],
+        "pass3_gained": [],
+        "pass3_lost": [
+          51,
+          81
+        ]
+      },
+      "flips_topology": {
+        "gained": [
+          [
+            11,
+            14317
+          ],
+          [
+            11,
+            28109
+          ],
+          [
+            11,
+            46703
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          11
+        ],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 14,
+        "v6_1a": {
+          "correct": 0,
+          "n": 14,
+          "tanimoto": 0.2836910672341489,
+          "qed": 0.31999918605417044,
+          "sa": 4.045167115794562,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 3,
+          "n": 14,
+          "tanimoto": 0.3598950720418441,
+          "qed": 0.32003717797375936,
+          "sa": 3.9734545218721755,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "all_three_scored": {
+        "n": 14,
+        "v5": {
+          "n": 14,
+          "tanimoto": 0.633162764320715,
+          "qed": 0.2696802378028452,
+          "sa": 4.055704259884618,
+          "exact_2d": 4,
+          "exact": 1
+        },
+        "v6_1a": {
+          "n": 14,
+          "tanimoto": 0.2836910672341489,
+          "qed": 0.31999918605417044,
+          "sa": 4.045167115794562,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "n": 14,
+          "tanimoto": 0.3598950720418441,
+          "qed": 0.32003717797375936,
+          "sa": 3.9734545218721755,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "C0_threshold_blocks_all_reference_trees": 15
+      },
+      "C0_union": {
+        "C0_threshold_blocks_all_reference_trees": 13,
+        "reference_endpoints": 2
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 15,
+          "v6_1a": {
+            "connected": 15,
+            "success": 13,
+            "correct": 0,
+            "raw": 12,
+            "gated": 13
+          },
+          "v6_2a": {
+            "connected": 14,
+            "success": 9,
+            "correct": 3,
+            "raw": 8,
+            "gated": 9
+          },
+          "gains": 1,
+          "losses": 5
+        },
+        "uses_new_edge": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {
+        "bad_direction": 3,
+        "disconnected": 1,
+        "bad_length": 1
+      }
+    },
+    "old_unreachable": {
+      "ids": [
+        16,
+        18,
+        32,
+        57,
+        58,
+        60,
+        67,
+        70,
+        78,
+        85,
+        94
+      ],
+      "complexes": 11,
+      "trajectories": 33,
+      "v6_1a": {
+        "base": {
+          "success": 16,
+          "rate": 0.48484848484848486,
+          "pass3": 8,
+          "pass3_rate": 0.7272727272727273,
+          "connected": 26,
+          "connected_rate": 0.7878787878787878,
+          "physical": 18,
+          "physical_rate": 0.5454545454545454
+        },
+        "W1": {
+          "success": 17,
+          "rate": 0.5151515151515151,
+          "pass3": 9,
+          "pass3_rate": 0.8181818181818182,
+          "connected": 26,
+          "connected_rate": 0.7878787878787878,
+          "physical": 19,
+          "physical_rate": 0.5757575757575758
+        },
+        "scored": 26,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 10,
+        "adopted": 8,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 17,
+          "rate": 0.5151515151515151,
+          "pass3": 9,
+          "pass3_rate": 0.8181818181818182,
+          "chemistry": {
+            "n": 26,
+            "tanimoto": 0.2610868189638092,
+            "qed": 0.634498312612076,
+            "sa": 3.4822727828268842,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 17,
+            "tanimoto": 0.246372827677406,
+            "qed": 0.6486603536484105,
+            "sa": 3.433699562300303,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 26,
+          "attached": 15,
+          "protein_clash": 1,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 6,
+            "rate": 0.18181818181818182,
+            "pass3": 5,
+            "pass3_rate": 0.45454545454545453
+          }
+        },
+        "gated": {
+          "success": 17,
+          "rate": 0.5151515151515151,
+          "pass3": 9,
+          "pass3_rate": 0.8181818181818182,
+          "chemistry": {
+            "n": 26,
+            "tanimoto": 0.2610868189638092,
+            "qed": 0.634498312612076,
+            "sa": 3.4822727828268842,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 17,
+            "tanimoto": 0.246372827677406,
+            "qed": 0.6486603536484105,
+            "sa": 3.433699562300303,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 26,
+          "attached": 15,
+          "protein_clash": 1,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 6,
+            "rate": 0.18181818181818182,
+            "pass3": 5,
+            "pass3_rate": 0.45454545454545453
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 14,
+          "rate": 0.42424242424242425,
+          "pass3": 7,
+          "pass3_rate": 0.6363636363636364,
+          "connected": 33,
+          "connected_rate": 1.0,
+          "physical": 25,
+          "physical_rate": 0.7575757575757576
+        },
+        "W1": {
+          "success": 15,
+          "rate": 0.45454545454545453,
+          "pass3": 7,
+          "pass3_rate": 0.6363636363636364,
+          "connected": 33,
+          "connected_rate": 1.0,
+          "physical": 25,
+          "physical_rate": 0.7575757575757576
+        },
+        "scored": 33,
+        "topology_2d": 1,
+        "topology_rate": 0.030303030303030304,
+        "topology_rate_all": 0.030303030303030304,
+        "triggered": 19,
+        "adopted": 15,
+        "same_topology_pass3": 1,
+        "raw": {
+          "success": 15,
+          "rate": 0.45454545454545453,
+          "pass3": 7,
+          "pass3_rate": 0.6363636363636364,
+          "chemistry": {
+            "n": 33,
+            "tanimoto": 0.316240544006253,
+            "qed": 0.543719749240658,
+            "sa": 3.875680503097189,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 15,
+            "tanimoto": 0.3222573037327977,
+            "qed": 0.549337308459696,
+            "sa": 4.130073608323392,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 33,
+          "attached": 34,
+          "protein_clash": 0,
+          "intra_clash": 3,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 6,
+            "rate": 0.18181818181818182,
+            "pass3": 3,
+            "pass3_rate": 0.2727272727272727
+          }
+        },
+        "gated": {
+          "success": 15,
+          "rate": 0.45454545454545453,
+          "pass3": 7,
+          "pass3_rate": 0.6363636363636364,
+          "chemistry": {
+            "n": 33,
+            "tanimoto": 0.316240544006253,
+            "qed": 0.543719749240658,
+            "sa": 3.875680503097189,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 15,
+            "tanimoto": 0.3222573037327977,
+            "qed": 0.549337308459696,
+            "sa": 4.130073608323392,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 33,
+          "attached": 34,
+          "protein_clash": 0,
+          "intra_clash": 3,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 6,
+            "rate": 0.18181818181818182,
+            "pass3": 3,
+            "pass3_rate": 0.2727272727272727
+          }
+        }
+      },
+      "v5": {
+        "base": {
+          "success": 15,
+          "rate": 0.45454545454545453,
+          "pass3": 7,
+          "pass3_rate": 0.6363636363636364,
+          "connected": 25,
+          "connected_rate": 0.7575757575757576,
+          "physical": 17,
+          "physical_rate": 0.5151515151515151
+        },
+        "W1": {
+          "success": 17,
+          "rate": 0.5151515151515151,
+          "pass3": 7,
+          "pass3_rate": 0.6363636363636364,
+          "connected": 25,
+          "connected_rate": 0.7575757575757576,
+          "physical": 19,
+          "physical_rate": 0.5757575757575758
+        },
+        "chemistry": {
+          "n": 25,
+          "tanimoto": 0.639277439704163,
+          "qed": 0.42410910605107893,
+          "sa": 3.76491419249689,
+          "exact_2d": 9,
+          "exact": 2
+        },
+        "separate_decoration": false,
+        "final": {
+          "success": 17,
+          "rate": 0.5151515151515151,
+          "pass3": 7,
+          "pass3_rate": 0.6363636363636364
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            16,
+            28109
+          ],
+          [
+            67,
+            28109
+          ],
+          [
+            67,
+            46703
+          ],
+          [
+            78,
+            28109
+          ],
+          [
+            85,
+            14317
+          ],
+          [
+            85,
+            46703
+          ],
+          [
+            94,
+            28109
+          ]
+        ],
+        "lost": [
+          [
+            16,
+            14317
+          ],
+          [
+            18,
+            28109
+          ],
+          [
+            18,
+            46703
+          ],
+          [
+            32,
+            14317
+          ],
+          [
+            32,
+            28109
+          ],
+          [
+            32,
+            46703
+          ],
+          [
+            60,
+            28109
+          ],
+          [
+            70,
+            46703
+          ],
+          [
+            94,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          67,
+          85
+        ],
+        "pass3_lost": [
+          18,
+          32,
+          60,
+          70
+        ]
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            16,
+            28109
+          ],
+          [
+            67,
+            28109
+          ],
+          [
+            67,
+            46703
+          ],
+          [
+            78,
+            28109
+          ],
+          [
+            85,
+            14317
+          ],
+          [
+            85,
+            46703
+          ],
+          [
+            94,
+            28109
+          ]
+        ],
+        "lost": [
+          [
+            16,
+            14317
+          ],
+          [
+            18,
+            28109
+          ],
+          [
+            18,
+            46703
+          ],
+          [
+            32,
+            14317
+          ],
+          [
+            32,
+            28109
+          ],
+          [
+            32,
+            46703
+          ],
+          [
+            60,
+            28109
+          ],
+          [
+            70,
+            46703
+          ],
+          [
+            94,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          67,
+          85
+        ],
+        "pass3_lost": [
+          18,
+          32,
+          60,
+          70
+        ]
+      },
+      "flips_topology": {
+        "gained": [
+          [
+            94,
+            14317
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          94
+        ],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 26,
+        "v6_1a": {
+          "correct": 0,
+          "n": 26,
+          "tanimoto": 0.2610868189638092,
+          "qed": 0.634498312612076,
+          "sa": 3.4822727828268842,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 1,
+          "n": 26,
+          "tanimoto": 0.28801534554349995,
+          "qed": 0.5890208319464435,
+          "sa": 3.734654324206427,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "all_three_scored": {
+        "n": 21,
+        "v5": {
+          "n": 21,
+          "tanimoto": 0.570568380600194,
+          "qed": 0.4615576313506503,
+          "sa": 3.6627505851421462,
+          "exact_2d": 5,
+          "exact": 1
+        },
+        "v6_1a": {
+          "n": 21,
+          "tanimoto": 0.280827395201708,
+          "qed": 0.6008885522308333,
+          "sa": 3.4809294978137495,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "n": 21,
+          "tanimoto": 0.3136745912851453,
+          "qed": 0.5405483801200262,
+          "sa": 3.7375190062153174,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 21,
+        "joint_pattern_infeasible": 12
+      },
+      "C0_union": {
+        "missing_candidate_edge": 12,
+        "C0_threshold_blocks_all_reference_trees": 14,
+        "joint_pattern_infeasible": 6,
+        "reference_endpoints": 1
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 5,
+          "v6_1a": {
+            "connected": 5,
+            "success": 5,
+            "correct": 0,
+            "raw": 5,
+            "gated": 5
+          },
+          "v6_2a": {
+            "connected": 5,
+            "success": 3,
+            "correct": 0,
+            "raw": 3,
+            "gated": 3
+          },
+          "gains": 0,
+          "losses": 2
+        },
+        "changed_within_old_edges": {
+          "n": 21,
+          "v6_1a": {
+            "connected": 17,
+            "success": 10,
+            "correct": 0,
+            "raw": 10,
+            "gated": 10
+          },
+          "v6_2a": {
+            "connected": 21,
+            "success": 9,
+            "correct": 1,
+            "raw": 9,
+            "gated": 9
+          },
+          "gains": 4,
+          "losses": 5
+        },
+        "uses_new_edge": {
+          "n": 7,
+          "v6_1a": {
+            "connected": 4,
+            "success": 2,
+            "correct": 0,
+            "raw": 2,
+            "gated": 2
+          },
+          "v6_2a": {
+            "connected": 7,
+            "success": 3,
+            "correct": 0,
+            "raw": 3,
+            "gated": 3
+          },
+          "gains": 3,
+          "losses": 2
+        }
+      },
+      "gated_loss_reasons": {
+        "bad_direction": 5,
+        "bad_direction,nonbond_clashes": 1,
+        "bad_length": 1,
+        "bad_length,bad_direction,nonbond_clashes": 1,
+        "nonbond_clashes,region": 1
+      }
+    },
+    "old_reachable": {
+      "ids": [
+        2,
+        9,
+        11,
+        13,
+        17,
+        23,
+        24,
+        26,
+        28,
+        29,
+        37,
+        38,
+        44,
+        46,
+        51,
+        52,
+        53,
+        54,
+        59,
+        61,
+        64,
+        69,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82,
+        84,
+        91,
+        93
+      ],
+      "complexes": 31,
+      "trajectories": 93,
+      "v6_1a": {
+        "base": {
+          "success": 77,
+          "rate": 0.8279569892473119,
+          "pass3": 29,
+          "pass3_rate": 0.9354838709677419,
+          "connected": 93,
+          "connected_rate": 1.0,
+          "physical": 84,
+          "physical_rate": 0.9032258064516129
+        },
+        "W1": {
+          "success": 86,
+          "rate": 0.9247311827956989,
+          "pass3": 31,
+          "pass3_rate": 1.0,
+          "connected": 93,
+          "connected_rate": 1.0,
+          "physical": 91,
+          "physical_rate": 0.978494623655914
+        },
+        "scored": 93,
+        "topology_2d": 29,
+        "topology_rate": 0.3118279569892473,
+        "topology_rate_all": 0.3118279569892473,
+        "triggered": 16,
+        "adopted": 16,
+        "same_topology_pass3": 13,
+        "raw": {
+          "success": 83,
+          "rate": 0.8924731182795699,
+          "pass3": 31,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 93,
+            "tanimoto": 0.37201906897452863,
+            "qed": 0.49655138833653434,
+            "sa": 3.72249479199022,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "successful_chemistry": {
+            "n": 83,
+            "tanimoto": 0.37566211826578294,
+            "qed": 0.5038809057300591,
+            "sa": 3.700687379438557,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 3,
+          "valid": 93,
+          "attached": 151,
+          "protein_clash": 0,
+          "intra_clash": 3,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 60,
+            "rate": 0.6451612903225806,
+            "pass3": 25,
+            "pass3_rate": 0.8064516129032258
+          }
+        },
+        "gated": {
+          "success": 86,
+          "rate": 0.9247311827956989,
+          "pass3": 31,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 93,
+            "tanimoto": 0.3695794912470421,
+            "qed": 0.4981373543352663,
+            "sa": 3.7200977506604627,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "successful_chemistry": {
+            "n": 86,
+            "tanimoto": 0.3739667875068936,
+            "qed": 0.49811149560332074,
+            "sa": 3.7507288165671073,
+            "exact_2d": 3,
+            "exact": 2
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 93,
+          "attached": 147,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 4,
+          "with_addition": {
+            "success": 62,
+            "rate": 0.6666666666666666,
+            "pass3": 25,
+            "pass3_rate": 0.8064516129032258
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 74,
+          "rate": 0.7956989247311828,
+          "pass3": 28,
+          "pass3_rate": 0.9032258064516129,
+          "connected": 92,
+          "connected_rate": 0.989247311827957,
+          "physical": 81,
+          "physical_rate": 0.8709677419354839
+        },
+        "W1": {
+          "success": 79,
+          "rate": 0.8494623655913979,
+          "pass3": 30,
+          "pass3_rate": 0.967741935483871,
+          "connected": 92,
+          "connected_rate": 0.989247311827957,
+          "physical": 87,
+          "physical_rate": 0.9354838709677419
+        },
+        "scored": 92,
+        "topology_2d": 31,
+        "topology_rate": 0.33695652173913043,
+        "topology_rate_all": 0.3333333333333333,
+        "triggered": 18,
+        "adopted": 18,
+        "same_topology_pass3": 13,
+        "raw": {
+          "success": 77,
+          "rate": 0.8279569892473119,
+          "pass3": 29,
+          "pass3_rate": 0.9354838709677419,
+          "chemistry": {
+            "n": 92,
+            "tanimoto": 0.39068970892875193,
+            "qed": 0.4977757172749584,
+            "sa": 3.7088837256770772,
+            "exact_2d": 3,
+            "exact": 1
+          },
+          "successful_chemistry": {
+            "n": 77,
+            "tanimoto": 0.391564345593092,
+            "qed": 0.5274925484611144,
+            "sa": 3.5529917393739274,
+            "exact_2d": 3,
+            "exact": 1
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 3,
+          "valid": 92,
+          "attached": 150,
+          "protein_clash": 1,
+          "intra_clash": 4,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 60,
+            "rate": 0.6451612903225806,
+            "pass3": 26,
+            "pass3_rate": 0.8387096774193549
+          }
+        },
+        "gated": {
+          "success": 79,
+          "rate": 0.8494623655913979,
+          "pass3": 30,
+          "pass3_rate": 0.967741935483871,
+          "chemistry": {
+            "n": 92,
+            "tanimoto": 0.38971639812555925,
+            "qed": 0.5001805894307613,
+            "sa": 3.7040436617718058,
+            "exact_2d": 3,
+            "exact": 1
+          },
+          "successful_chemistry": {
+            "n": 79,
+            "tanimoto": 0.3911864582875506,
+            "qed": 0.5233263946645569,
+            "sa": 3.584643220607746,
+            "exact_2d": 3,
+            "exact": 1
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 92,
+          "attached": 146,
+          "protein_clash": 1,
+          "intra_clash": 2,
+          "fallbacks": 4,
+          "with_addition": {
+            "success": 61,
+            "rate": 0.6559139784946236,
+            "pass3": 27,
+            "pass3_rate": 0.8709677419354839
+          }
+        }
+      },
+      "v5": {
+        "base": {
+          "success": 63,
+          "rate": 0.6774193548387096,
+          "pass3": 24,
+          "pass3_rate": 0.7741935483870968,
+          "connected": 82,
+          "connected_rate": 0.8817204301075269,
+          "physical": 65,
+          "physical_rate": 0.6989247311827957
+        },
+        "W1": {
+          "success": 71,
+          "rate": 0.7634408602150538,
+          "pass3": 26,
+          "pass3_rate": 0.8387096774193549,
+          "connected": 82,
+          "connected_rate": 0.8817204301075269,
+          "physical": 75,
+          "physical_rate": 0.8064516129032258
+        },
+        "chemistry": {
+          "n": 82,
+          "tanimoto": 0.8051719955692964,
+          "qed": 0.405461387115858,
+          "sa": 3.798730800028814,
+          "exact_2d": 53,
+          "exact": 23
+        },
+        "separate_decoration": false,
+        "final": {
+          "success": 71,
+          "rate": 0.7634408602150538,
+          "pass3": 26,
+          "pass3_rate": 0.8387096774193549
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            73,
+            28109
+          ],
+          [
+            82,
+            46703
+          ],
+          [
+            93,
+            14317
+          ]
+        ],
+        "lost": [
+          [
+            9,
+            46703
+          ],
+          [
+            26,
+            46703
+          ],
+          [
+            37,
+            14317
+          ],
+          [
+            37,
+            28109
+          ],
+          [
+            51,
+            14317
+          ],
+          [
+            51,
+            28109
+          ],
+          [
+            51,
+            46703
+          ],
+          [
+            81,
+            14317
+          ],
+          [
+            81,
+            46703
+          ],
+          [
+            84,
+            46703
+          ]
+        ],
+        "pass3_gained": [],
+        "pass3_lost": [
+          51
+        ]
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            24,
+            46703
+          ],
+          [
+            73,
+            28109
+          ],
+          [
+            82,
+            46703
+          ],
+          [
+            93,
+            14317
+          ]
+        ],
+        "lost": [
+          [
+            9,
+            46703
+          ],
+          [
+            26,
+            46703
+          ],
+          [
+            37,
+            14317
+          ],
+          [
+            37,
+            28109
+          ],
+          [
+            51,
+            14317
+          ],
+          [
+            51,
+            28109
+          ],
+          [
+            51,
+            46703
+          ],
+          [
+            81,
+            14317
+          ],
+          [
+            81,
+            28109
+          ],
+          [
+            84,
+            46703
+          ]
+        ],
+        "pass3_gained": [],
+        "pass3_lost": [
+          51,
+          81
+        ]
+      },
+      "flips_topology": {
+        "gained": [
+          [
+            2,
+            14317
+          ],
+          [
+            11,
+            14317
+          ],
+          [
+            11,
+            28109
+          ],
+          [
+            11,
+            46703
+          ],
+          [
+            37,
+            14317
+          ],
+          [
+            44,
+            46703
+          ],
+          [
+            75,
+            14317
+          ],
+          [
+            75,
+            46703
+          ]
+        ],
+        "lost": [
+          [
+            13,
+            28109
+          ],
+          [
+            37,
+            28109
+          ],
+          [
+            59,
+            46703
+          ],
+          [
+            61,
+            46703
+          ],
+          [
+            75,
+            28109
+          ],
+          [
+            93,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          2,
+          11,
+          44
+        ],
+        "pass3_lost": [
+          13,
+          59,
+          61
+        ]
+      },
+      "both_scored": {
+        "n": 92,
+        "v6_1a": {
+          "correct": 29,
+          "n": 92,
+          "tanimoto": 0.3716944857171186,
+          "qed": 0.50217489003884,
+          "sa": 3.696158419453756,
+          "exact_2d": 3,
+          "exact": 2
+        },
+        "v6_2a": {
+          "correct": 31,
+          "n": 92,
+          "tanimoto": 0.38971639812555925,
+          "qed": 0.5001805894307613,
+          "sa": 3.7040436617718058,
+          "exact_2d": 3,
+          "exact": 1
+        }
+      },
+      "all_three_scored": {
+        "n": 81,
+        "v5": {
+          "n": 81,
+          "tanimoto": 0.8035897568314688,
+          "qed": 0.4091975040850302,
+          "sa": 3.781842159885951,
+          "exact_2d": 53,
+          "exact": 23
+        },
+        "v6_1a": {
+          "n": 81,
+          "tanimoto": 0.3951597919751857,
+          "qed": 0.4827461145821761,
+          "sa": 3.7987803271208054,
+          "exact_2d": 3,
+          "exact": 2
+        },
+        "v6_2a": {
+          "n": 81,
+          "tanimoto": 0.4174120464825606,
+          "qed": 0.4795428607485426,
+          "sa": 3.821976392434932,
+          "exact_2d": 3,
+          "exact": 1
+        }
+      },
+      "C0_control": {
+        "C0_threshold_blocks_all_reference_trees": 67,
+        "reference_endpoints": 25,
+        "other_edges_despite_feasible_nonnegative_reference": 1
+      },
+      "C0_union": {
+        "reference_endpoints": 26,
+        "C0_threshold_blocks_all_reference_trees": 67
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 19,
+          "v6_1a": {
+            "connected": 19,
+            "success": 18,
+            "correct": 12,
+            "raw": 18,
+            "gated": 18
+          },
+          "v6_2a": {
+            "connected": 19,
+            "success": 17,
+            "correct": 12,
+            "raw": 17,
+            "gated": 17
+          },
+          "gains": 1,
+          "losses": 2
+        },
+        "changed_within_old_edges": {
+          "n": 71,
+          "v6_1a": {
+            "connected": 71,
+            "success": 66,
+            "correct": 17,
+            "raw": 64,
+            "gated": 66
+          },
+          "v6_2a": {
+            "connected": 70,
+            "success": 60,
+            "correct": 19,
+            "raw": 58,
+            "gated": 60
+          },
+          "gains": 2,
+          "losses": 8
+        },
+        "uses_new_edge": {
+          "n": 3,
+          "v6_1a": {
+            "connected": 3,
+            "success": 2,
+            "correct": 0,
+            "raw": 1,
+            "gated": 2
+          },
+          "v6_2a": {
+            "connected": 3,
+            "success": 2,
+            "correct": 0,
+            "raw": 2,
+            "gated": 2
+          },
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {
+        "pocket_clashes": 1,
+        "bad_length": 2,
+        "bad_direction": 5,
+        "disconnected": 1,
+        "bad_direction,nonbond_clashes": 1
+      }
+    },
+    "recovered": {
+      "ids": [
+        18,
+        60,
+        67,
+        78,
+        94
+      ],
+      "complexes": 5,
+      "trajectories": 15,
+      "v6_1a": {
+        "base": {
+          "success": 6,
+          "rate": 0.4,
+          "pass3": 4,
+          "pass3_rate": 0.8,
+          "connected": 11,
+          "connected_rate": 0.7333333333333333,
+          "physical": 7,
+          "physical_rate": 0.4666666666666667
+        },
+        "W1": {
+          "success": 6,
+          "rate": 0.4,
+          "pass3": 4,
+          "pass3_rate": 0.8,
+          "connected": 11,
+          "connected_rate": 0.7333333333333333,
+          "physical": 7,
+          "physical_rate": 0.4666666666666667
+        },
+        "scored": 11,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 5,
+        "adopted": 4,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 6,
+          "rate": 0.4,
+          "pass3": 4,
+          "pass3_rate": 0.8,
+          "chemistry": {
+            "n": 11,
+            "tanimoto": 0.2694443332697037,
+            "qed": 0.5087302728385509,
+            "sa": 3.771260332832641,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 6,
+            "tanimoto": 0.25857599766883455,
+            "qed": 0.463211970051411,
+            "sa": 3.8651460510917333,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 11,
+          "attached": 10,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 4,
+            "rate": 0.26666666666666666,
+            "pass3": 3,
+            "pass3_rate": 0.6
+          }
+        },
+        "gated": {
+          "success": 6,
+          "rate": 0.4,
+          "pass3": 4,
+          "pass3_rate": 0.8,
+          "chemistry": {
+            "n": 11,
+            "tanimoto": 0.2694443332697037,
+            "qed": 0.5087302728385509,
+            "sa": 3.771260332832641,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 6,
+            "tanimoto": 0.25857599766883455,
+            "qed": 0.463211970051411,
+            "sa": 3.8651460510917333,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 11,
+          "attached": 10,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 4,
+            "rate": 0.26666666666666666,
+            "pass3": 3,
+            "pass3_rate": 0.6
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 6,
+          "rate": 0.4,
+          "pass3": 3,
+          "pass3_rate": 0.6,
+          "connected": 15,
+          "connected_rate": 1.0,
+          "physical": 10,
+          "physical_rate": 0.6666666666666666
+        },
+        "W1": {
+          "success": 6,
+          "rate": 0.4,
+          "pass3": 3,
+          "pass3_rate": 0.6,
+          "connected": 15,
+          "connected_rate": 1.0,
+          "physical": 10,
+          "physical_rate": 0.6666666666666666
+        },
+        "scored": 15,
+        "topology_2d": 1,
+        "topology_rate": 0.06666666666666667,
+        "topology_rate_all": 0.06666666666666667,
+        "triggered": 9,
+        "adopted": 6,
+        "same_topology_pass3": 1,
+        "raw": {
+          "success": 6,
+          "rate": 0.4,
+          "pass3": 3,
+          "pass3_rate": 0.6,
+          "chemistry": {
+            "n": 15,
+            "tanimoto": 0.3686632571405742,
+            "qed": 0.379722821144793,
+            "sa": 4.1480588718678595,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 6,
+            "tanimoto": 0.3978320113690163,
+            "qed": 0.35356219003668204,
+            "sa": 4.314749105755731,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 15,
+          "attached": 25,
+          "protein_clash": 0,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 4,
+            "rate": 0.26666666666666666,
+            "pass3": 2,
+            "pass3_rate": 0.4
+          }
+        },
+        "gated": {
+          "success": 6,
+          "rate": 0.4,
+          "pass3": 3,
+          "pass3_rate": 0.6,
+          "chemistry": {
+            "n": 15,
+            "tanimoto": 0.3686632571405742,
+            "qed": 0.379722821144793,
+            "sa": 4.1480588718678595,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 6,
+            "tanimoto": 0.3978320113690163,
+            "qed": 0.35356219003668204,
+            "sa": 4.314749105755731,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 15,
+          "attached": 25,
+          "protein_clash": 0,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 4,
+            "rate": 0.26666666666666666,
+            "pass3": 2,
+            "pass3_rate": 0.4
+          }
+        }
+      },
+      "v5": {
+        "base": {
+          "success": 9,
+          "rate": 0.6,
+          "pass3": 4,
+          "pass3_rate": 0.8,
+          "connected": 15,
+          "connected_rate": 1.0,
+          "physical": 10,
+          "physical_rate": 0.6666666666666666
+        },
+        "W1": {
+          "success": 10,
+          "rate": 0.6666666666666666,
+          "pass3": 4,
+          "pass3_rate": 0.8,
+          "connected": 15,
+          "connected_rate": 1.0,
+          "physical": 11,
+          "physical_rate": 0.7333333333333333
+        },
+        "chemistry": {
+          "n": 15,
+          "tanimoto": 0.7967149758454106,
+          "qed": 0.2653919919331236,
+          "sa": 4.084150628927654,
+          "exact_2d": 9,
+          "exact": 2
+        },
+        "separate_decoration": false,
+        "final": {
+          "success": 10,
+          "rate": 0.6666666666666666,
+          "pass3": 4,
+          "pass3_rate": 0.8
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            67,
+            28109
+          ],
+          [
+            67,
+            46703
+          ],
+          [
+            78,
+            28109
+          ],
+          [
+            94,
+            28109
+          ]
+        ],
+        "lost": [
+          [
+            18,
+            28109
+          ],
+          [
+            18,
+            46703
+          ],
+          [
+            60,
+            28109
+          ],
+          [
+            94,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          67
+        ],
+        "pass3_lost": [
+          18,
+          60
+        ]
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            67,
+            28109
+          ],
+          [
+            67,
+            46703
+          ],
+          [
+            78,
+            28109
+          ],
+          [
+            94,
+            28109
+          ]
+        ],
+        "lost": [
+          [
+            18,
+            28109
+          ],
+          [
+            18,
+            46703
+          ],
+          [
+            60,
+            28109
+          ],
+          [
+            94,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          67
+        ],
+        "pass3_lost": [
+          18,
+          60
+        ]
+      },
+      "flips_topology": {
+        "gained": [
+          [
+            94,
+            14317
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          94
+        ],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 11,
+        "v6_1a": {
+          "correct": 0,
+          "n": 11,
+          "tanimoto": 0.2694443332697037,
+          "qed": 0.5087302728385509,
+          "sa": 3.771260332832641,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 1,
+          "n": 11,
+          "tanimoto": 0.3370372626393873,
+          "qed": 0.39174256468697205,
+          "sa": 4.076935988580789,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "all_three_scored": {
+        "n": 11,
+        "v5": {
+          "n": 11,
+          "tanimoto": 0.7227931488801054,
+          "qed": 0.27916931691668523,
+          "sa": 4.005196991770694,
+          "exact_2d": 5,
+          "exact": 1
+        },
+        "v6_1a": {
+          "n": 11,
+          "tanimoto": 0.2694443332697037,
+          "qed": 0.5087302728385509,
+          "sa": 3.771260332832641,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "n": 11,
+          "tanimoto": 0.3370372626393873,
+          "qed": 0.39174256468697205,
+          "sa": 4.076935988580789,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 9,
+        "joint_pattern_infeasible": 6
+      },
+      "C0_union": {
+        "C0_threshold_blocks_all_reference_trees": 14,
+        "reference_endpoints": 1
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 9,
+          "v6_1a": {
+            "connected": 8,
+            "success": 4,
+            "correct": 0,
+            "raw": 4,
+            "gated": 4
+          },
+          "v6_2a": {
+            "connected": 9,
+            "success": 4,
+            "correct": 1,
+            "raw": 4,
+            "gated": 4
+          },
+          "gains": 2,
+          "losses": 2
+        },
+        "uses_new_edge": {
+          "n": 6,
+          "v6_1a": {
+            "connected": 3,
+            "success": 2,
+            "correct": 0,
+            "raw": 2,
+            "gated": 2
+          },
+          "v6_2a": {
+            "connected": 6,
+            "success": 2,
+            "correct": 0,
+            "raw": 2,
+            "gated": 2
+          },
+          "gains": 2,
+          "losses": 2
+        }
+      },
+      "gated_loss_reasons": {
+        "bad_direction": 2,
+        "bad_length": 1,
+        "nonbond_clashes,region": 1
+      }
+    },
+    "still_unreachable": {
+      "ids": [
+        16,
+        32,
+        57,
+        58,
+        70,
+        85
+      ],
+      "complexes": 6,
+      "trajectories": 18,
+      "v6_1a": {
+        "base": {
+          "success": 10,
+          "rate": 0.5555555555555556,
+          "pass3": 4,
+          "pass3_rate": 0.6666666666666666,
+          "connected": 15,
+          "connected_rate": 0.8333333333333334,
+          "physical": 11,
+          "physical_rate": 0.6111111111111112
+        },
+        "W1": {
+          "success": 11,
+          "rate": 0.6111111111111112,
+          "pass3": 5,
+          "pass3_rate": 0.8333333333333334,
+          "connected": 15,
+          "connected_rate": 0.8333333333333334,
+          "physical": 12,
+          "physical_rate": 0.6666666666666666
+        },
+        "scored": 15,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 5,
+        "adopted": 4,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 11,
+          "rate": 0.6111111111111112,
+          "pass3": 5,
+          "pass3_rate": 0.8333333333333334,
+          "chemistry": {
+            "n": 15,
+            "tanimoto": 0.25495797513948654,
+            "qed": 0.7267282084459945,
+            "sa": 3.270348579489329,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 11,
+            "tanimoto": 0.23971655313662682,
+            "qed": 0.7498140174285919,
+            "sa": 3.198365113868614,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 15,
+          "attached": 5,
+          "protein_clash": 1,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 2,
+            "rate": 0.1111111111111111,
+            "pass3": 2,
+            "pass3_rate": 0.3333333333333333
+          }
+        },
+        "gated": {
+          "success": 11,
+          "rate": 0.6111111111111112,
+          "pass3": 5,
+          "pass3_rate": 0.8333333333333334,
+          "chemistry": {
+            "n": 15,
+            "tanimoto": 0.25495797513948654,
+            "qed": 0.7267282084459945,
+            "sa": 3.270348579489329,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 11,
+            "tanimoto": 0.23971655313662682,
+            "qed": 0.7498140174285919,
+            "sa": 3.198365113868614,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 15,
+          "attached": 5,
+          "protein_clash": 1,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 2,
+            "rate": 0.1111111111111111,
+            "pass3": 2,
+            "pass3_rate": 0.3333333333333333
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 8,
+          "rate": 0.4444444444444444,
+          "pass3": 4,
+          "pass3_rate": 0.6666666666666666,
+          "connected": 18,
+          "connected_rate": 1.0,
+          "physical": 15,
+          "physical_rate": 0.8333333333333334
+        },
+        "W1": {
+          "success": 9,
+          "rate": 0.5,
+          "pass3": 4,
+          "pass3_rate": 0.6666666666666666,
+          "connected": 18,
+          "connected_rate": 1.0,
+          "physical": 15,
+          "physical_rate": 0.8333333333333334
+        },
+        "scored": 18,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 10,
+        "adopted": 9,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 9,
+          "rate": 0.5,
+          "pass3": 4,
+          "pass3_rate": 0.6666666666666666,
+          "chemistry": {
+            "n": 18,
+            "tanimoto": 0.27255494972765204,
+            "qed": 0.6803838559872122,
+            "sa": 3.648698529121629,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 9,
+            "tanimoto": 0.271874165308652,
+            "qed": 0.6798540540750386,
+            "sa": 4.006956610035166,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 18,
+          "attached": 9,
+          "protein_clash": 0,
+          "intra_clash": 2,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 2,
+            "rate": 0.1111111111111111,
+            "pass3": 1,
+            "pass3_rate": 0.16666666666666666
+          }
+        },
+        "gated": {
+          "success": 9,
+          "rate": 0.5,
+          "pass3": 4,
+          "pass3_rate": 0.6666666666666666,
+          "chemistry": {
+            "n": 18,
+            "tanimoto": 0.27255494972765204,
+            "qed": 0.6803838559872122,
+            "sa": 3.648698529121629,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 9,
+            "tanimoto": 0.271874165308652,
+            "qed": 0.6798540540750386,
+            "sa": 4.006956610035166,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 18,
+          "attached": 9,
+          "protein_clash": 0,
+          "intra_clash": 2,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 2,
+            "rate": 0.1111111111111111,
+            "pass3": 1,
+            "pass3_rate": 0.16666666666666666
+          }
+        }
+      },
+      "v5": {
+        "base": {
+          "success": 6,
+          "rate": 0.3333333333333333,
+          "pass3": 3,
+          "pass3_rate": 0.5,
+          "connected": 10,
+          "connected_rate": 0.5555555555555556,
+          "physical": 7,
+          "physical_rate": 0.3888888888888889
+        },
+        "W1": {
+          "success": 7,
+          "rate": 0.3888888888888889,
+          "pass3": 3,
+          "pass3_rate": 0.5,
+          "connected": 10,
+          "connected_rate": 0.5555555555555556,
+          "physical": 8,
+          "physical_rate": 0.4444444444444444
+        },
+        "chemistry": {
+          "n": 10,
+          "tanimoto": 0.4031211354922914,
+          "qed": 0.662184777228012,
+          "sa": 3.286059537850744,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "separate_decoration": false,
+        "final": {
+          "success": 7,
+          "rate": 0.3888888888888889,
+          "pass3": 3,
+          "pass3_rate": 0.5
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            16,
+            28109
+          ],
+          [
+            85,
+            14317
+          ],
+          [
+            85,
+            46703
+          ]
+        ],
+        "lost": [
+          [
+            16,
+            14317
+          ],
+          [
+            32,
+            14317
+          ],
+          [
+            32,
+            28109
+          ],
+          [
+            32,
+            46703
+          ],
+          [
+            70,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          85
+        ],
+        "pass3_lost": [
+          32,
+          70
+        ]
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            16,
+            28109
+          ],
+          [
+            85,
+            14317
+          ],
+          [
+            85,
+            46703
+          ]
+        ],
+        "lost": [
+          [
+            16,
+            14317
+          ],
+          [
+            32,
+            14317
+          ],
+          [
+            32,
+            28109
+          ],
+          [
+            32,
+            46703
+          ],
+          [
+            70,
+            46703
+          ]
+        ],
+        "pass3_gained": [
+          85
+        ],
+        "pass3_lost": [
+          32,
+          70
+        ]
+      },
+      "flips_topology": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 15,
+        "v6_1a": {
+          "correct": 0,
+          "n": 15,
+          "tanimoto": 0.25495797513948654,
+          "qed": 0.7267282084459945,
+          "sa": 3.270348579489329,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 0,
+          "n": 15,
+          "tanimoto": 0.25206593967318247,
+          "qed": 0.7336915612700559,
+          "sa": 3.4836477703318947,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "all_three_scored": {
+        "n": 10,
+        "v5": {
+          "n": 10,
+          "tanimoto": 0.4031211354922914,
+          "qed": 0.662184777228012,
+          "sa": 3.286059537850744,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_1a": {
+          "n": 10,
+          "tanimoto": 0.2933487633269128,
+          "qed": 0.7022626595623438,
+          "sa": 3.161565579292969,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "n": 10,
+          "tanimoto": 0.287975652795479,
+          "qed": 0.7042347770963857,
+          "sa": 3.3641603256132986,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 12,
+        "joint_pattern_infeasible": 6
+      },
+      "C0_union": {
+        "missing_candidate_edge": 12,
+        "joint_pattern_infeasible": 6
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 5,
+          "v6_1a": {
+            "connected": 5,
+            "success": 5,
+            "correct": 0,
+            "raw": 5,
+            "gated": 5
+          },
+          "v6_2a": {
+            "connected": 5,
+            "success": 3,
+            "correct": 0,
+            "raw": 3,
+            "gated": 3
+          },
+          "gains": 0,
+          "losses": 2
+        },
+        "changed_within_old_edges": {
+          "n": 12,
+          "v6_1a": {
+            "connected": 9,
+            "success": 6,
+            "correct": 0,
+            "raw": 6,
+            "gated": 6
+          },
+          "v6_2a": {
+            "connected": 12,
+            "success": 5,
+            "correct": 0,
+            "raw": 5,
+            "gated": 5
+          },
+          "gains": 2,
+          "losses": 3
+        },
+        "uses_new_edge": {
+          "n": 1,
+          "v6_1a": {
+            "connected": 1,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 1,
+            "success": 1,
+            "correct": 0,
+            "raw": 1,
+            "gated": 1
+          },
+          "gains": 1,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {
+        "bad_direction": 3,
+        "bad_direction,nonbond_clashes": 1,
+        "bad_length,bad_direction,nonbond_clashes": 1
+      }
+    }
+  },
+  "unlocked_ids": {
+    "0": {
+      "ids": [
+        0
+      ],
+      "complexes": 1,
+      "trajectories": 3,
+      "v6_1a": {
+        "base": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "W1": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "scored": 3,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 3,
+        "adopted": 3,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.21799191374663074,
+            "qed": 0.12588554454157294,
+            "sa": 4.96543003985454,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 3,
+          "protein_clash": 1,
+          "intra_clash": 2,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        },
+        "gated": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.21799191374663074,
+            "qed": 0.12588554454157294,
+            "sa": 4.96543003985454,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 3,
+          "protein_clash": 1,
+          "intra_clash": 2,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "W1": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 1,
+          "physical_rate": 0.3333333333333333
+        },
+        "scored": 3,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 3,
+        "adopted": 3,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.20665763803018705,
+            "qed": 0.14726360611979844,
+            "sa": 5.102272735295306,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 1,
+          "valid": 3,
+          "attached": 4,
+          "protein_clash": 1,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        },
+        "gated": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.2077045565082982,
+            "qed": 0.14678967276662197,
+            "sa": 5.008180382501763,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 3,
+          "protein_clash": 1,
+          "intra_clash": 0,
+          "fallbacks": 1,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        }
+      },
+      "flips_gated": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_raw": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_topology": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 3,
+        "v6_1a": {
+          "correct": 0,
+          "n": 3,
+          "tanimoto": 0.21799191374663074,
+          "qed": 0.12588554454157294,
+          "sa": 4.96543003985454,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 0,
+          "n": 3,
+          "tanimoto": 0.2077045565082982,
+          "qed": 0.14678967276662197,
+          "sa": 5.008180382501763,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 3
+      },
+      "C0_union": {
+        "missing_candidate_edge": 3
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "uses_new_edge": {
+          "n": 3,
+          "v6_1a": {
+            "connected": 3,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 3,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {},
+      "reachability": {
+        "id": "0",
+        "panel": "unlocked",
+        "N": "7",
+        "strict": "0",
+        "old_edges": "69",
+        "union_edges": "89",
+        "old_fragment_edges": "16",
+        "union_fragment_edges": "18",
+        "old_graph_connected": "1",
+        "union_graph_connected": "1",
+        "old_options": "13281",
+        "union_options": "22585",
+        "old_true_pairs_available": "0",
+        "union_true_pairs_available": "0",
+        "old_true_tree_assignable": "0",
+        "union_true_tree_assignable": "0",
+        "pair_combinations": "0",
+        "feasible_combinations": "0",
+        "layout_s": "0.03253474831581116",
+        "reach_s": "0.0005601495504379272"
+      },
+      "union_failure_by_seed": {
+        "14317": [
+          "bad_length",
+          "bad_direction"
+        ],
+        "28109": [
+          "bad_direction"
+        ],
+        "46703": [
+          "bad_direction",
+          "pocket_clashes"
+        ]
+      }
+    },
+    "3": {
+      "ids": [
+        3
+      ],
+      "complexes": 1,
+      "trajectories": 3,
+      "v6_1a": {
+        "base": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "connected": 0,
+          "connected_rate": 0.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "W1": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "connected": 0,
+          "connected_rate": 0.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "scored": 0,
+        "topology_2d": 0,
+        "topology_rate": null,
+        "topology_rate_all": 0.0,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 0,
+          "attached": 0,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        },
+        "gated": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 0,
+          "attached": 0,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 3,
+          "physical_rate": 1.0
+        },
+        "W1": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 3,
+          "physical_rate": 1.0
+        },
+        "scored": 3,
+        "topology_2d": 3,
+        "topology_rate": 1.0,
+        "topology_rate_all": 1.0,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 1,
+        "raw": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.42704321780059906,
+            "qed": 0.6097330918898398,
+            "sa": 2.2840315432304354,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 3,
+            "tanimoto": 0.42704321780059906,
+            "qed": 0.6097330918898398,
+            "sa": 2.2840315432304354,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 1,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 1,
+            "rate": 0.3333333333333333,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        },
+        "gated": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.42704321780059906,
+            "qed": 0.6097330918898398,
+            "sa": 2.2840315432304354,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 3,
+            "tanimoto": 0.42704321780059906,
+            "qed": 0.6097330918898398,
+            "sa": 2.2840315432304354,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 1,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 1,
+            "rate": 0.3333333333333333,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            3,
+            14317
+          ],
+          [
+            3,
+            28109
+          ],
+          [
+            3,
+            46703
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          3
+        ],
+        "pass3_lost": []
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            3,
+            14317
+          ],
+          [
+            3,
+            28109
+          ],
+          [
+            3,
+            46703
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          3
+        ],
+        "pass3_lost": []
+      },
+      "flips_topology": {
+        "gained": [
+          [
+            3,
+            14317
+          ],
+          [
+            3,
+            28109
+          ],
+          [
+            3,
+            46703
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          3
+        ],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 0,
+        "v6_1a": {
+          "correct": 0,
+          "n": 0,
+          "tanimoto": null,
+          "qed": null,
+          "sa": null,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 0,
+          "n": 0,
+          "tanimoto": null,
+          "qed": null,
+          "sa": null,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 3
+      },
+      "C0_union": {
+        "reference_endpoints": 3
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "uses_new_edge": {
+          "n": 3,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 3,
+            "success": 3,
+            "correct": 3,
+            "raw": 3,
+            "gated": 3
+          },
+          "gains": 3,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {},
+      "reachability": {
+        "id": "3",
+        "panel": "unlocked",
+        "N": "2",
+        "strict": "0",
+        "old_edges": "0",
+        "union_edges": "4",
+        "old_fragment_edges": "0",
+        "union_fragment_edges": "1",
+        "old_graph_connected": "0",
+        "union_graph_connected": "1",
+        "old_options": "0",
+        "union_options": "16",
+        "old_true_pairs_available": "0",
+        "union_true_pairs_available": "1",
+        "old_true_tree_assignable": "0",
+        "union_true_tree_assignable": "1",
+        "pair_combinations": "4",
+        "feasible_combinations": "4",
+        "layout_s": "0.006371140480041504",
+        "reach_s": "0.0013958476483821869"
+      },
+      "union_failure_by_seed": {
+        "14317": [],
+        "28109": [],
+        "46703": []
+      }
+    },
+    "7": {
+      "ids": [
+        7
+      ],
+      "complexes": 1,
+      "trajectories": 3,
+      "v6_1a": {
+        "base": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 2,
+          "connected_rate": 0.6666666666666666,
+          "physical": 1,
+          "physical_rate": 0.3333333333333333
+        },
+        "W1": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 2,
+          "connected_rate": 0.6666666666666666,
+          "physical": 1,
+          "physical_rate": 0.3333333333333333
+        },
+        "scored": 2,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 1,
+        "adopted": 1,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 2,
+            "tanimoto": 0.25892857142857145,
+            "qed": 0.395519518032951,
+            "sa": 4.964799034484357,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 1,
+            "tanimoto": 0.25892857142857145,
+            "qed": 0.395519518032951,
+            "sa": 4.964799034484357,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 2,
+          "attached": 0,
+          "protein_clash": 0,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        },
+        "gated": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 2,
+            "tanimoto": 0.25892857142857145,
+            "qed": 0.395519518032951,
+            "sa": 4.964799034484357,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 1,
+            "tanimoto": 0.25892857142857145,
+            "qed": 0.395519518032951,
+            "sa": 4.964799034484357,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 2,
+          "attached": 0,
+          "protein_clash": 0,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 1,
+          "connected_rate": 0.3333333333333333,
+          "physical": 1,
+          "physical_rate": 0.3333333333333333
+        },
+        "W1": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 1,
+          "connected_rate": 0.3333333333333333,
+          "physical": 1,
+          "physical_rate": 0.3333333333333333
+        },
+        "scored": 1,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 1,
+            "tanimoto": 0.46,
+            "qed": 0.36783844393472065,
+            "sa": 4.75089968016438,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 1,
+            "tanimoto": 0.46,
+            "qed": 0.36783844393472065,
+            "sa": 4.75089968016438,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 1,
+          "attached": 1,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 1,
+            "rate": 0.3333333333333333,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        },
+        "gated": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 1,
+            "tanimoto": 0.46,
+            "qed": 0.36783844393472065,
+            "sa": 4.75089968016438,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 1,
+            "tanimoto": 0.46,
+            "qed": 0.36783844393472065,
+            "sa": 4.75089968016438,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 1,
+          "attached": 1,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 1,
+            "rate": 0.3333333333333333,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        }
+      },
+      "flips_gated": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_raw": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_topology": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 1,
+        "v6_1a": {
+          "correct": 0,
+          "n": 1,
+          "tanimoto": 0.25892857142857145,
+          "qed": 0.395519518032951,
+          "sa": 4.964799034484357,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 0,
+          "n": 1,
+          "tanimoto": 0.46,
+          "qed": 0.36783844393472065,
+          "sa": 4.75089968016438,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 3
+      },
+      "C0_union": {
+        "joint_pattern_infeasible": 3
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 1,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 1,
+          "v6_1a": {
+            "connected": 1,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "uses_new_edge": {
+          "n": 1,
+          "v6_1a": {
+            "connected": 1,
+            "success": 1,
+            "correct": 0,
+            "raw": 1,
+            "gated": 1
+          },
+          "v6_2a": {
+            "connected": 1,
+            "success": 1,
+            "correct": 0,
+            "raw": 1,
+            "gated": 1
+          },
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {},
+      "reachability": {
+        "id": "7",
+        "panel": "unlocked",
+        "N": "6",
+        "strict": "0",
+        "old_edges": "32",
+        "union_edges": "55",
+        "old_fragment_edges": "11",
+        "union_fragment_edges": "13",
+        "old_graph_connected": "1",
+        "union_graph_connected": "1",
+        "old_options": "1560",
+        "union_options": "4392",
+        "old_true_pairs_available": "0",
+        "union_true_pairs_available": "1",
+        "old_true_tree_assignable": "0",
+        "union_true_tree_assignable": "0",
+        "pair_combinations": "4",
+        "feasible_combinations": "0",
+        "layout_s": "0.020788468420505524",
+        "reach_s": "0.0042592547833919525"
+      },
+      "union_failure_by_seed": {
+        "14317": [
+          "disconnected"
+        ],
+        "28109": [],
+        "46703": [
+          "disconnected"
+        ]
+      }
+    },
+    "8": {
+      "ids": [
+        8
+      ],
+      "complexes": 1,
+      "trajectories": 3,
+      "v6_1a": {
+        "base": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "W1": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "scored": 3,
+        "topology_2d": 3,
+        "topology_rate": 1.0,
+        "topology_rate_all": 1.0,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 1,
+        "raw": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.28280423280423284,
+            "qed": 0.6404987086260122,
+            "sa": 2.760640689136697,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 3,
+            "tanimoto": 0.28280423280423284,
+            "qed": 0.6404987086260122,
+            "sa": 2.760640689136697,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 8,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 3,
+            "rate": 1.0,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        },
+        "gated": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.28280423280423284,
+            "qed": 0.6404987086260122,
+            "sa": 2.760640689136697,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 3,
+            "tanimoto": 0.28280423280423284,
+            "qed": 0.6404987086260122,
+            "sa": 2.760640689136697,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 8,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 3,
+            "rate": 1.0,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "W1": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "scored": 3,
+        "topology_2d": 3,
+        "topology_rate": 1.0,
+        "topology_rate_all": 1.0,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 1,
+        "raw": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.28280423280423284,
+            "qed": 0.6404987086260122,
+            "sa": 2.760640689136697,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 3,
+            "tanimoto": 0.28280423280423284,
+            "qed": 0.6404987086260122,
+            "sa": 2.760640689136697,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 8,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 3,
+            "rate": 1.0,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        },
+        "gated": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.28280423280423284,
+            "qed": 0.6404987086260122,
+            "sa": 2.760640689136697,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 3,
+            "tanimoto": 0.28280423280423284,
+            "qed": 0.6404987086260122,
+            "sa": 2.760640689136697,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 8,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 3,
+            "rate": 1.0,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        }
+      },
+      "flips_gated": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_raw": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_topology": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 3,
+        "v6_1a": {
+          "correct": 3,
+          "n": 3,
+          "tanimoto": 0.28280423280423284,
+          "qed": 0.6404987086260122,
+          "sa": 2.760640689136697,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 3,
+          "n": 3,
+          "tanimoto": 0.28280423280423284,
+          "qed": 0.6404987086260122,
+          "sa": 2.760640689136697,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "single": 3
+      },
+      "C0_union": {
+        "single": 3
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 3,
+          "v6_1a": {
+            "connected": 3,
+            "success": 3,
+            "correct": 3,
+            "raw": 3,
+            "gated": 3
+          },
+          "v6_2a": {
+            "connected": 3,
+            "success": 3,
+            "correct": 3,
+            "raw": 3,
+            "gated": 3
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "uses_new_edge": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {},
+      "reachability": {
+        "id": "8",
+        "panel": "unlocked",
+        "N": "1",
+        "strict": "0",
+        "old_edges": "0",
+        "union_edges": "0",
+        "old_fragment_edges": "0",
+        "union_fragment_edges": "0",
+        "old_graph_connected": "1",
+        "union_graph_connected": "1",
+        "old_options": "0",
+        "union_options": "0",
+        "old_true_pairs_available": "1",
+        "union_true_pairs_available": "1",
+        "old_true_tree_assignable": "1",
+        "union_true_tree_assignable": "1",
+        "pair_combinations": "1",
+        "feasible_combinations": "1",
+        "layout_s": "0.0030276551842689514",
+        "reach_s": "0.00023680180311203003"
+      },
+      "union_failure_by_seed": {
+        "14317": [],
+        "28109": [],
+        "46703": []
+      }
+    },
+    "41": {
+      "ids": [
+        41
+      ],
+      "complexes": 1,
+      "trajectories": 3,
+      "v6_1a": {
+        "base": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "connected": 0,
+          "connected_rate": 0.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "W1": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "connected": 0,
+          "connected_rate": 0.0,
+          "physical": 0,
+          "physical_rate": 0.0
+        },
+        "scored": 0,
+        "topology_2d": 0,
+        "topology_rate": null,
+        "topology_rate_all": 0.0,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 0,
+          "attached": 0,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        },
+        "gated": {
+          "success": 0,
+          "rate": 0.0,
+          "pass3": 0,
+          "pass3_rate": 0.0,
+          "chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 0,
+            "tanimoto": null,
+            "qed": null,
+            "sa": null,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 0,
+          "attached": 0,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 1,
+          "connected_rate": 0.3333333333333333,
+          "physical": 1,
+          "physical_rate": 0.3333333333333333
+        },
+        "W1": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 1,
+          "connected_rate": 0.3333333333333333,
+          "physical": 1,
+          "physical_rate": 0.3333333333333333
+        },
+        "scored": 1,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 1,
+            "tanimoto": 0.1625,
+            "qed": 0.9114508518516364,
+            "sa": 3.753516182876952,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 1,
+            "tanimoto": 0.1625,
+            "qed": 0.9114508518516364,
+            "sa": 3.753516182876952,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 1,
+          "attached": 0,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        },
+        "gated": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 1,
+            "tanimoto": 0.1625,
+            "qed": 0.9114508518516364,
+            "sa": 3.753516182876952,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 1,
+            "tanimoto": 0.1625,
+            "qed": 0.9114508518516364,
+            "sa": 3.753516182876952,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 1,
+          "attached": 0,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 0,
+            "rate": 0.0,
+            "pass3": 0,
+            "pass3_rate": 0.0
+          }
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            41,
+            28109
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          41
+        ],
+        "pass3_lost": []
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            41,
+            28109
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [
+          41
+        ],
+        "pass3_lost": []
+      },
+      "flips_topology": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 0,
+        "v6_1a": {
+          "correct": 0,
+          "n": 0,
+          "tanimoto": null,
+          "qed": null,
+          "sa": null,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 0,
+          "n": 0,
+          "tanimoto": null,
+          "qed": null,
+          "sa": null,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 3
+      },
+      "C0_union": {
+        "joint_pattern_infeasible": 3
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 1,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "uses_new_edge": {
+          "n": 2,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 1,
+            "success": 1,
+            "correct": 0,
+            "raw": 1,
+            "gated": 1
+          },
+          "gains": 1,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {},
+      "reachability": {
+        "id": "41",
+        "panel": "unlocked",
+        "N": "5",
+        "strict": "0",
+        "old_edges": "25",
+        "union_edges": "37",
+        "old_fragment_edges": "10",
+        "union_fragment_edges": "10",
+        "old_graph_connected": "1",
+        "union_graph_connected": "1",
+        "old_options": "1091",
+        "union_options": "1270",
+        "old_true_pairs_available": "0",
+        "union_true_pairs_available": "1",
+        "old_true_tree_assignable": "0",
+        "union_true_tree_assignable": "0",
+        "pair_combinations": "2",
+        "feasible_combinations": "0",
+        "layout_s": "0.012714602053165436",
+        "reach_s": "0.002595663070678711"
+      },
+      "union_failure_by_seed": {
+        "14317": [
+          "disconnected"
+        ],
+        "28109": [],
+        "46703": [
+          "disconnected"
+        ]
+      }
+    },
+    "72": {
+      "ids": [
+        72
+      ],
+      "complexes": 1,
+      "trajectories": 3,
+      "v6_1a": {
+        "base": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 1,
+          "physical_rate": 0.3333333333333333
+        },
+        "W1": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 2,
+          "physical_rate": 0.6666666666666666
+        },
+        "scored": 3,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 2,
+        "adopted": 2,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.2757778881165177,
+            "qed": 0.4322402644479405,
+            "sa": 3.6959526181655096,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 1,
+            "tanimoto": 0.2982456140350877,
+            "qed": 0.45345210860841145,
+            "sa": 3.905469259833712,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 5,
+          "protein_clash": 0,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 1,
+            "rate": 0.3333333333333333,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        },
+        "gated": {
+          "success": 1,
+          "rate": 0.3333333333333333,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.2757778881165177,
+            "qed": 0.4322402644479405,
+            "sa": 3.6959526181655096,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 1,
+            "tanimoto": 0.2982456140350877,
+            "qed": 0.45345210860841145,
+            "sa": 3.905469259833712,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 5,
+          "protein_clash": 0,
+          "intra_clash": 1,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 1,
+            "rate": 0.3333333333333333,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 2,
+          "rate": 0.6666666666666666,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 2,
+          "physical_rate": 0.6666666666666666
+        },
+        "W1": {
+          "success": 2,
+          "rate": 0.6666666666666666,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 3,
+          "physical_rate": 1.0
+        },
+        "scored": 3,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 1,
+        "adopted": 1,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 2,
+          "rate": 0.6666666666666666,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.2879974631361979,
+            "qed": 0.4406596704917846,
+            "sa": 3.3620179873617855,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 2,
+            "tanimoto": 0.27485333756143965,
+            "qed": 0.4188101958567739,
+            "sa": 3.4417747633686684,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 2,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 2,
+            "rate": 0.6666666666666666,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        },
+        "gated": {
+          "success": 2,
+          "rate": 0.6666666666666666,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.2879974631361979,
+            "qed": 0.4406596704917846,
+            "sa": 3.3620179873617855,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 2,
+            "tanimoto": 0.27485333756143965,
+            "qed": 0.4188101958567739,
+            "sa": 3.4417747633686684,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 2,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 2,
+            "rate": 0.6666666666666666,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        }
+      },
+      "flips_gated": {
+        "gained": [
+          [
+            72,
+            28109
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_raw": {
+        "gained": [
+          [
+            72,
+            28109
+          ]
+        ],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_topology": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 3,
+        "v6_1a": {
+          "correct": 0,
+          "n": 3,
+          "tanimoto": 0.2757778881165177,
+          "qed": 0.4322402644479405,
+          "sa": 3.6959526181655096,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 0,
+          "n": 3,
+          "tanimoto": 0.2879974631361979,
+          "qed": 0.4406596704917846,
+          "sa": 3.3620179873617855,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 3
+      },
+      "C0_union": {
+        "missing_candidate_edge": 3
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 3,
+          "v6_1a": {
+            "connected": 3,
+            "success": 1,
+            "correct": 0,
+            "raw": 1,
+            "gated": 1
+          },
+          "v6_2a": {
+            "connected": 3,
+            "success": 2,
+            "correct": 0,
+            "raw": 2,
+            "gated": 2
+          },
+          "gains": 1,
+          "losses": 0
+        },
+        "uses_new_edge": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {},
+      "reachability": {
+        "id": "72",
+        "panel": "unlocked",
+        "N": "7",
+        "strict": "0",
+        "old_edges": "138",
+        "union_edges": "144",
+        "old_fragment_edges": "18",
+        "union_fragment_edges": "19",
+        "old_graph_connected": "1",
+        "union_graph_connected": "1",
+        "old_options": "9298",
+        "union_options": "16792",
+        "old_true_pairs_available": "0",
+        "union_true_pairs_available": "0",
+        "old_true_tree_assignable": "0",
+        "union_true_tree_assignable": "0",
+        "pair_combinations": "0",
+        "feasible_combinations": "0",
+        "layout_s": "0.03443203493952751",
+        "reach_s": "0.0009624697268009186"
+      },
+      "union_failure_by_seed": {
+        "14317": [
+          "bad_direction"
+        ],
+        "28109": [],
+        "46703": []
+      }
+    },
+    "88": {
+      "ids": [
+        88
+      ],
+      "complexes": 1,
+      "trajectories": 3,
+      "v6_1a": {
+        "base": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 3,
+          "physical_rate": 1.0
+        },
+        "W1": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 3,
+          "physical_rate": 1.0
+        },
+        "scored": 3,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.3311965811965812,
+            "qed": 0.6369351462052443,
+            "sa": 2.2499400073566886,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 3,
+            "tanimoto": 0.3311965811965812,
+            "qed": 0.6369351462052443,
+            "sa": 2.2499400073566886,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 8,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 3,
+            "rate": 1.0,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        },
+        "gated": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.3311965811965812,
+            "qed": 0.6369351462052443,
+            "sa": 2.2499400073566886,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 3,
+            "tanimoto": 0.3311965811965812,
+            "qed": 0.6369351462052443,
+            "sa": 2.2499400073566886,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 8,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 3,
+            "rate": 1.0,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        }
+      },
+      "v6_2a": {
+        "base": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 3,
+          "physical_rate": 1.0
+        },
+        "W1": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "connected": 3,
+          "connected_rate": 1.0,
+          "physical": 3,
+          "physical_rate": 1.0
+        },
+        "scored": 3,
+        "topology_2d": 0,
+        "topology_rate": 0.0,
+        "topology_rate_all": 0.0,
+        "triggered": 0,
+        "adopted": 0,
+        "same_topology_pass3": 0,
+        "raw": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.2677793904208998,
+            "qed": 0.7027270464555796,
+            "sa": 2.084346252275978,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 3,
+            "tanimoto": 0.2677793904208998,
+            "qed": 0.7027270464555796,
+            "sa": 2.084346252275978,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 5,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 3,
+            "rate": 1.0,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        },
+        "gated": {
+          "success": 3,
+          "rate": 1.0,
+          "pass3": 1,
+          "pass3_rate": 1.0,
+          "chemistry": {
+            "n": 3,
+            "tanimoto": 0.2677793904208998,
+            "qed": 0.7027270464555796,
+            "sa": 2.084346252275978,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "successful_chemistry": {
+            "n": 3,
+            "tanimoto": 0.2677793904208998,
+            "qed": 0.7027270464555796,
+            "sa": 2.084346252275978,
+            "exact_2d": 0,
+            "exact": 0
+          },
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "valid": 3,
+          "attached": 5,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "fallbacks": 0,
+          "with_addition": {
+            "success": 3,
+            "rate": 1.0,
+            "pass3": 1,
+            "pass3_rate": 1.0
+          }
+        }
+      },
+      "flips_gated": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_raw": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "flips_topology": {
+        "gained": [],
+        "lost": [],
+        "pass3_gained": [],
+        "pass3_lost": []
+      },
+      "both_scored": {
+        "n": 3,
+        "v6_1a": {
+          "correct": 0,
+          "n": 3,
+          "tanimoto": 0.3311965811965812,
+          "qed": 0.6369351462052443,
+          "sa": 2.2499400073566886,
+          "exact_2d": 0,
+          "exact": 0
+        },
+        "v6_2a": {
+          "correct": 0,
+          "n": 3,
+          "tanimoto": 0.2677793904208998,
+          "qed": 0.7027270464555796,
+          "sa": 2.084346252275978,
+          "exact_2d": 0,
+          "exact": 0
+        }
+      },
+      "C0_control": {
+        "missing_candidate_edge": 3
+      },
+      "C0_union": {
+        "C0_threshold_blocks_all_reference_trees": 3
+      },
+      "paired_endpoint_changes": {
+        "unchanged": {
+          "n": 1,
+          "v6_1a": {
+            "connected": 1,
+            "success": 1,
+            "correct": 0,
+            "raw": 1,
+            "gated": 1
+          },
+          "v6_2a": {
+            "connected": 1,
+            "success": 1,
+            "correct": 0,
+            "raw": 1,
+            "gated": 1
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "changed_within_old_edges": {
+          "n": 2,
+          "v6_1a": {
+            "connected": 2,
+            "success": 2,
+            "correct": 0,
+            "raw": 2,
+            "gated": 2
+          },
+          "v6_2a": {
+            "connected": 2,
+            "success": 2,
+            "correct": 0,
+            "raw": 2,
+            "gated": 2
+          },
+          "gains": 0,
+          "losses": 0
+        },
+        "uses_new_edge": {
+          "n": 0,
+          "v6_1a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "v6_2a": {
+            "connected": 0,
+            "success": 0,
+            "correct": 0,
+            "raw": 0,
+            "gated": 0
+          },
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "gated_loss_reasons": {},
+      "reachability": {
+        "id": "88",
+        "panel": "unlocked",
+        "N": "2",
+        "strict": "0",
+        "old_edges": "12",
+        "union_edges": "18",
+        "old_fragment_edges": "1",
+        "union_fragment_edges": "1",
+        "old_graph_connected": "1",
+        "union_graph_connected": "1",
+        "old_options": "48",
+        "union_options": "150",
+        "old_true_pairs_available": "0",
+        "union_true_pairs_available": "1",
+        "old_true_tree_assignable": "0",
+        "union_true_tree_assignable": "1",
+        "pair_combinations": "6",
+        "feasible_combinations": "6",
+        "layout_s": "0.008074633777141571",
+        "reach_s": "0.05997602269053459"
+      },
+      "union_failure_by_seed": {
+        "14317": [],
+        "28109": [],
+        "46703": []
+      }
+    }
+  },
+  "timing": {
+    "control": {
+      "which": "control",
+      "trajectories": 147,
+      "matched_priors": 147,
+      "phase_s": {
+        "M2_OPEN_BASE": 418.2153844162822,
+        "M2_OPEN_W1_SPARSE": 53.76005908101797
+      },
+      "wall_s": 471.97544349730015,
+      "mean_s": 3.2107173027027223,
+      "sim_s": 471.6530634984374,
+      "triggered": 32,
+      "dp_s": 5.789800852537155,
+      "dp_calls": 15140,
+      "pack_count": 45,
+      "open_decode_s": 8.84616769477725,
+      "peak_allocated_GiB": 1.9152307510375977,
+      "gpu_MiB_and_util_before": "39893, 46",
+      "gpu_MiB_and_util_after": "46855, 97",
+      "mean_dp_ms": 39.386400357395615,
+      "dp_wall_fraction": 0.012267165447497005
+    },
+    "union": {
+      "which": "union",
+      "trajectories": 147,
+      "matched_priors": 147,
+      "phase_s": {
+        "M2_OPEN_BASE": 376.4748537167907,
+        "M2_OPEN_W1_SPARSE": 48.82707046717405
+      },
+      "wall_s": 425.30192418396473,
+      "mean_s": 2.8932103685983996,
+      "sim_s": 425.0222509391606,
+      "triggered": 41,
+      "dp_s": 5.523703213781118,
+      "dp_calls": 15164,
+      "pack_count": 48,
+      "open_decode_s": 8.396954461932182,
+      "peak_allocated_GiB": 1.9142794609069824,
+      "gpu_MiB_and_util_before": "39893, 31",
+      "gpu_MiB_and_util_after": "46175, 89",
+      "mean_dp_ms": 37.57621233864706,
+      "dp_wall_fraction": 0.012987722132646255
+    },
+    "wall_s": {
+      "delta": -46.67351931333542,
+      "ratio": 0.9011102802987198
+    },
+    "mean_s": {
+      "delta": -0.3175069341043226,
+      "ratio": 0.9011102802987198
+    },
+    "dp_s": {
+      "delta": -0.26609763875603676,
+      "ratio": 0.954040277803436
+    },
+    "open_decode_s": {
+      "delta": -0.449213232845068,
+      "ratio": 0.9492194531751549
+    },
+    "dp_calls": {
+      "delta": 24,
+      "ratio": 1.0015852047556142
+    }
+  },
+  "cases": {
+    "reversals": 15,
+    "chosen": [
+      [
+        3,
+        46703
+      ],
+      [
+        41,
+        28109
+      ],
+      [
+        85,
+        14317
+      ],
+      [
+        67,
+        28109
+      ],
+      [
+        72,
+        28109
+      ],
+      [
+        78,
+        28109
+      ],
+      [
+        94,
+        28109
+      ],
+      [
+        16,
+        28109
+      ]
+    ],
+    "files": 24,
+    "max_A": 8.099473133323004e-05
+  },
+  "definitions": {
+    "scored": "connected, valid bare outputs",
+    "pass3": "at least one success by official complex ID",
+    "e2e_success": "bare success and valid and all nonbonded distances pass",
+    "C0": "terminal open-tree endpoint selection before W1, feasible over all within-body stereochemical symmetries",
+    "v5": "single-stage archived assembly with known decorations; no decoration inference"
+  }
+}

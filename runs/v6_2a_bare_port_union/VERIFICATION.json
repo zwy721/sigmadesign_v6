@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "bodies": 2184,
+  "cache_sha256": "b393bc8db342111193547c9dc9dd92960f6ed08c84da16bb456312dcae4ab107",
+  "decoration_sha256": "4462b1380b7e6aec458a0d1f872a52fcb12680ba3448b76122437fd8cea037bc",
+  "matched_priors": 147,
+  "control_terminals_reproduced": 147,
+  "scored": 142,
+  "sdf_count": 24,
+  "max_sdf_error_A": 8.099473133323004e-05
+}
