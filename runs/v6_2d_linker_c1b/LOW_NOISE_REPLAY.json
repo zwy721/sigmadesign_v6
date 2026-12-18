@@ -1,0 +1,32 @@
+{
+  "C1_normal.npz": {
+    "bytes_equal": true,
+    "array_equal": true,
+    "max_logit_diff": 0.0
+  },
+  "C1_null.npz": {
+    "bytes_equal": true,
+    "array_equal": true,
+    "max_logit_diff": 0.0
+  },
+  "C1_shuffled.npz": {
+    "bytes_equal": true,
+    "array_equal": true,
+    "max_logit_diff": 0.0
+  },
+  "C1b_normal.npz": {
+    "bytes_equal": true,
+    "array_equal": true,
+    "max_logit_diff": 0.0
+  },
+  "C1b_null.npz": {
+    "bytes_equal": true,
+    "array_equal": true,
+    "max_logit_diff": 0.0
+  },
+  "C1b_shuffled.npz": {
+    "bytes_equal": true,
+    "array_equal": true,
+    "max_logit_diff": 0.0
+  }
+}

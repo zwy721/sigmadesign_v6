@@ -1,0 +1,33 @@
+{
+  "started": "2026-12-18T15:22:16+08:00",
+  "stage": 3,
+  "step": 20000,
+  "device": "cuda:0",
+  "cache": "$CACHE_ROOT/v6_2d_linker_c1b",
+  "updated": "2026-12-18T20:30:20+08:00",
+  "elapsed_seconds": 15897.5,
+  "phase": "complete",
+  "detail": {
+    "stage2": {
+      "observed_pocket_fraction": 0.8317625,
+      "steps": 20000,
+      "best_step": 16000,
+      "best_score": 0.6986789750860245,
+      "early_stop": false,
+      "cd_drops": 6918,
+      "seconds": 12043.400469850749,
+      "weights": "$CACHE_ROOT/v6_2d_linker_c1b/best_linker_c1b.pt",
+      "sha256": "a76ee789530e4f3cfa327572efb805fba3bbf8cbbad9972be0332d51a20c5d9a"
+    },
+    "bias": 2.0
+  },
+  "total_steps": 20000,
+  "best_step": 16000,
+  "best_score": 0.6986789750860245,
+  "patience_used": 2,
+  "resumed_from": 4000,
+  "restart": "2026-12-18T19:54:25+08:00",
+  "verified_at": "2026-12-18T20:31:14+08:00",
+  "postflight": true,
+  "gpu_process_released": true
+}

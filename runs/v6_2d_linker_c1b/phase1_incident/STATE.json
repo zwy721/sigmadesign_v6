@@ -1,0 +1,9 @@
+{
+  "phase": "stopped",
+  "stage": 1,
+  "updated": "2026-12-18T11:27:02+08:00",
+  "elapsed": 102.21960243955255,
+  "detail": {
+    "error": "TypeError(\"unsupported operand type(s) for +: 'PosixPath' and 'str'\")"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "when": "2026-12-18T19:11:55+08:00",
+  "error": "AssertionError()",
+  "traceback": "Traceback (most recent call last):\n  File \"$V6/runs/v6_2d_linker_c1b/code/accelerate.py\", line 361, in <module>\n    try:main()\n        ^^^^^^\n  File \"$V6/runs/v6_2d_linker_c1b/code/accelerate.py\", line 339, in main\n    assert win['metrics']['c'][t]==res['comparison'][t]['C1b']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

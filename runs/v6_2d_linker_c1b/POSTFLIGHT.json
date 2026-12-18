@@ -1,0 +1,402 @@
+{
+  "passed": true,
+  "selection_replay_max_delta": 1.4906332017838864e-05,
+  "exact_counts_tree_f1_topk": true,
+  "dimensionless_metric_atol": 1e-06,
+  "drop_count_replay": true,
+  "replay_warning": [
+    {
+      "t": "0.30",
+      "scope": "all",
+      "field": "mean_tip_A",
+      "selection": 0.5788917644328657,
+      "replay": 0.5788993244272267,
+      "absolute": 7.559994360972766e-06
+    },
+    {
+      "t": "0.30",
+      "scope": "all",
+      "field": "rms_A",
+      "selection": 0.8242124116829973,
+      "replay": 0.8242146085924911,
+      "absolute": 2.19690949376794e-06
+    },
+    {
+      "t": "0.30",
+      "scope": "unseen",
+      "field": "mean_tip_A",
+      "selection": 0.538340748165463,
+      "replay": 0.5383556544974808,
+      "absolute": 1.4906332017838864e-05
+    },
+    {
+      "t": "0.30",
+      "scope": "unseen",
+      "field": "rms_A",
+      "selection": 0.7759121601067153,
+      "replay": 0.7759167153748274,
+      "absolute": 4.555268112160782e-06
+    },
+    {
+      "t": "0.30",
+      "scope": "4-6",
+      "field": "mean_tip_A",
+      "selection": 0.5305323446900557,
+      "replay": 0.5305458189287703,
+      "absolute": 1.3474238714561437e-05
+    },
+    {
+      "t": "0.30",
+      "scope": "4-6",
+      "field": "rms_A",
+      "selection": 0.7698980375957102,
+      "replay": 0.7699022293929306,
+      "absolute": 4.19179722044305e-06
+    }
+  ],
+  "replay_within_1e_6": false,
+  "median_step_s": [
+    0.5869999999999891,
+    0.47699999999895226
+  ],
+  "steps": 20000,
+  "validation_rounds": 10,
+  "best_step": 16000,
+  "microbatches": {
+    "2": 4206,
+    "3": 1108,
+    "4": 294,
+    "5": 21,
+    "6": 3,
+    "1": 14368
+  },
+  "pocket_count": 133082,
+  "cd_drops": 6918,
+  "training_log_sha256": "f77d0bd3f9a789d529329d82292b7963f5cc232dc2a1b7b141e1af6aaed21f5b",
+  "phase1_sha256": "75509132aad16c05f416bfb6c335c47f8295b883f8fefae796120c33f99ddd28",
+  "checkpoint_sha256": "a76ee789530e4f3cfa327572efb805fba3bbf8cbbad9972be0332d51a20c5d9a",
+  "original_C1_intact": true,
+  "verified_trajectory_counts": {
+    "C0": {
+      "main": 32,
+      "w1": 12,
+      "adopted": 8,
+      "disconnected_by_refresh": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 1,
+        "14": 2,
+        "16": 1,
+        "17": 1
+      },
+      "intermediate_disconnected": 2,
+      "collision_and_target": 3,
+      "direction_only_after_physical_and_target": 1,
+      "strata": {
+        "2-3": {
+          "connected": 11,
+          "physical": 10,
+          "success": 10,
+          "topology": 7
+        },
+        "4-6": {
+          "connected": 10,
+          "physical": 10,
+          "success": 9,
+          "topology": 0
+        },
+        "7+": {
+          "connected": 10,
+          "physical": 7,
+          "success": 7,
+          "topology": 0
+        }
+      }
+    },
+    "C1_raw": {
+      "main": 32,
+      "w1": 19,
+      "adopted": 17,
+      "disconnected_by_refresh": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 2,
+        "14": 2,
+        "16": 2,
+        "17": 3
+      },
+      "intermediate_disconnected": 2,
+      "collision_and_target": 11,
+      "direction_only_after_physical_and_target": 0,
+      "strata": {
+        "2-3": {
+          "connected": 10,
+          "physical": 8,
+          "success": 8,
+          "topology": 4
+        },
+        "4-6": {
+          "connected": 9,
+          "physical": 6,
+          "success": 5,
+          "topology": 0
+        },
+        "7+": {
+          "connected": 10,
+          "physical": 4,
+          "success": 4,
+          "topology": 0
+        }
+      }
+    },
+    "C1_bias_1.50": {
+      "main": 32,
+      "w1": 20,
+      "adopted": 18,
+      "disconnected_by_refresh": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 1,
+        "14": 0,
+        "16": 0,
+        "17": 2
+      },
+      "intermediate_disconnected": 1,
+      "collision_and_target": 10,
+      "direction_only_after_physical_and_target": 0,
+      "strata": {
+        "2-3": {
+          "connected": 11,
+          "physical": 9,
+          "success": 9,
+          "topology": 4
+        },
+        "4-6": {
+          "connected": 9,
+          "physical": 6,
+          "success": 5,
+          "topology": 0
+        },
+        "7+": {
+          "connected": 10,
+          "physical": 4,
+          "success": 4,
+          "topology": 0
+        }
+      }
+    },
+    "C1_bias_1.75": {
+      "main": 32,
+      "w1": 21,
+      "adopted": 19,
+      "disconnected_by_refresh": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0,
+        "16": 0,
+        "17": 1
+      },
+      "intermediate_disconnected": 0,
+      "collision_and_target": 10,
+      "direction_only_after_physical_and_target": 0,
+      "strata": {
+        "2-3": {
+          "connected": 11,
+          "physical": 9,
+          "success": 9,
+          "topology": 4
+        },
+        "4-6": {
+          "connected": 10,
+          "physical": 6,
+          "success": 5,
+          "topology": 0
+        },
+        "7+": {
+          "connected": 10,
+          "physical": 4,
+          "success": 4,
+          "topology": 0
+        }
+      }
+    },
+    "C1_bias_2.00": {
+      "main": 32,
+      "w1": 21,
+      "adopted": 19,
+      "disconnected_by_refresh": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0,
+        "16": 0,
+        "17": 1
+      },
+      "intermediate_disconnected": 0,
+      "collision_and_target": 10,
+      "direction_only_after_physical_and_target": 0,
+      "strata": {
+        "2-3": {
+          "connected": 11,
+          "physical": 9,
+          "success": 9,
+          "topology": 4
+        },
+        "4-6": {
+          "connected": 10,
+          "physical": 6,
+          "success": 5,
+          "topology": 0
+        },
+        "7+": {
+          "connected": 10,
+          "physical": 4,
+          "success": 4,
+          "topology": 0
+        }
+      }
+    },
+    "C1_edge_1.75_plus_C0_dir": {
+      "main": 32,
+      "w1": 21,
+      "adopted": 20,
+      "disconnected_by_refresh": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0,
+        "16": 0,
+        "17": 0
+      },
+      "intermediate_disconnected": 0,
+      "collision_and_target": 5,
+      "direction_only_after_physical_and_target": 3,
+      "strata": {
+        "2-3": {
+          "connected": 11,
+          "physical": 9,
+          "success": 9,
+          "topology": 4
+        },
+        "4-6": {
+          "connected": 11,
+          "physical": 8,
+          "success": 7,
+          "topology": 0
+        },
+        "7+": {
+          "connected": 10,
+          "physical": 4,
+          "success": 2,
+          "topology": 0
+        }
+      }
+    },
+    "C1b_raw": {
+      "main": 32,
+      "w1": 19,
+      "adopted": 16,
+      "disconnected_by_refresh": {
+        "0": 0,
+        "2": 1,
+        "4": 2,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0,
+        "16": 0,
+        "17": 0
+      },
+      "intermediate_disconnected": 2,
+      "collision_and_target": 6,
+      "direction_only_after_physical_and_target": 0,
+      "strata": {
+        "2-3": {
+          "connected": 11,
+          "physical": 9,
+          "success": 9,
+          "topology": 6
+        },
+        "4-6": {
+          "connected": 11,
+          "physical": 9,
+          "success": 7,
+          "topology": 0
+        },
+        "7+": {
+          "connected": 10,
+          "physical": 4,
+          "success": 4,
+          "topology": 0
+        }
+      }
+    },
+    "C1b_bias_+2.00": {
+      "main": 32,
+      "w1": 19,
+      "adopted": 15,
+      "disconnected_by_refresh": {
+        "0": 0,
+        "2": 0,
+        "4": 1,
+        "6": 0,
+        "8": 0,
+        "10": 0,
+        "12": 0,
+        "14": 0,
+        "16": 0,
+        "17": 0
+      },
+      "intermediate_disconnected": 1,
+      "collision_and_target": 7,
+      "direction_only_after_physical_and_target": 0,
+      "strata": {
+        "2-3": {
+          "connected": 11,
+          "physical": 9,
+          "success": 9,
+          "topology": 6
+        },
+        "4-6": {
+          "connected": 11,
+          "physical": 9,
+          "success": 7,
+          "topology": 0
+        },
+        "7+": {
+          "connected": 10,
+          "physical": 3,
+          "success": 3,
+          "topology": 0
+        }
+      }
+    }
+  },
+  "job_gpu_pids_released": true
+}

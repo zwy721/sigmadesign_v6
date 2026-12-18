@@ -1,0 +1,41 @@
+{
+  "started": "2026-12-18T15:53:52+08:00",
+  "updated": "2026-12-18T16:17:30+08:00",
+  "phase": "resumed",
+  "test_step": 2000,
+  "benchmark": {
+    "controls": [
+      {
+        "logit": 2.288818359375e-05,
+        "loss": 9.5367431640625e-07,
+        "relative_gradient": 8.524800250597764e-06
+      },
+      {
+        "logit": 1.1444091796875e-05,
+        "loss": 9.5367431640625e-07,
+        "relative_gradient": 8.186370905605145e-06
+      },
+      {
+        "logit": 1.1444091796875e-05,
+        "loss": 9.5367431640625e-07,
+        "relative_gradient": 5.51576249563368e-06
+      },
+      {
+        "logit": 1.430511474609375e-05,
+        "loss": 9.5367431640625e-07,
+        "relative_gradient": 1.3442502677207813e-05
+      }
+    ],
+    "old_s": 0.882276659210523,
+    "new_s": 0.6703562733406822,
+    "relative_saving": 0.24019720306266634,
+    "passed": true,
+    "peak_GiB": 2.021024227142334
+  },
+  "projected_saved_s": 2164.176799594624,
+  "reference_step": 2000,
+  "full_validation_identical": true,
+  "checkpoint": 4000,
+  "checkpoint_sha256": "931ff91e65ed0b84ee1f4d11d85b5e70f70eb6149b0abef183484aa05539e68e",
+  "joined": true
+}

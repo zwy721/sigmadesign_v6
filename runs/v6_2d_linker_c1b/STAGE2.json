@@ -1,0 +1,11 @@
+{
+  "observed_pocket_fraction": 0.8317625,
+  "steps": 20000,
+  "best_step": 16000,
+  "best_score": 0.6986789750860245,
+  "early_stop": false,
+  "cd_drops": 6918,
+  "seconds": 12043.400469850749,
+  "weights": "$CACHE_ROOT/v6_2d_linker_c1b/best_linker_c1b.pt",
+  "sha256": "a76ee789530e4f3cfa327572efb805fba3bbf8cbbad9972be0332d51a20c5d9a"
+}

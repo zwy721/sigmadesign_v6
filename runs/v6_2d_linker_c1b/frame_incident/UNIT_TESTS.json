@@ -1,0 +1,160 @@
+{
+  "passed": false,
+  "inputs": {
+    "$CACHE_ROOT/v6_2b_geom_cache/bodies_bare_geom_union.pt": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05",
+    "$CACHE_ROOT/v6_2b_geom_cache/geom_linker.sqlite": "1997d7878ae25e67be603fcdfeec5e01d32df39937d7a9902c6fee2e29948adb",
+    "$CACHE_ROOT/v6_2b_geom_cache/cd_linker_bare.sqlite": "39e14d50dde38dc4e5f0b88389ea5892556ddff095e54489d8de9af7cc0d77df",
+    "$SIGMADOCK_CHECKPOINT": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "$V5/experiments/2026-12/13/shared_connector_joint/runs/step_000000/checkpoint.pt": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+    "$V6/runs/v6_2c_linker_c1/best_linker_c1.pt": "142923a0f16ded409570e6f07aec83a2ce2134875d444923fa37c1bf49ee0e0e",
+    "$CACHE_ROOT/v6_2c_linker_c1/stage1_geom_best.pt": "a99827447cdb741da5bac8c1bc7a27db0f821ad2ffccd39af9ec7d7999568dd7"
+  },
+  "frame_parity": [
+    {
+      "id": 47414,
+      "n": 3,
+      "k": 4,
+      "pose_exact": true,
+      "graph_exact": true,
+      "pocket_frozen_max_abs": 0.0,
+      "pocket_bond_max_abs": 0.0,
+      "pocket_template_max_abs": 0.0,
+      "old_ligand_frozen_max_abs": 0.016231447458267212,
+      "old_ligand_bond_max_abs": 0.010004580020904541,
+      "old_ligand_template_max_abs": 0.028964996337890625
+    },
+    {
+      "id": 87380,
+      "n": 4,
+      "k": 8,
+      "pose_exact": true,
+      "graph_exact": true,
+      "pocket_frozen_max_abs": 0.0,
+      "pocket_bond_max_abs": 0.0,
+      "pocket_template_max_abs": 0.0,
+      "old_ligand_frozen_max_abs": 0.014146983623504639,
+      "old_ligand_bond_max_abs": 0.005527615547180176,
+      "old_ligand_template_max_abs": 0.022417068481445312
+    },
+    {
+      "id": 53288,
+      "n": 7,
+      "k": 12,
+      "pose_exact": true,
+      "graph_exact": true,
+      "pocket_frozen_max_abs": 0.0,
+      "pocket_bond_max_abs": 0.0,
+      "pocket_template_max_abs": 0.0,
+      "old_ligand_frozen_max_abs": 0.00913703441619873,
+      "old_ligand_bond_max_abs": 0.011286735534667969,
+      "old_ligand_template_max_abs": 0.03927135467529297
+    }
+  ],
+  "bank": {
+    "active": 2183,
+    "quarantined_920": true,
+    "nonzero_ChiralTag": 0
+  },
+  "g_truth": {
+    "samples": 16,
+    "reference_edges": 80,
+    "equivalent_positives": 274,
+    "hit_rate": 1.0,
+    "layout_parity": true
+  },
+  "c_truth": {
+    "samples": 16,
+    "reference_edges": 51,
+    "equivalent_positives": 211,
+    "hit_rate": 1.0,
+    "layout_parity": true
+  },
+  "null_graph": {
+    "protein_nodes": 0,
+    "cross_edges": 0
+  },
+  "SE3_g": [
+    {
+      "fp64_bond_template": [
+        4.440892098500626e-15,
+        1.4210854715202004e-14
+      ],
+      "fp32_e2e_bond_template": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "fp64_bond_template": [
+        4.3298697960381105e-15,
+        1.4210854715202004e-14
+      ],
+      "fp32_e2e_bond_template": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "fp64_bond_template": [
+        4.440892098500626e-15,
+        1.4210854715202004e-14
+      ],
+      "fp32_e2e_bond_template": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "SE3_c": [
+    {
+      "fp64_bond_template": [
+        1.1102230246251565e-15,
+        1.4210854715202004e-14
+      ],
+      "fp32_e2e_bond_template": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "fp64_bond_template": [
+        1.7763568394002505e-15,
+        1.4210854715202004e-14
+      ],
+      "fp32_e2e_bond_template": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "fp64_bond_template": [
+        1.7763568394002505e-15,
+        1.4210854715202004e-14
+      ],
+      "fp32_e2e_bond_template": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "dropout_changed_protein": [
+    0.0,
+    0.0
+  ],
+  "mixed_single_bond_template": [
+    [
+      4.291534423828125e-06,
+      1.430511474609375e-05
+    ],
+    [
+      0.006364107131958008,
+      0.019611358642578125
+    ],
+    [
+      0.004970550537109375,
+      0.029217958450317383
+    ]
+  ],
+  "error": "AssertionError('mixed_single_bond_template')",
+  "traceback": "Traceback (most recent call last):\n  File \"$V6/runs/v6_2d_linker_c1b/code/finetune.py\", line 169, in <module>\n    try:main()\n        ^^^^^^\n  File \"$V6/runs/v6_2d_linker_c1b/code/finetune.py\", line 132, in main\n    gate(data,enc,net,cfg['tau'],tests)\n  File \"$V6/runs/v6_2d_linker_c1b/code/linker.py\", line 245, in gate\n    log('mixed_single_bond_template',ds,np.max(ds)<5e-4)\n  File \"$V6/runs/v6_2d_linker_c1b/code/linker.py\", line 191, in log\n    assert ok,k\n           ^^\nAssertionError: mixed_single_bond_template\n"
+}
