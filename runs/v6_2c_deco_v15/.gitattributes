@@ -1,0 +1,3 @@
+*.csv whitespace=cr-at-eol
+*.sdf whitespace=-blank-at-eol
+code/*.py whitespace=-blank-at-eof

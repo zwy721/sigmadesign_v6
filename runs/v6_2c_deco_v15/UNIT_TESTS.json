@@ -1,0 +1,253 @@
+{
+  "passed": true,
+  "training_steps": 0,
+  "thresholds": {
+    "decoder_fp64": 1e-10,
+    "e2e_fp32": 5e-05,
+    "mixed": 0.0005,
+    "dropout_exact": 0
+  },
+  "data": {
+    "cd_deco_clean_train": {
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "chiral_nonzero": 0,
+      "occupied": 22,
+      "occupied_bad_labels": 0,
+      "finite_xyz": true,
+      "finite_directions_v2": true
+    },
+    "cd_deco_clean_val": {
+      "ids": [
+        39,
+        100,
+        114,
+        116,
+        129,
+        138
+      ],
+      "chiral_nonzero": 0,
+      "occupied": 21,
+      "occupied_bad_labels": 0,
+      "finite_xyz": true,
+      "finite_directions_v2": true
+    },
+    "geom_deco_train": {
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "chiral_nonzero": 0,
+      "occupied": 28,
+      "occupied_bad_labels": 0,
+      "finite_xyz": true,
+      "finite_directions_v2": true
+    },
+    "geom_deco_val": {
+      "ids": [
+        5,
+        9,
+        11,
+        20,
+        70,
+        85
+      ],
+      "chiral_nonzero": 0,
+      "occupied": 25,
+      "occupied_bad_labels": 0,
+      "finite_xyz": true,
+      "finite_directions_v2": true
+    }
+  },
+  "full_train_val_checked": true,
+  "transforms": [
+    {
+      "rotation": [
+        [
+          0.9329726483423073,
+          -0.1240311123499918,
+          0.3379028271772298
+        ],
+        [
+          0.0991933731289635,
+          -0.813812712430293,
+          -0.5725989380134644
+        ],
+        [
+          0.34600969953519994,
+          0.5677368688539373,
+          -0.7469619371637939
+        ]
+      ],
+      "translation": [
+        -7.820252972702642,
+        5.8681070715068415,
+        8.811912866175991
+      ]
+    },
+    {
+      "rotation": [
+        [
+          -0.9230134299055491,
+          0.36946787209847937,
+          -0.1074229942843496
+        ],
+        [
+          0.23841304628256071,
+          0.7683177058798377,
+          0.5940093620422261
+        ],
+        [
+          0.30200236352761095,
+          0.5226675753464763,
+          -0.7972535218518458
+        ]
+      ],
+      "translation": [
+        1.1987759325703244,
+        5.678048560631659,
+        4.632545927040297
+      ]
+    },
+    {
+      "rotation": [
+        [
+          -0.34926649933452997,
+          0.2786930617072882,
+          0.8946189634692644
+        ],
+        [
+          0.7933819994821485,
+          -0.4200293165044339,
+          0.44059093973268093
+        ],
+        [
+          0.49855582971249224,
+          0.8636582371708362,
+          -0.0744078895457511
+        ]
+      ],
+      "translation": [
+        -1.0319917257376539,
+        -2.9785383770901745,
+        0.459161525076068
+      ]
+    }
+  ],
+  "se3": {
+    "cd_deco_clean": {
+      "ids": [
+        0,
+        1
+      ],
+      "paired_rng": true,
+      "trials": [
+        {
+          "fixed_h_decoder_fp64": 5.551115123125783e-16,
+          "end_to_end_fp32": 0.0
+        },
+        {
+          "fixed_h_decoder_fp64": 5.551115123125783e-16,
+          "end_to_end_fp32": 0.0
+        },
+        {
+          "fixed_h_decoder_fp64": 6.106226635438361e-16,
+          "end_to_end_fp32": 0.0
+        }
+      ]
+    },
+    "geom_deco": {
+      "ids": [
+        0,
+        1
+      ],
+      "paired_rng": true,
+      "trials": [
+        {
+          "fixed_h_decoder_fp64": 4.579669976578771e-16,
+          "end_to_end_fp32": 0.0
+        },
+        {
+          "fixed_h_decoder_fp64": 4.440892098500626e-16,
+          "end_to_end_fp32": 0.0
+        },
+        {
+          "fixed_h_decoder_fp64": 6.106226635438361e-16,
+          "end_to_end_fp32": 0.0
+        }
+      ]
+    }
+  },
+  "mixed": {
+    "cd": 2,
+    "geom": 2,
+    "max_abs_diff": 6.517767906188965e-05,
+    "bare_protein_nodes": 0,
+    "bare_cross_edges": 0
+  },
+  "isolation": {
+    "id": 0,
+    "donor_id": 39,
+    "rigid": 0.0,
+    "other_protein": 0.0,
+    "original_loader": 0.0,
+    "same_core_no_digest": 0.0
+  },
+  "frozen_gradients": 0,
+  "frozen_trainable": 0,
+  "frozen_eval": true,
+  "decoder_module_grad_norms": {
+    "null_pocket": 3.7087628841400146,
+    "site.0": 1.2258241176605225,
+    "site.2": 1.8039295673370361,
+    "protein.0": 0.686379611492157,
+    "protein.2": 1.298993468284607,
+    "site_bias.0": 0.002034140285104513,
+    "site_bias.2": 0.002215651096776128,
+    "protein_bias.0": 0.0003419008571654558,
+    "protein_bias.2": 0.0003941881295759231,
+    "layers.0.self_attention": 1.6018109321594238,
+    "layers.0.self_attention.out_proj": 1.9844276905059814,
+    "layers.0.cross_attention": 1.2473464012145996,
+    "layers.0.cross_attention.out_proj": 1.490244746208191,
+    "layers.0.self_norm": 0.09607816487550735,
+    "layers.0.cross_norm": 0.0010872218990698457,
+    "layers.0.pocket_norm": 0.10499422997236252,
+    "layers.0.ffn_norm": 0.04556019976735115,
+    "layers.0.ffn.0": 0.8100287318229675,
+    "layers.0.ffn.2": 1.6406500339508057,
+    "layers.1.self_attention": 1.1037302017211914,
+    "layers.1.self_attention.out_proj": 1.4896044731140137,
+    "layers.1.cross_attention": 1.0696207284927368,
+    "layers.1.cross_attention.out_proj": 1.1237249374389648,
+    "layers.1.self_norm": 0.07225074619054794,
+    "layers.1.cross_norm": 0.0010463190264999866,
+    "layers.1.pocket_norm": 0.07463584095239639,
+    "layers.1.ffn_norm": 0.030086370185017586,
+    "layers.1.ffn.0": 0.6104757785797119,
+    "layers.1.ffn.2": 1.33713960647583,
+    "layers.2.self_attention": 0.9812806248664856,
+    "layers.2.self_attention.out_proj": 1.259511947631836,
+    "layers.2.cross_attention": 0.89866703748703,
+    "layers.2.cross_attention.out_proj": 1.0434601306915283,
+    "layers.2.self_norm": 0.0666675716638565,
+    "layers.2.cross_norm": 0.0008116891258396208,
+    "layers.2.pocket_norm": 0.06171718239784241,
+    "layers.2.ffn_norm": 0.027741502970457077,
+    "layers.2.ffn.0": 0.5282018780708313,
+    "layers.2.ffn.2": 1.1035523414611816,
+    "readout.0": 0.16841930150985718,
+    "readout.1.0": 3.0787181854248047,
+    "readout.1.2": 2.3994140625
+  }
+}

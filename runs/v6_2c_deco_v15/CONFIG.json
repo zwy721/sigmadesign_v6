@@ -1,0 +1,150 @@
+{
+  "seed": 20261217,
+  "drop_seed": 20261218,
+  "jitter_seed": 20261219,
+  "encoder_axis_seed_per_forward": 20261217,
+  "steps": 40000,
+  "interval": 2000,
+  "batch": 12,
+  "geom": 6,
+  "cd": 6,
+  "K": 15,
+  "p_drop": 0.15,
+  "device": "cuda:0",
+  "physical": 3,
+  "sampling": "GEOM weighted with replacement, CD uniform without replacement within batch",
+  "jitter": "p=.5, U[.005,.05], std rotvec=t rad, std translation=3t A, else t=.01 unchanged",
+  "counts": {
+    "geom_deco": {
+      "rows": 226752,
+      "raw": [
+        2465071,
+        24413,
+        39012,
+        133584,
+        15701,
+        10325
+      ],
+      "mass": 199640.0,
+      "weighted_counts": [
+        2248865.417935103,
+        20836.77112990586,
+        33001.6601294005,
+        119808.3886646988,
+        13525.084777234151,
+        8999.79056985064
+      ],
+      "expected_per_batch": [
+        67.58762025451122,
+        0.62623034852452,
+        0.9918351070747496,
+        3.6007329793037104,
+        0.40648421490385145,
+        0.2704805821433773
+      ]
+    },
+    "cd_deco_clean": {
+      "rows": 84662,
+      "raw": [
+        761353,
+        13413,
+        14101,
+        34861,
+        56541,
+        21474
+      ],
+      "mass": 84662.0,
+      "weighted_counts": [
+        761353.0,
+        13413.0,
+        14101.0,
+        34861.0,
+        56541.0,
+        21474.0
+      ],
+      "expected_per_batch": [
+        53.957123620986984,
+        0.9505799532257684,
+        0.9993385462190829,
+        2.470600741773169,
+        4.007063381446222,
+        1.5218634097942407
+      ]
+    }
+  },
+  "expected_per_batch": [
+    121.5447438754982,
+    1.5768103017502884,
+    1.9911736532938327,
+    6.071333721076879,
+    4.413547596350073,
+    1.792343991937618
+  ],
+  "weight_formula": "min(6,sqrt(expected_H/expected_c))",
+  "labels": [
+    "NONE(-H)",
+    "-F",
+    "-Cl",
+    "-CH3",
+    "-OH",
+    "-NH2"
+  ],
+  "weights_fp64": [
+    1.0,
+    6.0,
+    6.0,
+    4.474309671603333,
+    5.247762649796078,
+    6.0
+  ],
+  "weights": [
+    1.0,
+    6.0,
+    6.0,
+    4.47430944442749,
+    5.247762680053711,
+    6.0
+  ],
+  "optimizer": "AdamW",
+  "lr": 0.0003,
+  "wd": 0.0001,
+  "schedule": "cosine, endpoints on step 1 and 40000",
+  "eta_min": 1e-06,
+  "clip": 1.0,
+  "patience": 5,
+  "selection": "maximize mean(AP,macro-F1) on CD unseen, earliest tie, reset patience on improvement of this or CD all mean",
+  "hidden": 256,
+  "heads": 8,
+  "layers": 3,
+  "encoder_width": 128,
+  "parameters": 3407254,
+  "tf32_matmul": false,
+  "tf32_cudnn": false,
+  "dtype": "float32",
+  "ema": true,
+  "deterministic": true,
+  "inputs": {
+    "$SIGMADOCK_CHECKPOINT": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "$V6/runs/v6_2b_geom_cache/code/reader.py": "d4d916f5326caa15698d30a3d709f9b330d1d8cc2921f40dc4d19b7701dd6ae7",
+    "$V6/runs/v6_1_decoration/shuffle.csv": "990208c93b02390cbe5d8ddb3a880e9a88fc745c4717bb0e8c4c209a6c2b8f51",
+    "$V6/runs/v6_1_decoration/physical_200.csv": "685076da5bdcf310d83c04eeb55c9a0d017bf19ddb057ec6a36603cc16ce3e27",
+    "$V6/runs/v6_1a_geom_and_e2e/DEEP_AUDIT.json": "f38b200d15467d39225fea51f2f040afb7e9271a1592ce78c54a89b41f580aed",
+    "$V6/runs/v6_1a_geom_and_e2e/code/placement.py": "e9c86b04a627f121ddb0f8886b88828e4acff48ff8c6e391a328f9ce7257438c",
+    "$V6/sigmadesign6/network.py": "33a1c02236dfb94cf9637505d6eedb188b0cf3cc25e163c1f135411938dddfc7",
+    "$V6/sigmadesign6/metrics.py": "9f02e399c708f9d2fcff060e54d149aa4a9d9cf0bb6ae198c68b34c76f47562c",
+    "$V5/experiments/2026-12/16/v5_final_milestone_review/run_232038/patch/sigmadesign5/connection_input.py": "a8f3284c3bfd8d192105465b08a5ce3b1d9715969e81e4f264646cc00beae405",
+    "$CACHE_IN/geom_deco.sqlite": "58c59ba8cff3c0f2b3d9f957e24ef8cfcfbc31adb5912478a2136fd54c63203a",
+    "$CACHE_IN/cd_deco_clean.sqlite": "7b17a755da7f7e8715333a021eb96079891b03476454c31b808ceab1eead223a"
+  },
+  "code": {
+    "accept.py": "e5f4e9039d5c47a23983f57dca1a7c4e328419caa84ee16138fb8364b94d59e1",
+    "env.sh": "5dbc2bf6a7dca76cc6b8cce8f04d7de2455c74b29b1ed296a7453063ab263011",
+    "finish.py": "fca1da69dd043915ceba8f3224f2ec96a51e82173ce45622b17719ed60ef661c",
+    "gates.py": "924f65f25785942df888f8154ec5635e0ba3878acfeefc1f7009fd0c19b67641",
+    "model_v15.py": "9810b1bdc86b8f5a506ec2fca4a10b3181bab13c46cbb7b9fab933faf5f00547",
+    "morning.py": "1069e7b7247543ed31453506cf51efaa6c641fb3db4e81f1654ed20555cb20bb",
+    "protocol.py": "f86e59fbfa5b26254998edeb09215bb496f004632d36be2fa9368fba432233b8",
+    "run.sh": "e4f3e248864e59aad3b58df4f37914b84acaf05e707595e9fc8ffb273ffdf616",
+    "train_v15.py": "82e6442c2dbf5e7798e11494e4717bce924b3c386769bdfab605b2162cb60662"
+  }
+}

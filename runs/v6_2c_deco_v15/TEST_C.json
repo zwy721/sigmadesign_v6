@@ -1,0 +1,34 @@
+{
+  "seed": 62003,
+  "parents": 200,
+  "matched_original_ids": true,
+  "pairs_exported": 10,
+  "sdf_readback": 20,
+  "unseen_murcko_parents": 96,
+  "fallback_ids": [
+    62997,
+    36381
+  ],
+  "raw": {
+    "valid": 200,
+    "attached": 406,
+    "fallbacks": 0,
+    "protein_clash": 1,
+    "intra_clash": 1,
+    "new_protein_clash": 1,
+    "new_intra_clash": 1,
+    "ambiguous_placements": 0,
+    "decorated": 144
+  },
+  "gated": {
+    "valid": 200,
+    "attached": 404,
+    "fallbacks": 2,
+    "protein_clash": 0,
+    "intra_clash": 0,
+    "new_protein_clash": 0,
+    "new_intra_clash": 0,
+    "ambiguous_placements": 0,
+    "decorated": 144
+  }
+}

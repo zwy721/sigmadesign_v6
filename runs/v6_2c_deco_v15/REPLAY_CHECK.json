@@ -1,0 +1,23 @@
+{
+  "selection": 0.63775514958943,
+  "validation_mode": 0.63775514958943,
+  "frozen_decoder_mode": 0.6377551607997016,
+  "delta": 0.0,
+  "delta_frozen_decoder": 1.1210271599892963e-08,
+  "max_logits_delta": 4.6372413635253906e-05,
+  "repeat_max_delta": 0.0,
+  "frozen_decoder_delta_metrics": {
+    "unseen": {
+      "pr_auc": 2.2420543199785925e-08,
+      "nonH_f1": 0.0,
+      "macro_f1": 0.0
+    },
+    "all": {
+      "pr_auc": 7.043229244274585e-08,
+      "nonH_f1": 0.0,
+      "macro_f1": 0.0
+    }
+  },
+  "eval_code_sha256": "fc770daa9f099149180cdab6d731e1d509a746c6afc85c3314d0b155fd4d839e",
+  "training_steps_added": 0
+}

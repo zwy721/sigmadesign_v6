@@ -1,0 +1,62 @@
+{
+  "source_manifest_sha256": "59ea0a74846582324ef15de4f4a65779f76517e40e111a1660885ce8f436c0fa",
+  "changed": {
+    "CONFIG.json": {
+      "original_sha256": "b981665ce5ad1232f997238d2db0f5e9cec22ce4cc1ac5faffd30ae1148b1928",
+      "published_sha256": "7c1dba0cf9fbdf30cf979b1f778dcc9c50250c6e83529c71a8572c011b8ad472"
+    },
+    "DEVICE.json": {
+      "original_sha256": "36e63a7bd059c06d39966902c45930f22bf83805b553c3df75f9a4f97b5946f0",
+      "published_sha256": "f9d056e944cead4092c9ca7ffbd7fcc60ed6f6893c80c57cbf11d87cddf417b6"
+    },
+    "REPORT_V6_2C_DECO_ZH.md": {
+      "original_sha256": "c578094d7e347f7b98963773439faebf1408dae24c8433471485233bc6f588f0",
+      "published_sha256": "a15717114a5bd3cf037ee0507aadce7f7db3e337c25f3bd96a0b9d3f5143d4dd"
+    },
+    "STATE.json": {
+      "original_sha256": "fcb499d6770ec6b918ed2f7ec1077d0b5ef1b59967c4865c5ca58402a63f12d3",
+      "published_sha256": "655ede870641357337669781f74b995610652dc76da21b943ba1918a273b8c4d"
+    },
+    "code/env.sh": {
+      "original_sha256": "5dbc2bf6a7dca76cc6b8cce8f04d7de2455c74b29b1ed296a7453063ab263011",
+      "published_sha256": "3dcda0666c2fbb6130e9c9d0359a93e6f5f932f17fe2757b07c1f1b9372a47f6"
+    },
+    "code/evaluate.sh": {
+      "original_sha256": "0df41df6efa40c22da3dcd117d04e9d1fab7207ea74c1f9f61f6d0b56cbaa3e0",
+      "published_sha256": "e6e736ae508b5c8f6a48aab19aea2b6e1dbb24293bafb019ac1c9789b669a677"
+    },
+    "code/run.sh": {
+      "original_sha256": "e4f3e248864e59aad3b58df4f37914b84acaf05e707595e9fc8ffb273ffdf616",
+      "published_sha256": "65abeceff99e182b8d6d9506be3cee263695a070488b980c2f6cd08081e51575"
+    },
+    "code/train_v15.py": {
+      "original_sha256": "82e6442c2dbf5e7798e11494e4717bce924b3c386769bdfab605b2162cb60662",
+      "published_sha256": "1f86fe11f72a8e6f92f54c4c9101ec77a423f8703a6121f75b94a406b41178c7"
+    },
+    "logs/training/DEVICE.json": {
+      "original_sha256": "8c6c64dbf0e95ce144075cce0ffb282bb00c49b16b8f0ef79ce44d1e03a62472",
+      "published_sha256": "8ad6d887bbdc6c4026608c74fed371ba57323405f8a0a205e463db6df959c61f"
+    },
+    "logs/training/LIVE_PROGRESS.md": {
+      "original_sha256": "fc6cb472b0d6024e0972e00385982d0f1da2d8a122517d92152737693609e333",
+      "published_sha256": "ac806bb7ff6984d628e6ff0667860ea871ba2b1990b82f939740ddd0eedcb75b"
+    },
+    "logs/training/STATE.json": {
+      "original_sha256": "d7efb4cf4546f28586265bc0a006d5c2550b08ed114f710f7fa04bab3992d2b7",
+      "published_sha256": "aedf99b95aedd968a07cdeb66ad7c346b35159ac7bbe83cca8059615b8d37622"
+    }
+  },
+  "excluded_from_source_manifest": [
+    "logs/evaluate.log",
+    "logs/job.log",
+    "logs/training/ARTIFACTS.sha256"
+  ],
+  "external": [
+    "SQLite datasets and pocket caches",
+    "upstream EMA",
+    "runtime environment",
+    "optimizer checkpoints",
+    "validation logits"
+  ],
+  "provenance": "Original hashes in the checkpoint, CONFIG.json and REPLAY_CHECK.json identify the sealed research run. ARTIFACTS.sha256 lists the public files."
+}

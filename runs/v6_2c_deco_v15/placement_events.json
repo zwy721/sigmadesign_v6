@@ -1,0 +1,122 @@
+[
+  {
+    "id": 62997,
+    "mode": "raw",
+    "anchor": 12,
+    "slot": 12,
+    "top": 4,
+    "confidence": 0.7913560271263123,
+    "chosen": 4,
+    "near_planar_ambiguous": false,
+    "trials": [
+      {
+        "label": 4,
+        "rejected_by": [
+          "intra_min"
+        ],
+        "best": {
+          "angles": [
+            119.98068010665195,
+            119.98068429799955
+          ],
+          "min_angle": 119.98068010665195,
+          "protein_min": 4.148664574551959,
+          "intra_min": 1.3307675845827684,
+          "nearest_nonbond": 15,
+          "sign": 1
+        },
+        "alternatives": []
+      }
+    ]
+  },
+  {
+    "id": 62997,
+    "mode": "gated",
+    "anchor": 12,
+    "slot": 12,
+    "top": 4,
+    "confidence": 0.7913560271263123,
+    "chosen": 0,
+    "near_planar_ambiguous": false,
+    "trials": [
+      {
+        "label": 4,
+        "rejected_by": [
+          "intra_min"
+        ],
+        "best": {
+          "angles": [
+            119.98068010665195,
+            119.98068429799955
+          ],
+          "min_angle": 119.98068010665195,
+          "protein_min": 4.148664574551959,
+          "intra_min": 1.3307675845827684,
+          "nearest_nonbond": 16,
+          "sign": 1
+        },
+        "alternatives": []
+      }
+    ]
+  },
+  {
+    "id": 36381,
+    "mode": "raw",
+    "anchor": 13,
+    "slot": 12,
+    "top": 3,
+    "confidence": 0.925715982913971,
+    "chosen": 3,
+    "near_planar_ambiguous": false,
+    "trials": [
+      {
+        "label": 3,
+        "rejected_by": [
+          "protein_min"
+        ],
+        "best": {
+          "angles": [
+            125.56762375635627,
+            125.56762255066944
+          ],
+          "min_angle": 125.56762255066944,
+          "protein_min": 1.36057717880013,
+          "intra_min": 2.5027661941485193,
+          "nearest_nonbond": 12,
+          "sign": 1
+        },
+        "alternatives": []
+      }
+    ]
+  },
+  {
+    "id": 36381,
+    "mode": "gated",
+    "anchor": 13,
+    "slot": 12,
+    "top": 3,
+    "confidence": 0.925715982913971,
+    "chosen": 0,
+    "near_planar_ambiguous": false,
+    "trials": [
+      {
+        "label": 3,
+        "rejected_by": [
+          "protein_min"
+        ],
+        "best": {
+          "angles": [
+            125.56762375635627,
+            125.56762255066944
+          ],
+          "min_angle": 125.56762255066944,
+          "protein_min": 1.36057717880013,
+          "intra_min": 2.5027661941485193,
+          "nearest_nonbond": 12,
+          "sign": 1
+        },
+        "alternatives": []
+      }
+    ]
+  }
+]
