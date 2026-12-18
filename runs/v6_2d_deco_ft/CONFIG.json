@@ -1,0 +1,115 @@
+{
+  "arms": {
+    "A": {
+      "name": "cd_scratch",
+      "file": "best_armA_cd_scratch.pt",
+      "steps": 20000,
+      "every": 2000,
+      "lr": 0.0003,
+      "patience": null
+    },
+    "B": {
+      "name": "geom_to_cd_ft",
+      "file": "best_armB_geom_to_cd.pt",
+      "steps": 15000,
+      "every": 1500,
+      "lr": 0.0001,
+      "patience": 4
+    }
+  },
+  "seed": 20261217,
+  "drop_seed": 20261218,
+  "jitter_seed": 20261219,
+  "sampling": "CD only, uniform pairs without replacement within each batch. Same prefix across arms.",
+  "initialization": {
+    "A": "fresh decoder after seeded FrozenEncoder construction",
+    "B": "GEOM+CD mixed v1.5 step 34000"
+  },
+  "B_sha256": "a11de5215ea689fd984f8dd2df8f13460a5851bb2a8bf70e7723a847a9d416bb",
+  "device": "cuda:0",
+  "physical_gpu": 3,
+  "precision": "FP32",
+  "tf32": false,
+  "deterministic": true,
+  "batch": 12,
+  "p_drop": 0.05,
+  "optimizer": "fresh AdamW per arm",
+  "wd": 0.0001,
+  "clip": 1.0,
+  "eta_min": 1e-06,
+  "cosine": "first and final step endpoints",
+  "selection": "CD strict unseen mean(AP, macro-F1), earliest tie. B patience on this score. Step 0 for verification only.",
+  "jitter": "v6-1: p=.5, t U[.005,.05], rotvec std=t rad, translation std=3t A, else t=.01 unchanged",
+  "labels": [
+    "NONE(-H)",
+    "-F",
+    "-Cl",
+    "-CH3",
+    "-OH",
+    "-NH2"
+  ],
+  "cd_counts": [
+    761353,
+    13413,
+    14101,
+    34861,
+    56541,
+    21474
+  ],
+  "weight_formula": "min(6, sqrt(count_H/count_c))",
+  "weights": [
+    1.0,
+    6.0,
+    6.0,
+    4.6732940673828125,
+    3.66953706741333,
+    5.954380035400391
+  ],
+  "weights_float64": [
+    1.0,
+    6.0,
+    6.0,
+    4.6732940819791775,
+    3.669537151929816,
+    5.954380137670087
+  ],
+  "width": 128,
+  "parameters": 3407254,
+  "hidden": 256,
+  "layers": 3,
+  "heads": 8,
+  "inputs": {
+    "$SIGMADOCK_CHECKPOINT": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "$V6/runs/v6_2b_geom_cache/code/reader.py": "d4d916f5326caa15698d30a3d709f9b330d1d8cc2921f40dc4d19b7701dd6ae7",
+    "$V6/runs/v6_1_decoration/shuffle.csv": "990208c93b02390cbe5d8ddb3a880e9a88fc745c4717bb0e8c4c209a6c2b8f51",
+    "$V6/runs/v6_1_decoration/physical_200.csv": "685076da5bdcf310d83c04eeb55c9a0d017bf19ddb057ec6a36603cc16ce3e27",
+    "$V6/runs/v6_1a_geom_and_e2e/DEEP_AUDIT.json": "f38b200d15467d39225fea51f2f040afb7e9271a1592ce78c54a89b41f580aed",
+    "$V6/runs/v6_1a_geom_and_e2e/code/placement.py": "e9c86b04a627f121ddb0f8886b88828e4acff48ff8c6e391a328f9ce7257438c",
+    "$V6/sigmadesign6/network.py": "33a1c02236dfb94cf9637505d6eedb188b0cf3cc25e163c1f135411938dddfc7",
+    "$V6/sigmadesign6/metrics.py": "9f02e399c708f9d2fcff060e54d149aa4a9d9cf0bb6ae198c68b34c76f47562c",
+    "$V5/experiments/2026-12/16/v5_final_milestone_review/run_232038/patch/sigmadesign5/connection_input.py": "a8f3284c3bfd8d192105465b08a5ce3b1d9715969e81e4f264646cc00beae405",
+    "$CACHE_IN/geom_deco.sqlite": "58c59ba8cff3c0f2b3d9f957e24ef8cfcfbc31adb5912478a2136fd54c63203a",
+    "$CACHE_IN/cd_deco_clean.sqlite": "7b17a755da7f7e8715333a021eb96079891b03476454c31b808ceab1eead223a",
+    "$V6/runs/v6_2c_deco_v15/best_decoration_v15.pt": "a11de5215ea689fd984f8dd2df8f13460a5851bb2a8bf70e7723a847a9d416bb",
+    "$V6/runs/v6_1a_geom_and_e2e/tmp/clear.npz": "674e0ec86abb98578d709dbe5f4c9952ce33137a1cbacad084daf5625da5a03f",
+    "$V6/runs/v6_2c_deco_v15/CONFIG.json": "b981665ce5ad1232f997238d2db0f5e9cec22ce4cc1ac5faffd30ae1148b1928",
+    "$V6/runs/v6_2c_deco_v15/RESULTS.json": "9e65f8d610b4cc3f283d73ab8e9a5493e8dbafa5f370787f8f0299a2fb526329",
+    "$V6/runs/v6_2c_deco_v15/UNIT_TESTS.json": "1a4e3d5cba10d56fa29ff48a7ff61e308ea640b980b3ea4b8765745869b3da41",
+    "$V6/runs/v6_1_decoration/cache.pkl": "dbabe9053a368ba99011a5dca8ea934bb48d8d279f9e651eab613251b8e2bf9a",
+    "$V6/runs/v6_2c_deco_v15/code/protocol.py": "f86e59fbfa5b26254998edeb09215bb496f004632d36be2fa9368fba432233b8",
+    "$V6/runs/v6_2c_deco_v15/code/model_v15.py": "9810b1bdc86b8f5a506ec2fca4a10b3181bab13c46cbb7b9fab933faf5f00547",
+    "$V6/runs/v6_2c_deco_v15/code/train_v15.py": "82e6442c2dbf5e7798e11494e4717bce924b3c386769bdfab605b2162cb60662",
+    "$V6/runs/v6_2c_deco_v15/code/gates.py": "924f65f25785942df888f8154ec5635e0ba3878acfeefc1f7009fd0c19b67641",
+    "$V6/runs/v6_2c_deco_v15/code/accept.py": "e5f4e9039d5c47a23983f57dca1a7c4e328419caa84ee16138fb8364b94d59e1"
+  },
+  "code": {
+    "acceptance_ft.py": "3979b15f65cbe976929ff7b3c81fc79807c30001cc5b5fef52f52df1dbfb8902",
+    "env.sh": "e205d47588a8437a91b8ad629259855a324a370e0677c202e699c03773eae5bb",
+    "experiment.py": "41b420b67a6319a25e0f1ca05be9a7e1442d6f4bb5dff2f4ca3d56974cc4c61f",
+    "physical_ft.py": "11a84bb4b1f0d5559db0d6bab3fd2582cbaef825cf054d63f8e526682ae6fc17",
+    "report_ft.py": "15d28e352f674d6748fcd93acc8bb4591db772da77de691edfc3ddd66b57b3a2",
+    "run.sh": "cb604c0c82fc876b5d07ba21870f2f90e2916eecc9164a6df5b50e7fa9a74323",
+    "seal.py": "5e942147ca21046c8982b0471da37a44d5659a4a70ad8ea93a49d1a6f78f928b",
+    "train_ft.py": "3e57a1ac11410ffd3846a3431e59dcb77800e33628f7e0734be234b41629e524"
+  }
+}

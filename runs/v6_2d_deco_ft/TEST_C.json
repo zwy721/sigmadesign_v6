@@ -1,0 +1,72 @@
+{
+  "A": {
+    "seed": 62003,
+    "parents": 200,
+    "matched_original_ids": true,
+    "pairs_exported": 10,
+    "sdf_readback": 20,
+    "unseen_murcko_parents": 96,
+    "fallback_ids": [
+      255
+    ],
+    "raw": {
+      "valid": 200,
+      "attached": 379,
+      "fallbacks": 0,
+      "protein_clash": 0,
+      "intra_clash": 1,
+      "new_protein_clash": 0,
+      "new_intra_clash": 1,
+      "ambiguous_placements": 0,
+      "decorated": 145,
+      "valid_rate": 1.0
+    },
+    "gated": {
+      "valid": 200,
+      "attached": 378,
+      "fallbacks": 1,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "ambiguous_placements": 0,
+      "decorated": 145,
+      "valid_rate": 1.0
+    }
+  },
+  "B": {
+    "seed": 62003,
+    "parents": 200,
+    "matched_original_ids": true,
+    "pairs_exported": 0,
+    "sdf_readback": 0,
+    "unseen_murcko_parents": 96,
+    "fallback_ids": [
+      36381
+    ],
+    "raw": {
+      "valid": 200,
+      "attached": 367,
+      "fallbacks": 0,
+      "protein_clash": 1,
+      "intra_clash": 0,
+      "new_protein_clash": 1,
+      "new_intra_clash": 0,
+      "ambiguous_placements": 0,
+      "decorated": 142,
+      "valid_rate": 1.0
+    },
+    "gated": {
+      "valid": 200,
+      "attached": 366,
+      "fallbacks": 1,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "ambiguous_placements": 0,
+      "decorated": 141,
+      "valid_rate": 1.0
+    }
+  }
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "id": 255,
+    "mode": "raw",
+    "anchor": 20,
+    "slot": 21,
+    "top": 3,
+    "confidence": 0.8565848469734192,
+    "chosen": 3,
+    "near_planar_ambiguous": false,
+    "trials": [
+      {
+        "label": 3,
+        "rejected_by": [
+          "intra_min"
+        ],
+        "best": {
+          "angles": [
+            97.87654451949412,
+            97.87654388596948,
+            97.87654436756286
+          ],
+          "min_angle": 97.87654388596948,
+          "protein_min": 3.514656940284806,
+          "intra_min": 1.527997586892155,
+          "nearest_nonbond": 22,
+          "sign": 1
+        },
+        "alternatives": []
+      }
+    ]
+  },
+  {
+    "id": 255,
+    "mode": "gated",
+    "anchor": 8,
+    "slot": 6,
+    "top": 4,
+    "confidence": 0.47771626710891724,
+    "chosen": 0,
+    "near_planar_ambiguous": false,
+    "trials": [
+      {
+        "label": 4,
+        "rejected_by": [
+          "intra_min"
+        ],
+        "best": {
+          "angles": [
+            108.49983904119861,
+            108.49983916142092
+          ],
+          "min_angle": 108.49983904119861,
+          "protein_min": 3.256408673999523,
+          "intra_min": 1.527997586892155,
+          "nearest_nonbond": 21,
+          "sign": 1
+        },
+        "alternatives": []
+      }
+    ]
+  }
+]

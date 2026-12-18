@@ -1,0 +1,36 @@
+{
+  "source_manifest_sha256": "9c379af3d720cbd383c1b2403052f4812146b6d62c3847417d660a4dcc49340b",
+  "changed": {
+    "CONFIG.json": {
+      "original_sha256": "0ba61fe751b6fe89985b4507bfa3c1fa5850477e2ce53cde4c1cca94320b6330",
+      "published_sha256": "8fd00fd8241d52b679692d8872ef8e157ddfee9dc99294408a268dca8f8ec4b5"
+    },
+    "DEVICE.json": {
+      "original_sha256": "e6c7ee04e14e6a79b3c499495a961c1543fc6a328ae106c887478176c09a90e2",
+      "published_sha256": "6cff5d728bd301315294e813d09bbd54817a5d4f75123d25e1acf4b916922879"
+    },
+    "STATE.json": {
+      "original_sha256": "1de56827ab6354e9f85b10988e5e911b401ac3654e55b09bddb8f8b9ce2bdb98",
+      "published_sha256": "d06500bd8b17c6e7c450d61b03da3e9b6e9dafe6e35b41fa2650ff2db60fba5a"
+    },
+    "code/env.sh": {
+      "original_sha256": "e205d47588a8437a91b8ad629259855a324a370e0677c202e699c03773eae5bb",
+      "published_sha256": "6299ea64726310b3a2e6764db9703a53b46c47f105524538f2fb0cf35039c3e4"
+    },
+    "code/run.sh": {
+      "original_sha256": "cb604c0c82fc876b5d07ba21870f2f90e2916eecc9164a6df5b50e7fa9a74323",
+      "published_sha256": "66cfb753473510e16c0ba1f585381e13f60f5b1250774a68afd0adbb067029fa"
+    }
+  },
+  "excluded_from_source_manifest": {
+    "logs/job.log": "488f7dab85cdee2efa3288b98e8e7ff606660c65502e612b8d214144b631f574"
+  },
+  "external": [
+    "local environment and raw validation caches",
+    "SigmaDock EMA",
+    "SQLite data and pockets",
+    "optimizer checkpoints",
+    "validation logits"
+  ],
+  "provenance": "The checkpoints and results are byte-for-byte copies. Hashes inside the models and configuration refer to the original run. ARTIFACTS.sha256 covers this published directory."
+}

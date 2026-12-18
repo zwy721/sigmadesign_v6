@@ -1,0 +1,9 @@
+/tmp/
+*.log
+*.sqlite*
+*.pkl*
+*.npz
+*.tmp
+*.pt
+!best_armA_cd_scratch.pt
+!best_armB_geom_to_cd.pt
