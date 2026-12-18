@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-18T10:34:21.580854+08:00",
+  "physical_index": 4,
+  "model": "NVIDIA A100-SXM4-80GB",
+  "CUDA_VISIBLE_DEVICES": "4",
+  "matching_orders": [
+    "PCI_BUS_ID"
+  ],
+  "visible_count": 1,
+  "device": "cuda:0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "matmul_tf32": false,
+  "cudnn_tf32": false,
+  "dtype": "float32",
+  "tensor_probe": true,
+  "runtime_uuid_matched": true
+}

@@ -1,0 +1,39 @@
+{
+  "started": "2026-12-17T22:40:33+08:00",
+  "stage": 2,
+  "step": 20000,
+  "device": "cuda:0",
+  "cache": "$CACHE_ROOT/v6_2c_linker_c1",
+  "total_steps": 20000,
+  "best_step": 16000,
+  "best_score": 0.5995074799404175,
+  "recovered": "incident_3d",
+  "updated": "2026-12-18T10:37:28+08:00",
+  "elapsed_seconds": 43015.7,
+  "phase": "complete",
+  "detail": {
+    "stages": [
+      {
+        "steps": 24000,
+        "best_step": 21000,
+        "best_score": 0.5619665115888199,
+        "early_stop": false,
+        "cd_drops": 0,
+        "seconds": 13978.02259279415,
+        "weights": "$CACHE_ROOT/v6_2c_linker_c1/stage1_geom_best.pt",
+        "sha256": "a99827447cdb741da5bac8c1bc7a27db0f821ad2ffccd39af9ec7d7999568dd7"
+      },
+      {
+        "steps": 20000,
+        "best_step": 16000,
+        "best_score": 0.5995074799404175,
+        "early_stop": false,
+        "cd_drops": 17951,
+        "seconds": 12359.92404627055,
+        "weights": "$CACHE_ROOT/v6_2c_linker_c1/best_linker_c1.pt",
+        "sha256": "142923a0f16ded409570e6f07aec83a2ce2134875d444923fa37c1bf49ee0e0e"
+      }
+    ],
+    "C0_main_reproduced": 32
+  }
+}

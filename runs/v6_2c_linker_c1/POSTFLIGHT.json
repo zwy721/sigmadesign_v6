@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "training_steps": {
+    "1": 24000,
+    "2": 20000
+  },
+  "microbatch_counts": {
+    "2": 32368,
+    "3": 8944,
+    "5": 148,
+    "4": 2532,
+    "6": 8
+  },
+  "cd_pocket_drops": 17951,
+  "validation_rounds": 18,
+  "strict_unseen_cd": 2383,
+  "strict_unseen_geom": 379,
+  "paired": {
+    "connected": {
+      "C0": 31,
+      "C1": 29,
+      "C1_only": 1,
+      "C0_only": 3
+    },
+    "physical": {
+      "C0": 27,
+      "C1": 18,
+      "C1_only": 0,
+      "C0_only": 9
+    },
+    "success": {
+      "C0": 26,
+      "C1": 17,
+      "C1_only": 1,
+      "C0_only": 10
+    },
+    "topology": {
+      "C0": 7,
+      "C1": 4,
+      "C1_only": 0,
+      "C0_only": 3
+    }
+  },
+  "trajectories": {
+    "C0": {
+      "base": 32,
+      "main_success": 19,
+      "success_and_correct_topology": 6,
+      "failed_absolute": 3,
+      "failed_collision_ok": 4,
+      "failed_ok_overlap": 3,
+      "failed_ok_nonbond": 2,
+      "failed_ok_protein": 1,
+      "failed_ok_target": 3,
+      "failed_ok_direction": 2,
+      "failed_region_ok": 1,
+      "W1": 12,
+      "adopted": 8
+    },
+    "C1": {
+      "base": 32,
+      "W1": 19,
+      "adopted": 17,
+      "main_success": 10,
+      "success_and_correct_topology": 3,
+      "failed_absolute": 11,
+      "failed_collision_ok": 13,
+      "failed_ok_overlap": 11,
+      "failed_ok_nonbond": 5,
+      "failed_ok_protein": 1,
+      "failed_ok_target": 12,
+      "failed_ok_direction": 4,
+      "failed_region_ok": 0
+    }
+  },
+  "checkpoints_verified": true,
+  "sha256_training_log": "978bda78caf0899e7b2ede895129f14e66d840bc625feaa8b6f0d60b54639a47",
+  "GPU_process_released": true
+}

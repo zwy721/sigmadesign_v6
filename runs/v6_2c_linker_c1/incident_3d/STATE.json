@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-17T22:40:33+08:00",
+  "stage": 2,
+  "step": 20000,
+  "device": "cuda:0",
+  "cache": "$CACHE_ROOT/v6_2c_linker_c1",
+  "updated": "2026-12-18T06:25:47+08:00",
+  "elapsed_seconds": 27914.7,
+  "phase": "stopped",
+  "detail": {
+    "failed_phase": "3D",
+    "error": "AssertionError()"
+  },
+  "total_steps": 20000,
+  "best_step": 16000,
+  "best_score": 0.5995074799404175,
+  "patience_used": 2
+}

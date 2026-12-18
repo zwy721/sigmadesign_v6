@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-12-17T22:28:11.698985+08:00",
+  "physical_index": 4,
+  "model": "NVIDIA A100-SXM4-80GB",
+  "CUDA_VISIBLE_DEVICES": "6",
+  "matching_orders": [],
+  "runtime_uuid_matched": false
+}

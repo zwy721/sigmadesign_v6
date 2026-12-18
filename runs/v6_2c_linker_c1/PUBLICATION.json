@@ -1,0 +1,88 @@
+{
+  "source_manifest_sha256": "8c90e4d636bfb23bb0a1f369d4acc6644c74888f11c029c5bcb003bbd0b2abb8",
+  "changed": {
+    "code/env.sh": {
+      "original_sha256": "0cb8e80322e86f4595a0be250e14d6d0bce500556ab7a7366038a76b6927037c",
+      "published_sha256": "9c484378f668bda36a0cefbfb776479aa4faee26bd03c1505376467d99bbdd47"
+    },
+    "code/launch.sh": {
+      "original_sha256": "7191973b6c6bac447adb120d53c712bc3b04b7f5d2233bdf6b46962f3c6b96c8",
+      "published_sha256": "4463881858b6d715e01fdaa7b3398ca782d65931306d326397f2bc362cc94dfc"
+    },
+    "code/lock_gpu.py": {
+      "original_sha256": "3f833f8c7076f6d4bc49aa59cb1cf97ae29269809218f0d5a94c52d4f7ff2f2a",
+      "published_sha256": "39d066b7a717441845eb0c11f6e8d541e9bc8a407ad0202c0322d680467e9dfd"
+    },
+    "code/postflight.py": {
+      "original_sha256": "0ecc80233f359bc913b09547300e3ef4dd6695cb9aaa8492634e808c523546b4",
+      "published_sha256": "577600c91ba3d0bfa5b5038d06e469f3cf9855abbe40521001b33320d39397a7"
+    },
+    "code/resume_sampling.sh": {
+      "original_sha256": "5283674ccb81f5575db130421ddd2ea8d55bb02b96a8f568f09aa27f9976cf30",
+      "published_sha256": "c269bb3a3766ed61ec6ff929b886d914fe43f58fbe620d1b50191cfaa08a97fe"
+    },
+    "incident_3d/DEVICE.json": {
+      "original_sha256": "38292ed1e6e9d829a5625b219ec14bc7858a7655eb9136558259fe26d4e4a72d",
+      "published_sha256": "bf5b4238b8c052bb48a6cffdbeeaf526a37b9f64a80c1dfc42dbbedc664bddde"
+    },
+    "incident_3d/GPU_AFTER.csv": {
+      "original_sha256": "3e1a1db5561c133d750e1cc07bba5db9d64628a0a7b3562e996cc300f830bc39",
+      "published_sha256": "e3c4d24566759171be30668fd76701edd8e050f220bab722ef7a37169b2a5407"
+    },
+    "incident_3d/LIVE_PROGRESS.md": {
+      "original_sha256": "4ca0ac0bc5e5ecd75090c03f52009d7ba8580412a0357188151185fac984e6fc",
+      "published_sha256": "f1ef4b63f74687e0a16fb7dd90fd826ddfb0970e927b85339a112bb088b090bd"
+    },
+    "incident_3d/STATE.json": {
+      "original_sha256": "b83ad7af89a18c6513688b94c42c95e3584ba811f44b4408d84c6fcdfb7816f5",
+      "published_sha256": "eb07705843b1c69bc39d3d4f990e7d1310a2eb8eea8b93b00cfdab6f3333a58e"
+    },
+    "CONFIG.json": {
+      "original_sha256": "bfd79ed2bc4b25a80331df3a1c7959a62113d91f15133b902cad3142cf79ccd2",
+      "published_sha256": "88261ee415f691756bf8a04894384496e544101a42456fe7ba3d2021b87f41d3"
+    },
+    "DEVICE.json": {
+      "original_sha256": "f049813262a6af90effbb37b4410ed73fb2348f8bd61fadf184ed4144e8d7df5",
+      "published_sha256": "3cb01d06a184f8d0a6fc61e6b977e7daa095e713461de0c0fe3a6cf04ad9e238"
+    },
+    "DIAGNOSTICS.json": {
+      "original_sha256": "e2d6af8b96c0126fb685a5e06dd8fc26472cf4a9e0fd01dc1ebacac44755ba65",
+      "published_sha256": "1f24ddc80b999823665eeb9485f7007bdc36ad142aaac49929b01d87464a362f"
+    },
+    "GPU_AFTER.csv": {
+      "original_sha256": "3e1a1db5561c133d750e1cc07bba5db9d64628a0a7b3562e996cc300f830bc39",
+      "published_sha256": "e3c4d24566759171be30668fd76701edd8e050f220bab722ef7a37169b2a5407"
+    },
+    "LIVE_PROGRESS.md": {
+      "original_sha256": "6141330cec0f6443222f3708f5462ad3025aab08f3afd662857c19d59542a367",
+      "published_sha256": "ba8413d6d86186201ad7abd56a77531eecd0f3aab0965702cde6ba7d6b6e20d1"
+    },
+    "ORDINAL_6_REJECTED.json": {
+      "original_sha256": "97fa0967c6b81fc22a914ffaaec834ec28a061c41a4167dc0570e59cf90aa5c7",
+      "published_sha256": "176b032dbaabd3609f31ec0748e00b2ebeddc349eed1ebfd18a1bb8a5d30e021"
+    },
+    "RESULTS_C1.json": {
+      "original_sha256": "d9fc82b64917f1459a8a9a1eeddf907fdea63ad5d86db7cdd1f5ec1a6c7172a5",
+      "published_sha256": "a334df35db5c4dd4c83305182b066079a8d46ff2b54fa836dce6f4da652e7e34"
+    },
+    "STATE.json": {
+      "original_sha256": "b547a89c1ab2c797847642c8ac4ff15a8253b3474d7c417b82b4ddcbfdbc1e17",
+      "published_sha256": "19223f4a10b7bfb990024ad972cb74383575fbf2449b0409be451a8469a5b262"
+    },
+    "UNIT_TESTS.json": {
+      "original_sha256": "c11ab3d4bf905c4cbc5ce91dc4a9c51375b11fcab4069593d8fa658f89ca4fcb",
+      "published_sha256": "5e70514c905e9d5c4bfe6618e4708398b015b1e324bde28903818e96d4780dd9"
+    }
+  },
+  "excluded_from_source_manifest": [
+    "incident_3d/ARTIFACTS.sha256",
+    "incident_3d/closure_c1.py.before"
+  ],
+  "external": [
+    "GEOM/CrossDocked datasets, template and pocket caches",
+    "frozen SigmaDock EMA and old C0",
+    "optimizer checkpoints and Stage 1 weights",
+    "local logs, raw trajectories and runtime environment"
+  ],
+  "provenance": "Recorded input and recovery hashes identify the original research run. Host paths, GPU identifiers, PIDs and raw SMILES are removed, parameterized or hashed. The published decoder, validation history, postflight counts and report are byte-identical to the originals."
+}
