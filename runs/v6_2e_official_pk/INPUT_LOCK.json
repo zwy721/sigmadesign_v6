@@ -1,0 +1,53 @@
+{
+  "verified": {
+    "bodies_bare_geom_union.pt": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05",
+    "runs/v6_2d_linker_c1b/best_linker_c1b.pt": "a76ee789530e4f3cfa327572efb805fba3bbf8cbbad9972be0332d51a20c5d9a",
+    "runs/v6_2d_deco_ft/best_armA_cd_scratch.pt": "3b7ad8db00970ab4381d51c733001050f9649731416090a138c11aa7f2b6a837",
+    "checkpoint.pt": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+    "sample_checkpoint_0.ckpt": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "runs/v6_2a_bare_port_union/BARE_REFS.json": "175ff4921e9f907f7bd5bf67e79488471fb4d0fa2bb4ef659ad83660636003a9",
+    "runs/v6_2a_bare_port_union/tmp/control/layout.pt": "e58a6c64cbbf5649d3e2a12c24b3fc7eb449ac802fd7d89d89892f8c065c0178",
+    "runs/v6_2a_bare_port_union/tmp/sampler_inputs.json": "b2dc6d92b51c9293bf3984ca5dc151731b87f6e64560112b6ee1d9d60898e3be",
+    "runs/v6_1a_geom_and_e2e/tmp/local_files.sha256": "24821aeca1b023277d87c74c4b7b29378926f9da1d617b049541ac0d0415cd8d",
+    "runs/v6_1a_geom_and_e2e/ASSEMBLY.json": "5bb5316486cc6160200aac6ebb422675ce18481728b8f4cccf8185f5e79489e4",
+    "runs/v6_2a_bare_port_union/ASSEMBLY.json": "fe5e72ff100ea390bf55eeb86b4921df62853712caa715b050c7b0b2c673567b",
+    "PROTOCOL.json": "0e7f9c237bd328350a9813f16aa87cc6aa54e00394295ea134fbfaea7d8abe76",
+    "runs/v6_1a_geom_and_e2e/code/assembly.py": "0f905c78eff0f856142e4725ea629a342e8271b20910b5da3c1be3a9491aae70",
+    "runs/v6_1a_geom_and_e2e/code/placement.py": "e9c86b04a627f121ddb0f8886b88828e4acff48ff8c6e391a328f9ce7257438c",
+    "runs/v6_1a_geom_and_e2e/code/decorate.py": "250b40d0dba7a03fdc72f795913869cb7296889f087732673f073bcea74a814b",
+    "runs/v6_1a_geom_and_e2e/E2E_TRAJECTORIES.json": "280543af81b70c88b38e001841206e52065dd97d3e8621ac7ce0581e69bdca19",
+    "runs/v6_1a_geom_and_e2e/TRUE_BARE_CONTROL.json": "cd01fbb4976dcff19a5edf2c5a206082d6cffc009700d38f2308266807d7e0d1",
+    "runs/v6_2a_bare_port_union/E2E_TRAJECTORIES.json": "cfb015bfaa56c854962021ca0a2ba9361c1d902dc03686a4365c67beedf50b26",
+    "runs/v6_2a_bare_port_union/BANK_AUDIT.json": "524591e4105dfebb57a33591c0b6d1ff6df4699b7c6845e254fcac2a858cc536",
+    "runs/v6_2d_linker_c1b/code/linker.py": "9fc8474d37b3a3e1d958f61d290bad0875fd99b80de8985f4667957a28286adf",
+    "runs/v6_2d_linker_c1b/CONFIG.json": "e861b31ab09e233fb145e9f1ecebeb6538c7582ba225de2e522f4f667daa5c0e",
+    "runs/v6_2b_geom_cache/code/reader.py": "d4d916f5326caa15698d30a3d709f9b330d1d8cc2921f40dc4d19b7701dd6ae7",
+    "runs/v6_2c_deco_v15/code/model_v15.py": "9810b1bdc86b8f5a506ec2fca4a10b3181bab13c46cbb7b9fab933faf5f00547"
+  },
+  "seeds": [
+    14317,
+    28109,
+    46703
+  ],
+  "training": false,
+  "arms": [
+    "C0_v62b",
+    "C1b_v62b",
+    "C1b_edge_C0_dir_v62b",
+    "C0_v61a_reuse"
+  ],
+  "protocol": "M2_OPEN_W1_TRIG",
+  "base": "M2_OPEN_BASE",
+  "suffix": "M2_OPEN_W1_SPARSE",
+  "reuse_terminals": "v6-1a local_files.sha256",
+  "sampler_inputs": 49,
+  "source_time": "2026-12-18T21:59:46+08:00",
+  "zero_threshold": true,
+  "code": {
+    "decorate_pk.py": "eac95ace9c739f8cf9a21593b31548190478448268267817db5e461a9ec27abe",
+    "env.sh": "0dfd0fa0caeea4a722040d8a9b08debb11ddc7ae82eb66d6f8cc2761a0ae5760",
+    "eval_pk.py": "6626c05f084601e588d5288dd87ccd3b349f55ccd3ff146409e5128e997717e6",
+    "pk_inputs.py": "57c0ed3d3db225c56af66a5d2d4d980c80c1a0f00c17a43328e758bc325a196c",
+    "run.sh": "bed5cf4cc9a3acf029eb7b57bb1094e9d8995c311d05e3af4652b76bf23fd450"
+  }
+}

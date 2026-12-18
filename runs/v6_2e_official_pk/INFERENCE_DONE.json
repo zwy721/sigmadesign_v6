@@ -1,0 +1,16 @@
+{
+  "finished": "2026-12-18T22:16:13+08:00",
+  "prior_matches": 147,
+  "scored_arms": [
+    "C0_v62b",
+    "C1b_v62b",
+    "C1b_edge_C0_dir_v62b",
+    "C0_v61a_reuse"
+  ],
+  "training_steps": 0,
+  "device": 4,
+  "official_cases": 49,
+  "assembled": 441,
+  "reused": 147,
+  "truth": 49
+}

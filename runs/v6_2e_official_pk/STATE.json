@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-18T22:16:13+08:00",
+  "stage": "completed",
+  "worker_released": true,
+  "worker_exit": 0,
+  "training_steps": 0,
+  "paired_trajectories": 147
+}

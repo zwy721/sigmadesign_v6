@@ -1,0 +1,18 @@
+{
+  "index": 4,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "total_MiB": 81920,
+  "used_MiB": 1,
+  "util_percent": 0,
+  "source": "nvidia-smi",
+  "runtime_checked": true,
+  "device": "cuda:0",
+  "torch_version": "2.11.0+cu128",
+  "visible_count": 1,
+  "time": "2026-12-18T21:59:54+08:00",
+  "dtype": "float32",
+  "matmul_tf32": false,
+  "cudnn_tf32": false,
+  "training_steps": 0,
+  "uuid_matched": true
+}

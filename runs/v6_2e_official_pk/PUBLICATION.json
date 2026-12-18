@@ -1,0 +1,23 @@
+{
+  "source_manifest_sha256": "a612e0eb3a85770665658317a4615f296aaf113cae346e8757190e556c163d28",
+  "changed": {
+    "DEVICE.json": {
+      "original_sha256": "e00ae8832d0a625d1bd85d052f5cc30a2b735d608d8994515da65e838667475d",
+      "published_sha256": "52a6c2eb4698105621dcfbd7f24e812fcfb693e1ec9f5eef28bb2e5b3e23285c"
+    },
+    "code/env.sh": {
+      "original_sha256": "0dfd0fa0caeea4a722040d8a9b08debb11ddc7ae82eb66d6f8cc2761a0ae5760",
+      "published_sha256": "2c2b7c2e1729f25e3f208acd9b7c4cd8cc02b5b8f66a224bd249f63510aade80"
+    }
+  },
+  "excluded": {
+    "logs/analysis.log": "9e733d25bda8fc3b06904e4caecdfd23e749c9a2969af0bd18f176a87b281d58",
+    "logs/eval.log": "c9e0d64e2bf9acd7b66678fa0f6ef5cae88b93e2235b247ad8a60b2c054200fe",
+    "logs/exposure.log": "246a76c629848ad2f0a7baeb7b5d9cef0d2da4994dee2009f05ba149f1aad227"
+  },
+  "external": [
+    "upstream models and datasets",
+    "sampler archive and intermediate trajectories",
+    "cache files and local runtime"
+  ]
+}

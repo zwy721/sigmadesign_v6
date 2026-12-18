@@ -1,0 +1,7 @@
+/tmp/
+*.log
+*.pt
+*.sqlite*
+*.pkl*
+*.npz
+*.tmp

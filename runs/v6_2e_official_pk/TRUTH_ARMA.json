@@ -1,0 +1,4817 @@
+{
+  "0": {
+    "id": 0,
+    "ref_added": 2,
+    "occupied": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      9,
+      10,
+      13,
+      14,
+      22,
+      23
+    ],
+    "ring_occupied": 4,
+    "active": 9,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "1d6e308eccb925923c21b712c18b17ca8ca20ad0856360ccafb64c68f2bbaab5",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6980216874183034,
+      "intra_min": 2.217541643418535,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          12,
+          3,
+          4,
+          4
+        ],
+        [
+          17,
+          9,
+          3,
+          3
+        ],
+        [
+          17,
+          10,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.16376391255763914,
+      "sa": 4.8936298085379955,
+      "tanimoto": 0.6419753086419753,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6980216874183034,
+      "intra_min": 2.217541643418535,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          12,
+          3,
+          4,
+          4
+        ],
+        [
+          17,
+          9,
+          3,
+          3
+        ],
+        [
+          17,
+          10,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.16376391255763914,
+      "sa": 4.8936298085379955,
+      "tanimoto": 0.6419753086419753,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "2": {
+    "id": 2,
+    "ref_added": 3,
+    "occupied": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "7f1eff5829e64f89e6aebcb91ef699f654122577b751d85e5bb2c46ee75de186",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.857444143327502,
+      "intra_min": 2.1772955366807727,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          22,
+          12,
+          4,
+          4
+        ],
+        [
+          23,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.2800075473023003,
+      "sa": 4.420913342848278,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.857444143327502,
+      "intra_min": 2.1772955366807727,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          22,
+          12,
+          4,
+          4
+        ],
+        [
+          23,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.2800075473023003,
+      "sa": 4.420913342848278,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "3": {
+    "id": 3,
+    "ref_added": 2,
+    "occupied": [
+      2,
+      3
+    ],
+    "ring_occupied": 1,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "eda06cab6fcff358ee44e59f45895f4eeb44836ef497f68803355b833d9fe4c7",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.003755511481761,
+      "intra_min": 2.3220424030822753,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.6399695180465971,
+      "sa": 2.215980970216613,
+      "tanimoto": 0.42105263157894735,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.003755511481761,
+      "intra_min": 2.3220424030822753,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.6399695180465971,
+      "sa": 2.215980970216613,
+      "tanimoto": 0.42105263157894735,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "7": {
+    "id": 7,
+    "ref_added": 5,
+    "occupied": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      10,
+      11,
+      27,
+      28
+    ],
+    "ring_occupied": 5,
+    "active": 10,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "58c9c414df36cca9e0ad6e76cb953562ea651c033b4c297e16b1f64fbae5b5a9",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.498437092150196,
+      "intra_min": 2.1304478166032386,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          18,
+          11,
+          5,
+          5
+        ],
+        [
+          21,
+          15,
+          4,
+          4
+        ],
+        [
+          22,
+          16,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.21203053575321398,
+      "sa": 4.790646563320527,
+      "tanimoto": 0.6590909090909091,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.498437092150196,
+      "intra_min": 2.1304478166032386,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          18,
+          11,
+          5,
+          5
+        ],
+        [
+          22,
+          16,
+          4,
+          4
+        ],
+        [
+          21,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.21203053575321398,
+      "sa": 4.790646563320527,
+      "tanimoto": 0.6590909090909091,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "8": {
+    "id": 8,
+    "ref_added": 1,
+    "occupied": [],
+    "ring_occupied": 0,
+    "active": 6,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "97ba9535473a314539d1b33418209d2c6eb21cc9198b7f28129a8485b4e4ba6f",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.0269920372183288,
+      "intra_min": 2.1346560270526163,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.6817694051544364,
+      "sa": 3.106572330638607,
+      "tanimoto": 0.3076923076923077,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.0269920372183288,
+      "intra_min": 2.1346560270526163,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          4,
+          4
+        ],
+        [
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.6817694051544364,
+      "sa": 3.106572330638607,
+      "tanimoto": 0.3076923076923077,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "9": {
+    "id": 9,
+    "ref_added": 3,
+    "occupied": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      17
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "1e8547272d5f1d34d17df59c64eb3901a9a93a4e351fc8520f20a6f337ec43fa",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.708066376051212,
+      "intra_min": 2.1430749041732255,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          22,
+          12,
+          4,
+          4
+        ],
+        [
+          23,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.28079075856620245,
+      "sa": 4.125297661526227,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.708066376051212,
+      "intra_min": 2.1430749041732255,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          22,
+          12,
+          4,
+          4
+        ],
+        [
+          23,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.28079075856620245,
+      "sa": 4.125297661526227,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "11": {
+    "id": 11,
+    "ref_added": 3,
+    "occupied": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      21,
+      22
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "5e12b5142b68f3c874248d5fe91c22a9162dc7d1fbecc332e007bc20f83d6ae5",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6765137008685542,
+      "intra_min": 2.170136684603171,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          26,
+          12,
+          4,
+          4
+        ],
+        [
+          27,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.17864961308450333,
+      "sa": 4.629520266884418,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6765137008685542,
+      "intra_min": 2.170136684603171,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          26,
+          12,
+          4,
+          4
+        ],
+        [
+          27,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.17864961308450333,
+      "sa": 4.629520266884418,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "13": {
+    "id": 13,
+    "ref_added": 3,
+    "occupied": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "ring_occupied": 1,
+    "active": 4,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "8b1f14913ef338265a58700b98f5ed73ed10976fb0c0c8bc7b7d76631b450eef",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.8587037395842,
+      "intra_min": 2.41164528371653,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          11,
+          5,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7816927754143043,
+      "sa": 2.6822992967108483,
+      "tanimoto": 0.5,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.8587037395842,
+      "intra_min": 2.41164528371653,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          11,
+          5,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7816927754143043,
+      "sa": 2.6822992967108483,
+      "tanimoto": 0.5,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "16": {
+    "id": 16,
+    "ref_added": 1,
+    "occupied": [
+      1,
+      2,
+      4,
+      5,
+      10,
+      11,
+      17,
+      18
+    ],
+    "ring_occupied": 4,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "72ed07b49e8b8ad3c7cfef975aa8db0070fcf42dce52d1cdae7a195cb8b4fbc3",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.676589814338902,
+      "intra_min": 2.209092494632786,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          6,
+          1,
+          5,
+          5
+        ],
+        [
+          8,
+          3,
+          5,
+          5
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5184591822980457,
+      "sa": 4.326582213215158,
+      "tanimoto": 0.746031746031746,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.676589814338902,
+      "intra_min": 2.209092494632786,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          6,
+          1,
+          5,
+          5
+        ],
+        [
+          8,
+          3,
+          5,
+          5
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5184591822980457,
+      "sa": 4.326582213215158,
+      "tanimoto": 0.746031746031746,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "17": {
+    "id": 17,
+    "ref_added": 3,
+    "occupied": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "8347e46182115280b021468539e9475c50becb24905e3f989e7fdda2324bad82",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7878996559186855,
+      "intra_min": 2.181653878475187,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          18,
+          12,
+          4,
+          4
+        ],
+        [
+          19,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.3901785445724403,
+      "sa": 3.8048894493072236,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7878996559186855,
+      "intra_min": 2.181653878475187,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          18,
+          12,
+          4,
+          4
+        ],
+        [
+          19,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.3901785445724403,
+      "sa": 3.8048894493072236,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "18": {
+    "id": 18,
+    "ref_added": 2,
+    "occupied": [
+      3,
+      4,
+      5,
+      6,
+      10,
+      11,
+      18,
+      19
+    ],
+    "ring_occupied": 4,
+    "active": 9,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "88eb6b75663e70408299553d9071515f681e609929966c1427a2a82131322438",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.749500941926185,
+      "intra_min": 2.2149623703866634,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          14,
+          5,
+          4,
+          4
+        ],
+        [
+          21,
+          10,
+          4,
+          4
+        ],
+        [
+          22,
+          12,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.19702576908628108,
+      "sa": 4.116275064264778,
+      "tanimoto": 0.8269230769230769,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.749500941926185,
+      "intra_min": 2.2149623703866634,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          22,
+          12,
+          4,
+          4
+        ],
+        [
+          21,
+          10,
+          4,
+          4
+        ],
+        [
+          14,
+          5,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.19702576908628108,
+      "sa": 4.116275064264778,
+      "tanimoto": 0.8269230769230769,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "23": {
+    "id": 23,
+    "ref_added": 2,
+    "occupied": [
+      1,
+      2,
+      4,
+      5,
+      10,
+      11
+    ],
+    "ring_occupied": 2,
+    "active": 4,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "c96b1ae7ef353ce4dd0729a440330c5afeee0d06a56536cab1d0008b9cb57c49",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 1,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.782483387201694,
+      "intra_min": 2.168673835551387,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          7,
+          2,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7313527649159615,
+      "sa": 1.8690149199296204,
+      "tanimoto": 0.5789473684210527,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 1,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.782483387201694,
+      "intra_min": 2.168673835551387,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          7,
+          2,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7313527649159615,
+      "sa": 1.8690149199296204,
+      "tanimoto": 0.5789473684210527,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "24": {
+    "id": 24,
+    "ref_added": 5,
+    "occupied": [
+      1,
+      2,
+      3,
+      4,
+      7
+    ],
+    "ring_occupied": 1,
+    "active": 26,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "5f196a6bcf0de45f9f83a267772a70d75b7ad55529782a0727c0e3cedf2b651a",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 5,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.0098381185944802,
+      "intra_min": 2.2874103628009954,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          12,
+          8,
+          4,
+          4
+        ],
+        [
+          15,
+          12,
+          4,
+          4
+        ],
+        [
+          16,
+          15,
+          4,
+          4
+        ],
+        [
+          19,
+          20,
+          3,
+          3
+        ],
+        [
+          23,
+          26,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5396325132302962,
+      "sa": 4.741050054802356,
+      "tanimoto": 0.5573770491803278,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 5,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.0098381185944802,
+      "intra_min": 2.2874103628009954,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          23,
+          26,
+          3,
+          3
+        ],
+        [
+          19,
+          20,
+          3,
+          3
+        ],
+        [
+          16,
+          15,
+          4,
+          4
+        ],
+        [
+          12,
+          8,
+          4,
+          4
+        ],
+        [
+          15,
+          12,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5396325132302962,
+      "sa": 4.741050054802356,
+      "tanimoto": 0.5573770491803278,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "26": {
+    "id": 26,
+    "ref_added": 2,
+    "occupied": [
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      18,
+      19,
+      22
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "f108c7625d817b905bce0a906c94c8a94dc8cff98b4b9e981093c9a507eaef2f",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.410265321747875,
+      "intra_min": 2.142178603695525,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          3,
+          2,
+          5,
+          5
+        ],
+        [
+          27,
+          12,
+          4,
+          4
+        ],
+        [
+          28,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.16583467811230518,
+      "sa": 4.83142436793604,
+      "tanimoto": 0.734375,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.410265321747875,
+      "intra_min": 2.142178603695525,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          28,
+          15,
+          4,
+          4
+        ],
+        [
+          27,
+          12,
+          4,
+          4
+        ],
+        [
+          3,
+          2,
+          5,
+          5
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.16583467811230518,
+      "sa": 4.83142436793604,
+      "tanimoto": 0.734375,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "28": {
+    "id": 28,
+    "ref_added": 1,
+    "occupied": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      12
+    ],
+    "ring_occupied": 3,
+    "active": 3,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "fc37289959298e22d9a49313e0c8d6612d147fdd7253de43d1670f3d562ce1ba",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.486290752606905,
+      "intra_min": 2.2208389707569065,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7663790980522873,
+      "sa": 1.8855897792166747,
+      "tanimoto": 0.625,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.486290752606905,
+      "intra_min": 2.2208389707569065,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7663790980522873,
+      "sa": 1.8855897792166747,
+      "tanimoto": 0.625,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "29": {
+    "id": 29,
+    "ref_added": 4,
+    "occupied": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "ring_occupied": 2,
+    "active": 8,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "2aa395a470aa593cbcc405c1b9f043c79315737264ee7370827971903b31060a",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.8125154675472426,
+      "intra_min": 2.458766786507918,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5457215440056212,
+      "sa": 3.6810174653997327,
+      "tanimoto": 0.4,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.8125154675472426,
+      "intra_min": 2.458766786507918,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5457215440056212,
+      "sa": 3.6810174653997327,
+      "tanimoto": 0.4,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "32": {
+    "id": 32,
+    "ref_added": 1,
+    "occupied": [
+      1,
+      2,
+      5,
+      6,
+      10,
+      11
+    ],
+    "ring_occupied": 1,
+    "active": 5,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "014aa0519f817a6e26f6a78d3dd8c2180a63b645f8afd17d7019e51f6aad63da",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 1,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.8763918129872192,
+      "intra_min": 2.2373451652476035,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          14,
+          3,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.6748514384359331,
+      "sa": 1.8073754259919141,
+      "tanimoto": 0.7631578947368421,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 1,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.8763918129872192,
+      "intra_min": 2.2373451652476035,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          14,
+          3,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.6748514384359331,
+      "sa": 1.8073754259919141,
+      "tanimoto": 0.7631578947368421,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "37": {
+    "id": 37,
+    "ref_added": 3,
+    "occupied": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      17,
+      21,
+      22
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "037c91c1e4157fa8fdccc453bfa88fc07c6137ea5bee350a8a1a93ed45f85461",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7601188571329467,
+      "intra_min": 2.148748885213056,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          26,
+          12,
+          4,
+          4
+        ],
+        [
+          27,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.20070557378511292,
+      "sa": 4.52520200923845,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7601188571329467,
+      "intra_min": 2.148748885213056,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          26,
+          12,
+          4,
+          4
+        ],
+        [
+          27,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.20070557378511292,
+      "sa": 4.52520200923845,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "38": {
+    "id": 38,
+    "ref_added": 1,
+    "occupied": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "c5c4c6e972d2623099064d58eaa9febadccb5734ad275fb88ef524528f9e11ab",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.980469284410926,
+      "intra_min": 2.2788264110160705,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          6,
+          7,
+          4,
+          4
+        ],
+        [
+          6,
+          8,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.46397063603405536,
+      "sa": 4.339501635259689,
+      "tanimoto": 0.6296296296296297,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.980469284410926,
+      "intra_min": 2.2788264110160705,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          6,
+          8,
+          4,
+          4
+        ],
+        [
+          6,
+          7,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.46397063603405536,
+      "sa": 4.339501635259689,
+      "tanimoto": 0.6296296296296297,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "41": {
+    "id": 41,
+    "ref_added": 2,
+    "occupied": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      10,
+      11
+    ],
+    "ring_occupied": 3,
+    "active": 8,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "629e2178c84a60ee28966d029b7f3c648cdb399045f2b208705462b315dbb58c",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7947639155768775,
+      "intra_min": 2.1880207649942376,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.8315574787092685,
+      "sa": 3.1836113127398615,
+      "tanimoto": 0.5166666666666667,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7947639155768775,
+      "intra_min": 2.1880207649942376,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.8315574787092685,
+      "sa": 3.1836113127398615,
+      "tanimoto": 0.5166666666666667,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "44": {
+    "id": 44,
+    "ref_added": 3,
+    "occupied": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      17
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "78281985d6f834dfc652d806891d530cb2383050691f60cfa6a99f6eeab4d0d8",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7972906457674163,
+      "intra_min": 2.0286712608868944,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          22,
+          12,
+          4,
+          4
+        ],
+        [
+          23,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.28079075856620245,
+      "sa": 4.125297661526227,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7972906457674163,
+      "intra_min": 2.0286712608868944,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          23,
+          15,
+          4,
+          4
+        ],
+        [
+          22,
+          12,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.28079075856620245,
+      "sa": 4.125297661526227,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "46": {
+    "id": 46,
+    "ref_added": 3,
+    "occupied": [
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      16
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "5775d668d90eb04f6fa640f418898afc4783e444540898f1771f649589003359",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7988595479166936,
+      "intra_min": 2.126987192933278,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          21,
+          10,
+          4,
+          4
+        ],
+        [
+          22,
+          13,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.2288217173802912,
+      "sa": 4.2604286605784765,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7988595479166936,
+      "intra_min": 2.126987192933278,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          22,
+          13,
+          4,
+          4
+        ],
+        [
+          21,
+          10,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.2288217173802912,
+      "sa": 4.2604286605784765,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "51": {
+    "id": 51,
+    "ref_added": 3,
+    "occupied": [
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "b82a404387d2e6272b35a3178cd08e2d5576f3a9ff93746a49435a58b1026e92",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 4,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.784153572289115,
+      "intra_min": 2.173019659349334,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          27,
+          12,
+          4,
+          4
+        ],
+        [
+          28,
+          14,
+          4,
+          4
+        ],
+        [
+          28,
+          15,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.16002290859519358,
+      "sa": 4.5331554334243105,
+      "tanimoto": 0.7534246575342466,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 4,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.784153572289115,
+      "intra_min": 2.173019659349334,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          27,
+          12,
+          4,
+          4
+        ],
+        [
+          28,
+          15,
+          4,
+          4
+        ],
+        [
+          28,
+          14,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.16002290859519358,
+      "sa": 4.5331554334243105,
+      "tanimoto": 0.7534246575342466,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "52": {
+    "id": 52,
+    "ref_added": 2,
+    "occupied": [
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      13
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "1ad53ffc6700e273af25ff164e82a9decaf7ce71a7bee50ba0ca37db15937b6e",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7158362166450636,
+      "intra_min": 2.223435327929365,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          18,
+          7,
+          4,
+          4
+        ],
+        [
+          19,
+          10,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.26857460743939654,
+      "sa": 4.097458561882666,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7158362166450636,
+      "intra_min": 2.223435327929365,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          19,
+          10,
+          4,
+          4
+        ],
+        [
+          18,
+          7,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.26857460743939654,
+      "sa": 4.097458561882666,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "53": {
+    "id": 53,
+    "ref_added": 4,
+    "occupied": [
+      4,
+      5,
+      6,
+      7,
+      11,
+      12,
+      13,
+      14
+    ],
+    "ring_occupied": 4,
+    "active": 12,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "1dcdb76e681b7b016992ee018eb19a3afccad11837d792fff1658a15d61636d2",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.799205025033897,
+      "intra_min": 2.350305830530187,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          16,
+          12,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7061604389049946,
+      "sa": 2.419118543868951,
+      "tanimoto": 0.574468085106383,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.799205025033897,
+      "intra_min": 2.350305830530187,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          16,
+          12,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          5,
+          5
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7061604389049946,
+      "sa": 2.419118543868951,
+      "tanimoto": 0.574468085106383,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "54": {
+    "id": 54,
+    "ref_added": 4,
+    "occupied": [
+      4,
+      5,
+      6,
+      7,
+      11,
+      12,
+      13,
+      14
+    ],
+    "ring_occupied": 4,
+    "active": 11,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "7e2c84a2269fda464a7c5f102e963b00707ed7c9fcda869c932a77adca290998",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.776159521729613,
+      "intra_min": 2.326845802428509,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          16,
+          12,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7281798153761219,
+      "sa": 2.6324666207920266,
+      "tanimoto": 0.5625,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.776159521729613,
+      "intra_min": 2.326845802428509,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          16,
+          12,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7281798153761219,
+      "sa": 2.6324666207920266,
+      "tanimoto": 0.5625,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "57": {
+    "id": 57,
+    "ref_added": 2,
+    "occupied": [
+      4,
+      5,
+      6,
+      10,
+      11,
+      13,
+      14,
+      16,
+      17
+    ],
+    "ring_occupied": 4,
+    "active": 13,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "82ef6caf06dddd0ad9cf4e9bb3d54d066c5e03e5b10d691139a2b6c83715c58f",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 6,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.696083912893654,
+      "intra_min": 2.296488789709416,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          8,
+          8,
+          3,
+          3
+        ],
+        [
+          19,
+          14,
+          2,
+          2
+        ],
+        [
+          21,
+          16,
+          5,
+          5
+        ],
+        [
+          23,
+          18,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.40058145370859916,
+      "sa": 3.8946622535588222,
+      "tanimoto": 0.3717948717948718,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 6,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.696083912893654,
+      "intra_min": 2.296488789709416,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          21,
+          16,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          19,
+          14,
+          2,
+          2
+        ],
+        [
+          23,
+          18,
+          3,
+          3
+        ],
+        [
+          8,
+          8,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.40058145370859916,
+      "sa": 3.8946622535588222,
+      "tanimoto": 0.3717948717948718,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "58": {
+    "id": 58,
+    "ref_added": 1,
+    "occupied": [
+      1,
+      3
+    ],
+    "ring_occupied": 1,
+    "active": 11,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "87346bb88d135c5ef1010ce4e29f041a1d4717699e1608b5e13c42c06fdcd761",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7955526762839464,
+      "intra_min": 2.1763869781565477,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7064965108933827,
+      "sa": 4.324247135729403,
+      "tanimoto": 0.6666666666666666,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7955526762839464,
+      "intra_min": 2.1763869781565477,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.7064965108933827,
+      "sa": 4.324247135729403,
+      "tanimoto": 0.6666666666666666,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "59": {
+    "id": 59,
+    "ref_added": 3,
+    "occupied": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      15,
+      16,
+      17
+    ],
+    "ring_occupied": 3,
+    "active": 6,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "4dd1dba142f713915f1835777df04d17e61aded652c10c4f5c9e42b414bf7d95",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7104049128844516,
+      "intra_min": 2.2614882507273153,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          20,
+          9,
+          3,
+          3
+        ],
+        [
+          22,
+          11,
+          5,
+          5
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.4448215304433917,
+      "sa": 4.023686406536866,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7104049128844516,
+      "intra_min": 2.2614882507273153,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          20,
+          9,
+          3,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          22,
+          11,
+          5,
+          5
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.4448215304433917,
+      "sa": 4.023686406536866,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "60": {
+    "id": 60,
+    "ref_added": 3,
+    "occupied": [
+      1,
+      2,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      17
+    ],
+    "ring_occupied": 4,
+    "active": 6,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "c45fc76e2899f4ae3aa4ea829c7104c1cc40d50ffd2be043c4096954a3f8cd9c",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6605983806399442,
+      "intra_min": 2.145419523085744,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          4,
+          2,
+          5,
+          5
+        ],
+        [
+          22,
+          10,
+          4,
+          4
+        ],
+        [
+          23,
+          13,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.16032252098369168,
+      "sa": 4.256094463472543,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6605983806399442,
+      "intra_min": 2.145419523085744,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          22,
+          10,
+          4,
+          4
+        ],
+        [
+          23,
+          13,
+          4,
+          4
+        ],
+        [
+          4,
+          2,
+          5,
+          5
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.16032252098369168,
+      "sa": 4.256094463472543,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "61": {
+    "id": 61,
+    "ref_added": 3,
+    "occupied": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "ring_occupied": 2,
+    "active": 10,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "06ad1ff6993df792701774aeae8510cbc03dce26fe36ef25fddfaa80eb2e25e7",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 5,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.037561841757145,
+      "intra_min": 2.389104568295478,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          7,
+          5,
+          2,
+          2
+        ],
+        [
+          8,
+          6,
+          4,
+          4
+        ],
+        [
+          9,
+          7,
+          4,
+          4
+        ],
+        [
+          12,
+          10,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5883299601143914,
+      "sa": 2.39731610328783,
+      "tanimoto": 0.175,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 5,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.037561841757145,
+      "intra_min": 2.389104568295478,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          8,
+          6,
+          4,
+          4
+        ],
+        [
+          7,
+          5,
+          2,
+          2
+        ],
+        [
+          9,
+          7,
+          4,
+          4
+        ],
+        [
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          12,
+          10,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5883299601143914,
+      "sa": 2.39731610328783,
+      "tanimoto": 0.175,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "64": {
+    "id": 64,
+    "ref_added": 3,
+    "occupied": [
+      1,
+      3
+    ],
+    "ring_occupied": 1,
+    "active": 9,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "585c36c3f49aaaa11dbe44d88a4c650f16b4db33f5ddeb5c3e6d86365adad282",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 4,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7109067039146986,
+      "intra_min": 2.222084170361052,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          4,
+          1,
+          3,
+          3
+        ],
+        [
+          6,
+          4,
+          4,
+          4
+        ],
+        [
+          7,
+          7,
+          4,
+          4
+        ],
+        [
+          8,
+          8,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.41733098800328117,
+      "sa": 3.9280612764629277,
+      "tanimoto": 0.3939393939393939,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 4,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7109067039146986,
+      "intra_min": 2.222084170361052,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          6,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          1,
+          3,
+          3
+        ],
+        [
+          7,
+          7,
+          4,
+          4
+        ],
+        [
+          8,
+          8,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.41733098800328117,
+      "sa": 3.9280612764629277,
+      "tanimoto": 0.3939393939393939,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "67": {
+    "id": 67,
+    "ref_added": 2,
+    "occupied": [
+      1,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      13
+    ],
+    "ring_occupied": 2,
+    "active": 4,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "cf3041731c31097b7591715ef21ecad96ce6aaad86439d4d416ab9d1bba93d50",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6680367977377357,
+      "intra_min": 2.2989975950561905,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          18,
+          4,
+          4,
+          4
+        ],
+        [
+          19,
+          5,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.22815372565556974,
+      "sa": 4.288858055520153,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6680367977377357,
+      "intra_min": 2.2989975950561905,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          19,
+          5,
+          4,
+          4
+        ],
+        [
+          18,
+          4,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.22815372565556974,
+      "sa": 4.288858055520153,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "69": {
+    "id": 69,
+    "ref_added": 1,
+    "occupied": [
+      2,
+      4
+    ],
+    "ring_occupied": 1,
+    "active": 4,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "c8cabdf8a25ffbd89616543a52b747c1deb965db76584b80f37512fd2408aa1e",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 1,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.9812698861121207,
+      "intra_min": 2.310277299716138,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          6,
+          2,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.6414636745874842,
+      "sa": 1.918471105527999,
+      "tanimoto": 0.65625,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 1,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.9812698861121207,
+      "intra_min": 2.310277299716138,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          6,
+          2,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.6414636745874842,
+      "sa": 1.918471105527999,
+      "tanimoto": 0.65625,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "70": {
+    "id": 70,
+    "ref_added": 1,
+    "occupied": [
+      1,
+      4,
+      5,
+      11,
+      14,
+      15,
+      18,
+      19,
+      20
+    ],
+    "ring_occupied": 6,
+    "active": 27,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "2ca6298e46490c630cbcb94b6a740bc06268717d793947b32da6732020e95447",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 1,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.020527384222672,
+      "intra_min": 2.1597209263314188,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          8,
+          3,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5327115508294472,
+      "sa": 2.2176113959100885,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 1,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.020527384222672,
+      "intra_min": 2.1597209263314188,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          8,
+          3,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5327115508294472,
+      "sa": 2.2176113959100885,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "72": {
+    "id": 72,
+    "ref_added": 1,
+    "occupied": [
+      6,
+      7,
+      8,
+      11,
+      12,
+      13,
+      16,
+      17,
+      20,
+      21
+    ],
+    "ring_occupied": 6,
+    "active": 24,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "dced6c37c44f6c2a6ccff7c98a7ccc8280f84bf58b56329bacbe676c22fd4ab7",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.860100966244506,
+      "intra_min": 2.2314972795695964,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          3,
+          4,
+          4,
+          4
+        ],
+        [
+          15,
+          15,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.4418667602805133,
+      "sa": 4.239968578407854,
+      "tanimoto": 0.5543478260869565,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.860100966244506,
+      "intra_min": 2.2314972795695964,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          3,
+          4,
+          4,
+          4
+        ],
+        [
+          15,
+          15,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.4418667602805133,
+      "sa": 4.239968578407854,
+      "tanimoto": 0.5543478260869565,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "73": {
+    "id": 73,
+    "ref_added": 1,
+    "occupied": [
+      1,
+      2,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13,
+      15,
+      16,
+      22
+    ],
+    "ring_occupied": 6,
+    "active": 16,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "bb7d0f48bb12383e2b5c45a5c71da5af9bcbd7cf7dc79ec6555b84b35e1a2225",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.1079509653584463,
+      "intra_min": 2.2113349093783525,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.4843223088243682,
+      "sa": 2.148373653065912,
+      "tanimoto": 0.7586206896551724,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 0,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 3.1079509653584463,
+      "intra_min": 2.2113349093783525,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.4843223088243682,
+      "sa": 2.148373653065912,
+      "tanimoto": 0.7586206896551724,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "75": {
+    "id": 75,
+    "ref_added": 3,
+    "occupied": [
+      1,
+      2,
+      3,
+      4,
+      10
+    ],
+    "ring_occupied": 2,
+    "active": 10,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "e4995534b3c94f52527d4b3cd630335c78edb34274d1421a630c2373c19c466a",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 5,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.651859083815797,
+      "intra_min": 2.344321594692253,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          7,
+          3,
+          1,
+          1
+        ],
+        [
+          8,
+          4,
+          3,
+          3
+        ],
+        [
+          12,
+          8,
+          4,
+          4
+        ],
+        [
+          13,
+          9,
+          4,
+          4
+        ],
+        [
+          14,
+          10,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.4603986169268209,
+      "sa": 2.329581272254032,
+      "tanimoto": 0.37777777777777777,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 5,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.651859083815797,
+      "intra_min": 2.344321594692253,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          13,
+          9,
+          4,
+          4
+        ],
+        [
+          12,
+          8,
+          4,
+          4
+        ],
+        [
+          14,
+          10,
+          4,
+          4
+        ],
+        [
+          8,
+          4,
+          3,
+          3
+        ],
+        [
+          7,
+          3,
+          1,
+          1
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.4603986169268209,
+      "sa": 2.329581272254032,
+      "tanimoto": 0.37777777777777777,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "76": {
+    "id": 76,
+    "ref_added": 3,
+    "occupied": [
+      2,
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      19,
+      20,
+      23,
+      24
+    ],
+    "ring_occupied": 7,
+    "active": 16,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "2c9da821304bcc14c3f00e365239b9bea32b678505f93cf908452355e41f4b69",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 4,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.8911745009172134,
+      "intra_min": 2.218096095385459,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          6,
+          5,
+          5,
+          5
+        ],
+        [
+          12,
+          8,
+          1,
+          1
+        ],
+        [
+          16,
+          12,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.3972376767342504,
+      "sa": 2.781590227038402,
+      "tanimoto": 0.6172839506172839,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 4,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.8911745009172134,
+      "intra_min": 2.218096095385459,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          6,
+          5,
+          5,
+          5
+        ],
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          12,
+          8,
+          1,
+          1
+        ],
+        [
+          16,
+          12,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.3972376767342504,
+      "sa": 2.781590227038402,
+      "tanimoto": 0.6172839506172839,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "78": {
+    "id": 78,
+    "ref_added": 5,
+    "occupied": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      16,
+      17
+    ],
+    "ring_occupied": 5,
+    "active": 10,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "606baa793dfd107d2e0abb10d9902667b86e8d93d537976c22583d49f5ba8e66",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 5,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7997285128079366,
+      "intra_min": 2.263634802055664,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          13,
+          8,
+          4,
+          4
+        ],
+        [
+          14,
+          10,
+          4,
+          4
+        ],
+        [
+          15,
+          12,
+          4,
+          4
+        ],
+        [
+          20,
+          15,
+          4,
+          4
+        ],
+        [
+          20,
+          16,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.21166491883913088,
+      "sa": 4.721172629623796,
+      "tanimoto": 0.509090909090909,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 5,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7997285128079366,
+      "intra_min": 2.263634802055664,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          14,
+          10,
+          4,
+          4
+        ],
+        [
+          15,
+          12,
+          4,
+          4
+        ],
+        [
+          13,
+          8,
+          4,
+          4
+        ],
+        [
+          20,
+          15,
+          4,
+          4
+        ],
+        [
+          20,
+          16,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.21166491883913088,
+      "sa": 4.721172629623796,
+      "tanimoto": 0.509090909090909,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "79": {
+    "id": 79,
+    "ref_added": 2,
+    "occupied": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12,
+      13
+    ],
+    "ring_occupied": 2,
+    "active": 10,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "17ecb8d178d47b8c91c9e680f399b14073bae3302e5d52cbe89fc6e8e3cd5fad",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.8561217393285623,
+      "intra_min": 2.2371951059988775,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          7,
+          3,
+          4,
+          4
+        ],
+        [
+          8,
+          4,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5031075138837579,
+      "sa": 1.9623620819706318,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 2,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.8561217393285623,
+      "intra_min": 2.2371951059988775,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          7,
+          3,
+          4,
+          4
+        ],
+        [
+          8,
+          4,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5031075138837579,
+      "sa": 1.9623620819706318,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "81": {
+    "id": 81,
+    "ref_added": 10,
+    "occupied": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      21,
+      22,
+      25,
+      26,
+      29,
+      30
+    ],
+    "ring_occupied": 10,
+    "active": 20,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "8c00677c28553f5b4388005a83fc0f915dbad5f2c88b0e75c946c4c7f7c1a0e3",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 12,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6567984166769,
+      "intra_min": 2.3351802569269977,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          7,
+          4,
+          4,
+          4
+        ],
+        [
+          7,
+          5,
+          4,
+          4
+        ],
+        [
+          8,
+          6,
+          4,
+          4
+        ],
+        [
+          13,
+          12,
+          4,
+          4
+        ],
+        [
+          13,
+          13,
+          4,
+          4
+        ],
+        [
+          17,
+          17,
+          4,
+          4
+        ],
+        [
+          18,
+          18,
+          4,
+          4
+        ],
+        [
+          18,
+          19,
+          4,
+          4
+        ],
+        [
+          19,
+          21,
+          4,
+          4
+        ],
+        [
+          32,
+          28,
+          4,
+          4
+        ],
+        [
+          32,
+          29,
+          4,
+          4
+        ],
+        [
+          33,
+          30,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.09412861903846022,
+      "sa": 6.3514232730466045,
+      "tanimoto": 0.23529411764705882,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 12,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6567984166769,
+      "intra_min": 2.3351802569269977,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          33,
+          30,
+          4,
+          4
+        ],
+        [
+          32,
+          29,
+          4,
+          4
+        ],
+        [
+          17,
+          17,
+          4,
+          4
+        ],
+        [
+          13,
+          12,
+          4,
+          4
+        ],
+        [
+          8,
+          6,
+          4,
+          4
+        ],
+        [
+          13,
+          13,
+          4,
+          4
+        ],
+        [
+          32,
+          28,
+          4,
+          4
+        ],
+        [
+          7,
+          4,
+          4,
+          4
+        ],
+        [
+          7,
+          5,
+          4,
+          4
+        ],
+        [
+          19,
+          21,
+          4,
+          4
+        ],
+        [
+          18,
+          19,
+          4,
+          4
+        ],
+        [
+          18,
+          18,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.09412861903846022,
+      "sa": 6.3514232730466045,
+      "tanimoto": 0.23529411764705882,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "82": {
+    "id": 82,
+    "ref_added": 2,
+    "occupied": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      13,
+      14
+    ],
+    "ring_occupied": 2,
+    "active": 13,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "e05d03babdae6b4a8872eb5518e2db59961b6b486238ce014fd270e96d3e15ec",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 1,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7255945604315235,
+      "intra_min": 2.2795647639884593,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          8,
+          3,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5378963349417893,
+      "sa": 2.901879501196083,
+      "tanimoto": 0.47761194029850745,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 1,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7255945604315235,
+      "intra_min": 2.2795647639884593,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          8,
+          3,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5378963349417893,
+      "sa": 2.901879501196083,
+      "tanimoto": 0.47761194029850745,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "84": {
+    "id": 84,
+    "ref_added": 2,
+    "occupied": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      15,
+      19,
+      20
+    ],
+    "ring_occupied": 3,
+    "active": 8,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "25a18b7532ac48960a6f091013093543288bd45f353c81605e544d4d8d5ffc33",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.861833933344488,
+      "intra_min": 2.160842587321088,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          1,
+          3,
+          3
+        ],
+        [
+          11,
+          6,
+          2,
+          2
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.4709295405258049,
+      "sa": 3.968146485433934,
+      "tanimoto": 0.7884615384615384,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.861833933344488,
+      "intra_min": 2.160842587321088,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          11,
+          6,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          3,
+          3
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.4709295405258049,
+      "sa": 3.968146485433934,
+      "tanimoto": 0.7884615384615384,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "85": {
+    "id": 85,
+    "ref_added": 3,
+    "occupied": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      9,
+      10,
+      12,
+      13
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "ef1935cc3f5283cca294864b2717bc9023838abcb7c4efa31a2cd4cd7c12df76",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.804081592488638,
+      "intra_min": 2.128747482483079,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          17,
+          7,
+          5,
+          5
+        ],
+        [
+          22,
+          13,
+          4,
+          4
+        ],
+        [
+          23,
+          14,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.29781111034277896,
+      "sa": 4.744548196036557,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.804081592488638,
+      "intra_min": 2.128747482483079,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          17,
+          7,
+          5,
+          5
+        ],
+        [
+          23,
+          14,
+          4,
+          4
+        ],
+        [
+          22,
+          13,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.29781111034277896,
+      "sa": 4.744548196036557,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "88": {
+    "id": 88,
+    "ref_added": 4,
+    "occupied": [
+      3,
+      4
+    ],
+    "ring_occupied": 2,
+    "active": 10,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "b99451eb1053ef6f414c826de06fe2dea4c651b151411cbed5dd4830e7d2fc6b",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 4,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6423452461400534,
+      "intra_min": 2.3624548787442134,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          7,
+          6,
+          4,
+          4
+        ],
+        [
+          8,
+          7,
+          4,
+          4
+        ],
+        [
+          12,
+          11,
+          4,
+          4
+        ],
+        [
+          13,
+          12,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5106223467843569,
+      "sa": 2.426348925471956,
+      "tanimoto": 0.43478260869565216,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 4,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6423452461400534,
+      "intra_min": 2.3624548787442134,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          7,
+          6,
+          4,
+          4
+        ],
+        [
+          8,
+          7,
+          4,
+          4
+        ],
+        [
+          13,
+          12,
+          4,
+          4
+        ],
+        [
+          12,
+          11,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.5106223467843569,
+      "sa": 2.426348925471956,
+      "tanimoto": 0.43478260869565216,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "91": {
+    "id": 91,
+    "ref_added": 3,
+    "occupied": [
+      6,
+      7
+    ],
+    "ring_occupied": 1,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "ffd4b2d6c2b52c9f92e1c7b2d880845b58b4fb490d9f0fe5e485a0614fecf88c",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.203335619827924,
+      "intra_min": 2.1670593411502064,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          9,
+          7,
+          4,
+          4
+        ],
+        [
+          9,
+          8,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.350275745028042,
+      "sa": 4.962599278138143,
+      "tanimoto": 0.24489795918367346,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.203335619827924,
+      "intra_min": 2.1670593411502064,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          9,
+          8,
+          4,
+          4
+        ],
+        [
+          9,
+          7,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.350275745028042,
+      "sa": 4.962599278138143,
+      "tanimoto": 0.24489795918367346,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  },
+  "93": {
+    "id": 93,
+    "ref_added": 3,
+    "occupied": [
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      16,
+      20,
+      21
+    ],
+    "ring_occupied": 3,
+    "active": 7,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "e88beda75cf902fab780312f178a0f11868d3ba57e214533ad14078557030436",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7660959074092646,
+      "intra_min": 2.1565105025633406,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          25,
+          10,
+          4,
+          4
+        ],
+        [
+          26,
+          13,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.17056713242838403,
+      "sa": 4.64459251273242,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 3,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.7660959074092646,
+      "intra_min": 2.1565105025633406,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          0,
+          0,
+          5,
+          5
+        ],
+        [
+          26,
+          13,
+          4,
+          4
+        ],
+        [
+          25,
+          10,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.17056713242838403,
+      "sa": 4.64459251273242,
+      "tanimoto": 1.0,
+      "exact_2d": 1,
+      "exact": 1
+    }
+  },
+  "94": {
+    "id": 94,
+    "ref_added": 3,
+    "occupied": [
+      1,
+      3,
+      6,
+      7,
+      8,
+      10,
+      11
+    ],
+    "ring_occupied": 4,
+    "active": 10,
+    "chiral_nonzero": 0,
+    "occupied_edits": 0,
+    "logits_sha256": "5449047866e8eddfd23c7bc2bc7169612edfd59a235be65ac7cac368375671db",
+    "raw": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 6,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6897802558795942,
+      "intra_min": 2.0721280786961076,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          13,
+          7,
+          4,
+          4
+        ],
+        [
+          13,
+          8,
+          4,
+          4
+        ],
+        [
+          14,
+          9,
+          4,
+          4
+        ],
+        [
+          14,
+          10,
+          4,
+          4
+        ],
+        [
+          15,
+          11,
+          4,
+          4
+        ],
+        [
+          15,
+          12,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.16311467860132162,
+      "sa": 4.00446003579966,
+      "tanimoto": 0.52,
+      "exact_2d": 0,
+      "exact": 0
+    },
+    "gated": {
+      "valid": 1,
+      "sanitize": "SANITIZE_NONE",
+      "attached": 6,
+      "fallbacks": 0,
+      "ambiguous_placements": 0,
+      "protein_min": 2.6897802558795942,
+      "intra_min": 2.0721280786961076,
+      "protein_clash": 0,
+      "intra_clash": 0,
+      "new_protein_clash": 0,
+      "new_intra_clash": 0,
+      "physical_final": 1,
+      "edits": [
+        [
+          15,
+          11,
+          4,
+          4
+        ],
+        [
+          13,
+          7,
+          4,
+          4
+        ],
+        [
+          14,
+          10,
+          4,
+          4
+        ],
+        [
+          15,
+          12,
+          4,
+          4
+        ],
+        [
+          14,
+          9,
+          4,
+          4
+        ],
+        [
+          13,
+          8,
+          4,
+          4
+        ]
+      ],
+      "rejections": [],
+      "e2e_success": 1,
+      "qed": 0.16311467860132162,
+      "sa": 4.00446003579966,
+      "tanimoto": 0.52,
+      "exact_2d": 0,
+      "exact": 0
+    }
+  }
+}
