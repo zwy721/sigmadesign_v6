@@ -1,0 +1,14 @@
+{
+  "when": "2026-12-19T15:54:56+08:00",
+  "snapshot": "a8be917a0a072645ebee3179b3c7baac835fdb7bc90744bfb93895130445ac21",
+  "from_lock": "c93a69676c8f93e433afd6ff917616ed9594312a5b51e12231233cbb763bcfb6",
+  "source": "incident_null_dispatch",
+  "cause": "Added requires_grad_(False) to Stage 3, changing the operator for the stride-zero Null expansion in linear projections.",
+  "scope": "Stage 3 proposer eval and sampling only. Restore v6-4a eval with torch.no_grad. Retain no gradient and parameter identity checks. No other model, no optimizer. Recheck entire Stage 3 from start.",
+  "strict": "Existing Python scalar equality for every historical NLL, all partitions and all conditions. No epsilon, no skip.",
+  "training": "60578c9533794d80282028dd1b8f7d2f5d5dc26fcc7713208838b7f907abbfb0",
+  "config": "7e3ae6598908131324b33fa80ac5cfd23cc410877a814d0334dca55690859f6b",
+  "code_before": "b8e17f39ebb912d777e91466f922fc4d34f7e15076daf02ada74a82d0d4a1b57",
+  "code_after": "a2d9ad853af1b34224d3ebd86e3d13c9f4abad9c54fc8e35e3b2a61bee710305",
+  "authorization": "Prior permission for isolated code corrections with separate archival and identical gates."
+}

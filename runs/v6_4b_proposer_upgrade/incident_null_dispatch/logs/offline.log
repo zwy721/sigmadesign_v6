@@ -1,0 +1,23 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:52:45+08:00', 'message': '复核四套权重，验证仅使用 val_select，旧对照逐口袋核对'}
+{'status': 'FAILED_INTEGRITY', 'stage': '3', 'time': '2026-12-19T15:52:58+08:00', 'message': "('baseline per-pocket discrepancy', 'Null')"}
+Traceback (most recent call last):
+  File "$V6/runs/v6_4b_proposer_upgrade/code/offline_b.py", line 198, in <module>
+    if __name__=='__main__':execute('3',run)
+                            ^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4a_pocket_proposer/code/base4.py", line 46, in execute
+    fn()
+  File "$V6/runs/v6_4b_proposer_upgrade/code/offline_b.py", line 142, in run
+    records,statistics=teacher(train,val,store,dev,cfg)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4b_proposer_upgrade/code/offline_b.py", line 59, in teacher
+    assert macro==historical[mode],('baseline per-pocket discrepancy',mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('baseline per-pocket discrepancy', 'Null')

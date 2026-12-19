@@ -1,0 +1,152 @@
+{
+  "status": "BLOCKED",
+  "stage": "3",
+  "verified_at": "2026-12-19T16:09:11+08:00",
+  "verified_through_stop": true,
+  "experiment_completed": false,
+  "reason": "All four mean first-draw heavy atom absolute errors exceed 4.0. No fallback, no release.",
+  "first_draw_denominator": "Equal-weight pockets. Within each pocket, three seeds and distinct parent identities equally weighted.",
+  "held_out_released": false,
+  "test_slots_executed": 0,
+  "test_slots_planned": 360,
+  "official_100_access": false,
+  "held_out_outputs_absent": [
+    "FINAL_SELECTION_V6_4B.json",
+    "FINAL_SELECTION_V6_4B.sha256",
+    "TEST_CACHE_AUDIT.json",
+    "TEST_TASKS.json",
+    "TASKS.jsonl",
+    "PROPOSALS.jsonl",
+    "DENOVO_30_RESULTS.json",
+    "PAIRED_30.json",
+    "SCORING.json",
+    "cases"
+  ],
+  "reference_recovery": null,
+  "temperature": null,
+  "final_model": null,
+  "pretraining_steps": 0,
+  "extractions": 0,
+  "updates": 30000,
+  "protected_changes": [],
+  "gpu_released": true,
+  "baseline_reproduced": true,
+  "recipe": "R1_CD_Reg",
+  "checkpoint_sha": {
+    "R1_CD_Reg": "d7c3f17dfc74d9ae70f4effcf6d947951690e420c486ab5472bcde294665db53",
+    "R2_GEOM_CD_Mix": "74e334723dfafb77b3825ec15088f21ae11acf239c2ec52062ebb03ada09214f",
+    "R3_GEOM_CD_Pure": "164c4179e77d41ff470d654beb107ecacb8aa283563204a8819d84634e1e19e2"
+  },
+  "report_sha": "ca8de78d8c535ecf2583ceb9fadcb99b4cb4261a8bdff4d6101fee421a86a1f6",
+  "independent_validation": {
+    "Proposer_B_Real": {
+      "tasks": 15309,
+      "attempts": 15753,
+      "first": 14931,
+      "by8": 15309,
+      "mae": 3.4917368867986154
+    },
+    "Proposer_B_Null": {
+      "tasks": 15309,
+      "attempts": 15594,
+      "first": 15030,
+      "by8": 15309,
+      "mae": 8.48814422888497
+    },
+    "Proposer_B_Donor": {
+      "tasks": 15309,
+      "attempts": 15722,
+      "first": 14961,
+      "by8": 15307,
+      "mae": 5.621007250636881
+    },
+    "R1_CD_Reg_Real": {
+      "tasks": 15309,
+      "attempts": 15961,
+      "first": 14723,
+      "by8": 15309,
+      "mae": 4.383565223071396
+    },
+    "R1_CD_Reg_Null": {
+      "tasks": 15309,
+      "attempts": 15806,
+      "first": 14828,
+      "by8": 15309,
+      "mae": 8.108824874256973
+    },
+    "R1_CD_Reg_Donor": {
+      "tasks": 15309,
+      "attempts": 16006,
+      "first": 14669,
+      "by8": 15309,
+      "mae": 5.722842772225488
+    },
+    "R2_GEOM_CD_Mix_Real": {
+      "tasks": 15309,
+      "attempts": 16078,
+      "first": 14593,
+      "by8": 15309,
+      "mae": 4.5588869292573
+    },
+    "R2_GEOM_CD_Mix_Null": {
+      "tasks": 15309,
+      "attempts": 15581,
+      "first": 15043,
+      "by8": 15309,
+      "mae": 7.731791756483115
+    },
+    "R2_GEOM_CD_Mix_Donor": {
+      "tasks": 15309,
+      "attempts": 16080,
+      "first": 14585,
+      "by8": 15309,
+      "mae": 5.71350186165001
+    },
+    "R3_GEOM_CD_Pure_Real": {
+      "tasks": 15309,
+      "attempts": 16075,
+      "first": 14599,
+      "by8": 15309,
+      "mae": 4.50832843425436
+    },
+    "R3_GEOM_CD_Pure_Null": {
+      "tasks": 15309,
+      "attempts": 15902,
+      "first": 14736,
+      "by8": 15309,
+      "mae": 7.985890652557319
+    },
+    "R3_GEOM_CD_Pure_Donor": {
+      "tasks": 15309,
+      "attempts": 15974,
+      "first": 14685,
+      "by8": 15309,
+      "mae": 5.78607355150565
+    },
+    "R1_CD_Reg_Real_0.85": {
+      "tasks": 15309,
+      "attempts": 15769,
+      "first": 14895,
+      "by8": 15309,
+      "mae": 4.107910379515317
+    },
+    "R1_CD_Reg_Real_0.95": {
+      "tasks": 15309,
+      "attempts": 15836,
+      "first": 14828,
+      "by8": 15309,
+      "mae": 4.249395780259978
+    },
+    "R1_CD_Reg_Real_1.1": {
+      "tasks": 15309,
+      "attempts": 16236,
+      "first": 14459,
+      "by8": 15309,
+      "mae": 4.523678881703573
+    }
+  },
+  "distinct_validation_slots": 229635,
+  "attempts": 238373,
+  "T1_reused": true,
+  "method": "Independent recount from all compressed per-proposal logs. No model forward and no test data."
+}

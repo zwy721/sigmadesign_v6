@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="423" viewBox="0 0 1080 423">
+<title>三种配方每 1000 步的真实口袋验证 NLL</title>
+<rect width="1080" height="423" fill="#f9fafc"/>
+<g font-family="system-ui, sans-serif" font-size="15">
+<line x1="76" y1="35" x2="114" y2="35" stroke="#00736d" stroke-width="3" />
+<text x="124" y="40" text-anchor="start" fill="#172f40" >R1  CD</text>
+<line x1="279" y1="35" x2="317" y2="35" stroke="#b45309" stroke-width="3" />
+<text x="327" y="40" text-anchor="start" fill="#172f40" >R2  GEOM + 14:2</text>
+<line x1="562" y1="35" x2="600" y2="35" stroke="#553fa5" stroke-width="3" />
+<text x="610" y="40" text-anchor="start" fill="#172f40" >R3  GEOM + CD</text>
+<line x1="830" y1="35" x2="868" y2="35" stroke="#75808f" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="878" y="40" text-anchor="start" fill="#172f40" >4a-B</text>
+<text x="76" y="87" text-anchor="start" fill="#172f40" font-size="20" font-weight="600">双未见口袋   ·   NLL ↓</text>
+<text x="64" y="352.0" text-anchor="end" fill="#172f40" >3.20</text>
+<line x1="76" y1="347.0" x2="499" y2="347.0" stroke="#dbe3eb" stroke-width="1" />
+<text x="64" y="306.99999999999994" text-anchor="end" fill="#172f40" >3.28</text>
+<line x1="76" y1="301.99999999999994" x2="499" y2="301.99999999999994" stroke="#dbe3eb" stroke-width="1" />
+<text x="64" y="261.9999999999999" text-anchor="end" fill="#172f40" >3.36</text>
+<line x1="76" y1="256.9999999999999" x2="499" y2="256.9999999999999" stroke="#dbe3eb" stroke-width="1" />
+<text x="64" y="217.0000000000001" text-anchor="end" fill="#172f40" >3.44</text>
+<line x1="76" y1="212.0000000000001" x2="499" y2="212.0000000000001" stroke="#dbe3eb" stroke-width="1" />
+<text x="64" y="172.00000000000003" text-anchor="end" fill="#172f40" >3.52</text>
+<line x1="76" y1="167.00000000000003" x2="499" y2="167.00000000000003" stroke="#dbe3eb" stroke-width="1" />
+<text x="64" y="127.0" text-anchor="end" fill="#172f40" >3.60</text>
+<line x1="76" y1="122.0" x2="499" y2="122.0" stroke="#dbe3eb" stroke-width="1" />
+<text x="76" y="371" text-anchor="middle" fill="#172f40" >1</text>
+<text x="123" y="371" text-anchor="middle" fill="#172f40" >2</text>
+<text x="170" y="371" text-anchor="middle" fill="#172f40" >3</text>
+<text x="217" y="371" text-anchor="middle" fill="#172f40" >4</text>
+<text x="264" y="371" text-anchor="middle" fill="#172f40" >5</text>
+<text x="311" y="371" text-anchor="middle" fill="#172f40" >6</text>
+<text x="358" y="371" text-anchor="middle" fill="#172f40" >7</text>
+<text x="405" y="371" text-anchor="middle" fill="#172f40" >8</text>
+<text x="452" y="371" text-anchor="middle" fill="#172f40" >9</text>
+<text x="499" y="371" text-anchor="middle" fill="#172f40" >10</text>
+<text x="287.5" y="403" text-anchor="middle" fill="#172f40" >更新步数（千步）</text>
+<line x1="76" y1="164.11629170171796" x2="499" y2="164.11629170171796" stroke="#75808f" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="76.0" cy="211.75430973148715" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="123.0" cy="271.0198919987437" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="170.0" cy="282.3598129207783" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="217.0" cy="284.3602624135294" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="264.0" cy="278.4018075099971" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="311.0" cy="329.78128932806493" r="6" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="358.0" cy="303.46046063989377" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="405.0" cy="295.7365579694094" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="452.0" cy="300.09526408481725" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="499.0" cy="296.92496146899776" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<polyline points="76.0,211.75430973148715 123.0,271.0198919987437 170.0,282.3598129207783 217.0,284.3602624135294 264.0,278.4018075099971 311.0,329.78128932806493 358.0,303.46046063989377 405.0,295.7365579694094 452.0,300.09526408481725 499.0,296.92496146899776" fill="none" stroke-width="2" stroke="#00736d"/>
+<circle cx="76.0" cy="261.73693126833894" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="123.0" cy="294.0494803225827" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="170.0" cy="287.9526891542511" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="217.0" cy="286.36957768063996" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="264.0" cy="277.30329004895754" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="311.0" cy="334.8541705578454" r="6" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="358.0" cy="310.50570518471386" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="405.0" cy="313.47283266164766" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="452.0" cy="311.2678070486804" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="499.0" cy="315.95283353449895" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<polyline points="76.0,261.73693126833894 123.0,294.0494803225827 170.0,287.9526891542511 217.0,286.36957768063996 264.0,277.30329004895754 311.0,334.8541705578454 358.0,310.50570518471386 405.0,313.47283266164766 452.0,311.2678070486804 499.0,315.95283353449895" fill="none" stroke-width="2" stroke="#b45309"/>
+<circle cx="76.0" cy="266.9970044091516" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="123.0" cy="285.69127377470096" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="170.0" cy="287.59036440929594" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="217.0" cy="289.36887895621686" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="264.0" cy="273.31210103498483" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="311.0" cy="322.46991465715035" r="6" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="358.0" cy="295.65619425568394" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="405.0" cy="314.9774199954438" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="452.0" cy="320.95646389209327" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="499.0" cy="320.097848598733" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<polyline points="76.0,266.9970044091516 123.0,285.69127377470096 170.0,287.59036440929594 217.0,289.36887895621686 264.0,273.31210103498483 311.0,322.46991465715035 358.0,295.65619425568394 405.0,314.9774199954438 452.0,320.95646389209327 499.0,320.097848598733" fill="none" stroke-width="2" stroke="#553fa5"/>
+<text x="602" y="87" text-anchor="start" fill="#172f40" font-size="20" font-weight="600">全部选模口袋   ·   NLL ↓</text>
+<text x="590" y="352.0" text-anchor="end" fill="#172f40" >2.50</text>
+<line x1="602" y1="347.0" x2="1025" y2="347.0" stroke="#dbe3eb" stroke-width="1" />
+<text x="590" y="307.0" text-anchor="end" fill="#172f40" >2.64</text>
+<line x1="602" y1="302.0" x2="1025" y2="302.0" stroke="#dbe3eb" stroke-width="1" />
+<text x="590" y="261.99999999999994" text-anchor="end" fill="#172f40" >2.78</text>
+<line x1="602" y1="256.99999999999994" x2="1025" y2="256.99999999999994" stroke="#dbe3eb" stroke-width="1" />
+<text x="590" y="217.00000000000006" text-anchor="end" fill="#172f40" >2.92</text>
+<line x1="602" y1="212.00000000000006" x2="1025" y2="212.00000000000006" stroke="#dbe3eb" stroke-width="1" />
+<text x="590" y="172.00000000000003" text-anchor="end" fill="#172f40" >3.06</text>
+<line x1="602" y1="167.00000000000003" x2="1025" y2="167.00000000000003" stroke="#dbe3eb" stroke-width="1" />
+<text x="590" y="127.0" text-anchor="end" fill="#172f40" >3.20</text>
+<line x1="602" y1="122.0" x2="1025" y2="122.0" stroke="#dbe3eb" stroke-width="1" />
+<text x="602" y="371" text-anchor="middle" fill="#172f40" >1</text>
+<text x="649" y="371" text-anchor="middle" fill="#172f40" >2</text>
+<text x="696" y="371" text-anchor="middle" fill="#172f40" >3</text>
+<text x="743" y="371" text-anchor="middle" fill="#172f40" >4</text>
+<text x="790" y="371" text-anchor="middle" fill="#172f40" >5</text>
+<text x="837" y="371" text-anchor="middle" fill="#172f40" >6</text>
+<text x="884" y="371" text-anchor="middle" fill="#172f40" >7</text>
+<text x="931" y="371" text-anchor="middle" fill="#172f40" >8</text>
+<text x="978" y="371" text-anchor="middle" fill="#172f40" >9</text>
+<text x="1025" y="371" text-anchor="middle" fill="#172f40" >10</text>
+<text x="813.5" y="403" text-anchor="middle" fill="#172f40" >更新步数（千步）</text>
+<line x1="602" y1="312.87023707695676" x2="1025" y2="312.87023707695676" stroke="#75808f" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="602.0" cy="135.67965582246666" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="649.0" cy="189.50799757042475" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="696.0" cy="216.6142788737089" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="743.0" cy="201.91338104167312" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="790.0" cy="241.21075351609494" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="837.0" cy="254.270334942586" r="6" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="884.0" cy="256.6382679706348" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="931.0" cy="253.08027502734842" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="978.0" cy="254.95581970522483" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<circle cx="1025.0" cy="255.45029878236022" r="3" stroke="white" stroke-width="1.6" fill="#00736d"/>
+<polyline points="602.0,135.67965582246666 649.0,189.50799757042475 696.0,216.6142788737089 743.0,201.91338104167312 790.0,241.21075351609494 837.0,254.270334942586 884.0,256.6382679706348 931.0,253.08027502734842 978.0,254.95581970522483 1025.0,255.45029878236022" fill="none" stroke-width="2" stroke="#00736d"/>
+<circle cx="602.0" cy="142.91202226806038" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="649.0" cy="172.95914245612917" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="696.0" cy="207.476128833965" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="743.0" cy="213.51019479457128" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="790.0" cy="236.31633737787678" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="837.0" cy="243.35621367548487" r="6" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="884.0" cy="241.81533454103655" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="931.0" cy="253.13745808841657" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="978.0" cy="254.34486598742052" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<circle cx="1025.0" cy="255.15336558133416" r="3" stroke="white" stroke-width="1.6" fill="#b45309"/>
+<polyline points="602.0,142.91202226806038 649.0,172.95914245612917 696.0,207.476128833965 743.0,213.51019479457128 790.0,236.31633737787678 837.0,243.35621367548487 884.0,241.81533454103655 931.0,253.13745808841657 978.0,254.34486598742052 1025.0,255.15336558133416" fill="none" stroke-width="2" stroke="#b45309"/>
+<circle cx="602.0" cy="154.47028871428378" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="649.0" cy="176.5539750443746" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="696.0" cy="211.0719780688564" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="743.0" cy="219.08777552333993" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="790.0" cy="237.11610224073382" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="837.0" cy="251.76473307288177" r="6" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="884.0" cy="249.41473241532952" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="931.0" cy="262.54937751400115" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="978.0" cy="264.70636297257425" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<circle cx="1025.0" cy="264.9626312092769" r="3" stroke="white" stroke-width="1.6" fill="#553fa5"/>
+<polyline points="602.0,154.47028871428378 649.0,176.5539750443746 696.0,211.0719780688564 743.0,219.08777552333993 790.0,237.11610224073382 837.0,251.76473307288177 884.0,249.41473241532952 931.0,262.54937751400115 978.0,264.70636297257425 1025.0,264.9626312092769" fill="none" stroke-width="2" stroke="#553fa5"/>
+</g></svg>

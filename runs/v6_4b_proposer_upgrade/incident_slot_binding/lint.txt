@@ -1,0 +1,12 @@
+code/witness_b.py:2:1: 'from common_b import *' used; unable to detect undefined names
+code/witness_b.py:74:44: 'x' may be undefined, or defined from star imports: common_b
+code/witness_b.py:74:51: 'y' may be undefined, or defined from star imports: common_b
+code/witness_b.py:126:20: 'A' may be undefined, or defined from star imports: common_b
+code/witness_b.py:127:23: 'oldread' may be undefined, or defined from star imports: common_b
+code/witness_b.py:191:12: 'read' may be undefined, or defined from star imports: common_b
+code/witness_b.py:192:5: 'state' may be undefined, or defined from star imports: common_b
+code/witness_b.py:201:23: 'oldread' may be undefined, or defined from star imports: common_b
+code/witness_b.py:203:11: 'read' may be undefined, or defined from star imports: common_b
+code/witness_b.py:208:5: 'write' may be undefined, or defined from star imports: common_b
+code/witness_b.py:214:5: 'state' may be undefined, or defined from star imports: common_b
+code/witness_b.py:215:25: 'execute' may be undefined, or defined from star imports: common_b

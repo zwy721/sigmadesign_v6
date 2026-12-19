@@ -1,0 +1,14 @@
+{
+  "status": "BLOCKED",
+  "stage": "3",
+  "time": "2026-12-19T16:05:38+08:00",
+  "kind": "Blocked",
+  "detail": "No temperature satisfies the four validation gates. No test release.",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_4a_pocket_proposer/code/base4.py\", line 46, in execute\n    fn()\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/offline_b.py\", line 186, in run\n    temp=calibrate(winner,grid,cfg)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/offline_b.py\", line 118, in calibrate\n    if pick is None:raise Blocked('No temperature satisfies the four validation gates. No test release.')\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nbase4.Blocked: No temperature satisfies the four validation gates. No test release.\n",
+  "previous": {
+    "status": "RUNNING",
+    "stage": "3",
+    "time": "2026-12-19T16:05:32+08:00",
+    "message": "R1_CD_Reg_Real_1.1 第 7 轮，余下未通过静态检查的任务 0 / 15309"
+  }
+}

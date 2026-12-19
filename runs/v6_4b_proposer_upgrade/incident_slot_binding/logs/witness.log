@@ -1,0 +1,35 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T15:08:47+08:00', 'message': '复核 96 个开发校准袋，测试参考袋暂不访问'}
+{'status': 'FAILED_INTEGRITY', 'stage': '1', 'time': '2026-12-19T15:08:50+08:00', 'message': "name 'x' is not defined"}
+Traceback (most recent call last):
+  File "$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py", line 215, in <module>
+    if __name__=='__main__':execute('1',development)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4a_pocket_proposer/code/base4.py", line 46, in execute
+    fn()
+  File "$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py", line 198, in development
+    good=tree_search(*shape,[[1,1],[1],[1]],*rest,100)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py", line 118, in tree_search
+    if step({root}):
+       ^^^^^^^^^^^^
+  File "$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py", line 111, in step
+    if step(group|{g}):return True
+       ^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py", line 102, in step
+    assignment=repack()
+               ^^^^^^^^
+  File "$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py", line 79, in repack
+    return result if visit(0) else None
+                     ^^^^^^^^
+  File "$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py", line 74, in visit
+    result.append([a,b,i,j,int(x),int(y)])
+                               ^
+NameError: name 'x' is not defined

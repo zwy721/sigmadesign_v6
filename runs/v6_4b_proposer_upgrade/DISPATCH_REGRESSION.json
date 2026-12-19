@@ -1,0 +1,88 @@
+{
+  "torch": "2.11.0+cu128",
+  "seed": 1,
+  "device": "cpu",
+  "dtype": "float32",
+  "use_grad_graph": false,
+  "strides": [
+    0,
+    256,
+    1
+  ],
+  "operators": {
+    "reference": {
+      "expanded": [
+        {
+          "op": "aten.mm.default",
+          "shapes": [
+            [
+              128,
+              256
+            ],
+            [
+              256,
+              512
+            ]
+          ]
+        }
+      ],
+      "contiguous": [
+        {
+          "op": "aten.addmm.default",
+          "shapes": [
+            [
+              512
+            ],
+            [
+              128,
+              256
+            ],
+            [
+              256,
+              512
+            ]
+          ]
+        }
+      ]
+    },
+    "extra_freeze": {
+      "expanded": [
+        {
+          "op": "aten.bmm.default",
+          "shapes": [
+            [
+              128,
+              1,
+              256
+            ],
+            [
+              128,
+              256,
+              512
+            ]
+          ]
+        }
+      ],
+      "contiguous": [
+        {
+          "op": "aten.addmm.default",
+          "shapes": [
+            [
+              512
+            ],
+            [
+              128,
+              256
+            ],
+            [
+              256,
+              512
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "passed": true,
+  "scope": "Operator choice only. The GPU acceptance test must still match all historical per-pocket values exactly."
+}

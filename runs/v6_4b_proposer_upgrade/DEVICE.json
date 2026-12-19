@@ -1,0 +1,59 @@
+{
+  "index": 3,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "total_MiB": 81920,
+  "used_MiB": 1,
+  "util_percent": 0,
+  "driver": "570.124.06",
+  "recorded": "2026-12-19T15:04:40+08:00",
+  "source": "nvidia-smi -i 3",
+  "expected_from": "v6_4a_pocket_proposer/DEVICE.json",
+  "runtime_checked": true,
+  "visible_count": 1,
+  "torch_version": "2.11.0+cu128",
+  "cuda": "12.8",
+  "model_dtype": "FP32",
+  "device": "cuda:0",
+  "matmul_tf32": false,
+  "cudnn_tf32": false,
+  "amp": false,
+  "deterministic": true,
+  "cudnn_benchmark": false,
+  "uuid_matched": true,
+  "pci_matched": true,
+  "checks": [
+    {
+      "stage": "gates+train",
+      "time": "2026-12-19T15:13:44+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "uuid_matched": true,
+      "pci_matched": true,
+      "runtime_matched": true
+    },
+    {
+      "stage": "offline",
+      "time": "2026-12-19T15:52:49+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "uuid_matched": true,
+      "pci_matched": true,
+      "runtime_matched": true
+    },
+    {
+      "stage": "offline",
+      "time": "2026-12-19T15:55:12+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "uuid_matched": true,
+      "pci_matched": true,
+      "runtime_matched": true
+    }
+  ]
+}

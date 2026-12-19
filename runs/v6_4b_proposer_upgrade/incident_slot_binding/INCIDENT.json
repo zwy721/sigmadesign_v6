@@ -1,0 +1,27 @@
+{
+  "state": {
+    "status": "FAILED_INTEGRITY",
+    "stage": "1",
+    "time": "2026-12-19T15:08:50+08:00",
+    "message": "name 'x' is not defined"
+  },
+  "first_passed": true,
+  "first_status": {
+    "feasible": 95,
+    "budget_exceeded": 1
+  },
+  "stage": "1",
+  "code_line": 74,
+  "diagnosis": "When extracting slot option filtering I retained the two body IDs but omitted both atom indices x and y from tuple unpacking. NameError in synthetic regression before 96-bag rerun.",
+  "inputs": {
+    "INPUT_LOCK.json": "f8f6309f4dada9869366111a9a760fa590202c8c6d904a34f0d5a9fd7b688568",
+    "CACHE_AUDIT.json": "c093d6806e2be08765d8ae53597128fc4a93f8f106e5da362765aa76fcc0d852",
+    "RESUME.json": "f5c698cc76c8274bae54a58fd9ba424b699016e2033c662e72abd25292b843a2",
+    "development_review/first.json": "04e1c884441a9726b0554a1c78422f930d43f7f7888e404c5a2a16002f49aa28",
+    "development_review/witness_first.py": "41a09adb90a0b8c9ba0b8d9aa0f62dbae3a53ccbe15a8498602bbd82ff6b4e6a"
+  },
+  "GPU_started": false,
+  "official_access": false,
+  "test_access": false,
+  "updates": 0
+}

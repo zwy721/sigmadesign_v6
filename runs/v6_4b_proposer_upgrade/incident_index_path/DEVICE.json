@@ -1,0 +1,15 @@
+{
+  "index": 3,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "total_MiB": 81920,
+  "used_MiB": 1,
+  "util_percent": 0,
+  "driver": "570.124.06",
+  "recorded": "2026-12-19T15:00:26+08:00",
+  "source": "nvidia-smi -i 3",
+  "expected_from": "v6_4a_pocket_proposer/DEVICE.json",
+  "runtime_checked": false,
+  "uuid_matched": true,
+  "pci_matched": true,
+  "checks": []
+}

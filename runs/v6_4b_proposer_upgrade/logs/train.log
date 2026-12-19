@@ -1,0 +1,167 @@
+{'status': 'RUNNING', 'stage': '2-gates', 'time': '2026-12-19T15:13:44+08:00', 'message': '物理卡与逻辑卡核验通过，装载既有只读缓存并执行开训门控'}
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': '2-gates', 'time': '2026-12-19T15:14:10+08:00', 'message': '掩码平滑、SE(3)、因果、拼批、增广、权重及混合反传检查通过'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:14:10+08:00', 'message': 'R1_CD_Reg 从独立优化器开始 10,000 步，CD / GEOM 为 16 / 0'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:14:10+08:00', 'message': 'R1_CD_Reg 第 1 / 10000 步', 'loss': 7.402884483337402, 'elapsed': 0.12245674058794975}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:14:28+08:00', 'message': 'R1_CD_Reg 第 250 / 10000 步', 'loss': 3.8310186862945557, 'elapsed': 18.280340403318405}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:14:46+08:00', 'message': 'R1_CD_Reg 第 500 / 10000 步', 'loss': 3.7309041023254395, 'elapsed': 36.51553425192833}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:15:05+08:00', 'message': 'R1_CD_Reg 第 750 / 10000 步', 'loss': 3.8561930656433105, 'elapsed': 54.93437131121755}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:15:23+08:00', 'message': 'R1_CD_Reg 第 1000 / 10000 步', 'loss': 3.4721899032592773, 'elapsed': 73.4797883592546}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:15:29+08:00', 'message': 'R1_CD_Reg 第 1000 步双未见 NLL 3.440437，全体 3.157441，当前最佳第 1000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:15:47+08:00', 'message': 'R1_CD_Reg 第 1250 / 10000 步', 'loss': 3.6989681720733643, 'elapsed': 97.34572909772396}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:16:05+08:00', 'message': 'R1_CD_Reg 第 1500 / 10000 步', 'loss': 3.1494719982147217, 'elapsed': 115.38265593349934}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:16:23+08:00', 'message': 'R1_CD_Reg 第 1750 / 10000 步', 'loss': 3.3599965572357178, 'elapsed': 133.50505759567022}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:16:42+08:00', 'message': 'R1_CD_Reg 第 2000 / 10000 步', 'loss': 3.3547983169555664, 'elapsed': 151.80306609719992}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:16:48+08:00', 'message': 'R1_CD_Reg 第 2000 步双未见 NLL 3.335076，全体 2.989975，当前最佳第 2000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:17:06+08:00', 'message': 'R1_CD_Reg 第 2250 / 10000 步', 'loss': 3.2646255493164062, 'elapsed': 176.1986377723515}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:17:24+08:00', 'message': 'R1_CD_Reg 第 2500 / 10000 步', 'loss': 3.1277198791503906, 'elapsed': 194.4226065427065}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:17:42+08:00', 'message': 'R1_CD_Reg 第 2750 / 10000 步', 'loss': 3.121330499649048, 'elapsed': 212.49838199838996}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:18:00+08:00', 'message': 'R1_CD_Reg 第 3000 / 10000 步', 'loss': 3.009241819381714, 'elapsed': 230.41269800066948}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:18:06+08:00', 'message': 'R1_CD_Reg 第 3000 步双未见 NLL 3.314916，全体 2.905644，当前最佳第 3000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:18:24+08:00', 'message': 'R1_CD_Reg 第 3250 / 10000 步', 'loss': 3.0824642181396484, 'elapsed': 253.78313203155994}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:18:41+08:00', 'message': 'R1_CD_Reg 第 3500 / 10000 步', 'loss': 2.6519052982330322, 'elapsed': 271.58907098695636}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:19:00+08:00', 'message': 'R1_CD_Reg 第 3750 / 10000 步', 'loss': 2.646362066268921, 'elapsed': 290.0138521529734}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:19:18+08:00', 'message': 'R1_CD_Reg 第 4000 / 10000 步', 'loss': 2.7931904792785645, 'elapsed': 308.1452847905457}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:19:24+08:00', 'message': 'R1_CD_Reg 第 4000 步双未见 NLL 3.311360，全体 2.951381，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:19:42+08:00', 'message': 'R1_CD_Reg 第 4250 / 10000 步', 'loss': 2.3804962635040283, 'elapsed': 331.98160845413804}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:20:00+08:00', 'message': 'R1_CD_Reg 第 4500 / 10000 步', 'loss': 2.5473074913024902, 'elapsed': 350.0481715127826}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:20:18+08:00', 'message': 'R1_CD_Reg 第 4750 / 10000 步', 'loss': 2.315929889678955, 'elapsed': 368.0496455617249}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:20:36+08:00', 'message': 'R1_CD_Reg 第 5000 / 10000 步', 'loss': 2.354416608810425, 'elapsed': 386.0807517915964}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:20:41+08:00', 'message': 'R1_CD_Reg 第 5000 步双未见 NLL 3.321952，全体 2.829122，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:21:00+08:00', 'message': 'R1_CD_Reg 第 5250 / 10000 步', 'loss': 2.795949935913086, 'elapsed': 409.6813318952918}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:21:18+08:00', 'message': 'R1_CD_Reg 第 5500 / 10000 步', 'loss': 2.3125345706939697, 'elapsed': 427.7986062280834}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:21:36+08:00', 'message': 'R1_CD_Reg 第 5750 / 10000 步', 'loss': 2.344062089920044, 'elapsed': 445.8884898982942}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:21:54+08:00', 'message': 'R1_CD_Reg 第 6000 / 10000 步', 'loss': 2.153073310852051, 'elapsed': 464.2931668907404}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:22:00+08:00', 'message': 'R1_CD_Reg 第 6000 步双未见 NLL 3.230611，全体 2.788492，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:22:18+08:00', 'message': 'R1_CD_Reg 第 6250 / 10000 步', 'loss': 1.983705759048462, 'elapsed': 487.7811086513102}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:22:35+08:00', 'message': 'R1_CD_Reg 第 6500 / 10000 步', 'loss': 1.8644554615020752, 'elapsed': 505.6163546293974}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:22:53+08:00', 'message': 'R1_CD_Reg 第 6750 / 10000 步', 'loss': 2.1187703609466553, 'elapsed': 523.4884638935328}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:23:11+08:00', 'message': 'R1_CD_Reg 第 7000 / 10000 步', 'loss': 1.9576448202133179, 'elapsed': 541.2179938293993}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:23:17+08:00', 'message': 'R1_CD_Reg 第 7000 步双未见 NLL 3.277404，全体 2.781125，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:23:35+08:00', 'message': 'R1_CD_Reg 第 7250 / 10000 步', 'loss': 1.6776163578033447, 'elapsed': 564.8092539869249}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:23:53+08:00', 'message': 'R1_CD_Reg 第 7500 / 10000 步', 'loss': 2.0367515087127686, 'elapsed': 582.8291531614959}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:24:11+08:00', 'message': 'R1_CD_Reg 第 7750 / 10000 步', 'loss': 2.0206716060638428, 'elapsed': 600.7702089697123}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:24:29+08:00', 'message': 'R1_CD_Reg 第 8000 / 10000 步', 'loss': 2.179931163787842, 'elapsed': 618.7306632548571}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:24:34+08:00', 'message': 'R1_CD_Reg 第 8000 步双未见 NLL 3.291135，全体 2.792195，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:24:52+08:00', 'message': 'R1_CD_Reg 第 8250 / 10000 步', 'loss': 1.7285771369934082, 'elapsed': 642.0778456032276}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:25:10+08:00', 'message': 'R1_CD_Reg 第 8500 / 10000 步', 'loss': 1.8200596570968628, 'elapsed': 659.9647427238524}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:25:28+08:00', 'message': 'R1_CD_Reg 第 8750 / 10000 步', 'loss': 1.8374512195587158, 'elapsed': 677.9884930551052}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:25:46+08:00', 'message': 'R1_CD_Reg 第 9000 / 10000 步', 'loss': 1.9546785354614258, 'elapsed': 696.1025692224503}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:25:51+08:00', 'message': 'R1_CD_Reg 第 9000 步双未见 NLL 3.283386，全体 2.786360，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:26:09+08:00', 'message': 'R1_CD_Reg 第 9250 / 10000 步', 'loss': 2.1158792972564697, 'elapsed': 719.5467784814537}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:26:27+08:00', 'message': 'R1_CD_Reg 第 9500 / 10000 步', 'loss': 1.9054628610610962, 'elapsed': 737.5743671506643}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:26:45+08:00', 'message': 'R1_CD_Reg 第 9750 / 10000 步', 'loss': 1.6943389177322388, 'elapsed': 755.5411278791726}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:27:03+08:00', 'message': 'R1_CD_Reg 第 10000 / 10000 步', 'loss': 2.0246479511260986, 'elapsed': 773.445249453187}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:27:09+08:00', 'message': 'R1_CD_Reg 第 10000 步双未见 NLL 3.289022，全体 2.784821，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:27:09+08:00', 'message': 'R2_GEOM_CD_Mix 从独立优化器开始 10,000 步，CD / GEOM 为 14 / 2'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:27:09+08:00', 'message': 'R2_GEOM_CD_Mix 第 1 / 10000 步', 'loss': 6.504783630371094, 'elapsed': 0.08057756721973419}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:27:27+08:00', 'message': 'R2_GEOM_CD_Mix 第 250 / 10000 步', 'loss': 3.8938143253326416, 'elapsed': 17.81088976562023}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:27:44+08:00', 'message': 'R2_GEOM_CD_Mix 第 500 / 10000 步', 'loss': 3.6367552280426025, 'elapsed': 35.451150957494974}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:28:02+08:00', 'message': 'R2_GEOM_CD_Mix 第 750 / 10000 步', 'loss': 3.9374992847442627, 'elapsed': 53.52796088531613}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:28:20+08:00', 'message': 'R2_GEOM_CD_Mix 第 1000 / 10000 步', 'loss': 3.3751065731048584, 'elapsed': 71.40620034560561}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:28:26+08:00', 'message': 'R2_GEOM_CD_Mix 第 1000 步双未见 NLL 3.351579，全体 3.134940，当前最佳第 1000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:28:44+08:00', 'message': 'R2_GEOM_CD_Mix 第 1250 / 10000 步', 'loss': 3.5967438220977783, 'elapsed': 94.61104739457369}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:29:01+08:00', 'message': 'R2_GEOM_CD_Mix 第 1500 / 10000 步', 'loss': 3.1670870780944824, 'elapsed': 112.39817371591926}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:29:19+08:00', 'message': 'R2_GEOM_CD_Mix 第 1750 / 10000 步', 'loss': 3.2413511276245117, 'elapsed': 130.0440648086369}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:29:37+08:00', 'message': 'R2_GEOM_CD_Mix 第 2000 / 10000 步', 'loss': 3.5051915645599365, 'elapsed': 147.63322491571307}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:29:42+08:00', 'message': 'R2_GEOM_CD_Mix 第 2000 步双未见 NLL 3.294134，全体 3.041460，当前最佳第 2000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:30:00+08:00', 'message': 'R2_GEOM_CD_Mix 第 2250 / 10000 步', 'loss': 3.2889461517333984, 'elapsed': 170.9682483933866}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:30:18+08:00', 'message': 'R2_GEOM_CD_Mix 第 2500 / 10000 步', 'loss': 3.3037192821502686, 'elapsed': 188.63962818682194}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:30:35+08:00', 'message': 'R2_GEOM_CD_Mix 第 2750 / 10000 步', 'loss': 3.2737643718719482, 'elapsed': 206.55692576244473}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:30:53+08:00', 'message': 'R2_GEOM_CD_Mix 第 3000 / 10000 步', 'loss': 3.1935014724731445, 'elapsed': 224.43591222167015}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:30:59+08:00', 'message': 'R2_GEOM_CD_Mix 第 3000 步双未见 NLL 3.304973，全体 2.934074，当前最佳第 2000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:31:17+08:00', 'message': 'R2_GEOM_CD_Mix 第 3250 / 10000 步', 'loss': 3.060911178588867, 'elapsed': 247.83157487213612}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:31:34+08:00', 'message': 'R2_GEOM_CD_Mix 第 3500 / 10000 步', 'loss': 2.907691240310669, 'elapsed': 265.4903769567609}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:31:52+08:00', 'message': 'R2_GEOM_CD_Mix 第 3750 / 10000 步', 'loss': 2.803560733795166, 'elapsed': 283.4697412215173}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:32:10+08:00', 'message': 'R2_GEOM_CD_Mix 第 4000 / 10000 步', 'loss': 2.990008592605591, 'elapsed': 301.0255383737385}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:32:15+08:00', 'message': 'R2_GEOM_CD_Mix 第 4000 步双未见 NLL 3.307787，全体 2.915302，当前最佳第 2000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:32:33+08:00', 'message': 'R2_GEOM_CD_Mix 第 4250 / 10000 步', 'loss': 2.7975127696990967, 'elapsed': 324.2287439927459}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:32:51+08:00', 'message': 'R2_GEOM_CD_Mix 第 4500 / 10000 步', 'loss': 2.8966445922851562, 'elapsed': 341.83428202942014}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:33:08+08:00', 'message': 'R2_GEOM_CD_Mix 第 4750 / 10000 步', 'loss': 2.7420814037323, 'elapsed': 359.4679450467229}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:33:26+08:00', 'message': 'R2_GEOM_CD_Mix 第 5000 / 10000 步', 'loss': 2.7992241382598877, 'elapsed': 377.1041533127427}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:33:31+08:00', 'message': 'R2_GEOM_CD_Mix 第 5000 步双未见 NLL 3.323905，全体 2.844349，当前最佳第 2000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:33:49+08:00', 'message': 'R2_GEOM_CD_Mix 第 5250 / 10000 步', 'loss': 3.039825677871704, 'elapsed': 400.12578834593296}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:34:07+08:00', 'message': 'R2_GEOM_CD_Mix 第 5500 / 10000 步', 'loss': 2.9447457790374756, 'elapsed': 417.8438171297312}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:34:24+08:00', 'message': 'R2_GEOM_CD_Mix 第 5750 / 10000 步', 'loss': 2.710064172744751, 'elapsed': 435.36075023189187}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:34:42+08:00', 'message': 'R2_GEOM_CD_Mix 第 6000 / 10000 步', 'loss': 2.6002113819122314, 'elapsed': 453.34315875545144}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:34:48+08:00', 'message': 'R2_GEOM_CD_Mix 第 6000 步双未见 NLL 3.221593，全体 2.822447，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:35:05+08:00', 'message': 'R2_GEOM_CD_Mix 第 6250 / 10000 步', 'loss': 2.536027193069458, 'elapsed': 476.5558945424855}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:35:23+08:00', 'message': 'R2_GEOM_CD_Mix 第 6500 / 10000 步', 'loss': 2.486111879348755, 'elapsed': 494.2646873369813}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:35:41+08:00', 'message': 'R2_GEOM_CD_Mix 第 6750 / 10000 步', 'loss': 2.637509346008301, 'elapsed': 512.1542705073953}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:35:59+08:00', 'message': 'R2_GEOM_CD_Mix 第 7000 / 10000 步', 'loss': 2.4126338958740234, 'elapsed': 529.7768632359803}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:36:04+08:00', 'message': 'R2_GEOM_CD_Mix 第 7000 步双未见 NLL 3.264879，全体 2.827241，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:36:22+08:00', 'message': 'R2_GEOM_CD_Mix 第 7250 / 10000 步', 'loss': 2.2590653896331787, 'elapsed': 552.7322429642081}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:36:39+08:00', 'message': 'R2_GEOM_CD_Mix 第 7500 / 10000 步', 'loss': 2.769580364227295, 'elapsed': 570.4314223080873}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:36:57+08:00', 'message': 'R2_GEOM_CD_Mix 第 7750 / 10000 步', 'loss': 2.4472529888153076, 'elapsed': 588.0467838272452}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:37:15+08:00', 'message': 'R2_GEOM_CD_Mix 第 8000 / 10000 步', 'loss': 2.5846762657165527, 'elapsed': 605.6637643873692}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:37:20+08:00', 'message': 'R2_GEOM_CD_Mix 第 8000 步双未见 NLL 3.259604，全体 2.792017，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:37:38+08:00', 'message': 'R2_GEOM_CD_Mix 第 8250 / 10000 步', 'loss': 2.298182249069214, 'elapsed': 628.7116058170795}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:37:55+08:00', 'message': 'R2_GEOM_CD_Mix 第 8500 / 10000 步', 'loss': 2.3948581218719482, 'elapsed': 646.2491399720311}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:38:13+08:00', 'message': 'R2_GEOM_CD_Mix 第 8750 / 10000 步', 'loss': 2.4603443145751953, 'elapsed': 663.7388254478574}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:38:30+08:00', 'message': 'R2_GEOM_CD_Mix 第 9000 / 10000 步', 'loss': 2.7526767253875732, 'elapsed': 681.2694448456168}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:38:35+08:00', 'message': 'R2_GEOM_CD_Mix 第 9000 步双未见 NLL 3.263524，全体 2.788260，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:38:53+08:00', 'message': 'R2_GEOM_CD_Mix 第 9250 / 10000 步', 'loss': 2.799257755279541, 'elapsed': 704.0626177564263}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:39:10+08:00', 'message': 'R2_GEOM_CD_Mix 第 9500 / 10000 步', 'loss': 2.3734583854675293, 'elapsed': 721.5799270123243}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:39:28+08:00', 'message': 'R2_GEOM_CD_Mix 第 9750 / 10000 步', 'loss': 2.2513792514801025, 'elapsed': 739.1922165937722}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:39:46+08:00', 'message': 'R2_GEOM_CD_Mix 第 10000 / 10000 步', 'loss': 3.190000295639038, 'elapsed': 756.8022848404944}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:39:51+08:00', 'message': 'R2_GEOM_CD_Mix 第 10000 步双未见 NLL 3.255195，全体 2.785745，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:39:51+08:00', 'message': 'R3_GEOM_CD_Pure 从独立优化器开始 10,000 步，CD / GEOM 为 16 / 0'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:39:51+08:00', 'message': 'R3_GEOM_CD_Pure 第 1 / 10000 步', 'loss': 6.635523796081543, 'elapsed': 0.0779535323381424}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:40:09+08:00', 'message': 'R3_GEOM_CD_Pure 第 250 / 10000 步', 'loss': 3.9412083625793457, 'elapsed': 17.855167996138334}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:40:27+08:00', 'message': 'R3_GEOM_CD_Pure 第 500 / 10000 步', 'loss': 3.721957206726074, 'elapsed': 35.595344454050064}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:40:45+08:00', 'message': 'R3_GEOM_CD_Pure 第 750 / 10000 步', 'loss': 3.8655202388763428, 'elapsed': 53.48672736808658}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:41:03+08:00', 'message': 'R3_GEOM_CD_Pure 第 1000 / 10000 步', 'loss': 3.521839141845703, 'elapsed': 71.21926787123084}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:41:08+08:00', 'message': 'R3_GEOM_CD_Pure 第 1000 步双未见 NLL 3.342228，全体 3.098981，当前最佳第 1000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:41:26+08:00', 'message': 'R3_GEOM_CD_Pure 第 1250 / 10000 步', 'loss': 3.6074728965759277, 'elapsed': 94.15429277718067}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:41:43+08:00', 'message': 'R3_GEOM_CD_Pure 第 1500 / 10000 步', 'loss': 3.169448137283325, 'elapsed': 111.87325727194548}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:42:01+08:00', 'message': 'R3_GEOM_CD_Pure 第 1750 / 10000 步', 'loss': 3.1182641983032227, 'elapsed': 129.60909079760313}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:42:19+08:00', 'message': 'R3_GEOM_CD_Pure 第 2000 / 10000 步', 'loss': 3.4299261569976807, 'elapsed': 147.38306586816907}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:42:24+08:00', 'message': 'R3_GEOM_CD_Pure 第 2000 步双未见 NLL 3.308993，全体 3.030277，当前最佳第 2000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:42:42+08:00', 'message': 'R3_GEOM_CD_Pure 第 2250 / 10000 步', 'loss': 3.1767828464508057, 'elapsed': 170.79424702003598}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:43:00+08:00', 'message': 'R3_GEOM_CD_Pure 第 2500 / 10000 步', 'loss': 3.238070249557495, 'elapsed': 188.46084114536643}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:43:18+08:00', 'message': 'R3_GEOM_CD_Pure 第 2750 / 10000 步', 'loss': 3.025667667388916, 'elapsed': 206.30019567906857}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:43:35+08:00', 'message': 'R3_GEOM_CD_Pure 第 3000 / 10000 步', 'loss': 3.045785427093506, 'elapsed': 224.0989914536476}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:43:41+08:00', 'message': 'R3_GEOM_CD_Pure 第 3000 步双未见 NLL 3.305617，全体 2.922887，当前最佳第 3000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:43:59+08:00', 'message': 'R3_GEOM_CD_Pure 第 3250 / 10000 步', 'loss': 3.0289108753204346, 'elapsed': 247.18112896755338}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:44:16+08:00', 'message': 'R3_GEOM_CD_Pure 第 3500 / 10000 步', 'loss': 2.841310501098633, 'elapsed': 264.9288317412138}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:44:34+08:00', 'message': 'R3_GEOM_CD_Pure 第 3750 / 10000 步', 'loss': 2.7039566040039062, 'elapsed': 282.92876134067774}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:44:52+08:00', 'message': 'R3_GEOM_CD_Pure 第 4000 / 10000 步', 'loss': 2.994442939758301, 'elapsed': 300.56682285293937}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:44:57+08:00', 'message': 'R3_GEOM_CD_Pure 第 4000 步双未见 NLL 3.302455，全体 2.897949，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:45:15+08:00', 'message': 'R3_GEOM_CD_Pure 第 4250 / 10000 步', 'loss': 2.513390302658081, 'elapsed': 323.7461095638573}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:45:33+08:00', 'message': 'R3_GEOM_CD_Pure 第 4500 / 10000 步', 'loss': 2.723828077316284, 'elapsed': 341.35648258030415}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:45:50+08:00', 'message': 'R3_GEOM_CD_Pure 第 4750 / 10000 步', 'loss': 2.5636322498321533, 'elapsed': 359.09984869882464}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:46:08+08:00', 'message': 'R3_GEOM_CD_Pure 第 5000 / 10000 步', 'loss': 2.698453903198242, 'elapsed': 376.71995339915156}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:46:13+08:00', 'message': 'R3_GEOM_CD_Pure 第 5000 步双未见 NLL 3.331001，全体 2.841861，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:46:31+08:00', 'message': 'R3_GEOM_CD_Pure 第 5250 / 10000 步', 'loss': 2.922316074371338, 'elapsed': 399.81987984105945}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:46:49+08:00', 'message': 'R3_GEOM_CD_Pure 第 5500 / 10000 步', 'loss': 2.6397745609283447, 'elapsed': 417.5776184722781}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:47:07+08:00', 'message': 'R3_GEOM_CD_Pure 第 5750 / 10000 步', 'loss': 2.750018835067749, 'elapsed': 435.3646922633052}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:47:25+08:00', 'message': 'R3_GEOM_CD_Pure 第 6000 / 10000 步', 'loss': 2.448643922805786, 'elapsed': 453.3878011368215}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:47:30+08:00', 'message': 'R3_GEOM_CD_Pure 第 6000 步双未见 NLL 3.243609，全体 2.796287，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:47:48+08:00', 'message': 'R3_GEOM_CD_Pure 第 6250 / 10000 步', 'loss': 2.3211278915405273, 'elapsed': 476.6817205995321}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:48:06+08:00', 'message': 'R3_GEOM_CD_Pure 第 6500 / 10000 步', 'loss': 2.308469772338867, 'elapsed': 494.3732395321131}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:48:24+08:00', 'message': 'R3_GEOM_CD_Pure 第 6750 / 10000 步', 'loss': 2.3238487243652344, 'elapsed': 512.1668076403439}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:48:41+08:00', 'message': 'R3_GEOM_CD_Pure 第 7000 / 10000 步', 'loss': 2.2913239002227783, 'elapsed': 529.7589108273387}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:48:47+08:00', 'message': 'R3_GEOM_CD_Pure 第 7000 步双未见 NLL 3.291278，全体 2.803599，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:49:04+08:00', 'message': 'R3_GEOM_CD_Pure 第 7250 / 10000 步', 'loss': 2.052954912185669, 'elapsed': 553.0973377227783}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:49:22+08:00', 'message': 'R3_GEOM_CD_Pure 第 7500 / 10000 步', 'loss': 2.489638328552246, 'elapsed': 570.9669583849609}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:49:40+08:00', 'message': 'R3_GEOM_CD_Pure 第 7750 / 10000 步', 'loss': 2.2870001792907715, 'elapsed': 588.715004324913}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:49:58+08:00', 'message': 'R3_GEOM_CD_Pure 第 8000 / 10000 步', 'loss': 2.4596030712127686, 'elapsed': 606.5222632735968}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:50:03+08:00', 'message': 'R3_GEOM_CD_Pure 第 8000 步双未见 NLL 3.256929，全体 2.762735，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:50:21+08:00', 'message': 'R3_GEOM_CD_Pure 第 8250 / 10000 步', 'loss': 2.1435141563415527, 'elapsed': 629.6776768006384}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:50:39+08:00', 'message': 'R3_GEOM_CD_Pure 第 8500 / 10000 步', 'loss': 2.218114137649536, 'elapsed': 647.342530567199}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:50:56+08:00', 'message': 'R3_GEOM_CD_Pure 第 8750 / 10000 步', 'loss': 2.14388108253479, 'elapsed': 665.0954809635878}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:51:14+08:00', 'message': 'R3_GEOM_CD_Pure 第 9000 / 10000 步', 'loss': 2.3702118396759033, 'elapsed': 682.8476724922657}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:51:20+08:00', 'message': 'R3_GEOM_CD_Pure 第 9000 步双未见 NLL 3.246300，全体 2.756025，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:51:37+08:00', 'message': 'R3_GEOM_CD_Pure 第 9250 / 10000 步', 'loss': 2.4166691303253174, 'elapsed': 705.9232847504318}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:51:55+08:00', 'message': 'R3_GEOM_CD_Pure 第 9500 / 10000 步', 'loss': 2.252884864807129, 'elapsed': 723.663743454963}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:52:13+08:00', 'message': 'R3_GEOM_CD_Pure 第 9750 / 10000 步', 'loss': 2.0694570541381836, 'elapsed': 741.4984524771571}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:52:31+08:00', 'message': 'R3_GEOM_CD_Pure 第 10000 / 10000 步', 'loss': 2.337298631668091, 'elapsed': 759.2294276431203}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:52:36+08:00', 'message': 'R3_GEOM_CD_Pure 第 10000 步双未见 NLL 3.247826，全体 2.755227，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T15:52:38+08:00', 'message': '三臂共完成 30,000 步，每臂保留一个双未见最佳权重'}

@@ -1,0 +1,27 @@
+{
+  "file": "batch_streams.npz",
+  "sha": "66e10bdb7327b3a541c70a06d3c0970e8fccecd2d2e56750634b4705f0d2e5ad",
+  "cd": "7938271882cc29d7c712022c8049c035286493979cc5489af2e174312803a537",
+  "shared14": "d7f9f450b4feac85668e880452fc6f70f95c3deecdfd9576b0a6c2e2885ff745",
+  "geom": "01d1a69a07c53ee9121a8d4f61d2f328a75748200d65e65865719c320b7d513a",
+  "drop": "2ad1c70b5cf1ebe58fe295a1dfe9524be12c60a5e7a27eb8d9986eecbefe95b8",
+  "drop14": "a33aec374c9ec89f0d5fb6c9e44142273a3d0d8a0ee716f0896cddf636254f00",
+  "cd_drop_counts": [
+    16130,
+    14162
+  ],
+  "weights": "3ba8f443240ef13575d24d666660c2db496eb53a056f30be800c08077ee6b166",
+  "numpy": "2.4.4",
+  "seeds": {
+    "init": 642002,
+    "model": 642010,
+    "cd_batches": 642004,
+    "cd_drop": 642005,
+    "geom_batches": 642006,
+    "augmentation": 642016,
+    "bootstrap": 642011,
+    "rigid": 642000,
+    "proposal": "hash(pocket,seed,proposal,retry)",
+    "backend": "v5 per-task streams with target id and fixed seed"
+  }
+}

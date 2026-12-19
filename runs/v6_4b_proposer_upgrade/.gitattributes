@@ -1,0 +1,5 @@
+*.sdf whitespace=-blank-at-eol
+*.csv whitespace=cr-at-eol
+*.gz binary
+*.npz binary
+*.pt binary

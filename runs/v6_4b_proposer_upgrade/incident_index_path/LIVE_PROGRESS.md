@@ -1,0 +1,3 @@
+- 2026-12-19T15:01:26+08:00　RUNNING　0　校验封存的主资产、开发索引、后端、预训练权重及历史代码
+- 2026-12-19T15:01:36+08:00　RUNNING　0　正在逐分片校验开发缓存 SHA256 和有限性，测试缓存保持封存
+- 2026-12-19T15:01:40+08:00　FAILED_INTEGRITY　0　'$CACHE_ROOT/v6_4a_pocket_proposer/development/train.json' is not in the subpath of '$V6/runs/v6_4a_pocket_proposer'

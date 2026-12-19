@@ -1,0 +1,40 @@
+{
+  "eval_T": 1.0,
+  "calibrate_only": "winner.Real",
+  "top_p": 0.9,
+  "offline_units": "3 paired seeds per val_select pocket, first and first accepted. Include EOS. Report equal parents within pocket, seed then pocket mean. Micro token from all records.",
+  "temperature_rule": {
+    "all_by8": 0.97,
+    "all_first": 0.8,
+    "all_mae": 4.0,
+    "regret": 0.5,
+    "raw_first": true,
+    "score": "0.5*double_unseen novel + 0.5*all within-pocket diversity",
+    "exact_tie": "smaller T"
+  },
+  "sampler": "Stable descending FP32 softmax. Shortest prefix with cumulative probability >=0.90. Sample by inverse CDF from renormalized nucleus. EOS after 2, required after 10. Duplicate cores allowed.",
+  "stream": "SHA256 JSON [target SHA, seed, proposal, zero-based attempt], first 60 bits to NumPy PCG64. One float32 uniform per token. Donor and Null keep target stream.",
+  "static_eval": "Same 25k search and 250k full layout budgets. Eight tries including first. Exact bag memoization on validation only. New solver for all arms.",
+  "control": "Oracle is composition only. No reference labels, geometry, connections or witness in assembly. All four arms use the target pocket for assembly, decoration and scoring.",
+  "novelty": "Training CD+GEOM filtered union. Multiset by canonical tuple. Molecule by connectivity InChIKey14. Murcko no stereo, empty string as single sentinel. Morgan radius 2, 2048 bits, no chirality.",
+  "bootstrap": "2000 shared pocket draws with replacement, PCG64(642011), two-sided percentile 2.5%,97.5%. Pair comparable pocket means, keep all aligned seeds. Pearson r pooled using moments.",
+  "groups": [
+    "Proposer-Real",
+    "Proposer-Null",
+    "Proposer-Donor",
+    "Reference-Bag"
+  ],
+  "order": "TEST_REFERENCES.json order, then 14317/28109/46703, then listed groups",
+  "world": "Original v5 ProteinFrame. Local row @ axes.T + origin. 0-based atom indices, no maps in SDF. Same normalize_stereo and sdf_check as Stage 0.5.",
+  "gate": "M2_W1_TRIG selection exactly as sealed. All-atom protein and non-bond plus added angles; all-angle check separately. No rescoring selection.",
+  "cases": "First Proposer-Real strict pass for distinct targets in test reference order then listed seed order. Cap eight.",
+  "recipe_gate": {
+    "scope": "R1, R2, R3. Historical Proposer_B is the paired comparator.",
+    "gap_null": 0.3,
+    "gap_donor": 0.6,
+    "ci_lower_strict": 0,
+    "tolerance": 0.015,
+    "choice": "Eligible within 0.015 of lowest double_unseen NLL, then lowest all NLL, double NLL, name. No fallback."
+  },
+  "test_use": "test_dev second use. No fitting or selection. All test checks deferred until seal."
+}

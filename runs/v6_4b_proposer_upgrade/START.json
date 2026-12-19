@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-19T15:04:51+08:00",
+  "base": "191b390c48ded78356472e78d51978e797bcb2eb",
+  "repo": "zwy721/sigmadesign_v6",
+  "local": "git status -sb returned 128 in workspace. Use isolated repository for publication.",
+  "runs": [
+    "stopped_005743",
+    "v6_0_audit",
+    "v6_1_decoration",
+    "v6_1a_geom_and_e2e",
+    "v6_2a_bare_port_union",
+    "v6_2b_geom_cache",
+    "v6_2b_geom_probe",
+    "v6_2c_deco_v15",
+    "v6_2c_linker_c1",
+    "v6_2d_deco_ft",
+    "v6_2d_linker_c1b",
+    "v6_2e_official_pk",
+    "v6_4a_pocket_proposer"
+  ],
+  "external_cache_exists": false
+}

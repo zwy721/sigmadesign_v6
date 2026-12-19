@@ -1,0 +1,6 @@
+{
+  "status": "BLOCKED",
+  "stage": "3",
+  "time": "2026-12-19T16:05:38+08:00",
+  "message": "No temperature satisfies the four validation gates. No test release."
+}

@@ -1,0 +1,11 @@
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T15:04:51+08:00', 'message': '校验封存的主资产、开发索引、后端、预训练权重及历史代码'}
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T15:05:02+08:00', 'message': '正在逐分片校验开发缓存 SHA256 和有限性，测试缓存保持封存'}
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T15:05:30+08:00', 'message': '已确认 79,541 个开发口袋及冻结资产，未重新提取特征'}

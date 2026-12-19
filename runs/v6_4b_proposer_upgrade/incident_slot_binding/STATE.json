@@ -1,0 +1,6 @@
+{
+  "status": "FAILED_INTEGRITY",
+  "stage": "1",
+  "time": "2026-12-19T15:08:50+08:00",
+  "message": "name 'x' is not defined"
+}

@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-19T15:11:13+08:00",
+  "authorization": "授权修复本次及后续纯代码错误，逐次停机留档、修复、原门限重验。数据泄漏、数值或科学门控失败仍硬停",
+  "previous": "1a6198ac80683c2ad88f3bb6d604f1d77f52927966667411e76aa1dbca09da0a",
+  "fix": "Unpack both atom indices in repack.visit, use explicit imports for static checking.",
+  "new_sha": "b074839a3906f88405432a470607b3855de10b0d523a1f002185c1e168d3e8b7"
+}

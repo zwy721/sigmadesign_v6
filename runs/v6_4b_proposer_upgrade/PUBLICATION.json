@@ -1,0 +1,113 @@
+{
+  "status": "BLOCKED",
+  "base": "191b390c48ded78356472e78d51978e797bcb2eb",
+  "source_count": 131,
+  "source_manifest_sha256": "8c970e66b6fd85d6f4a36252182c174858ef081aaccaff7893a9a938f45c0ed0",
+  "changed": {
+    "DEVICE.json": {
+      "local_sha256": "d9fca65f4675d50956fb2b65b9af6f78e70d518bd5204f8f0d90d920788bcb25",
+      "published_sha256": "0d1d3f651be29f45535c637db66e187982f0ad786df132aa9a6380466b67f72f"
+    },
+    "ERROR.json": {
+      "local_sha256": "3b3f53d8f065bb4c8ef336c068d0a80cdf4be93f289708cf4894d7acc71fa0b2",
+      "published_sha256": "3c01fe7e322c755f99c008b62b67c468d61ac1758273f83048a4cbaacdd69f34"
+    },
+    "code/common_b.py": {
+      "local_sha256": "22171431315f43458ab3d36186a82266a52b7336d0603e5cd9af5d96c94224fc",
+      "published_sha256": "13779366d35a96971453069707663c4c8524fb66c531f9777e52ec28cb3465fb"
+    },
+    "development_review/first.log": {
+      "local_sha256": "0bebb95c29543dd333def1e2991119f8b3af27c133a80a3475f49d066545aa90",
+      "published_sha256": "bdc0f8f32df1fb746a409949e13c570bf51e5ae6beb923ddcdb6418fb857d4b4"
+    },
+    "development_review/indexed.log": {
+      "local_sha256": "3a679e2b4de426b48f6587f4e87160d99e6b3f0caa5393566dcd04997a93a7c0",
+      "published_sha256": "f2e81e6aef7e2f94a2436637dacafb16d8d22e00e7d09594cfd2cf9c62ba8f94"
+    },
+    "incident_index_path/ARTIFACTS.sha256": {
+      "local_sha256": "4d2fc639be652015e7533047876182ee918b318f4d62da774b31c7d8b14ca155",
+      "published_sha256": "4c2bb35889bbc50a89ff4e6cad56e6baa518bb90e9a9d767cf1dadde77e883f2"
+    },
+    "incident_index_path/DEVICE.json": {
+      "local_sha256": "0b7e36d61daa8792ef2d3976a09bf88d3177380c7e8eb4b79a69a48848c9c86c",
+      "published_sha256": "676b0ee21d144706e100fd8b770277dace00b80b78537d89466b4b7af8c375f0"
+    },
+    "incident_index_path/ERROR.json": {
+      "local_sha256": "daaaa243291494c75962434b14e022d64eefcca1119156975f597efa32a3be13",
+      "published_sha256": "6361411b209643f2ed61a97c858d6ab907e25e2ff831c027cd2c26c544aa29c3"
+    },
+    "incident_index_path/INCIDENT.json": {
+      "local_sha256": "723db808dfb0fd5ed4e1ff982f8e4cad48d472510627c2cd33197857b383b2d8",
+      "published_sha256": "d8a5112f599c07d10699218e27df20df20a0404e6676a34306861775a1c81812"
+    },
+    "incident_index_path/LIVE_PROGRESS.md": {
+      "local_sha256": "3bd377f274ad6c36f61113a108afdd990e1491c37ae1342b3d67271b12cd26e7",
+      "published_sha256": "0e224c1e1e3d8eca1f7f9833aaeddfab95c978c59c19826e43f1694667a4245c"
+    },
+    "incident_index_path/STATE.json": {
+      "local_sha256": "8075df4d52cd2e9e7646a8f9703951727df0e449275aa48348fb671b6be06224",
+      "published_sha256": "7091d177154ce5345eb05f85a8d8cf7eb2c9829ada3600368dbb97620f1c8c38"
+    },
+    "incident_index_path/code/common_b.py": {
+      "local_sha256": "8c73f0cc7fa3d6fa1e1515d345dd26e527e18017a257691cad92c52b3dd07a5a",
+      "published_sha256": "9106aaa7b45df6d9075ecd016a54e56b9141401d61b1c0b44d2ce44bcc57b41c"
+    },
+    "incident_index_path/logs/inputs.log": {
+      "local_sha256": "349e29a157be38b4f945900db6bc441bd3ad37b92f864f9c5937f71bafd4f1ae",
+      "published_sha256": "5b307d4871a395b21f95b25f938ca5affe50c22ec044e0d5743854bd86825ca7"
+    },
+    "incident_null_dispatch/ARTIFACTS.sha256": {
+      "local_sha256": "a8be917a0a072645ebee3179b3c7baac835fdb7bc90744bfb93895130445ac21",
+      "published_sha256": "347c6b47a7a27def511522acad7849fb7bbc510e8cc3ba5556ef7c73f9cb3815"
+    },
+    "incident_null_dispatch/DEVICE.json": {
+      "local_sha256": "409b0bb2fa6faae0c34f53ab9d6d7e82f68563b09adb3f3bbba6a38837e12800",
+      "published_sha256": "acf44125368da1a495157a51ca40b30ba52ad3177d3b02b9e72730e928271914"
+    },
+    "incident_null_dispatch/ERROR.json": {
+      "local_sha256": "22bec4a2309006e056aec7d707b68817ff244e3426a1d60c8ec5c45fbf9d5f85",
+      "published_sha256": "5b05b484ff8bc899d71a174d4861208e7a1bda1b40cb44543e0def6b8f7118f6"
+    },
+    "incident_null_dispatch/logs/offline.log": {
+      "local_sha256": "b095a78b33b1bcf8eeadfdc5545a0bf974cc83027f5d2195fcd48d02e3e208a6",
+      "published_sha256": "9f7ff813e61934b4433d2a6fcfa1bd9d1ab62f3b25e7f4d878cb9361b67db78d"
+    },
+    "incident_slot_binding/ARTIFACTS.sha256": {
+      "local_sha256": "1a6198ac80683c2ad88f3bb6d604f1d77f52927966667411e76aa1dbca09da0a",
+      "published_sha256": "3ba2529a9190e38b90c9a7b8869e825784675dc5b3d86919824b017c5b73e1d7"
+    },
+    "incident_slot_binding/ERROR.json": {
+      "local_sha256": "846f2710aa0d71ed756e27c34b60984fb9c19037a2e4b1ed9a6f08e1bb65edec",
+      "published_sha256": "857ec8587d9a3e790bea1a667a570c8710c2aa434571d35a101be30622f714ae"
+    },
+    "incident_slot_binding/logs/witness.log": {
+      "local_sha256": "dfac6e16f9b432bcd8df8545cf66b09369bdb793a3020f55ff5854275d7aec25",
+      "published_sha256": "fc80a3045764df447527f50bd057be92261e8f67ee545c0ae30e3bf08cb26d8c"
+    },
+    "logs/inputs.log": {
+      "local_sha256": "fc6ea9aa6217ff4d4a0b44d3996238d9017094e45c3b6235f43a1f4358efb24b",
+      "published_sha256": "94d1bd30f77a15aa657444a5c83e0891f5547b1a3550f47d140829af58b697d4"
+    },
+    "logs/offline.log": {
+      "local_sha256": "05b974f7c258d1d85492b4e3f58c7f7bc2cdb0de51f834bc152e5ef50131bd2c",
+      "published_sha256": "4ced3fcbbc76ead1ddefa25c0714322b659025863b350d64472f19157e845f81"
+    },
+    "logs/streams.log": {
+      "local_sha256": "e929b2ba555f712953e3f503022d1670c4965fa60b5032591bfc0218a8026779",
+      "published_sha256": "59a519ab4fe81e49287da215098efddf50959293456ee8b8fc071dccdfedf198"
+    },
+    "logs/train.log": {
+      "local_sha256": "52974e7695998a807e0d90a9eda24cdff4d5498027a88e3f7838a342f50c6651",
+      "published_sha256": "0ced6e929d7e5df0a4ef336f2968bb6098f18a17dbe6e3e5bf630930227338cd"
+    },
+    "logs/witness.log": {
+      "local_sha256": "ff2898f73ca938894f817f0425b4db47be63155b5af6690c343edcdcc6195d3a",
+      "published_sha256": "6b3e61fed40d83a9cc957f7e649d521702961173f4712e8bee9726571d8b4164"
+    }
+  },
+  "excluded": [
+    "tmp/",
+    "External feature shards, frozen assets, intermediate trajectories, scratch directories and credentials"
+  ],
+  "note": "Published ARTIFACTS.sha256 covers all published files except itself. Hardware IDs, PIDs and home paths are private. The literal hardware UUID in common_b.py is matched by its SHA256 in the published copy. TRAIN_CODE.sha256 retains the actual run digests pinned before training. TRAIN_CODE_PUBLIC.sha256 checks the public copy. Historical exception directories are preserved with corresponding public checksums. Model weights, selections and outcome tables are byte-identical."
+}

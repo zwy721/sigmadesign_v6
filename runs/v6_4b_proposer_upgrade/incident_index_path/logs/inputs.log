@@ -1,0 +1,32 @@
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T15:01:26+08:00', 'message': '校验封存的主资产、开发索引、后端、预训练权重及历史代码'}
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T15:01:36+08:00', 'message': '正在逐分片校验开发缓存 SHA256 和有限性，测试缓存保持封存'}
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'FAILED_INTEGRITY', 'stage': '0', 'time': '2026-12-19T15:01:40+08:00', 'message': "'$CACHE_ROOT/v6_4a_pocket_proposer/development/train.json' is not in the subpath of '$V6/runs/v6_4a_pocket_proposer'"}
+Traceback (most recent call last):
+  File "$V6/runs/v6_4b_proposer_upgrade/code/common_b.py", line 97, in <module>
+    if __name__=='__main__':execute('0',start)
+                            ^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4a_pocket_proposer/code/base4.py", line 46, in execute
+    fn()
+  File "$V6/runs/v6_4b_proposer_upgrade/code/common_b.py", line 94, in start
+    cache=verify_cache()
+          ^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4b_proposer_upgrade/code/common_b.py", line 55, in verify_cache
+    s=data.Store(also_train=not final,final=final)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4a_pocket_proposer/code/data4.py", line 52, in __init__
+    meta=read(fp)
+         ^^^^^^^^
+  File "$V6/runs/v6_4b_proposer_upgrade/code/common_b.py", line 31, in oldread
+    name=str(path.relative_to(A))
+             ^^^^^^^^^^^^^^^^^^^
+  File "$HOME/anaconda3/envs/sigmadock/lib/python3.12/pathlib.py", line 682, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: '$CACHE_ROOT/v6_4a_pocket_proposer/development/train.json' is not in the subpath of '$V6/runs/v6_4a_pocket_proposer'

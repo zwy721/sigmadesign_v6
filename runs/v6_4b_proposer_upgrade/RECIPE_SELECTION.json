@@ -1,0 +1,105 @@
+{
+  "time": "2026-12-19T15:56:02+08:00",
+  "rule": {
+    "scope": "R1, R2, R3. Historical Proposer_B is the paired comparator.",
+    "gap_null": 0.3,
+    "gap_donor": 0.6,
+    "ci_lower_strict": 0,
+    "tolerance": 0.015,
+    "choice": "Eligible within 0.015 of lowest double_unseen NLL, then lowest all NLL, double NLL, name. No fallback."
+  },
+  "scores": {
+    "Proposer_B": {
+      "reference_only": true,
+      "eligible": true,
+      "gaps": {
+        "Null": {
+          "value": 0.6744051880878903,
+          "ci95": [
+            0.6467726187918565,
+            0.7021577530596936
+          ]
+        },
+        "Donor": {
+          "value": 1.313642362046676,
+          "ci95": [
+            1.268787112579614,
+            1.3612561917965167
+          ]
+        }
+      },
+      "all": 2.606181484649468,
+      "double_unseen": 3.5251265925302793
+    },
+    "R1_CD_Reg": {
+      "reference_only": false,
+      "eligible": true,
+      "gaps": {
+        "Null": {
+          "value": 0.45578097571310794,
+          "ci95": [
+            0.433301413272244,
+            0.47844450734224375
+          ]
+        },
+        "Donor": {
+          "value": 0.7922393417444233,
+          "ci95": [
+            0.7603480014127983,
+            0.8257500805686531
+          ]
+        }
+      },
+      "all": 2.7884922912897325,
+      "double_unseen": 3.2306110411945514
+    },
+    "R2_GEOM_CD_Mix": {
+      "reference_only": false,
+      "eligible": false,
+      "gaps": {
+        "Null": {
+          "value": 0.23990147280925322,
+          "ci95": [
+            0.22186065856264783,
+            0.25875355064023203
+          ]
+        },
+        "Donor": {
+          "value": 0.39787192056361853,
+          "ci95": [
+            0.3768113666655452,
+            0.4212150069918485
+          ]
+        }
+      },
+      "all": 2.822447335231825,
+      "double_unseen": 3.2215925856749417
+    },
+    "R3_GEOM_CD_Pure": {
+      "reference_only": false,
+      "eligible": false,
+      "gaps": {
+        "Null": {
+          "value": 0.3896504840271193,
+          "ci95": [
+            0.37030777323995817,
+            0.40943976173848723
+          ]
+        },
+        "Donor": {
+          "value": 0.48950598894767205,
+          "ci95": [
+            0.46612183038509764,
+            0.5147394153228357
+          ]
+        }
+      },
+      "all": 2.79628749710659,
+      "double_unseen": 3.2436090406095106
+    }
+  },
+  "shortlist": [
+    "R1_CD_Reg"
+  ],
+  "winner": "R1_CD_Reg"
+}

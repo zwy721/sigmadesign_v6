@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_INTEGRITY",
+  "stage": "0",
+  "time": "2026-12-19T15:01:40+08:00",
+  "kind": "ValueError",
+  "detail": "'$CACHE_ROOT/v6_4a_pocket_proposer/development/train.json' is not in the subpath of '$V6/runs/v6_4a_pocket_proposer'",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_4a_pocket_proposer/code/base4.py\", line 46, in execute\n    fn()\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/common_b.py\", line 94, in start\n    cache=verify_cache()\n          ^^^^^^^^^^^^^^\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/common_b.py\", line 55, in verify_cache\n    s=data.Store(also_train=not final,final=final)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$V6/runs/v6_4a_pocket_proposer/code/data4.py\", line 52, in __init__\n    meta=read(fp)\n         ^^^^^^^^\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/common_b.py\", line 31, in oldread\n    name=str(path.relative_to(A))\n             ^^^^^^^^^^^^^^^^^^^\n  File \"$HOME/anaconda3/envs/sigmadock/lib/python3.12/pathlib.py\", line 682, in relative_to\n    raise ValueError(f\"{str(self)!r} is not in the subpath of {str(other)!r}\")\nValueError: '$CACHE_ROOT/v6_4a_pocket_proposer/development/train.json' is not in the subpath of '$V6/runs/v6_4a_pocket_proposer'\n",
+  "previous": {
+    "status": "RUNNING",
+    "stage": "0",
+    "time": "2026-12-19T15:01:36+08:00",
+    "message": "正在逐分片校验开发缓存 SHA256 和有限性，测试缓存保持封存"
+  }
+}

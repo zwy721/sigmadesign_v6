@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-19T15:04:40+08:00",
+  "authorization": "用户授权仅修正外部索引路径校验，保留原始错误和全部门限，从预检恢复。",
+  "snapshot": "4d2fc639be652015e7533047876182ee918b318f4d62da774b31c7d8b14ca155",
+  "stage": "0",
+  "prior_state": "FAILED_INTEGRITY",
+  "prior_error": "daaaa243291494c75962434b14e022d64eefcca1119156975f597efa32a3be13"
+}

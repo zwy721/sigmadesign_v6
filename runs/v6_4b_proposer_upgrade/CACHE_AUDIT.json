@@ -1,0 +1,12 @@
+{
+  "version": "5c4309b5f18b91c96c8288f9afe84fd6ce9c83d37dc744992b771f0ebe38ee98",
+  "pockets": 79541,
+  "shards": 311,
+  "indices": {
+    "train": "a82078644589591411ed0d703f83521c08f01208863478ef1c81d42bf805cae5",
+    "val_select": "21a822f2026fa2fdec80391c44b35d2863579635953b838ac473e3f019040ff5"
+  },
+  "finite": true,
+  "rehash_all": true,
+  "regenerated": 0
+}

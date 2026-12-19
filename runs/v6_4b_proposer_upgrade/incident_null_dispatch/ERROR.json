@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_INTEGRITY",
+  "stage": "3",
+  "time": "2026-12-19T15:52:58+08:00",
+  "kind": "AssertionError",
+  "detail": "('baseline per-pocket discrepancy', 'Null')",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_4a_pocket_proposer/code/base4.py\", line 46, in execute\n    fn()\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/offline_b.py\", line 142, in run\n    records,statistics=teacher(train,val,store,dev,cfg)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/offline_b.py\", line 59, in teacher\n    assert macro==historical[mode],('baseline per-pocket discrepancy',mode)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('baseline per-pocket discrepancy', 'Null')\n",
+  "previous": {
+    "status": "RUNNING",
+    "stage": "3",
+    "time": "2026-12-19T15:52:45+08:00",
+    "message": "复核四套权重，验证仅使用 val_select，旧对照逐口袋核对"
+  }
+}

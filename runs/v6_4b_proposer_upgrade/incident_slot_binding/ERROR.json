@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_INTEGRITY",
+  "stage": "1",
+  "time": "2026-12-19T15:08:50+08:00",
+  "kind": "NameError",
+  "detail": "name 'x' is not defined",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_4a_pocket_proposer/code/base4.py\", line 46, in execute\n    fn()\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py\", line 198, in development\n    good=tree_search(*shape,[[1,1],[1],[1]],*rest,100)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py\", line 118, in tree_search\n    if step({root}):\n       ^^^^^^^^^^^^\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py\", line 111, in step\n    if step(group|{g}):return True\n       ^^^^^^^^^^^^^^^\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py\", line 102, in step\n    assignment=repack()\n               ^^^^^^^^\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py\", line 79, in repack\n    return result if visit(0) else None\n                     ^^^^^^^^\n  File \"$V6/runs/v6_4b_proposer_upgrade/code/witness_b.py\", line 74, in visit\n    result.append([a,b,i,j,int(x),int(y)])\n                               ^\nNameError: name 'x' is not defined\n",
+  "previous": {
+    "status": "RUNNING",
+    "stage": "1",
+    "time": "2026-12-19T15:08:47+08:00",
+    "message": "复核 96 个开发校准袋，测试参考袋暂不访问"
+  }
+}

@@ -1,0 +1,101 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:55:08+08:00', 'message': '复核四套权重，验证仅使用 val_select，旧对照逐口袋核对'}
+{'status': 'RUNNING', 'stage': '3-teacher', 'time': '2026-12-19T15:55:26+08:00', 'message': 'Proposer_B 精确 NLL 已核验，双未见 3.525127'}
+{'status': 'RUNNING', 'stage': '3-teacher', 'time': '2026-12-19T15:55:38+08:00', 'message': 'R1_CD_Reg 精确 NLL 已核验，双未见 3.230611'}
+{'status': 'RUNNING', 'stage': '3-teacher', 'time': '2026-12-19T15:55:50+08:00', 'message': 'R2_GEOM_CD_Mix 精确 NLL 已核验，双未见 3.221593'}
+{'status': 'RUNNING', 'stage': '3-teacher', 'time': '2026-12-19T15:56:02+08:00', 'message': 'R3_GEOM_CD_Pure 精确 NLL 已核验，双未见 3.243609'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:56:02+08:00', 'message': '按封存的条件增益与 NLL 规则选出 R1_CD_Reg，进行组成评估'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:56:38+08:00', 'message': 'Proposer_B_Real 第 1 轮，余下未通过静态检查的任务 378 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:56:39+08:00', 'message': 'Proposer_B_Real 第 2 轮，余下未通过静态检查的任务 46 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:56:39+08:00', 'message': 'Proposer_B_Real 第 3 轮，余下未通过静态检查的任务 10 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:56:39+08:00', 'message': 'Proposer_B_Real 第 4 轮，余下未通过静态检查的任务 6 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:56:39+08:00', 'message': 'Proposer_B_Real 第 5 轮，余下未通过静态检查的任务 3 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:56:39+08:00', 'message': 'Proposer_B_Real 第 6 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:56:39+08:00', 'message': 'Proposer_B_Real 第 7 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:07+08:00', 'message': 'Proposer_B_Null 第 1 轮，余下未通过静态检查的任务 279 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:08+08:00', 'message': 'Proposer_B_Null 第 2 轮，余下未通过静态检查的任务 5 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:08+08:00', 'message': 'Proposer_B_Null 第 3 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:08+08:00', 'message': 'Proposer_B_Null 第 4 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:40+08:00', 'message': 'Proposer_B_Donor 第 1 轮，余下未通过静态检查的任务 348 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:41+08:00', 'message': 'Proposer_B_Donor 第 2 轮，余下未通过静态检查的任务 43 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:41+08:00', 'message': 'Proposer_B_Donor 第 3 轮，余下未通过静态检查的任务 12 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:41+08:00', 'message': 'Proposer_B_Donor 第 4 轮，余下未通过静态检查的任务 4 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:42+08:00', 'message': 'Proposer_B_Donor 第 5 轮，余下未通过静态检查的任务 2 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:42+08:00', 'message': 'Proposer_B_Donor 第 6 轮，余下未通过静态检查的任务 2 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:42+08:00', 'message': 'Proposer_B_Donor 第 7 轮，余下未通过静态检查的任务 2 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:57:42+08:00', 'message': 'Proposer_B_Donor 第 8 轮，余下未通过静态检查的任务 2 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:58:23+08:00', 'message': 'R1_CD_Reg_Real 第 1 轮，余下未通过静态检查的任务 586 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:58:25+08:00', 'message': 'R1_CD_Reg_Real 第 2 轮，余下未通过静态检查的任务 59 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:58:25+08:00', 'message': 'R1_CD_Reg_Real 第 3 轮，余下未通过静态检查的任务 5 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:58:25+08:00', 'message': 'R1_CD_Reg_Real 第 4 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:58:25+08:00', 'message': 'R1_CD_Reg_Real 第 5 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:58:25+08:00', 'message': 'R1_CD_Reg_Real 第 6 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:58:59+08:00', 'message': 'R1_CD_Reg_Null 第 1 轮，余下未通过静态检查的任务 481 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:59:00+08:00', 'message': 'R1_CD_Reg_Null 第 2 轮，余下未通过静态检查的任务 15 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:59:00+08:00', 'message': 'R1_CD_Reg_Null 第 3 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:59:00+08:00', 'message': 'R1_CD_Reg_Null 第 4 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:59:41+08:00', 'message': 'R1_CD_Reg_Donor 第 1 轮，余下未通过静态检查的任务 640 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:59:43+08:00', 'message': 'R1_CD_Reg_Donor 第 2 轮，余下未通过静态检查的任务 50 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:59:43+08:00', 'message': 'R1_CD_Reg_Donor 第 3 轮，余下未通过静态检查的任务 5 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:59:43+08:00', 'message': 'R1_CD_Reg_Donor 第 4 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:59:43+08:00', 'message': 'R1_CD_Reg_Donor 第 5 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T15:59:43+08:00', 'message': 'R1_CD_Reg_Donor 第 6 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:00:26+08:00', 'message': 'R2_GEOM_CD_Mix_Real 第 1 轮，余下未通过静态检查的任务 716 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:00:28+08:00', 'message': 'R2_GEOM_CD_Mix_Real 第 2 轮，余下未通过静态检查的任务 49 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:00:28+08:00', 'message': 'R2_GEOM_CD_Mix_Real 第 3 轮，余下未通过静态检查的任务 4 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:00:28+08:00', 'message': 'R2_GEOM_CD_Mix_Real 第 4 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:00:58+08:00', 'message': 'R2_GEOM_CD_Mix_Null 第 1 轮，余下未通过静态检查的任务 266 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:00:59+08:00', 'message': 'R2_GEOM_CD_Mix_Null 第 2 轮，余下未通过静态检查的任务 6 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:00:59+08:00', 'message': 'R2_GEOM_CD_Mix_Null 第 3 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:01:36+08:00', 'message': 'R2_GEOM_CD_Mix_Donor 第 1 轮，余下未通过静态检查的任务 724 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:01:38+08:00', 'message': 'R2_GEOM_CD_Mix_Donor 第 2 轮，余下未通过静态检查的任务 46 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:01:38+08:00', 'message': 'R2_GEOM_CD_Mix_Donor 第 3 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:01:39+08:00', 'message': 'R2_GEOM_CD_Mix_Donor 第 4 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:02:18+08:00', 'message': 'R3_GEOM_CD_Pure_Real 第 1 轮，余下未通过静态检查的任务 710 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:02:20+08:00', 'message': 'R3_GEOM_CD_Pure_Real 第 2 轮，余下未通过静态检查的任务 50 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:02:20+08:00', 'message': 'R3_GEOM_CD_Pure_Real 第 3 轮，余下未通过静态检查的任务 6 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:02:21+08:00', 'message': 'R3_GEOM_CD_Pure_Real 第 4 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:02:50+08:00', 'message': 'R3_GEOM_CD_Pure_Null 第 1 轮，余下未通过静态检查的任务 573 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:02:56+08:00', 'message': 'R3_GEOM_CD_Pure_Null 第 2 轮，余下未通过静态检查的任务 19 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:02:56+08:00', 'message': 'R3_GEOM_CD_Pure_Null 第 3 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:02:56+08:00', 'message': 'R3_GEOM_CD_Pure_Null 第 4 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:03:33+08:00', 'message': 'R3_GEOM_CD_Pure_Donor 第 1 轮，余下未通过静态检查的任务 624 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:03:34+08:00', 'message': 'R3_GEOM_CD_Pure_Donor 第 2 轮，余下未通过静态检查的任务 40 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:03:35+08:00', 'message': 'R3_GEOM_CD_Pure_Donor 第 3 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:03:35+08:00', 'message': 'R3_GEOM_CD_Pure_Donor 第 4 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:04:13+08:00', 'message': 'R1_CD_Reg_Real_0.85 第 1 轮，余下未通过静态检查的任务 414 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:04:14+08:00', 'message': 'R1_CD_Reg_Real_0.85 第 2 轮，余下未通过静态检查的任务 42 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:04:14+08:00', 'message': 'R1_CD_Reg_Real_0.85 第 3 轮，余下未通过静态检查的任务 4 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:04:15+08:00', 'message': 'R1_CD_Reg_Real_0.85 第 4 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:04:47+08:00', 'message': 'R1_CD_Reg_Real_0.95 第 1 轮，余下未通过静态检查的任务 481 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:04:49+08:00', 'message': 'R1_CD_Reg_Real_0.95 第 2 轮，余下未通过静态检查的任务 40 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:04:49+08:00', 'message': 'R1_CD_Reg_Real_0.95 第 3 轮，余下未通过静态检查的任务 6 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:04:49+08:00', 'message': 'R1_CD_Reg_Real_0.95 第 4 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:05:29+08:00', 'message': 'R1_CD_Reg_Real_1.1 第 1 轮，余下未通过静态检查的任务 850 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:05:31+08:00', 'message': 'R1_CD_Reg_Real_1.1 第 2 轮，余下未通过静态检查的任务 67 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:05:31+08:00', 'message': 'R1_CD_Reg_Real_1.1 第 3 轮，余下未通过静态检查的任务 7 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:05:32+08:00', 'message': 'R1_CD_Reg_Real_1.1 第 4 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:05:32+08:00', 'message': 'R1_CD_Reg_Real_1.1 第 5 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:05:32+08:00', 'message': 'R1_CD_Reg_Real_1.1 第 6 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T16:05:32+08:00', 'message': 'R1_CD_Reg_Real_1.1 第 7 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'BLOCKED', 'stage': '3', 'time': '2026-12-19T16:05:38+08:00', 'message': 'No temperature satisfies the four validation gates. No test release.'}
+Traceback (most recent call last):
+  File "$V6/runs/v6_4b_proposer_upgrade/code/offline_b.py", line 206, in <module>
+    if __name__=='__main__':execute('3',run)
+                            ^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4a_pocket_proposer/code/base4.py", line 46, in execute
+    fn()
+  File "$V6/runs/v6_4b_proposer_upgrade/code/offline_b.py", line 186, in run
+    temp=calibrate(winner,grid,cfg)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4b_proposer_upgrade/code/offline_b.py", line 118, in calibrate
+    if pick is None:raise Blocked('No temperature satisfies the four validation gates. No test release.')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base4.Blocked: No temperature satisfies the four validation gates. No test release.
