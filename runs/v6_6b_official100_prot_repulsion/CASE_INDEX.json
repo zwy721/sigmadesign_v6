@@ -1,0 +1,318 @@
+{
+  "rule": "largest D0 full paired Score improvement. reserve strict and missing coverage, then remaining in rank order. Unique ID, ties by slot",
+  "n": 5,
+  "files": 20,
+  "groups": [
+    {
+      "id": 0,
+      "slot": 6,
+      "seed": 85819,
+      "strict": true,
+      "missing": true,
+      "folder": "cases/01_P000_S85819",
+      "priority": "strict",
+      "pocket": "792b936f7e0c92d8bf790cb117b59b59652d5e3e93a7d929982f4f8212edf18b",
+      "delta_score": -21.083999999999996,
+      "arms": {
+        "Base": {
+          "added": 1,
+          "score": 39.416,
+          "min": 19.626,
+          "dock": -7.064,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 1.6406447887420654,
+            "pairs75": 14,
+            "E75": 2.379610538482666,
+            "pairs85": 32,
+            "E85": 7.49273157119751,
+            "pairs90": 46,
+            "E90": 12.223808288574219
+          }
+        },
+        "A3_D0": {
+          "added": 0,
+          "score": 18.332,
+          "min": 15.224,
+          "dock": -7.122,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.210155487060547,
+            "pairs75": 4,
+            "E75": 0.04953334107995033,
+            "pairs85": 19,
+            "E85": 1.0985336303710938,
+            "pairs90": 31,
+            "E90": 2.9036152362823486
+          }
+        },
+        "A3_D2": {
+          "added": 0,
+          "score": 18.332,
+          "min": 15.224,
+          "dock": -7.122,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.210155487060547,
+            "pairs75": 4,
+            "E75": 0.04953334107995033,
+            "pairs85": 19,
+            "E85": 1.0985336303710938,
+            "pairs90": 31,
+            "E90": 2.9036152362823486
+          }
+        }
+      },
+      "max_error_A": 7.393880889147734e-05
+    },
+    {
+      "id": 64,
+      "slot": 643,
+      "seed": 51971,
+      "strict": false,
+      "missing": false,
+      "folder": "cases/02_P064_S51971",
+      "priority": "all",
+      "pocket": "a3ed833b993a587752839ab6f26d81d282046250fee1bca06f03698543c1090a",
+      "delta_score": -14.873,
+      "arms": {
+        "Base": {
+          "added": 0,
+          "score": 15.696,
+          "min": -6.991,
+          "dock": -8.292,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 1.6982953548431396,
+            "pairs75": 7,
+            "E75": 1.3495274782180786,
+            "pairs85": 13,
+            "E85": 3.724957227706909,
+            "pairs90": 17,
+            "E90": 5.852157115936279
+          }
+        },
+        "A3_D0": {
+          "added": 0,
+          "score": 0.823,
+          "min": -6.21,
+          "dock": -7.917,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.193676471710205,
+            "pairs75": 3,
+            "E75": 0.050391629338264465,
+            "pairs85": 4,
+            "E85": 0.5384092330932617,
+            "pairs90": 9,
+            "E90": 1.0753705501556396
+          }
+        },
+        "A3_D2": {
+          "added": 0,
+          "score": 0.823,
+          "min": -6.21,
+          "dock": -7.917,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.193676471710205,
+            "pairs75": 3,
+            "E75": 0.050391629338264465,
+            "pairs85": 4,
+            "E85": 0.5384092330932617,
+            "pairs90": 9,
+            "E90": 1.0753705501556396
+          }
+        }
+      },
+      "max_error_A": 7.582235896689666e-05
+    },
+    {
+      "id": 46,
+      "slot": 466,
+      "seed": 85819,
+      "strict": false,
+      "missing": false,
+      "folder": "cases/03_P046_S85819",
+      "priority": "all",
+      "pocket": "a6a938315d432744f43e5a6d9e1297b33f09d82b161385537c56962baf59a3fe",
+      "delta_score": -13.67,
+      "arms": {
+        "Base": {
+          "added": 1,
+          "score": 11.343,
+          "min": -4.564,
+          "dock": -6.961,
+          "optimized_valid": false,
+          "geometry": {
+            "min_protein_A": 1.7292755842208862,
+            "pairs75": 6,
+            "E75": 1.2428165674209595,
+            "pairs85": 13,
+            "E85": 3.4875738620758057,
+            "pairs90": 24,
+            "E90": 5.588862419128418
+          }
+        },
+        "A3_D0": {
+          "added": 1,
+          "score": -2.327,
+          "min": -5.949,
+          "dock": -5.867,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.6612093448638916,
+            "pairs75": 0,
+            "E75": 0.0,
+            "pairs85": 3,
+            "E85": 0.0016137473285198212,
+            "pairs90": 7,
+            "E90": 0.11220741271972656
+          }
+        },
+        "A3_D2": {
+          "added": 1,
+          "score": -2.327,
+          "min": -5.949,
+          "dock": -5.867,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.6612093448638916,
+            "pairs75": 0,
+            "E75": 0.0,
+            "pairs85": 3,
+            "E85": 0.0016137473285198212,
+            "pairs90": 7,
+            "E90": 0.11220741271972656
+          }
+        }
+      },
+      "max_error_A": 8.039896195545568e-05
+    },
+    {
+      "id": 10,
+      "slot": 104,
+      "seed": 63241,
+      "strict": true,
+      "missing": true,
+      "folder": "cases/04_P010_S63241",
+      "priority": "all",
+      "pocket": "e9977c03b930c0bd782c7a98cbb060843ccf3d141587bb27a093bfd1c27f78f4",
+      "delta_score": -10.668,
+      "arms": {
+        "Base": {
+          "added": 0,
+          "score": 7.606,
+          "min": -6.408,
+          "dock": -8.69,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 1.835477590560913,
+            "pairs75": 6,
+            "E75": 0.6213896870613098,
+            "pairs85": 12,
+            "E85": 2.4330248832702637,
+            "pairs90": 16,
+            "E90": 4.199106693267822
+          }
+        },
+        "A3_D0": {
+          "added": 1,
+          "score": -3.062,
+          "min": -6.939,
+          "dock": -8.075,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.4944918155670166,
+            "pairs75": 0,
+            "E75": 0.0,
+            "pairs85": 5,
+            "E85": 0.04648333787918091,
+            "pairs90": 9,
+            "E90": 0.3150116205215454
+          }
+        },
+        "A3_D2": {
+          "added": 1,
+          "score": -3.062,
+          "min": -6.939,
+          "dock": -8.075,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.4944918155670166,
+            "pairs75": 0,
+            "E75": 0.0,
+            "pairs85": 5,
+            "E85": 0.04648333787918091,
+            "pairs90": 9,
+            "E90": 0.3150116205215454
+          }
+        }
+      },
+      "max_error_A": 7.321064848569593e-05
+    },
+    {
+      "id": 6,
+      "slot": 63,
+      "seed": 51971,
+      "strict": true,
+      "missing": true,
+      "folder": "cases/05_P006_S51971",
+      "priority": "all",
+      "pocket": "a84f24cec8377dc708589a076945eee78541c518fc7c143d29c0fbd1e14d6a4a",
+      "delta_score": -10.508000000000001,
+      "arms": {
+        "Base": {
+          "added": 2,
+          "score": 11.996,
+          "min": -6.79,
+          "dock": -8.904,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.0050346851348877,
+            "pairs75": 7,
+            "E75": 0.31403836607933044,
+            "pairs85": 15,
+            "E85": 2.119805097579956,
+            "pairs90": 20,
+            "E90": 4.060048580169678
+          }
+        },
+        "A3_D0": {
+          "added": 1,
+          "score": 1.488,
+          "min": -7.888,
+          "dock": -9.179,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.478743314743042,
+            "pairs75": 1,
+            "E75": 0.004885248374193907,
+            "pairs85": 5,
+            "E85": 0.2879413366317749,
+            "pairs90": 13,
+            "E90": 0.7980180978775024
+          }
+        },
+        "A3_D2": {
+          "added": 1,
+          "score": 1.488,
+          "min": -7.888,
+          "dock": -9.179,
+          "optimized_valid": true,
+          "geometry": {
+            "min_protein_A": 2.478743314743042,
+            "pairs75": 1,
+            "E75": 0.004885248374193907,
+            "pairs85": 5,
+            "E85": 0.2879413366317749,
+            "pairs90": 13,
+            "E90": 0.7980180978775024
+          }
+        }
+      },
+      "max_error_A": 8.419623061302927e-05
+    }
+  ],
+  "max_error_A": 8.419623061302927e-05
+}

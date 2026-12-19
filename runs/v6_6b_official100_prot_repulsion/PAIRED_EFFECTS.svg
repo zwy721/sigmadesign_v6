@@ -1,0 +1,581 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1010" viewBox="0 0 1220 1010" role="img" aria-labelledby="title desc">
+<title id="title">A3_D0 减 Base 的配对差与口袋分布</title><desc id="desc">上部为三层点估计与 95% 置信区间。下部依官方 ID 顺序展示共同通过槽的口袋平均变化。</desc>
+<rect width="1220" height="1010" fill="#fff"/><g font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="38.00" y="40.00" font-size="15" fill="#006b68" font-weight="700" text-anchor="start">SIGMADESIGN     /     V6–6B     •     CROSSDOCKED 100</text>
+<text x="38.00" y="85.00" font-size="33" fill="#10273c" font-weight="700" text-anchor="start">A3_D0 相对 Base 的配对变化</text>
+<text x="38.00" y="118.00" font-size="18" fill="#4c647a" font-weight="400" text-anchor="start">按官方 ID 整组重抽 2,000 次，横线为 95% 区间。通过率按固定分母，其余指标按两组共同通过槽。</text>
+<rect x="38" y="150" width="357" height="221" rx="10" fill="#f2f6fa"/>
+<text x="54.00" y="181.00" font-size="19" fill="#10273c" font-weight="650" text-anchor="start">完整通过率</text>
+<text x="376.00" y="181.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="end">百分点</text>
+<line x1="263.00" y1="197.00" x2="263.00" y2="331.00" stroke="#96aabc" stroke-width="1.4"/>
+<text x="53.00" y="215.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">全部 100</text>
+<text x="53.00" y="233.00" font-size="16" fill="#006b68" font-weight="650" text-anchor="start">+0.80</text>
+<line x1="258.10" y1="218.00" x2="307.11" y2="218.00" stroke="#006b68" stroke-width="3"/>
+<line x1="258.10" y1="213.00" x2="258.10" y2="223.00" stroke="#006b68" stroke-width="1.5"/>
+<line x1="307.11" y1="213.00" x2="307.11" y2="223.00" stroke="#006b68" stroke-width="1.5"/>
+<circle cx="282.61" cy="218.00" r="5" fill="#006b68"/>
+<text x="53.00" y="264.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">原缺库 23</text>
+<text x="53.00" y="282.00" font-size="16" fill="#2a527e" font-weight="650" text-anchor="start">+1.30</text>
+<line x1="252.35" y1="267.00" x2="348.24" y2="267.00" stroke="#2a527e" stroke-width="3"/>
+<line x1="252.35" y1="262.00" x2="252.35" y2="272.00" stroke="#2a527e" stroke-width="1.5"/>
+<line x1="348.24" y1="262.00" x2="348.24" y2="272.00" stroke="#2a527e" stroke-width="1.5"/>
+<circle cx="294.96" cy="267.00" r="5" fill="#2a527e"/>
+<text x="53.00" y="313.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">训练双未见 37</text>
+<text x="53.00" y="331.00" font-size="16" fill="#a54a13" font-weight="650" text-anchor="start">+1.62</text>
+<line x1="256.38" y1="316.00" x2="355.73" y2="316.00" stroke="#a54a13" stroke-width="3"/>
+<line x1="256.38" y1="311.00" x2="256.38" y2="321.00" stroke="#a54a13" stroke-width="1.5"/>
+<line x1="355.73" y1="311.00" x2="355.73" y2="321.00" stroke="#a54a13" stroke-width="1.5"/>
+<circle cx="302.74" cy="316.00" r="5" fill="#a54a13"/>
+<line x1="161.00" y1="334.00" x2="365.00" y2="334.00" stroke="#b7cad7" stroke-width="1"/>
+<text x="161.00" y="355.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">-4.16</text>
+<text x="263.00" y="355.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">0</text>
+<text x="365.00" y="355.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">4.16</text>
+<rect x="435" y="150" width="357" height="221" rx="10" fill="#f2f6fa"/>
+<text x="451.00" y="181.00" font-size="19" fill="#10273c" font-weight="650" text-anchor="start">严格通过率</text>
+<text x="773.00" y="181.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="end">百分点</text>
+<line x1="660.00" y1="197.00" x2="660.00" y2="331.00" stroke="#96aabc" stroke-width="1.4"/>
+<text x="450.00" y="215.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">全部 100</text>
+<text x="450.00" y="233.00" font-size="16" fill="#006b68" font-weight="650" text-anchor="start">-0.90</text>
+<line x1="606.63" y1="218.00" x2="682.87" y2="218.00" stroke="#006b68" stroke-width="3"/>
+<line x1="606.63" y1="213.00" x2="606.63" y2="223.00" stroke="#006b68" stroke-width="1.5"/>
+<line x1="682.87" y1="213.00" x2="682.87" y2="223.00" stroke="#006b68" stroke-width="1.5"/>
+<circle cx="642.85" cy="218.00" r="5" fill="#006b68"/>
+<text x="450.00" y="264.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">原缺库 23</text>
+<text x="450.00" y="282.00" font-size="16" fill="#2a527e" font-weight="650" text-anchor="start">-0.43</text>
+<line x1="585.42" y1="267.00" x2="709.72" y2="267.00" stroke="#2a527e" stroke-width="3"/>
+<line x1="585.42" y1="262.00" x2="585.42" y2="272.00" stroke="#2a527e" stroke-width="1.5"/>
+<line x1="709.72" y1="262.00" x2="709.72" y2="272.00" stroke="#2a527e" stroke-width="1.5"/>
+<circle cx="651.71" cy="267.00" r="5" fill="#2a527e"/>
+<text x="450.00" y="313.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">训练双未见 37</text>
+<text x="450.00" y="331.00" font-size="16" fill="#a54a13" font-weight="650" text-anchor="start">-1.62</text>
+<line x1="567.27" y1="316.00" x2="690.91" y2="316.00" stroke="#a54a13" stroke-width="3"/>
+<line x1="567.27" y1="311.00" x2="567.27" y2="321.00" stroke="#a54a13" stroke-width="1.5"/>
+<line x1="690.91" y1="311.00" x2="690.91" y2="321.00" stroke="#a54a13" stroke-width="1.5"/>
+<circle cx="629.09" cy="316.00" r="5" fill="#a54a13"/>
+<line x1="558.00" y1="334.00" x2="762.00" y2="334.00" stroke="#b7cad7" stroke-width="1"/>
+<text x="558.00" y="355.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">-5.35</text>
+<text x="660.00" y="355.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">0</text>
+<text x="762.00" y="355.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">5.35</text>
+<rect x="832" y="150" width="357" height="221" rx="10" fill="#f2f6fa"/>
+<text x="848.00" y="181.00" font-size="19" fill="#10273c" font-weight="650" text-anchor="start">完整分子软碰撞率</text>
+<text x="1170.00" y="181.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="end">百分点</text>
+<line x1="1057.00" y1="197.00" x2="1057.00" y2="331.00" stroke="#96aabc" stroke-width="1.4"/>
+<text x="847.00" y="215.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">全部 100</text>
+<text x="847.00" y="233.00" font-size="16" fill="#006b68" font-weight="650" text-anchor="start">-21.86</text>
+<line x1="975.50" y1="218.00" x2="1000.40" y2="218.00" stroke="#006b68" stroke-width="3"/>
+<line x1="975.50" y1="213.00" x2="975.50" y2="223.00" stroke="#006b68" stroke-width="1.5"/>
+<line x1="1000.40" y1="213.00" x2="1000.40" y2="223.00" stroke="#006b68" stroke-width="1.5"/>
+<circle cx="988.38" cy="218.00" r="5" fill="#006b68"/>
+<text x="847.00" y="264.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">原缺库 23</text>
+<text x="847.00" y="282.00" font-size="16" fill="#2a527e" font-weight="650" text-anchor="start">-20.97</text>
+<line x1="964.27" y1="267.00" x2="1014.92" y2="267.00" stroke="#2a527e" stroke-width="3"/>
+<line x1="964.27" y1="262.00" x2="964.27" y2="272.00" stroke="#2a527e" stroke-width="1.5"/>
+<line x1="1014.92" y1="262.00" x2="1014.92" y2="272.00" stroke="#2a527e" stroke-width="1.5"/>
+<circle cx="991.17" cy="267.00" r="5" fill="#2a527e"/>
+<text x="847.00" y="313.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">训练双未见 37</text>
+<text x="847.00" y="331.00" font-size="16" fill="#a54a13" font-weight="650" text-anchor="start">-21.38</text>
+<line x1="969.22" y1="316.00" x2="1009.52" y2="316.00" stroke="#a54a13" stroke-width="3"/>
+<line x1="969.22" y1="311.00" x2="969.22" y2="321.00" stroke="#a54a13" stroke-width="1.5"/>
+<line x1="1009.52" y1="311.00" x2="1009.52" y2="321.00" stroke="#a54a13" stroke-width="1.5"/>
+<circle cx="989.88" cy="316.00" r="5" fill="#a54a13"/>
+<line x1="955.00" y1="334.00" x2="1159.00" y2="334.00" stroke="#b7cad7" stroke-width="1"/>
+<text x="955.00" y="355.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">-32.49</text>
+<text x="1057.00" y="355.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">0</text>
+<text x="1159.00" y="355.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">32.49</text>
+<rect x="38" y="391" width="357" height="221" rx="10" fill="#f2f6fa"/>
+<text x="54.00" y="422.00" font-size="19" fill="#10273c" font-weight="650" text-anchor="start">Vina Score</text>
+<text x="376.00" y="422.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="end">kcal/mol</text>
+<line x1="263.00" y1="438.00" x2="263.00" y2="572.00" stroke="#96aabc" stroke-width="1.4"/>
+<text x="53.00" y="456.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">全部 100</text>
+<text x="53.00" y="474.00" font-size="16" fill="#006b68" font-weight="650" text-anchor="start">-1.183</text>
+<line x1="194.61" y1="459.00" x2="212.87" y2="459.00" stroke="#006b68" stroke-width="3"/>
+<line x1="194.61" y1="454.00" x2="194.61" y2="464.00" stroke="#006b68" stroke-width="1.5"/>
+<line x1="212.87" y1="454.00" x2="212.87" y2="464.00" stroke="#006b68" stroke-width="1.5"/>
+<circle cx="204.18" cy="459.00" r="5" fill="#006b68"/>
+<text x="53.00" y="505.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">原缺库 23</text>
+<text x="53.00" y="523.00" font-size="16" fill="#2a527e" font-weight="650" text-anchor="start">-1.274</text>
+<line x1="170.27" y1="508.00" x2="222.76" y2="508.00" stroke="#2a527e" stroke-width="3"/>
+<line x1="170.27" y1="503.00" x2="170.27" y2="513.00" stroke="#2a527e" stroke-width="1.5"/>
+<line x1="222.76" y1="503.00" x2="222.76" y2="513.00" stroke="#2a527e" stroke-width="1.5"/>
+<circle cx="199.67" cy="508.00" r="5" fill="#2a527e"/>
+<text x="53.00" y="554.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">训练双未见 37</text>
+<text x="53.00" y="572.00" font-size="16" fill="#a54a13" font-weight="650" text-anchor="start">-1.312</text>
+<line x1="177.34" y1="557.00" x2="214.81" y2="557.00" stroke="#a54a13" stroke-width="3"/>
+<line x1="177.34" y1="552.00" x2="177.34" y2="562.00" stroke="#a54a13" stroke-width="1.5"/>
+<line x1="214.81" y1="552.00" x2="214.81" y2="562.00" stroke="#a54a13" stroke-width="1.5"/>
+<circle cx="197.81" cy="557.00" r="5" fill="#a54a13"/>
+<line x1="161.00" y1="575.00" x2="365.00" y2="575.00" stroke="#b7cad7" stroke-width="1"/>
+<text x="161.00" y="596.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">-2.05</text>
+<text x="263.00" y="596.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">0</text>
+<text x="365.00" y="596.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">2.05</text>
+<rect x="435" y="391" width="357" height="221" rx="10" fill="#f2f6fa"/>
+<text x="451.00" y="422.00" font-size="19" fill="#10273c" font-weight="650" text-anchor="start">Vina Min</text>
+<text x="773.00" y="422.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="end">kcal/mol</text>
+<line x1="660.00" y1="438.00" x2="660.00" y2="572.00" stroke="#96aabc" stroke-width="1.4"/>
+<text x="450.00" y="456.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">全部 100</text>
+<text x="450.00" y="474.00" font-size="16" fill="#006b68" font-weight="650" text-anchor="start">-0.150</text>
+<line x1="586.59" y1="459.00" x2="637.71" y2="459.00" stroke="#006b68" stroke-width="3"/>
+<line x1="586.59" y1="454.00" x2="586.59" y2="464.00" stroke="#006b68" stroke-width="1.5"/>
+<line x1="637.71" y1="454.00" x2="637.71" y2="464.00" stroke="#006b68" stroke-width="1.5"/>
+<circle cx="612.39" cy="459.00" r="5" fill="#006b68"/>
+<text x="450.00" y="505.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">原缺库 23</text>
+<text x="450.00" y="523.00" font-size="16" fill="#2a527e" font-weight="650" text-anchor="start">-0.145</text>
+<line x1="567.27" y1="508.00" x2="654.68" y2="508.00" stroke="#2a527e" stroke-width="3"/>
+<line x1="567.27" y1="503.00" x2="567.27" y2="513.00" stroke="#2a527e" stroke-width="1.5"/>
+<line x1="654.68" y1="503.00" x2="654.68" y2="513.00" stroke="#2a527e" stroke-width="1.5"/>
+<circle cx="613.94" cy="508.00" r="5" fill="#2a527e"/>
+<text x="450.00" y="554.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">训练双未见 37</text>
+<text x="450.00" y="572.00" font-size="16" fill="#a54a13" font-weight="650" text-anchor="start">-0.144</text>
+<line x1="570.60" y1="557.00" x2="653.68" y2="557.00" stroke="#a54a13" stroke-width="3"/>
+<line x1="570.60" y1="552.00" x2="570.60" y2="562.00" stroke="#a54a13" stroke-width="1.5"/>
+<line x1="653.68" y1="552.00" x2="653.68" y2="562.00" stroke="#a54a13" stroke-width="1.5"/>
+<circle cx="614.27" cy="557.00" r="5" fill="#a54a13"/>
+<line x1="558.00" y1="575.00" x2="762.00" y2="575.00" stroke="#b7cad7" stroke-width="1"/>
+<text x="558.00" y="596.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">-0.32</text>
+<text x="660.00" y="596.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">0</text>
+<text x="762.00" y="596.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">0.32</text>
+<rect x="832" y="391" width="357" height="221" rx="10" fill="#f2f6fa"/>
+<text x="848.00" y="422.00" font-size="19" fill="#10273c" font-weight="650" text-anchor="start">Vina Dock</text>
+<text x="1170.00" y="422.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="end">kcal/mol</text>
+<line x1="1057.00" y1="438.00" x2="1057.00" y2="572.00" stroke="#96aabc" stroke-width="1.4"/>
+<text x="847.00" y="456.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">全部 100</text>
+<text x="847.00" y="474.00" font-size="16" fill="#006b68" font-weight="650" text-anchor="start">-0.034</text>
+<line x1="1001.57" y1="459.00" x2="1052.02" y2="459.00" stroke="#006b68" stroke-width="3"/>
+<line x1="1001.57" y1="454.00" x2="1001.57" y2="464.00" stroke="#006b68" stroke-width="1.5"/>
+<line x1="1052.02" y1="454.00" x2="1052.02" y2="464.00" stroke="#006b68" stroke-width="1.5"/>
+<circle cx="1027.77" cy="459.00" r="5" fill="#006b68"/>
+<text x="847.00" y="505.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">原缺库 23</text>
+<text x="847.00" y="523.00" font-size="16" fill="#2a527e" font-weight="650" text-anchor="start">-0.028</text>
+<line x1="968.74" y1="508.00" x2="1084.39" y2="508.00" stroke="#2a527e" stroke-width="3"/>
+<line x1="968.74" y1="503.00" x2="968.74" y2="513.00" stroke="#2a527e" stroke-width="1.5"/>
+<line x1="1084.39" y1="503.00" x2="1084.39" y2="513.00" stroke="#2a527e" stroke-width="1.5"/>
+<circle cx="1032.75" cy="508.00" r="5" fill="#2a527e"/>
+<text x="847.00" y="554.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">训练双未见 37</text>
+<text x="847.00" y="572.00" font-size="16" fill="#a54a13" font-weight="650" text-anchor="start">-0.049</text>
+<line x1="964.27" y1="557.00" x2="1058.61" y2="557.00" stroke="#a54a13" stroke-width="3"/>
+<line x1="964.27" y1="552.00" x2="964.27" y2="562.00" stroke="#a54a13" stroke-width="1.5"/>
+<line x1="1058.61" y1="552.00" x2="1058.61" y2="562.00" stroke="#a54a13" stroke-width="1.5"/>
+<circle cx="1014.56" cy="557.00" r="5" fill="#a54a13"/>
+<line x1="955.00" y1="575.00" x2="1159.00" y2="575.00" stroke="#b7cad7" stroke-width="1"/>
+<text x="955.00" y="596.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">-0.12</text>
+<text x="1057.00" y="596.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">0</text>
+<text x="1159.00" y="596.00" font-size="13" fill="#4c647a" font-weight="400" text-anchor="middle">0.12</text>
+<text x="38.00" y="674.00" font-size="23" fill="#10273c" font-weight="680" text-anchor="start">每个口袋的原位 Score 变化</text>
+<text x="38.00" y="705.00" font-size="16" fill="#4c647a" font-weight="400" text-anchor="start">每点为同一 ID 下共同可评分槽的均差，负值表示原位评分降低。缺失值不作零处理。</text>
+<line x1="85.00" y1="735.00" x2="1175.00" y2="735.00" stroke="#d3dfeb" stroke-width="1"/>
+<text x="68.00" y="740.00" font-size="14" fill="#4c647a" font-weight="500" text-anchor="end">6</text>
+<line x1="85.00" y1="834.00" x2="1175.00" y2="834.00" stroke="#9eb1c3" stroke-width="1"/>
+<text x="68.00" y="839.00" font-size="14" fill="#4c647a" font-weight="500" text-anchor="end">0</text>
+<line x1="85.00" y1="933.00" x2="1175.00" y2="933.00" stroke="#d3dfeb" stroke-width="1"/>
+<text x="68.00" y="938.00" font-size="14" fill="#4c647a" font-weight="500" text-anchor="end">-6</text>
+<g><title>ID 0, n=9, Δ=-5.8504 kcal/mol</title>
+<line x1="102.00" y1="834.00" x2="102.00" y2="930.53" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="102.00" cy="930.53" r="3.8" fill="#006b68"/>
+</g>
+<text x="102.00" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">0</text>
+<g><title>ID 1, n=8, Δ=-1.9163 kcal/mol</title>
+<line x1="112.66" y1="834.00" x2="112.66" y2="865.62" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="112.66" cy="865.62" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 2, n=6, Δ=-1.9328 kcal/mol</title>
+<line x1="123.32" y1="834.00" x2="123.32" y2="865.89" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="123.32" cy="865.89" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 3, n=10, Δ=-0.1115 kcal/mol</title>
+<line x1="133.98" y1="834.00" x2="133.98" y2="835.84" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="133.98" cy="835.84" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 4, n=8, Δ=-2.6406 kcal/mol</title>
+<line x1="144.64" y1="834.00" x2="144.64" y2="877.57" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="144.64" cy="877.57" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 5, n=9, Δ=-0.9769 kcal/mol</title>
+<line x1="155.30" y1="834.00" x2="155.30" y2="850.12" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="155.30" cy="850.12" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 6, n=9, Δ=-2.3819 kcal/mol</title>
+<line x1="165.96" y1="834.00" x2="165.96" y2="873.30" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="165.96" cy="873.30" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 7, n=8, Δ=-1.2708 kcal/mol</title>
+<line x1="176.62" y1="834.00" x2="176.62" y2="854.97" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="176.62" cy="854.97" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 8, n=10, Δ=-0.7104 kcal/mol</title>
+<line x1="187.28" y1="834.00" x2="187.28" y2="845.72" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="187.28" cy="845.72" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 9, n=6, Δ=-0.9908 kcal/mol</title>
+<line x1="197.94" y1="834.00" x2="197.94" y2="850.35" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="197.94" cy="850.35" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 10, n=7, Δ=-1.8717 kcal/mol</title>
+<line x1="208.60" y1="834.00" x2="208.60" y2="864.88" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="208.60" cy="864.88" r="3.8" fill="#006b68"/>
+</g>
+<text x="208.60" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">10</text>
+<g><title>ID 11, n=6, Δ=-2.2135 kcal/mol</title>
+<line x1="219.26" y1="834.00" x2="219.26" y2="870.52" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="219.26" cy="870.52" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 12, n=8, Δ=-0.6750 kcal/mol</title>
+<line x1="229.92" y1="834.00" x2="229.92" y2="845.14" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="229.92" cy="845.14" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 13, n=10, Δ=-0.3417 kcal/mol</title>
+<line x1="240.58" y1="834.00" x2="240.58" y2="839.64" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="240.58" cy="839.64" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 14, n=4, Δ=-3.1018 kcal/mol</title>
+<line x1="251.24" y1="834.00" x2="251.24" y2="885.18" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="251.24" cy="885.18" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 15, n=10, Δ=-1.5119 kcal/mol</title>
+<line x1="261.90" y1="834.00" x2="261.90" y2="858.95" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="261.90" cy="858.95" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 16, n=6, Δ=-2.6117 kcal/mol</title>
+<line x1="272.56" y1="834.00" x2="272.56" y2="877.09" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="272.56" cy="877.09" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 17, n=8, Δ=-0.8235 kcal/mol</title>
+<line x1="283.22" y1="834.00" x2="283.22" y2="847.59" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="283.22" cy="847.59" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 18, n=4, Δ=-2.8330 kcal/mol</title>
+<line x1="293.88" y1="834.00" x2="293.88" y2="880.74" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="293.88" cy="880.74" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 19, n=10, Δ=-1.3538 kcal/mol</title>
+<line x1="304.54" y1="834.00" x2="304.54" y2="856.34" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="304.54" cy="856.34" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 20, n=10, Δ=-0.4056 kcal/mol</title>
+<line x1="315.20" y1="834.00" x2="315.20" y2="840.69" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="315.20" cy="840.69" r="3.8" fill="#006b68"/>
+</g>
+<text x="315.20" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">20</text>
+<g><title>ID 21, n=9, Δ=-0.7460 kcal/mol</title>
+<line x1="325.86" y1="834.00" x2="325.86" y2="846.31" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="325.86" cy="846.31" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 22, n=9, Δ=-1.4754 kcal/mol</title>
+<line x1="336.52" y1="834.00" x2="336.52" y2="858.34" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="336.52" cy="858.34" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 23, n=8, Δ=-2.2583 kcal/mol</title>
+<line x1="347.18" y1="834.00" x2="347.18" y2="871.26" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="347.18" cy="871.26" r="3.8" fill="#006b68"/>
+</g>
+<text x="357.84" y="854.00" font-size="15" fill="#4c647a" font-weight="500" text-anchor="middle">×</text>
+<g><title>ID 25, n=9, Δ=-1.2141 kcal/mol</title>
+<line x1="368.50" y1="834.00" x2="368.50" y2="854.03" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="368.50" cy="854.03" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 26, n=8, Δ=-0.4475 kcal/mol</title>
+<line x1="379.16" y1="834.00" x2="379.16" y2="841.38" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="379.16" cy="841.38" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 27, n=9, Δ=-1.1720 kcal/mol</title>
+<line x1="389.82" y1="834.00" x2="389.82" y2="853.34" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="389.82" cy="853.34" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 28, n=10, Δ=-0.8965 kcal/mol</title>
+<line x1="400.48" y1="834.00" x2="400.48" y2="848.79" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="400.48" cy="848.79" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 29, n=8, Δ=-0.3161 kcal/mol</title>
+<line x1="411.14" y1="834.00" x2="411.14" y2="839.22" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="411.14" cy="839.22" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 30, n=8, Δ=-0.7160 kcal/mol</title>
+<line x1="421.80" y1="834.00" x2="421.80" y2="845.81" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="421.80" cy="845.81" r="3.8" fill="#006b68"/>
+</g>
+<text x="421.80" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">30</text>
+<g><title>ID 31, n=9, Δ=-0.4920 kcal/mol</title>
+<line x1="432.46" y1="834.00" x2="432.46" y2="842.12" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="432.46" cy="842.12" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 32, n=8, Δ=-2.8165 kcal/mol</title>
+<line x1="443.12" y1="834.00" x2="443.12" y2="880.47" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="443.12" cy="880.47" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 33, n=10, Δ=-0.1686 kcal/mol</title>
+<line x1="453.78" y1="834.00" x2="453.78" y2="836.78" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="453.78" cy="836.78" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 34, n=10, Δ=-2.0097 kcal/mol</title>
+<line x1="464.44" y1="834.00" x2="464.44" y2="867.16" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="464.44" cy="867.16" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 35, n=10, Δ=-1.5312 kcal/mol</title>
+<line x1="475.10" y1="834.00" x2="475.10" y2="859.26" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="475.10" cy="859.26" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 36, n=9, Δ=-1.3402 kcal/mol</title>
+<line x1="485.76" y1="834.00" x2="485.76" y2="856.11" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="485.76" cy="856.11" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 37, n=6, Δ=-0.5112 kcal/mol</title>
+<line x1="496.42" y1="834.00" x2="496.42" y2="842.43" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="496.42" cy="842.43" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 38, n=10, Δ=-1.2358 kcal/mol</title>
+<line x1="507.08" y1="834.00" x2="507.08" y2="854.39" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="507.08" cy="854.39" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 39, n=10, Δ=-0.2728 kcal/mol</title>
+<line x1="517.74" y1="834.00" x2="517.74" y2="838.50" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="517.74" cy="838.50" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 40, n=10, Δ=-1.1765 kcal/mol</title>
+<line x1="528.40" y1="834.00" x2="528.40" y2="853.41" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="528.40" cy="853.41" r="3.8" fill="#006b68"/>
+</g>
+<text x="528.40" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">40</text>
+<g><title>ID 41, n=9, Δ=-0.5862 kcal/mol</title>
+<line x1="539.06" y1="834.00" x2="539.06" y2="843.67" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="539.06" cy="843.67" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 42, n=6, Δ=-1.6117 kcal/mol</title>
+<line x1="549.72" y1="834.00" x2="549.72" y2="860.59" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="549.72" cy="860.59" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 43, n=8, Δ=-2.5929 kcal/mol</title>
+<line x1="560.38" y1="834.00" x2="560.38" y2="876.78" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="560.38" cy="876.78" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 44, n=8, Δ=-0.3694 kcal/mol</title>
+<line x1="571.04" y1="834.00" x2="571.04" y2="840.09" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="571.04" cy="840.09" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 45, n=7, Δ=-1.3896 kcal/mol</title>
+<line x1="581.70" y1="834.00" x2="581.70" y2="856.93" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="581.70" cy="856.93" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 46, n=7, Δ=-3.4464 kcal/mol</title>
+<line x1="592.36" y1="834.00" x2="592.36" y2="890.87" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="592.36" cy="890.87" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 47, n=10, Δ=-2.1804 kcal/mol</title>
+<line x1="603.02" y1="834.00" x2="603.02" y2="869.98" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="603.02" cy="869.98" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 48, n=4, Δ=-4.0765 kcal/mol</title>
+<line x1="613.68" y1="834.00" x2="613.68" y2="901.26" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="613.68" cy="901.26" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 49, n=3, Δ=-2.4330 kcal/mol</title>
+<line x1="624.34" y1="834.00" x2="624.34" y2="874.14" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="624.34" cy="874.14" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 50, n=8, Δ=-0.6435 kcal/mol</title>
+<line x1="635.00" y1="834.00" x2="635.00" y2="844.62" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="635.00" cy="844.62" r="3.8" fill="#006b68"/>
+</g>
+<text x="635.00" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">50</text>
+<g><title>ID 51, n=7, Δ=-1.3473 kcal/mol</title>
+<line x1="645.66" y1="834.00" x2="645.66" y2="856.23" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="645.66" cy="856.23" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 52, n=8, Δ=-1.5526 kcal/mol</title>
+<line x1="656.32" y1="834.00" x2="656.32" y2="859.62" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="656.32" cy="859.62" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 53, n=8, Δ=-1.1269 kcal/mol</title>
+<line x1="666.98" y1="834.00" x2="666.98" y2="852.59" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="666.98" cy="852.59" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 54, n=10, Δ=-0.2281 kcal/mol</title>
+<line x1="677.64" y1="834.00" x2="677.64" y2="837.76" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="677.64" cy="837.76" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 55, n=10, Δ=-0.6400 kcal/mol</title>
+<line x1="688.30" y1="834.00" x2="688.30" y2="844.56" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="688.30" cy="844.56" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 56, n=10, Δ=-1.0896 kcal/mol</title>
+<line x1="698.96" y1="834.00" x2="698.96" y2="851.98" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="698.96" cy="851.98" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 57, n=8, Δ=-0.1989 kcal/mol</title>
+<line x1="709.62" y1="834.00" x2="709.62" y2="837.28" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="709.62" cy="837.28" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 58, n=10, Δ=-0.1499 kcal/mol</title>
+<line x1="720.28" y1="834.00" x2="720.28" y2="836.47" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="720.28" cy="836.47" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 59, n=8, Δ=-1.4379 kcal/mol</title>
+<line x1="730.94" y1="834.00" x2="730.94" y2="857.72" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="730.94" cy="857.72" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 60, n=8, Δ=-1.2064 kcal/mol</title>
+<line x1="741.60" y1="834.00" x2="741.60" y2="853.91" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="741.60" cy="853.91" r="3.8" fill="#006b68"/>
+</g>
+<text x="741.60" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">60</text>
+<g><title>ID 61, n=9, Δ=-0.2436 kcal/mol</title>
+<line x1="752.26" y1="834.00" x2="752.26" y2="838.02" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="752.26" cy="838.02" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 62, n=10, Δ=-1.7448 kcal/mol</title>
+<line x1="762.92" y1="834.00" x2="762.92" y2="862.79" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="762.92" cy="862.79" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 63, n=10, Δ=-0.3385 kcal/mol</title>
+<line x1="773.58" y1="834.00" x2="773.58" y2="839.59" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="773.58" cy="839.59" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 64, n=10, Δ=-3.1984 kcal/mol</title>
+<line x1="784.24" y1="834.00" x2="784.24" y2="886.77" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="784.24" cy="886.77" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 65, n=10, Δ=-0.5064 kcal/mol</title>
+<line x1="794.90" y1="834.00" x2="794.90" y2="842.36" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="794.90" cy="842.36" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 66, n=10, Δ=-0.8700 kcal/mol</title>
+<line x1="805.56" y1="834.00" x2="805.56" y2="848.36" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="805.56" cy="848.36" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 67, n=8, Δ=-1.7361 kcal/mol</title>
+<line x1="816.22" y1="834.00" x2="816.22" y2="862.65" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="816.22" cy="862.65" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 68, n=10, Δ=-1.4464 kcal/mol</title>
+<line x1="826.88" y1="834.00" x2="826.88" y2="857.87" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="826.88" cy="857.87" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 69, n=10, Δ=-0.9163 kcal/mol</title>
+<line x1="837.54" y1="834.00" x2="837.54" y2="849.12" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="837.54" cy="849.12" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 70, n=4, Δ=-0.4865 kcal/mol</title>
+<line x1="848.20" y1="834.00" x2="848.20" y2="842.03" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="848.20" cy="842.03" r="3.8" fill="#006b68"/>
+</g>
+<text x="848.20" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">70</text>
+<g><title>ID 71, n=8, Δ=-0.1779 kcal/mol</title>
+<line x1="858.86" y1="834.00" x2="858.86" y2="836.93" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="858.86" cy="836.93" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 72, n=8, Δ=-1.4710 kcal/mol</title>
+<line x1="869.52" y1="834.00" x2="869.52" y2="858.27" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="869.52" cy="858.27" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 73, n=9, Δ=-0.8684 kcal/mol</title>
+<line x1="880.18" y1="834.00" x2="880.18" y2="848.33" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="880.18" cy="848.33" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 74, n=9, Δ=-0.1466 kcal/mol</title>
+<line x1="890.84" y1="834.00" x2="890.84" y2="836.42" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="890.84" cy="836.42" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 75, n=8, Δ=-0.8538 kcal/mol</title>
+<line x1="901.50" y1="834.00" x2="901.50" y2="848.09" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="901.50" cy="848.09" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 76, n=3, Δ=-0.3510 kcal/mol</title>
+<line x1="912.16" y1="834.00" x2="912.16" y2="839.79" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="912.16" cy="839.79" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 77, n=10, Δ=-0.0444 kcal/mol</title>
+<line x1="922.82" y1="834.00" x2="922.82" y2="834.73" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="922.82" cy="834.73" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 78, n=10, Δ=-0.9366 kcal/mol</title>
+<line x1="933.48" y1="834.00" x2="933.48" y2="849.45" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="933.48" cy="849.45" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 79, n=10, Δ=-0.7399 kcal/mol</title>
+<line x1="944.14" y1="834.00" x2="944.14" y2="846.21" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="944.14" cy="846.21" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 80, n=7, Δ=-0.8217 kcal/mol</title>
+<line x1="954.80" y1="834.00" x2="954.80" y2="847.56" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="954.80" cy="847.56" r="3.8" fill="#006b68"/>
+</g>
+<text x="954.80" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">80</text>
+<g><title>ID 81, n=3, Δ=-1.8483 kcal/mol</title>
+<line x1="965.46" y1="834.00" x2="965.46" y2="864.50" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="965.46" cy="864.50" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 82, n=9, Δ=-0.6269 kcal/mol</title>
+<line x1="976.12" y1="834.00" x2="976.12" y2="844.34" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="976.12" cy="844.34" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 83, n=4, Δ=-0.6490 kcal/mol</title>
+<line x1="986.78" y1="834.00" x2="986.78" y2="844.71" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="986.78" cy="844.71" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 84, n=10, Δ=-1.2422 kcal/mol</title>
+<line x1="997.44" y1="834.00" x2="997.44" y2="854.50" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="997.44" cy="854.50" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 85, n=7, Δ=-0.2503 kcal/mol</title>
+<line x1="1008.10" y1="834.00" x2="1008.10" y2="838.13" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1008.10" cy="838.13" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 86, n=10, Δ=-0.3772 kcal/mol</title>
+<line x1="1018.76" y1="834.00" x2="1018.76" y2="840.22" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1018.76" cy="840.22" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 87, n=10, Δ=-0.1803 kcal/mol</title>
+<line x1="1029.42" y1="834.00" x2="1029.42" y2="836.97" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1029.42" cy="836.97" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 88, n=10, Δ=-0.9393 kcal/mol</title>
+<line x1="1040.08" y1="834.00" x2="1040.08" y2="849.50" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1040.08" cy="849.50" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 89, n=9, Δ=-1.0510 kcal/mol</title>
+<line x1="1050.74" y1="834.00" x2="1050.74" y2="851.34" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1050.74" cy="851.34" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 90, n=8, Δ=-3.2001 kcal/mol</title>
+<line x1="1061.40" y1="834.00" x2="1061.40" y2="886.80" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1061.40" cy="886.80" r="3.8" fill="#006b68"/>
+</g>
+<text x="1061.40" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">90</text>
+<g><title>ID 91, n=9, Δ=-0.9331 kcal/mol</title>
+<line x1="1072.06" y1="834.00" x2="1072.06" y2="849.40" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1072.06" cy="849.40" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 92, n=1, Δ=+0.0000 kcal/mol</title>
+<line x1="1082.72" y1="834.00" x2="1082.72" y2="834.00" stroke="#4c647a" stroke-width="1.8"/>
+<circle cx="1082.72" cy="834.00" r="3.8" fill="#4c647a"/>
+</g>
+<g><title>ID 93, n=6, Δ=-1.2485 kcal/mol</title>
+<line x1="1093.38" y1="834.00" x2="1093.38" y2="854.60" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1093.38" cy="854.60" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 94, n=7, Δ=-1.7019 kcal/mol</title>
+<line x1="1104.04" y1="834.00" x2="1104.04" y2="862.08" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1104.04" cy="862.08" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 95, n=5, Δ=-1.9480 kcal/mol</title>
+<line x1="1114.70" y1="834.00" x2="1114.70" y2="866.14" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1114.70" cy="866.14" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 96, n=10, Δ=-0.8621 kcal/mol</title>
+<line x1="1125.36" y1="834.00" x2="1125.36" y2="848.22" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1125.36" cy="848.22" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 97, n=8, Δ=-0.6161 kcal/mol</title>
+<line x1="1136.02" y1="834.00" x2="1136.02" y2="844.17" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1136.02" cy="844.17" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 98, n=8, Δ=-0.7980 kcal/mol</title>
+<line x1="1146.68" y1="834.00" x2="1146.68" y2="847.17" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1146.68" cy="847.17" r="3.8" fill="#006b68"/>
+</g>
+<g><title>ID 99, n=10, Δ=-0.8369 kcal/mol</title>
+<line x1="1157.34" y1="834.00" x2="1157.34" y2="847.81" stroke="#006b68" stroke-width="1.8"/>
+<circle cx="1157.34" cy="847.81" r="3.8" fill="#006b68"/>
+</g>
+<text x="1157.34" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="middle">99</text>
+<text x="38.00" y="956.00" font-size="14" fill="#4c647a" font-weight="400" text-anchor="start">ID</text>
+<text x="38.00" y="986.00" font-size="15" fill="#4c647a" font-weight="400" text-anchor="start">单位为 kcal/mol。负值代表计算打分降低，不能推断实测亲和力。</text>
+</g></svg>

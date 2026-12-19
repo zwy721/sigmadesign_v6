@@ -1,0 +1,14 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+INFO:matplotlib.font_manager:generated new fontManager
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T21:46:13+08:00', 'message': '已逐原子核对 200 槽的输入、主轨和封存图'}
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T21:46:20+08:00', 'message': '已逐原子核对 400 槽的输入、主轨和封存图'}
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T21:46:28+08:00', 'message': '已逐原子核对 600 槽的输入、主轨和封存图'}
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T21:46:34+08:00', 'message': '已逐原子核对 800 槽的输入、主轨和封存图'}
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T21:46:40+08:00', 'message': '已逐原子核对 1000 槽的输入、主轨和封存图'}

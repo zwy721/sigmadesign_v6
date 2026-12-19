@@ -1,0 +1,96 @@
+{
+  "shards": [
+    {
+      "before": {
+        "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+        "C1b": "2d3486bdcc66041ad404f1c7d0b5dfa54eb94a48186a6072c4c7cc459c6dff0c",
+        "C0": "46d83389272e2246c67a55c2e9117fb045f02fd7e1c64894b148e7c841da0213",
+        "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f"
+      },
+      "after": {
+        "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+        "C1b": "2d3486bdcc66041ad404f1c7d0b5dfa54eb94a48186a6072c4c7cc459c6dff0c",
+        "C0": "46d83389272e2246c67a55c2e9117fb045f02fd7e1c64894b148e7c841da0213",
+        "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f"
+      },
+      "gpu": 3,
+      "ids": [
+        0,
+        49
+      ],
+      "trained": 0,
+      "peak_MiB": 668.376953125
+    },
+    {
+      "before": {
+        "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+        "C1b": "2d3486bdcc66041ad404f1c7d0b5dfa54eb94a48186a6072c4c7cc459c6dff0c",
+        "C0": "46d83389272e2246c67a55c2e9117fb045f02fd7e1c64894b148e7c841da0213",
+        "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f"
+      },
+      "after": {
+        "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+        "C1b": "2d3486bdcc66041ad404f1c7d0b5dfa54eb94a48186a6072c4c7cc459c6dff0c",
+        "C0": "46d83389272e2246c67a55c2e9117fb045f02fd7e1c64894b148e7c841da0213",
+        "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f"
+      },
+      "gpu": 4,
+      "ids": [
+        50,
+        99
+      ],
+      "trained": 0,
+      "peak_MiB": 634.74267578125
+    }
+  ],
+  "training_steps": 0,
+  "jobs": {
+    "shard_50.jsonl": "5d8adaf089f581f74e5c7a311f2b7ac84f2b14ea3a3fac398361354b215f1f5f",
+    "shard_00.jsonl": "e8f1f369bc306145b15cc5b79061088cd4e6e9370f2920fd22396cdc1f379058"
+  },
+  "runtime": [
+    {
+      "index": 3,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid_sha256": "7b6b5f759a50d76a2afeae0158133e434ec886e9bee62872aacada564fafdc70",
+      "bus_sha256": "2b881f418a5e873244ecb9633a20c5c7d73c1cb0cff0ba97c1d3346454b2146e",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "time": "2026-12-19T21:46:43+08:00",
+      "visible_count": 1,
+      "torch_uuid_sha256": "5e814929d6e8fddf02d3e24c0250b7769b78f038ea433c0dc27cf3c7a08d0ae3",
+      "logical": "cuda:0",
+      "fp32": true,
+      "amp": false,
+      "tf32": false,
+      "benchmark": false,
+      "deterministic": true,
+      "torch": "2.11.0+cu128",
+      "cuda": "12.8"
+    },
+    {
+      "index": 4,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid_sha256": "2a07103ca69ab8de0c16a6600a6f69fef273095a1ed7050f399b191840197cd7",
+      "bus_sha256": "ce0622244f6a40b320f62c7fdc7d2d0a1b67e669b3b7c9cebdae6a6f6c5dc6b8",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "time": "2026-12-19T21:46:43+08:00",
+      "visible_count": 1,
+      "torch_uuid_sha256": "a89f5f19fc0ba9215c4d5ef57c8f3198366e14d1b275bab509a558244431b5b1",
+      "logical": "cuda:0",
+      "fp32": true,
+      "amp": false,
+      "tf32": false,
+      "benchmark": false,
+      "deterministic": true,
+      "torch": "2.11.0+cu128",
+      "cuda": "12.8"
+    }
+  ],
+  "verified": true
+}

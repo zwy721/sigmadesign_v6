@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "native.native": {
+      "n": 100,
+      "score": 99,
+      "min": 99,
+      "dock": 99
+    },
+    "Base.bare": {
+      "n": 827,
+      "score": 818,
+      "min": 818
+    },
+    "Base.full": {
+      "n": 827,
+      "score": 818,
+      "min": 818,
+      "dock": 818
+    },
+    "A3_D0.bare": {
+      "n": 835,
+      "score": 826,
+      "min": 826
+    },
+    "A3_D0.full": {
+      "n": 835,
+      "score": 826,
+      "min": 826,
+      "dock": 826
+    },
+    "A3_D2.bare": {
+      "n": 835,
+      "score": 826,
+      "min": 826
+    },
+    "A3_D2.full": {
+      "n": 835,
+      "score": 826,
+      "min": 826,
+      "dock": 826
+    }
+  },
+  "details": "d2034328ed4dcbed2b0caf9f614b1c7d22fba8a1d71fc216b0a3197b4c12d19c",
+  "molecules": "507d49ab62c41742a9b8e33ace171eb4ce33c9033b6a2fec65d9c6711914b4bc",
+  "worker": {
+    "workers": 59,
+    "resources": {
+      "logical": 152,
+      "physical": 76,
+      "load1": 16.8623046875,
+      "mem_GiB": 197.86675262451172,
+      "quota_limited": 76,
+      "workers": 59
+    },
+    "versions": {
+      "vina": "1.2.5",
+      "rdkit": "2025.09.1",
+      "meeko": "0.7.1"
+    },
+    "plan_sha": "6f4fb380bd89fe8fcc2ea1e45373fba0898397ec50950d9bb4c0acc4eb85a142"
+  },
+  "world": "f81c63d87fb8d1ec4bb0655aafa0ad287ec2fbc258264624d63e8d6d6746cacb",
+  "optimized": "94d54f86fa8c17684f824e3b4e6f34ef0c004f7d4931c3e0548b584deccb29d9"
+}

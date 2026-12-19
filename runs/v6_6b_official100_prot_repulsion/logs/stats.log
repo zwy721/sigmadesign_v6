@@ -1,0 +1,13 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': '2统计', 'time': '2026-12-19T22:27:56+08:00', 'message': '按封存三层分组核对 Base，区分各自通过集与共同槽'}
+all complete [('Base', 827), ('A3_D0', 835), ('A3_D2', 835)]
+missing23 complete [('Base', 188), ('A3_D0', 191), ('A3_D2', 191)]
+strict complete [('Base', 294), ('A3_D0', 300), ('A3_D2', 300)]
+{'status': 'RUNNING', 'stage': '2统计', 'time': '2026-12-19T22:28:11+08:00', 'message': '配对统计、三层 Base 原表与 20 份案例 SDF 回读已核验'}

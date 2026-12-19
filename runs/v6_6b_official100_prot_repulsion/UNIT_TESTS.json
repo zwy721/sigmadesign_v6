@@ -1,0 +1,201 @@
+{
+  "passed": true,
+  "align": 1000,
+  "main_verified": 1000,
+  "zero": [
+    {
+      "slot": 0,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "bare_world": 0.0
+      },
+      "id": 0,
+      "trigger": 0,
+      "source": "frozen_read_pocket"
+    },
+    {
+      "slot": 3,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "M2_OPEN_W1_SPARSE": 0.0,
+        "bare_world": 0.0
+      },
+      "id": 0,
+      "trigger": 1,
+      "source": "frozen_read_pocket"
+    },
+    {
+      "slot": 10,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "M2_OPEN_W1_SPARSE": 0.0,
+        "bare_world": 0.0
+      },
+      "id": 1,
+      "trigger": 1,
+      "source": "official.sqlite"
+    },
+    {
+      "slot": 11,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "bare_world": 0.0
+      },
+      "id": 1,
+      "trigger": 0,
+      "source": "official.sqlite"
+    },
+    {
+      "slot": 20,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "bare_world": 0.0
+      },
+      "id": 2,
+      "trigger": 0,
+      "source": "official.sqlite"
+    },
+    {
+      "slot": 30,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "bare_world": 0.0
+      },
+      "id": 3,
+      "trigger": 0,
+      "source": "frozen_read_pocket"
+    }
+  ],
+  "sign": [
+    {
+      "slot": 656,
+      "nearest_before": 2.183480978012085,
+      "pair": [
+        4,
+        120
+      ],
+      "control": {
+        "minimum": 2.255359649658203,
+        "pair_distance": 2.255359649658203,
+        "alpha": 0.12724007666110992,
+        "pairs_active": 0,
+        "hop3_active": 0,
+        "near_zero": 0,
+        "factor": 1.0,
+        "dT_bound_A": 0.0,
+        "dR_bound_rad": 0.0,
+        "rep_max": 0.0,
+        "rep_rms": 0.0,
+        "native_rms": 0.4313066005706787
+      },
+      "protein": {
+        "minimum": 2.2730324268341064,
+        "pair_distance": 2.2730324268341064,
+        "alpha": 0.12724007666110992,
+        "pairs_active": 0,
+        "hop3_active": 0,
+        "near_zero": 0,
+        "factor": 1.0,
+        "dT_bound_A": 0.017299149185419083,
+        "dR_bound_rad": 0.008413097821176052,
+        "rep_max": 0.21090762317180634,
+        "rep_rms": 0.05849524959921837,
+        "prot_active": 1,
+        "prot_degenerate": 0,
+        "prot_atom_cap": 0,
+        "prot_max": 0.21090762317180634,
+        "prot_alpha": 0.3817202299833298,
+        "prot_c": 0.9,
+        "prot_dummy": 7,
+        "prot_dummy_force": 0.0,
+        "native_rms": 0.4313066005706787
+      },
+      "se3_errors": [
+        7.450580596923828e-08,
+        2.9802322387695312e-08,
+        8.940696716308594e-08
+      ]
+    },
+    {
+      "slot": 533,
+      "nearest_before": 1.519121527671814,
+      "pair": [
+        21,
+        102
+      ],
+      "control": {
+        "minimum": 1.4705854654312134,
+        "pair_distance": 1.4705854654312134,
+        "alpha": 0.12724007666110992,
+        "pairs_active": 0,
+        "hop3_active": 0,
+        "near_zero": 0,
+        "factor": 1.0,
+        "dT_bound_A": 0.0,
+        "dR_bound_rad": 0.0,
+        "rep_max": 0.0,
+        "rep_rms": 0.0,
+        "native_rms": 0.8783388733863831
+      },
+      "protein": {
+        "minimum": 1.5264332294464111,
+        "pair_distance": 1.5264332294464111,
+        "alpha": 0.12724007666110992,
+        "pairs_active": 0,
+        "hop3_active": 0,
+        "near_zero": 0,
+        "factor": 1.0,
+        "dT_bound_A": 0.01575498841702938,
+        "dR_bound_rad": 0.03040245920419693,
+        "rep_max": 0.5706146955490112,
+        "rep_rms": 0.11612463742494583,
+        "prot_active": 7,
+        "prot_degenerate": 0,
+        "prot_atom_cap": 0,
+        "prot_max": 0.5706146955490112,
+        "prot_alpha": 0.3817202299833298,
+        "prot_c": 0.9,
+        "prot_dummy": 11,
+        "prot_dummy_force": 0.0,
+        "native_rms": 0.8783388733863831
+      },
+      "se3_errors": [
+        1.7136335372924805e-07,
+        7.450580596923828e-08,
+        2.644956111907959e-07
+      ]
+    }
+  ],
+  "no_leak": {
+    "access": [
+      "complete",
+      "eligible",
+      "hard_overlaps",
+      "min_nonbond_A",
+      "nonbond_clashes",
+      "pocket_clashes",
+      "success"
+    ],
+    "geometry_only": true,
+    "functions": [
+      {
+        "name": "trigger",
+        "sha256": "1949f98a2ca73bb6bbd8d378c2a2ae17a67912012c6cfc64eb30af89a476dab2",
+        "calls": [
+          "bool"
+        ]
+      },
+      {
+        "name": "choose_prot",
+        "sha256": "a0dbf492f37bf780c7f93bafbdda86ad5a7b1b42d0e2c25a6226cb7b75d2fb5e",
+        "calls": [
+          "int",
+          "key",
+          "key",
+          "sum",
+          "float"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{'index': 4, 'name': 'NVIDIA A100-SXM4-80GB', 'uuid': '<device uuid>', 'bus': '<pci bus>', 'total_MiB': 81920, 'used_MiB': 1, 'util_percent': 0, 'driver': '570.124.06', 'time': '2026-12-19T21:46:43+08:00', 'visible_count': 1, 'torch_uuid': '<torch uuid>', 'logical': 'cuda:0', 'fp32': True, 'amp': False, 'tf32': False, 'benchmark': False, 'deterministic': True, 'torch': '2.11.0+cu128', 'cuda': '12.8', 'pid': '<local PID>'}
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in $V6/runs/v6_6b_official100_prot_repulsion/tmp/igso_50/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+Start ID 50 99
+{'id': 50, 'slots_done': 10, 'last': 99, 'time': '2026-12-19T21:47:47+08:00'}
+{'id': 51, 'slots_done': 20, 'last': 99, 'time': '2026-12-19T21:48:13+08:00'}
+{'id': 52, 'slots_done': 30, 'last': 99, 'time': '2026-12-19T21:48:32+08:00'}
+{'id': 53, 'slots_done': 40, 'last': 99, 'time': '2026-12-19T21:48:54+08:00'}
+{'id': 54, 'slots_done': 50, 'last': 99, 'time': '2026-12-19T21:49:16+08:00'}
+{'id': 55, 'slots_done': 60, 'last': 99, 'time': '2026-12-19T21:49:27+08:00'}
+{'id': 56, 'slots_done': 70, 'last': 99, 'time': '2026-12-19T21:49:40+08:00'}
+{'id': 57, 'slots_done': 80, 'last': 99, 'time': '2026-12-19T21:49:57+08:00'}
+{'id': 58, 'slots_done': 90, 'last': 99, 'time': '2026-12-19T21:50:17+08:00'}
+{'id': 59, 'slots_done': 100, 'last': 99, 'time': '2026-12-19T21:50:43+08:00'}
+{'id': 60, 'slots_done': 110, 'last': 99, 'time': '2026-12-19T21:51:07+08:00'}
+{'id': 61, 'slots_done': 120, 'last': 99, 'time': '2026-12-19T21:51:20+08:00'}
+{'id': 62, 'slots_done': 130, 'last': 99, 'time': '2026-12-19T21:51:42+08:00'}
+{'id': 63, 'slots_done': 140, 'last': 99, 'time': '2026-12-19T21:52:04+08:00'}
+{'id': 64, 'slots_done': 150, 'last': 99, 'time': '2026-12-19T21:52:26+08:00'}
+{'id': 65, 'slots_done': 160, 'last': 99, 'time': '2026-12-19T21:52:44+08:00'}
+{'id': 66, 'slots_done': 170, 'last': 99, 'time': '2026-12-19T21:53:06+08:00'}
+{'id': 67, 'slots_done': 180, 'last': 99, 'time': '2026-12-19T21:53:27+08:00'}
+{'id': 68, 'slots_done': 190, 'last': 99, 'time': '2026-12-19T21:53:51+08:00'}
+{'id': 69, 'slots_done': 200, 'last': 99, 'time': '2026-12-19T21:54:12+08:00'}
+{'id': 70, 'slots_done': 210, 'last': 99, 'time': '2026-12-19T21:54:32+08:00'}
+{'id': 71, 'slots_done': 220, 'last': 99, 'time': '2026-12-19T21:54:52+08:00'}
+{'id': 72, 'slots_done': 230, 'last': 99, 'time': '2026-12-19T21:55:18+08:00'}
+{'id': 73, 'slots_done': 240, 'last': 99, 'time': '2026-12-19T21:55:42+08:00'}
+{'id': 74, 'slots_done': 250, 'last': 99, 'time': '2026-12-19T21:55:54+08:00'}
+{'id': 75, 'slots_done': 260, 'last': 99, 'time': '2026-12-19T21:56:17+08:00'}
+{'id': 76, 'slots_done': 270, 'last': 99, 'time': '2026-12-19T21:56:41+08:00'}
+{'id': 77, 'slots_done': 280, 'last': 99, 'time': '2026-12-19T21:56:48+08:00'}
+{'id': 78, 'slots_done': 290, 'last': 99, 'time': '2026-12-19T21:57:09+08:00'}
+{'id': 79, 'slots_done': 300, 'last': 99, 'time': '2026-12-19T21:57:31+08:00'}
+{'id': 80, 'slots_done': 310, 'last': 99, 'time': '2026-12-19T21:57:55+08:00'}
+{'id': 81, 'slots_done': 320, 'last': 99, 'time': '2026-12-19T21:58:18+08:00'}
+{'id': 82, 'slots_done': 330, 'last': 99, 'time': '2026-12-19T21:58:36+08:00'}
+{'id': 83, 'slots_done': 340, 'last': 99, 'time': '2026-12-19T21:59:00+08:00'}
+{'id': 84, 'slots_done': 350, 'last': 99, 'time': '2026-12-19T21:59:24+08:00'}
+{'id': 85, 'slots_done': 360, 'last': 99, 'time': '2026-12-19T21:59:42+08:00'}
+{'id': 86, 'slots_done': 370, 'last': 99, 'time': '2026-12-19T21:59:59+08:00'}
+{'id': 87, 'slots_done': 380, 'last': 99, 'time': '2026-12-19T22:00:12+08:00'}
+{'id': 88, 'slots_done': 390, 'last': 99, 'time': '2026-12-19T22:00:35+08:00'}
+{'id': 89, 'slots_done': 400, 'last': 99, 'time': '2026-12-19T22:00:57+08:00'}
+{'id': 90, 'slots_done': 410, 'last': 99, 'time': '2026-12-19T22:01:18+08:00'}
+{'id': 91, 'slots_done': 420, 'last': 99, 'time': '2026-12-19T22:01:41+08:00'}
+{'id': 92, 'slots_done': 430, 'last': 99, 'time': '2026-12-19T22:02:04+08:00'}
+{'id': 93, 'slots_done': 440, 'last': 99, 'time': '2026-12-19T22:02:26+08:00'}
+{'id': 94, 'slots_done': 450, 'last': 99, 'time': '2026-12-19T22:02:48+08:00'}
+{'id': 95, 'slots_done': 460, 'last': 99, 'time': '2026-12-19T22:03:14+08:00'}
+{'id': 96, 'slots_done': 470, 'last': 99, 'time': '2026-12-19T22:03:36+08:00'}
+{'id': 97, 'slots_done': 480, 'last': 99, 'time': '2026-12-19T22:03:50+08:00'}
+{'id': 98, 'slots_done': 490, 'last': 99, 'time': '2026-12-19T22:04:11+08:00'}
+{'id': 99, 'slots_done': 500, 'last': 99, 'time': '2026-12-19T22:04:33+08:00'}

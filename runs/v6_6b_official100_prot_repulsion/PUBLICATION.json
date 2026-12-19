@@ -1,0 +1,66 @@
+{
+  "status": "COMPLETED",
+  "base": "14532d23d5514b41d92944afb79c77620b2f7d45",
+  "source_count": 87,
+  "source_manifest_sha256": "c65ca4a4c0e279fe8993f858b46f82c904d9f4aa10399130f5d9ea83590786c1",
+  "changed": {
+    "DEVICE.json": {
+      "local_sha256": "9594d7d4a5acb5a38bf261d3d120fff123fba3978db74d738f25e287e51bda3c",
+      "published_sha256": "c28d576ae8d03c3fe970fc65d1b67fb39d2a5ecaa1f7474ac87cd125efe08b94"
+    },
+    "DEVICE_3.json": {
+      "local_sha256": "0dd40057e871fe6086864f2d3b436b4f5dc862d52f0795cc955f250bd482a236",
+      "published_sha256": "8ca2d960f8face0e58291ef85fa6598aad5eacdd898b7ff4b21b472e352b122b"
+    },
+    "DEVICE_4.json": {
+      "local_sha256": "3e5c4c515a9dcc4cf80ac09390f01a259802b352b4fd4033299290d8769f13f8",
+      "published_sha256": "2e802857ced2187f7478b5c58d4052ed77ebee8fc13a1264381faa59e54bfa40"
+    },
+    "FROZEN_AFTER.json": {
+      "local_sha256": "9ddb5d1a21c49b12d85e31aacba5276867a6d915906732236a77304656dcaf60",
+      "published_sha256": "af50782fd8a3c65da0fdebc14fc8c5cd95a089255f4e96e81c2000de39875155"
+    },
+    "INPUT_LOCK.json": {
+      "local_sha256": "24bf4e7e9049ad04a704d228e982d629838be5df29cb34445cf400ecb8aaf1c0",
+      "published_sha256": "f450ab96f468959373499469e33435a5df9577b2ee27b4cf6f37fc520ca0a4f7"
+    },
+    "incident_stats_json_keys/INCIDENT.json": {
+      "local_sha256": "afbc6281a937e569a92f368965df18b68f85162c3f9f63c5e8ef4b85223fc29c",
+      "published_sha256": "cca6388c3da98abcf31728a42366aa93ef93687716a8e92a9c1036ed5170f689"
+    },
+    "incident_stats_json_keys/STOP.json": {
+      "local_sha256": "b22d2e87bb02601e1a17cbdf88ef644a3b5dfe875df90af824c02f64e7c939cd",
+      "published_sha256": "386fadd80f7a663b3b204a462b60686c4f37181bf8913babe272abd8de21e27b"
+    },
+    "incident_stats_json_keys/stats.log": {
+      "local_sha256": "08406ea8fc37f0abe2ddd3841743b266ec639ea9e3f177eaffa26392ab07f9ee",
+      "published_sha256": "49c54f0ad9d28212bac569f0d31160199ebc5526eee7bd26b620927ea322e614"
+    },
+    "logs/gpu_3.log": {
+      "local_sha256": "0cbad0a9f478751300d40f78730d229612ce549ebfae9bb40c8aa645b173c98e",
+      "published_sha256": "e23117d5477a801c646a04245c626e86b043135f7f607ea5f93d5c544cc2c938"
+    },
+    "logs/gpu_4.log": {
+      "local_sha256": "d562a974917d27a5b80da18bc2cb4ee0ff328ea79abbcb880dd384a254ce8754",
+      "published_sha256": "32f7ae975aa83cff134b3a8b92a1408d7ba28f75133b2844fafa98b1cbd75289"
+    },
+    "logs/preflight.log": {
+      "local_sha256": "8093a26e6912a7c644b87dc5a1dd78bdbabe40e94e98d039714282980b73c08e",
+      "published_sha256": "e0cdad25c9fbd2c2c6016c1eacc285274cfaf9cd3249b920e984b22373848341"
+    },
+    "logs/score.log": {
+      "local_sha256": "55b0dfbc5959e477182dfddc7abc2e7b41e12d170fc84b5444bc223d3f56a700",
+      "published_sha256": "084c114a230813325cc59b1be1e967f858d5374bd4905bfb1d4b680faf2c2d88"
+    },
+    "logs/stats.log": {
+      "local_sha256": "99da8de159059a03c1051fa10dce84ab3fc943fdfe26d0f5b503ae47f0e2aa70",
+      "published_sha256": "74d6a016cefeb47020e9c1b4f0410f14f853965b068833f3901653c4e5bfbd1f"
+    }
+  },
+  "excluded": [
+    "tmp/",
+    "shard_*.jsonl (fully merged into TASKS.jsonl)",
+    "External feature shards, frozen assets, intermediate trajectories, scratch directories and credentials"
+  ],
+  "note": "The publication manifest covers every file except itself. Device UUID and PCI bus pins are expressed as SHA256 checks on public release. Actual UUIDs, process IDs, system paths and private GPU identifiers remain local. The scientific protocol, results, report and SDF files are unchanged. All pretrained assets and temporary caches remain external."
+}

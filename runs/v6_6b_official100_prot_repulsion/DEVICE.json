@@ -1,0 +1,89 @@
+{
+  "available_before": {
+    "3": {
+      "index": 3,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid_sha256": "7b6b5f759a50d76a2afeae0158133e434ec886e9bee62872aacada564fafdc70",
+      "bus_sha256": "2b881f418a5e873244ecb9633a20c5c7d73c1cb0cff0ba97c1d3346454b2146e",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "time": "2026-12-19T21:45:48+08:00"
+    },
+    "4": {
+      "index": 4,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid_sha256": "2a07103ca69ab8de0c16a6600a6f69fef273095a1ed7050f399b191840197cd7",
+      "bus_sha256": "ce0622244f6a40b320f62c7fdc7d2d0a1b67e669b3b7c9cebdae6a6f6c5dc6b8",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "time": "2026-12-19T21:45:48+08:00"
+    },
+    "5": {
+      "index": 5,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid_sha256": "de2d23726d5f297383014d8aa1dda47ab9064ffd531f60327c1526bd957ee789",
+      "bus_sha256": "9e3523ff7eef6d8011739c1b619066c21eabbe8629de08b8a78c8c72eb66f0a0",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "time": "2026-12-19T21:45:48+08:00"
+    },
+    "7": {
+      "index": 7,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid_sha256": "ea54ea9366da24b0e9df859dcdc817edc0aabb0d31414319512dd28bb0f90cc4",
+      "bus_sha256": "c8a6a53f576ba896cf91f242104d01e50a7ebb96d1bf9e1f4ea72409957f2d39",
+      "total_MiB": 81920,
+      "used_MiB": 28,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "time": "2026-12-19T21:45:48+08:00"
+    }
+  },
+  "devices": {
+    "3": {
+      "index": 3,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid_sha256": "7b6b5f759a50d76a2afeae0158133e434ec886e9bee62872aacada564fafdc70",
+      "bus_sha256": "2b881f418a5e873244ecb9633a20c5c7d73c1cb0cff0ba97c1d3346454b2146e",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "time": "2026-12-19T21:46:41+08:00"
+    },
+    "4": {
+      "index": 4,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid_sha256": "2a07103ca69ab8de0c16a6600a6f69fef273095a1ed7050f399b191840197cd7",
+      "bus_sha256": "ce0622244f6a40b320f62c7fdc7d2d0a1b67e669b3b7c9cebdae6a6f6c5dc6b8",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "time": "2026-12-19T21:46:41+08:00"
+    }
+  },
+  "assignments": [
+    [
+      3,
+      [
+        0,
+        50
+      ]
+    ],
+    [
+      4,
+      [
+        50,
+        100
+      ]
+    ]
+  ],
+  "DDP": false
+}

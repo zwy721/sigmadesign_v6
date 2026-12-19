@@ -1,0 +1,2040 @@
+{
+  "boxes": {
+    "0": {
+      "center": [
+        27.585498809814453,
+        35.67399978637695,
+        105.37149810791016
+      ],
+      "size": [
+        42.32099914550781,
+        35.185997009277344,
+        36.964996337890625
+      ],
+      "protein": {
+        "standard": 53,
+        "complete": 53,
+        "input_sha": "792b936f7e0c92d8bf790cb117b59b59652d5e3e93a7d929982f4f8212edf18b",
+        "prepared_pdb_sha": "8ee00c827f5729ea3497244e6481898af5f61bc83dddf5624aa6912873b03fe2"
+      },
+      "receptor_sha": "055cd4c391a254361ce24a9864403b7ade9e0ed9f3d5f88dab53948d5a971376",
+      "local_archive_sha": "449f718079b5cf891aefa793c5f5a7f01aea113abcc3df089257fbf79abd7705"
+    },
+    "1": {
+      "center": [
+        43.66450119018555,
+        37.25349807739258,
+        81.17100524902344
+      ],
+      "size": [
+        38.125,
+        38.277000427246094,
+        40.67400360107422
+      ],
+      "protein": {
+        "standard": 53,
+        "complete": 53,
+        "input_sha": "647edad4f5379023c6394c31436bb984f4459018c8aa74282e6674c6c8e065aa",
+        "prepared_pdb_sha": "519fbd5f2867837e2da3b7f2ab8311b44e4f6a69ac6718c2d77805014d1f0383"
+      },
+      "receptor_sha": "305c131893f7accc9cea36c5dd81afe98f579b292a66c7d6b0322591d875f412",
+      "local_archive_sha": "092026727a30f2f731671019152a60754cf9879b049b3381439593d4d7cde1a0"
+    },
+    "2": {
+      "center": [
+        30.437000274658203,
+        28.060501098632812,
+        38.95249938964844
+      ],
+      "size": [
+        41.157997131347656,
+        37.82099914550781,
+        41.39500427246094
+      ],
+      "protein": {
+        "standard": 58,
+        "complete": 58,
+        "input_sha": "4842b562ae860051f463c4a90df8dda3f7c1fe219ded184ea1a5acdb078ae5cf",
+        "prepared_pdb_sha": "13d01fb3f8814c050b0da75430b0611b68488993cfed27f0d66ef0ca0efc49bc"
+      },
+      "receptor_sha": "b87a7bd1efb7daa9f7171e79641b313d96050f2c4cdee3a5f85e8c24f57858ee",
+      "local_archive_sha": "41ddd041c3ca4bdf385dcc625b8ac720aa40ad03f43b049a0c5d56dcc2cd0381"
+    },
+    "3": {
+      "center": [
+        23.651500701904297,
+        8.064000129699707,
+        28.292999267578125
+      ],
+      "size": [
+        36.60099792480469,
+        40.46800231933594,
+        39.05799865722656
+      ],
+      "protein": {
+        "standard": 32,
+        "complete": 32,
+        "input_sha": "9606d66d77139767f3efc2e606164eefa602a2f477982e7d14bb505b77c2e92b",
+        "prepared_pdb_sha": "89618b9d7f4440823188e2b6464a8fa0d7d3c655542145497efbed9a6304b109"
+      },
+      "receptor_sha": "e05b987b64103794422cfe876b1c358d5d70681b58feb399b0d9b3aa4ced91fa",
+      "local_archive_sha": "ba929b1801011b4d144d14f6ade10af7b67723f15eb28340427162b605f27179"
+    },
+    "4": {
+      "center": [
+        26.213001251220703,
+        58.26100158691406,
+        88.62049865722656
+      ],
+      "size": [
+        40.48400115966797,
+        38.96800231933594,
+        39.572998046875
+      ],
+      "protein": {
+        "standard": 52,
+        "complete": 52,
+        "input_sha": "2b4341747f359cbf12ba61b5365bc8d8af45732497d4a1f50332d3f57a3f3e2b",
+        "prepared_pdb_sha": "97d2698207c4b931ec8c9d2e9f5f16023155d83f1f0586271cb72ce577dfbbe7"
+      },
+      "receptor_sha": "a6eced50b591e96bbcb4ca7fd9cbd073a8b12640f0111bb0e147bdb4659a346f",
+      "local_archive_sha": "e2edef81b3e4fb93f34988112f6a6d0dcaba09f7410f7e92a3c51482e9e07bcc"
+    },
+    "5": {
+      "center": [
+        -12.642999649047852,
+        -6.255000114440918,
+        2.0945000648498535
+      ],
+      "size": [
+        34.79999923706055,
+        33.43199920654297,
+        37.8650016784668
+      ],
+      "protein": {
+        "standard": 35,
+        "complete": 34,
+        "input_sha": "9c0c3872fc818120a473662af81146d9ed38419aead578321b65f6f4059ea9dc",
+        "prepared_pdb_sha": "f06a533b0b8f431f5ea056b5be290328e8352df849c752255fea083489d4ef39"
+      },
+      "receptor_sha": "a68b1a5f224ee0a392e39dd7be961b5223b142fc25e6d42dcc4be8119392385c",
+      "local_archive_sha": "caddcf6445bbc35b6f25c909655fdb9d435c579e650a760324a9695626526c3d"
+    },
+    "6": {
+      "center": [
+        23.09749984741211,
+        11.863500595092773,
+        -11.344499588012695
+      ],
+      "size": [
+        41.46099853515625,
+        36.82699966430664,
+        41.00699996948242
+      ],
+      "protein": {
+        "standard": 53,
+        "complete": 53,
+        "input_sha": "a84f24cec8377dc708589a076945eee78541c518fc7c143d29c0fbd1e14d6a4a",
+        "prepared_pdb_sha": "6fa13f9bad6dc67e0c9c45243e4c245ddcef4ea611dcfc4cf00c6d9903dcb3f8"
+      },
+      "receptor_sha": "9bc4aad49a8aa7298a3223925661374d19f82cee12aee1fc4ecf1185e2e462e1",
+      "local_archive_sha": "a21a240af8e161da4edb0c8980bbb7247ba6269401d5f32ced57162184ce601d"
+    },
+    "7": {
+      "center": [
+        22.521501541137695,
+        8.653499603271484,
+        32.243499755859375
+      ],
+      "size": [
+        48.0890007019043,
+        39.435001373291016,
+        41.53900146484375
+      ],
+      "protein": {
+        "standard": 71,
+        "complete": 71,
+        "input_sha": "dcfef8243b80111dd7a5b6d7f3c413a32f2f81f2398ab472e129e063a6724b98",
+        "prepared_pdb_sha": "4a9f06ad7fa303ca9517b163386c6bb459d92fbc6fabd5fdd5cc353317446d71"
+      },
+      "receptor_sha": "34ea0aba74671a0d7f52debc32b39f076448e9f0948dcd3f5764ea2efeb71e9d",
+      "local_archive_sha": "0c5046755afc28934a485d4352e3eaef4df183b789a5a4d93d41f79af66836f7"
+    },
+    "8": {
+      "center": [
+        -23.987998962402344,
+        25.995500564575195,
+        -3.6655001640319824
+      ],
+      "size": [
+        36.08399963378906,
+        33.814998626708984,
+        38.069000244140625
+      ],
+      "protein": {
+        "standard": 41,
+        "complete": 41,
+        "input_sha": "e3e4e485cb687174fd8fc227afb63f8ca7934a006bfc80bfcc79a9bb930d37dd",
+        "prepared_pdb_sha": "4275ca6e1730ec7abc7174b196d425cf5cf4bf9b6bff7eccafc82ede2c9ab8da"
+      },
+      "receptor_sha": "7e96077604fc9a03cec04ae2750880a3c42b5a0915b69a3ba958f0864408b001",
+      "local_archive_sha": "0fb52c6dc0fa276f982a13da469cc073db2f10f237454e6092bde91c951ca9c4"
+    },
+    "9": {
+      "center": [
+        7.056999683380127,
+        23.824499130249023,
+        25.952499389648438
+      ],
+      "size": [
+        40.61000061035156,
+        38.979000091552734,
+        40.689002990722656
+      ],
+      "protein": {
+        "standard": 51,
+        "complete": 51,
+        "input_sha": "ad4d396b3b35bf07c65b1e669935ebce70570879edfebf07ac1866b9635b5e38",
+        "prepared_pdb_sha": "aed822c53d0f4d65668478a316bdaee18158303686428149f6cb79571306a1f7"
+      },
+      "receptor_sha": "56535953c4a8bd7f821e09734c8538eee37713e1217f366df90475cd6cfdbefd",
+      "local_archive_sha": "c41ced439baa8a02b4e28a76125d6737e595808a6ef5a45f4f647f8186eb8c4d"
+    },
+    "10": {
+      "center": [
+        5.153500080108643,
+        0.3399996757507324,
+        1.4594998359680176
+      ],
+      "size": [
+        42.37900161743164,
+        40.84199905395508,
+        35.564998626708984
+      ],
+      "protein": {
+        "standard": 55,
+        "complete": 55,
+        "input_sha": "e9977c03b930c0bd782c7a98cbb060843ccf3d141587bb27a093bfd1c27f78f4",
+        "prepared_pdb_sha": "a27d75b09c47c965bbcc988e0bd2bf6bb921074c92cee0dcfa8c188320e6c3b0"
+      },
+      "receptor_sha": "a8a1e41b442608e807c1d3a5d74db7fb0951db01867a28422bbfaf3a48c5b4db",
+      "local_archive_sha": "68da60f6e92e9d4301c9cf45d56168850f75fd3cfc664c9b119a92be18eed062"
+    },
+    "11": {
+      "center": [
+        -13.133500099182129,
+        -0.7835001945495605,
+        -21.44300079345703
+      ],
+      "size": [
+        41.527000427246094,
+        40.96699905395508,
+        38.970001220703125
+      ],
+      "protein": {
+        "standard": 57,
+        "complete": 57,
+        "input_sha": "bfb4f6f887b88b83a666cfb13cf6b146f2388ca6c904335adc2f024680b43d9d",
+        "prepared_pdb_sha": "2e760be8cd8f5ac648fae3f44d32203878976ea220b55f2e645c614cca29b23d"
+      },
+      "receptor_sha": "ad048a9be5d5f11d4da0c0c44ffbead2698eb0d68ca9e50a59cfe669630c7fd0",
+      "local_archive_sha": "85f1637fa5a6fd18ac5322ae02a7dd041e120aabc29cbd526be93122e0ed3f48"
+    },
+    "12": {
+      "center": [
+        -6.039999961853027,
+        19.1924991607666,
+        23.843000411987305
+      ],
+      "size": [
+        39.461997985839844,
+        39.39500045776367,
+        37.880001068115234
+      ],
+      "protein": {
+        "standard": 55,
+        "complete": 51,
+        "input_sha": "ffdd0ad48dae9022f5e0ab80f243757a18439da72820b2381fc14df4a07639f0",
+        "prepared_pdb_sha": "6f7e3266db943b93a5b617c41e2adae449a0487bfd5a4dd2dc18fea007097767"
+      },
+      "receptor_sha": "752f082a86151b5163f4e931f960b95bfb412c03a32beecedca7a3bacaca3233",
+      "local_archive_sha": "905680e56d6bcde269039c850086bec870677d544375fa4613d78bb9f5e9919f"
+    },
+    "13": {
+      "center": [
+        -24.415498733520508,
+        -33.46150207519531,
+        39.03900146484375
+      ],
+      "size": [
+        37.21500015258789,
+        34.35499954223633,
+        40.96999740600586
+      ],
+      "protein": {
+        "standard": 47,
+        "complete": 47,
+        "input_sha": "144d1d35910791b14b792eaff9f1f06bdff4c119a888ff0c8af1613011a24332",
+        "prepared_pdb_sha": "063cfd008099343a655ba7605140ebb52b273980ca77d384860e0f15d026e606"
+      },
+      "receptor_sha": "2e845db30d4ad9aa7a3ea03431a14b140bfaa993d37b9bb0940060aa640532c5",
+      "local_archive_sha": "3d434bfb96c63f0167e3705bbb7e153c79ea985655f64d72715affc34cf3613e"
+    },
+    "14": {
+      "center": [
+        127.98849487304688,
+        52.134498596191406,
+        30.663000106811523
+      ],
+      "size": [
+        28.53899383544922,
+        31.73299789428711,
+        33.481998443603516
+      ],
+      "protein": {
+        "standard": 27,
+        "complete": 27,
+        "input_sha": "81631f4a2c2744213aa4aec938da612bf85b434e72ff0b32293f34d1f5582bb9",
+        "prepared_pdb_sha": "42da1a012d618efc38450d95879ba1c7bb42096b5c551df783c224fbc5129c85"
+      },
+      "receptor_sha": "dcbc5f1e22c01069bc178a9cd594f0a391e4222a7f449ffd6d91736138574f24",
+      "local_archive_sha": "856a4112702c63e258bcf70d1dd2fdc0527a01cf29e96c4812fdd4ce40cd946d"
+    },
+    "15": {
+      "center": [
+        133.3125,
+        51.912498474121094,
+        30.875499725341797
+      ],
+      "size": [
+        38.980995178222656,
+        32.31100082397461,
+        34.1510009765625
+      ],
+      "protein": {
+        "standard": 33,
+        "complete": 32,
+        "input_sha": "9f7603d52eeab88c38139fb35c864673c80ac477ff4c4749c8bcba6576c7be9a",
+        "prepared_pdb_sha": "77220cd893b6674f24d9ec43e3077eb324a2d5db03010424dc10c1ca1d975982"
+      },
+      "receptor_sha": "1ea6c48c9a36de752dd0df02ae486ce96cf89eef77a1d158d92ee1d564379fd8",
+      "local_archive_sha": "6baae02814f27c5254985888be3969afa90d0bf12a39079f8985c42257bab677"
+    },
+    "16": {
+      "center": [
+        -9.398500442504883,
+        31.234500885009766,
+        -1.7754998207092285
+      ],
+      "size": [
+        41.86899948120117,
+        41.12699890136719,
+        35.255001068115234
+      ],
+      "protein": {
+        "standard": 63,
+        "complete": 63,
+        "input_sha": "6f91d86d6deb62c518a8ede1d685fa89b477ca79d5496f4ff0839ce59e3456cb",
+        "prepared_pdb_sha": "d31330570fb4d0aa4b454cdcaf8efd5b1678af9155ccfa286e6de17d479b3a19"
+      },
+      "receptor_sha": "ccb38b05f8a28a43c99b2bd5d332142711a82c89fcafd1cb262e8c7642019798",
+      "local_archive_sha": "a8ef95b1e41512ce6c486060ff3345cb6665a639c345b4003a650396064c7025"
+    },
+    "17": {
+      "center": [
+        101.81649780273438,
+        6.864500522613525,
+        -91.44650268554688
+      ],
+      "size": [
+        38.80500030517578,
+        41.32500076293945,
+        34.02300262451172
+      ],
+      "protein": {
+        "standard": 56,
+        "complete": 55,
+        "input_sha": "bcbdddaec4b1451ee17f679b5b29170006af98897e12d50cf769f17ba640965a",
+        "prepared_pdb_sha": "14b300c59fe834469ad277b94b9757504b74cb1b6ce65fccfa6b74a7bf142987"
+      },
+      "receptor_sha": "91382c448bc71a11d397ba8bc10fd4d8951cdaf015d6b24621eb795dcd6c2937",
+      "local_archive_sha": "7a3439d3b9163431dc3bb96b3e8809869c357525f26be8fa31197c2a172910c0"
+    },
+    "18": {
+      "center": [
+        4.659000396728516,
+        -10.706999778747559,
+        9.479499816894531
+      ],
+      "size": [
+        39.18600082397461,
+        41.433998107910156,
+        38.15299987792969
+      ],
+      "protein": {
+        "standard": 52,
+        "complete": 52,
+        "input_sha": "c9f9853b338856301adb446470e01256939d2052121fa1e68482bf3764532427",
+        "prepared_pdb_sha": "1bd2e9c140376ff77af9321916d3ecb6b99393f87666272c38911e83277349ce"
+      },
+      "receptor_sha": "97e9aa5622fb665d9388a3141baa2f44a05be98b9212390161d704521f657e01",
+      "local_archive_sha": "0e4e79b29c14640f1e17f176c99807af9fdea1624f7856b01f0e8c55673bf8f8"
+    },
+    "19": {
+      "center": [
+        35.583499908447266,
+        3.0910000801086426,
+        -7.296999931335449
+      ],
+      "size": [
+        42.74500274658203,
+        35.54399871826172,
+        40.402000427246094
+      ],
+      "protein": {
+        "standard": 55,
+        "complete": 55,
+        "input_sha": "4e509c712394047231597e6f1ae473a79c2315cd7649f5ef30b57c5ea1e8d645",
+        "prepared_pdb_sha": "334de8a7563acb3451719a729717ecb01036823913f64ac4e35d0eabaaf35863"
+      },
+      "receptor_sha": "9a54a76d81afd5566d93a057de71c772c3658ee82d2a8344a1f8c0ec843e43e9",
+      "local_archive_sha": "2442caccc209bc4a36acaf0421f89622e3901b01b527e542d02e675c0658bb95"
+    },
+    "20": {
+      "center": [
+        -18.0939998626709,
+        14.204500198364258,
+        -29.182998657226562
+      ],
+      "size": [
+        39.55400085449219,
+        29.69300079345703,
+        37.125999450683594
+      ],
+      "protein": {
+        "standard": 27,
+        "complete": 27,
+        "input_sha": "249424c6a64c952e02dc79d0a631b6a5607ac12857b9d6781dc6f42088b53da3",
+        "prepared_pdb_sha": "07e08a32fe1f62adc2980b6ab14941f426c07949c3b70388e6a256fa48e0c8d7"
+      },
+      "receptor_sha": "4b1ffe2c4f551e3f609945bcd90c915c628fd78e021aca915de90a954c7aad51",
+      "local_archive_sha": "b19f9a306671d890497937552cde12b2530d742e7130ba2b724a9b0009888880"
+    },
+    "21": {
+      "center": [
+        -20.00899887084961,
+        16.754501342773438,
+        -26.819499969482422
+      ],
+      "size": [
+        38.44599914550781,
+        34.81500244140625,
+        39.224998474121094
+      ],
+      "protein": {
+        "standard": 50,
+        "complete": 50,
+        "input_sha": "7d569a6b16611926a751f39e38f8418f102e9f59ffeca105fe887d8cad7738a4",
+        "prepared_pdb_sha": "01cb930dbf4e32fbd803638585579804b19368ba195fc33a52627932feed9f25"
+      },
+      "receptor_sha": "6e8f1561a5fb4a836c53b885043927027ac5242a0f895f4334c399926115ba46",
+      "local_archive_sha": "2db315126578375d4ddbfa437918d1a4bc04548e452d6e63662d9f21a64acf89"
+    },
+    "22": {
+      "center": [
+        31.664499282836914,
+        25.89550018310547,
+        -3.9700002670288086
+      ],
+      "size": [
+        37.7869987487793,
+        46.16100311279297,
+        44.75199890136719
+      ],
+      "protein": {
+        "standard": 69,
+        "complete": 69,
+        "input_sha": "ce32659c1009dcde2fc9e83f95db638d954e34648cf608a0098bfc8ec70e688b",
+        "prepared_pdb_sha": "d3bccd1e9b87042621d56c54c03b8711998bf531d902ee0e3ac4893c3e641ad2"
+      },
+      "receptor_sha": "1d41f26115a22b46b33e8859de63d2dc6dad3681a11a66c11112bd75026db327",
+      "local_archive_sha": "a29f97728b954aacf0a19b0ae21db4fb1aa83814d20b795e8cb72a3a497a7a40"
+    },
+    "23": {
+      "center": [
+        -4.61400032043457,
+        -16.323999404907227,
+        -11.543499946594238
+      ],
+      "size": [
+        36.79800033569336,
+        34.821998596191406,
+        39.21900177001953
+      ],
+      "protein": {
+        "standard": 43,
+        "complete": 43,
+        "input_sha": "7bd45e011f55e02bff0dd1eafa029e1ebfeaaf000749a2c565335038f17f14d2",
+        "prepared_pdb_sha": "572dd73c7fef435c766eac7315ceba6b873a54656f312ffa63d1bc8df0480de2"
+      },
+      "receptor_sha": "adbcd7862f40a2c66f2d186a4395383be0e64d8bb3989dd98225d5e78f79eee6",
+      "local_archive_sha": "a5eb006b8449e43b2551fd776a9b4216bc166f3a4d93bfaaa89775cd5b95ecc3"
+    },
+    "24": {
+      "center": [
+        30.49250030517578,
+        24.832000732421875,
+        2.9670000076293945
+      ],
+      "size": [
+        42.57099914550781,
+        40.30400085449219,
+        38.48999786376953
+      ],
+      "protein": {
+        "standard": 49,
+        "complete": 49,
+        "input_sha": "f6edc91a435f7b4003a2e6490a8e00534bf5126295bcf5a038b601054cd35e7b",
+        "prepared_pdb_sha": "c4ac62f5887f7ba25823ea0aea7de947280e44e289990c1167968a26fb2171cd"
+      },
+      "receptor_sha": null,
+      "local_archive_sha": "79c09999cc4099f7f55fa04fa6bd6d963308fe9ff68258922e7349d7fdff64eb"
+    },
+    "25": {
+      "center": [
+        13.038000106811523,
+        36.91899871826172,
+        14.606499671936035
+      ],
+      "size": [
+        38.465999603271484,
+        32.25400161743164,
+        36.10099792480469
+      ],
+      "protein": {
+        "standard": 44,
+        "complete": 44,
+        "input_sha": "0e351338cb9eed087a11b7df62804dadb289b03811bf68f3744f5eac103b3b78",
+        "prepared_pdb_sha": "d7fe2b2452a06616a4608173abe0d3fbbabf3197087b5ff96bfc00ea0ccaee0b"
+      },
+      "receptor_sha": "24e2854523cc113b74cbb3adc2dc7f8347d3218521a9910544f97d9f432fc7bb",
+      "local_archive_sha": "256488f979a64f00184bb86d369bf538e9b5314e904194cbcb46892b2a171c78"
+    },
+    "26": {
+      "center": [
+        10.090499877929688,
+        16.209999084472656,
+        14.004500389099121
+      ],
+      "size": [
+        38.82500076293945,
+        46.108001708984375,
+        40.15899658203125
+      ],
+      "protein": {
+        "standard": 60,
+        "complete": 60,
+        "input_sha": "baaef1fa6f07d2fd8dfd3ea6783d64ab41c15ceb4c1b2b588688371907a70b16",
+        "prepared_pdb_sha": "90e8121a5aac5e7c728649bd33c14d4b75f402b58aaedb1f98741e1d22da9827"
+      },
+      "receptor_sha": "21a3654fe35170e14bfbbf3e37de1e8de6a7c046a0c042770d1b918b7f63cf05",
+      "local_archive_sha": "66195f40dcbb4556babaf9e970ae7e9462ad979a44914dc50420ad841d3f7889"
+    },
+    "27": {
+      "center": [
+        64.49650573730469,
+        -6.2230000495910645,
+        -66.41100311279297
+      ],
+      "size": [
+        40.301002502441406,
+        40.736000061035156,
+        37.44400405883789
+      ],
+      "protein": {
+        "standard": 51,
+        "complete": 51,
+        "input_sha": "b066fb93311d15ce5c60ea1678c0f230c840fbfd06e8d7282e6873b81ab65dab",
+        "prepared_pdb_sha": "568c29dbc7e0be89a527f60f8c1de5a7b529c0125b33ae07e45bbb2811997cfa"
+      },
+      "receptor_sha": "b5236305c322cd8a3db3f1885e4c7f6f408bb6ca80336fd2da975ad02eae3d6f",
+      "local_archive_sha": "b1e0b9a534898e58443f33980c83ef7dffb87d4a4beba745c25e37c18f5ce8b2"
+    },
+    "28": {
+      "center": [
+        21.577499389648438,
+        -51.602996826171875,
+        49.371002197265625
+      ],
+      "size": [
+        38.09700012207031,
+        37.79999923706055,
+        31.14200210571289
+      ],
+      "protein": {
+        "standard": 31,
+        "complete": 31,
+        "input_sha": "8a8538dc6d53314cc9aa098aa2e181d18ff58223cf0214220f797d396cd4f258",
+        "prepared_pdb_sha": "271e2083ccce3aa7e283aa5d8d35e53e5cd81714558e7ffdff10aa8a378d56b5"
+      },
+      "receptor_sha": "01980f2ca90a4eabefb973f45b12c73f15bcf84719df733b345baaa4e2ddb9f1",
+      "local_archive_sha": "c7d44bfd95279acb293cb985755da9f5b34fcb940467282e2d7c46ea6fe056f6"
+    },
+    "29": {
+      "center": [
+        34.189998626708984,
+        20.48550033569336,
+        36.73500061035156
+      ],
+      "size": [
+        40.88999938964844,
+        33.85300064086914,
+        38.32599639892578
+      ],
+      "protein": {
+        "standard": 40,
+        "complete": 40,
+        "input_sha": "51ffe39bc1062ce57241eec4109b6770ad58a59b8091be7de291ed10731ef2a3",
+        "prepared_pdb_sha": "2c651bee556873f634387b001ca3c0beeed31aae81ef297caba1b8f67e3156dd"
+      },
+      "receptor_sha": "3f2b5b24960ab32e6bbe791b6ae369e2f8e4b2938f507bba5df88c14c233fbe6",
+      "local_archive_sha": "9bcce413cef82855b51f1fd3fb7c2ff8a578f483cb40339ce02ca8dd9b748c04"
+    },
+    "30": {
+      "center": [
+        19.972501754760742,
+        22.376501083374023,
+        20.398500442504883
+      ],
+      "size": [
+        40.45100402832031,
+        35.9630012512207,
+        37.7390022277832
+      ],
+      "protein": {
+        "standard": 50,
+        "complete": 50,
+        "input_sha": "cd584cc216c22ffd51c81291217fdbc97d419d99ce48102114e4c67fa53e5102",
+        "prepared_pdb_sha": "d0f4cc3ba3f80aed477539fcbcd43083a9dbe82e4097c63fb3fc5ae27a6c945b"
+      },
+      "receptor_sha": "43e55a2c46ea6ca29cebacf7bab7bce7f4d333bb252fc9649d811f018e0b5053",
+      "local_archive_sha": "a23049f06146660e548ba3fce4adbea0ab7c11fb0c0e2f3c85b436eaae017be6"
+    },
+    "31": {
+      "center": [
+        21.36549949645996,
+        51.9114990234375,
+        23.6510009765625
+      ],
+      "size": [
+        39.952999114990234,
+        45.13499450683594,
+        40.72200012207031
+      ],
+      "protein": {
+        "standard": 60,
+        "complete": 60,
+        "input_sha": "37c3582b079ba200a202fd74635946eee26d54c684c240fc1c93237dc52f2cdf",
+        "prepared_pdb_sha": "bc813faea57d67dfbf94df78672741aac5feb9103fd811bbedc6362b5d12b917"
+      },
+      "receptor_sha": "6710832c0de0f56ada50688f957047183fef875b5ec3b0d023f660ca0a8a201a",
+      "local_archive_sha": "e723c8e09f6a1925f0eb1eb16d8ff50fa02c12cc213c31d494de30bb48eff6e7"
+    },
+    "32": {
+      "center": [
+        3.380000114440918,
+        108.03199768066406,
+        21.47800064086914
+      ],
+      "size": [
+        42.454002380371094,
+        35.75800323486328,
+        37.454002380371094
+      ],
+      "protein": {
+        "standard": 47,
+        "complete": 47,
+        "input_sha": "8c109b076fc16a3608318007f050d440767ef25a720aba8b402bcce21376d734",
+        "prepared_pdb_sha": "cc762184866cd253265e865f35de7ef7a2cc444cbae72248d75c4de7edea4c1f"
+      },
+      "receptor_sha": "9834716ba49e16224999193eb0f751c88598f0bb8a2fa2ce1aa3f5ed6f03cb7e",
+      "local_archive_sha": "c65133b9037429968f2f0a33ac123d47e15144a0c930fa6d67b730608a17a934"
+    },
+    "33": {
+      "center": [
+        72.46499633789062,
+        53.43199920654297,
+        42.95750045776367
+      ],
+      "size": [
+        37.44199752807617,
+        40.62400436401367,
+        39.84300231933594
+      ],
+      "protein": {
+        "standard": 42,
+        "complete": 42,
+        "input_sha": "f0ea7b82ae0150c8ff26c476fb0f03f16a8a271ac7065ef5e2aaca8d9a4e3814",
+        "prepared_pdb_sha": "cab652432ca5796cc78c952ee7f94b735e3663ecdfbc2ced834ccf336d3c7043"
+      },
+      "receptor_sha": "9c74b61147f567dfb5c31468c6e48f0bec94d50934ee51d433e75be2f5bac315",
+      "local_archive_sha": "891f3ca9f8f005f5a259e4fd55d201d6cf4bc94eeeaecc525f28c5c8c8ad620b"
+    },
+    "34": {
+      "center": [
+        -5.953499794006348,
+        75.03199768066406,
+        5.759500503540039
+      ],
+      "size": [
+        31.269001007080078,
+        36.43000030517578,
+        35.777000427246094
+      ],
+      "protein": {
+        "standard": 33,
+        "complete": 33,
+        "input_sha": "c0074db7580fe6bcebdf62e321e05f2fdf406cd4a5aac16c488e96b1a43b63c2",
+        "prepared_pdb_sha": "1e4f65d83fe1c5a5cbead216b4f38c5cd7ff66f7af02884e40c63b706eb46889"
+      },
+      "receptor_sha": "865bce0d38e2533f3f3f448b477e66eb2e39cdd26e4301372d4cf092328592ee",
+      "local_archive_sha": "b8e302a906bfcbf9ba9aa413ecfd26c242d8c91de029df598cb03ffa7520947e"
+    },
+    "35": {
+      "center": [
+        -9.250500679016113,
+        4.267499923706055,
+        -31.368000030517578
+      ],
+      "size": [
+        38.086997985839844,
+        37.92499923706055,
+        37.90399932861328
+      ],
+      "protein": {
+        "standard": 53,
+        "complete": 53,
+        "input_sha": "44f8aafc46a436fa2b0bef4739a922ae967f2d70726a5293659bceb634a62418",
+        "prepared_pdb_sha": "0671fd4473c1b17c2f9d69e5596e3d45b5421ff6233275cc1690d4889d48d223"
+      },
+      "receptor_sha": "a4ea065f330d71d858c7b567cb624a273256c7b588cd195496ddd898fb98b8ff",
+      "local_archive_sha": "18c24379f7e14792f929b060845444d8a7a86876eb5a38c04682e2a7ff8ac2b0"
+    },
+    "36": {
+      "center": [
+        -17.347000122070312,
+        20.74650001525879,
+        69.2385025024414
+      ],
+      "size": [
+        35.211997985839844,
+        37.542999267578125,
+        44.2650032043457
+      ],
+      "protein": {
+        "standard": 54,
+        "complete": 54,
+        "input_sha": "e4582d8c39bcd0c6c3afd96a50672b5b9fac6b703f2ee5ef6f6a452414abfab1",
+        "prepared_pdb_sha": "aeb6985a47dfaf61f3c57a4c88cf3160ce394671ccad36044004765af0cd1606"
+      },
+      "receptor_sha": "bebdc3a8961636a0f710e07c62e5d04a5a56e5018640619f783ce9d8c883bfe0",
+      "local_archive_sha": "364bc8d8deba14d10e1a4c5be7a46bff643f04c463890a4442eb35aff858b1bc"
+    },
+    "37": {
+      "center": [
+        -7.2674994468688965,
+        9.442999839782715,
+        17.668498992919922
+      ],
+      "size": [
+        37.98899841308594,
+        38.59600067138672,
+        38.21500015258789
+      ],
+      "protein": {
+        "standard": 47,
+        "complete": 47,
+        "input_sha": "c5fa41c69a8941ffe01e457dd8365a49aff814185e6642ac2988ec9142fc20fb",
+        "prepared_pdb_sha": "bedbc22fb17d2f9d8fc206e04385a12cdc7d07bf22659b726083cc8acad66b88"
+      },
+      "receptor_sha": "7a07428e2e02c91768d8e6ff2cc7be7ab8ed0236c0f69db7c1655d761903e7e5",
+      "local_archive_sha": "63c02eb26222716b17a9496635bc11663ade016ac7f2535ed5e8c10f19efcbb4"
+    },
+    "38": {
+      "center": [
+        26.00400161743164,
+        -21.769498825073242,
+        -9.881500244140625
+      ],
+      "size": [
+        31.030000686645508,
+        37.82899856567383,
+        30.317001342773438
+      ],
+      "protein": {
+        "standard": 21,
+        "complete": 20,
+        "input_sha": "46ed96681402eb42166f370a078ce43b7c62aa3f8c4f6f3e557919f8b40435e5",
+        "prepared_pdb_sha": "5894fba54f57948fb3a16024dfb64b992a23b0fba5a6583ca9342216a03dee1d"
+      },
+      "receptor_sha": "cefb929c4618ce13a900a77455f22b441ed723b30484d2d275ef1c702ac6109a",
+      "local_archive_sha": "ca224b1e9330277efd4fa0a8152ed3a8e2810168005b0b6a7b183270aea6363a"
+    },
+    "39": {
+      "center": [
+        -24.727500915527344,
+        33.91350173950195,
+        -46.17449951171875
+      ],
+      "size": [
+        38.665000915527344,
+        41.500999450683594,
+        35.60099792480469
+      ],
+      "protein": {
+        "standard": 50,
+        "complete": 50,
+        "input_sha": "1acfe95bdf7723e9685c3049a551d7bb8408ca2d1d5f0f4487b8cbc25f56c214",
+        "prepared_pdb_sha": "7b06f52eab1b412ac37c3d4e25c2c25e34f9e975a55eb5abdd2362e37bf0064d"
+      },
+      "receptor_sha": "7128cabb0a3ce7feb9584efb00af4fee9bb96c100dc572f250734b3e2aed9a2c",
+      "local_archive_sha": "1af05bfcdb8abe67a6cd7c90289bde27251beb07d4a35c303c01a9c7dd65038d"
+    },
+    "40": {
+      "center": [
+        63.29800033569336,
+        53.46399688720703,
+        108.92749786376953
+      ],
+      "size": [
+        35.09400177001953,
+        38.41799545288086,
+        35.904998779296875
+      ],
+      "protein": {
+        "standard": 50,
+        "complete": 50,
+        "input_sha": "8aa7a3ff2f888de844e703b3c3cbaeff77ef85ad6b9a1a962b9d256b56fd6a7e",
+        "prepared_pdb_sha": "09960c667ba4c1415e27b9336ab76915ba76de53a4322a3c677c1b12c8695d8f"
+      },
+      "receptor_sha": "23fe387998103de35263cb161e27c50929a80c46c3e97632aff668ebc8ad73a5",
+      "local_archive_sha": "935eee6887984752b0aae826051ff6013f05aa03e4f7983efd74e9ce49a8c88a"
+    },
+    "41": {
+      "center": [
+        -0.9624996185302734,
+        -30.513500213623047,
+        -11.67199993133545
+      ],
+      "size": [
+        34.95500183105469,
+        36.972999572753906,
+        47.49800109863281
+      ],
+      "protein": {
+        "standard": 48,
+        "complete": 48,
+        "input_sha": "c30feb98f01b19c32edfe17a8225cc97673387187be6eb60137a3322e873d42d",
+        "prepared_pdb_sha": "2ccbe215abfa8a44116e07dfa1890033351b202f8e8bdbd00a48eb0543181692"
+      },
+      "receptor_sha": "d77e59dee3ec8833c1c93c63c497d0427e2c8d303460ecb242d5cd960bd39216",
+      "local_archive_sha": "42d252ce60d9dfca1bd845bc6f30c0932ab69a257d49979dd2bb5dc01a877482"
+    },
+    "42": {
+      "center": [
+        53.47350311279297,
+        14.644000053405762,
+        81.63150024414062
+      ],
+      "size": [
+        37.935001373291016,
+        40.37200164794922,
+        35.15299987792969
+      ],
+      "protein": {
+        "standard": 59,
+        "complete": 58,
+        "input_sha": "39233e76f3bbeb5f64e287ba716785712eff18e58145e2d6c265c085bb37e46f",
+        "prepared_pdb_sha": "2487688e4f6d8767988beb21ad3fb85ae57d1653b96d628f9a6b221cf50ecd92"
+      },
+      "receptor_sha": "0c6040935017f43c5c3276392d708845dc67288a59fe2c27578c0cdda56b0339",
+      "local_archive_sha": "c68560b63748810e72b66c06ca0bd1c6d040e94539f4cb2ba7b9ebdf5187a5d9"
+    },
+    "43": {
+      "center": [
+        2.125,
+        14.486499786376953,
+        3.4689996242523193
+      ],
+      "size": [
+        33.802001953125,
+        30.14099884033203,
+        33.58399963378906
+      ],
+      "protein": {
+        "standard": 24,
+        "complete": 24,
+        "input_sha": "cf3c70f378e6600c1f95de4ce8306a84f5f729fe9a49d7c26cda52d86324b3e9",
+        "prepared_pdb_sha": "7c9d77163204fc742d474716e40383fb8fb646297c96b71443d405d6434f5663"
+      },
+      "receptor_sha": "9886870f334da6e29492e0679c49cd909f389db6ac6cdafc875d0956558a2f6b",
+      "local_archive_sha": "47e6b0df6656d02483c0e13949b585ca25de8382e6b2fa6ff2a27248ac7d914a"
+    },
+    "44": {
+      "center": [
+        95.375,
+        48.94000244140625,
+        73.12699890136719
+      ],
+      "size": [
+        42.0260009765625,
+        42.257999420166016,
+        38.18600082397461
+      ],
+      "protein": {
+        "standard": 70,
+        "complete": 70,
+        "input_sha": "a6d3623e53a91e5a7a123ea1201f841b037d95452725f71a657673feea4e7485",
+        "prepared_pdb_sha": "81e1ee4cb3a862ce9693805f18325ff2e34261762279226c0ee14ff813b14e5c"
+      },
+      "receptor_sha": "3f2d053b41af1be31bc9c10cdac1c0fa88844f737974fd1afafa1c0dfd01c39d",
+      "local_archive_sha": "071200f4e707505d35a5c8adf49c1bd0c43d2605256dc5faa3a5143046f2b976"
+    },
+    "45": {
+      "center": [
+        13.976999282836914,
+        57.608497619628906,
+        80.77000427246094
+      ],
+      "size": [
+        39.236000061035156,
+        33.654998779296875,
+        35.480003356933594
+      ],
+      "protein": {
+        "standard": 41,
+        "complete": 41,
+        "input_sha": "1493ca0e4bb5559937d91de775ad78af26ac6e349b7961eafa42cb607250ae4d",
+        "prepared_pdb_sha": "082e180e415c6b6f6bce047e7a33fdd96a5ccbb4d6be9c211adefe2cf6b60158"
+      },
+      "receptor_sha": "2d0a7013702a047a302179973588d84ead96eeba87b6167b221d056142488cbd",
+      "local_archive_sha": "7fc77d13528b8e0bd6bd937d634c8b3c6b2a5eb8c9815acfc8de08860c370249"
+    },
+    "46": {
+      "center": [
+        -14.553499221801758,
+        -2.6409988403320312,
+        -18.046499252319336
+      ],
+      "size": [
+        35.09700012207031,
+        40.13800048828125,
+        33.840999603271484
+      ],
+      "protein": {
+        "standard": 42,
+        "complete": 42,
+        "input_sha": "a6a938315d432744f43e5a6d9e1297b33f09d82b161385537c56962baf59a3fe",
+        "prepared_pdb_sha": "3f060e6089ba3a513c2cebfb697da243ce16b7701e5eb89e0c807c62a2040de2"
+      },
+      "receptor_sha": "52f9d15052d56ab37321ae9c2a48ce10d689c42164c61ccac01b5b9aa2e693f4",
+      "local_archive_sha": "e2a127e6abb885f4108769e48fdd685bbb18f42011daf91db871c0bf6085eaa9"
+    },
+    "47": {
+      "center": [
+        12.286499977111816,
+        -0.45549964904785156,
+        32.45800018310547
+      ],
+      "size": [
+        35.7969970703125,
+        38.04499816894531,
+        37.564002990722656
+      ],
+      "protein": {
+        "standard": 38,
+        "complete": 38,
+        "input_sha": "fe272d295514925b9ff8991edaba7673db4829404066b49db048bc02e7a4ba72",
+        "prepared_pdb_sha": "46b37f86c0ef43a38f0313d609b830e6aab699aafc68b7f467e3cf15377792f1"
+      },
+      "receptor_sha": "011769f29dcf2a8dc1f5832bce26a7b4eb7e905f2320e62e4cc04e9ea827575e",
+      "local_archive_sha": "332e25e636b6f750ef6c3ddd3695547fdc42f5e7e15b3569b7f4d588084c4fc9"
+    },
+    "48": {
+      "center": [
+        9.59850025177002,
+        -36.61650085449219,
+        1.86899995803833
+      ],
+      "size": [
+        35.2030029296875,
+        38.50499725341797,
+        42.84600067138672
+      ],
+      "protein": {
+        "standard": 44,
+        "complete": 44,
+        "input_sha": "a35e1f9152f21cc4a53640c84065b01c6af1ebe922a24c42546a7794ca477a16",
+        "prepared_pdb_sha": "be2fce3eb342806b7bf0dc79ec8864b6a16d6bc8adc747a4a935c741bb607b5d"
+      },
+      "receptor_sha": "031838a60736a32a0d35ca8ef3c68e2a5c2c0db8f64d65d7d247056cb52d46ae",
+      "local_archive_sha": "3a944eacaffc53970e45370e61129cab78f3f824ac908a87bf32ed507e1b2737"
+    },
+    "49": {
+      "center": [
+        -0.2519998550415039,
+        13.786499977111816,
+        -25.872499465942383
+      ],
+      "size": [
+        40.90999984741211,
+        40.98100280761719,
+        42.48099899291992
+      ],
+      "protein": {
+        "standard": 75,
+        "complete": 75,
+        "input_sha": "7b5014dc067d4095c275586d98365375f9cf0ebf2189646eb64bb07363be9c91",
+        "prepared_pdb_sha": "8372b99ad6660ca7916077e3e65197ebc8154dbf234077efbc2b3d9468518f90"
+      },
+      "receptor_sha": "4d744b04035d1fe5a09ccdfb08637e399299a593ae601a48cb426b02c4b8e60c",
+      "local_archive_sha": "b5fec5e13fbbeab5df72c7f6f534028a3e096ab851b93646df3002f80e189150"
+    },
+    "50": {
+      "center": [
+        4.138500213623047,
+        32.80350112915039,
+        -12.379000663757324
+      ],
+      "size": [
+        28.2189998626709,
+        38.792999267578125,
+        36.246002197265625
+      ],
+      "protein": {
+        "standard": 27,
+        "complete": 27,
+        "input_sha": "392b991ebc5dbe8023e076275e7a704830f6d345e1a5576529932b0a07ddfef7",
+        "prepared_pdb_sha": "325bda1b82d2a20bf75f74c27713efa2b072b02a118fa7fd57d6c73c99df5ca4"
+      },
+      "receptor_sha": "e83ca45826067015917b3e36dc571a18dbe8a28b1eca69f64fb08fe90e7b47b2",
+      "local_archive_sha": "d7f3101589b88c683d9888f9d54ca5d6adf5000d0e5bc4288893aa4437232e18"
+    },
+    "51": {
+      "center": [
+        28.237499237060547,
+        48.0620002746582,
+        23.138999938964844
+      ],
+      "size": [
+        38.81500244140625,
+        42.928001403808594,
+        38.79399871826172
+      ],
+      "protein": {
+        "standard": 59,
+        "complete": 59,
+        "input_sha": "5c7377cf6eacb31ee74d99cbd28c7cb25456a379ffe4ffc2d4d024c0de37d73b",
+        "prepared_pdb_sha": "cd9b36829d312ac8e67418341f801937a1b1cbd1ccedf7bbae437e285954d2f0"
+      },
+      "receptor_sha": "45e225da7f7c9d88b2e617622c2663aa3641bcd4268deba4592ea637d4110e31",
+      "local_archive_sha": "ccf2f69138cb0342598c6dd74271983f71d5ede62f818f5c1c883cfd0b7c5204"
+    },
+    "52": {
+      "center": [
+        61.104000091552734,
+        -45.93050003051758,
+        113.44050598144531
+      ],
+      "size": [
+        40.79199981689453,
+        41.38300323486328,
+        37.948997497558594
+      ],
+      "protein": {
+        "standard": 49,
+        "complete": 49,
+        "input_sha": "1bcf37c2d2b53d07ffbd4e4767333596c56a407fb0569f4ba7cbeed0e24260ee",
+        "prepared_pdb_sha": "c288b08704dca89e69ae3b0397628407136ebcec62bfb44522283f31f744f65e"
+      },
+      "receptor_sha": "9bd6a3cdaef7e2953f1958bc214effe26b0d6ddd397d5f66249e03fccc9806d4",
+      "local_archive_sha": "cfbf0961fb7ebb3ef64c643db6f85e225ec5afcb6dd92773deac29476e9c731f"
+    },
+    "53": {
+      "center": [
+        6.682499885559082,
+        3.704000473022461,
+        24.800498962402344
+      ],
+      "size": [
+        45.82499694824219,
+        40.13800048828125,
+        40.3489990234375
+      ],
+      "protein": {
+        "standard": 50,
+        "complete": 50,
+        "input_sha": "452e2c06b49b89715ef76e36aae22dd2dca62a3a8191cd3e20385a0b73ec2bc1",
+        "prepared_pdb_sha": "bceb88d8727cb83708bba6a9cdbd103e496dddbabf1637e5ce5fa7a8abbcdf35"
+      },
+      "receptor_sha": "ef7a71bbef0d2c4b437a4a0e4dc738fa9c1bda3c39d4905d0b9349d4ef5f0600",
+      "local_archive_sha": "85ec62fafc6402536a89efc79ce1d80fffd1fd50e05fb3429e4da00a73f1a166"
+    },
+    "54": {
+      "center": [
+        9.01550006866455,
+        3.5,
+        26.29400062561035
+      ],
+      "size": [
+        41.14900207519531,
+        39.7859992980957,
+        43.4640007019043
+      ],
+      "protein": {
+        "standard": 52,
+        "complete": 52,
+        "input_sha": "8b92ae054b24a1c63bac1493ca3d2cb8a64b5a20ecc57c406f6fadafa2ac4a2a",
+        "prepared_pdb_sha": "5eaa3ba920bd334a4d24bc594b701d3a12edec8ac483d12fb4c3516172fba6ef"
+      },
+      "receptor_sha": "b8845f816bfd747dd4538346cddd067db11adba01682950fb47dc66c583eef94",
+      "local_archive_sha": "ce0eb6adf932fbb70d66192fbb619065373933db588d0fad1736c27dd2ca9628"
+    },
+    "55": {
+      "center": [
+        -6.905499458312988,
+        -63.365501403808594,
+        17.882999420166016
+      ],
+      "size": [
+        32.572998046875,
+        37.03900146484375,
+        34.12200164794922
+      ],
+      "protein": {
+        "standard": 32,
+        "complete": 32,
+        "input_sha": "619b9a2f14d6e12fa921bf457da048d614964a9a1f3f9efca624879058712d09",
+        "prepared_pdb_sha": "e8ceb23503a8ffdca9b1cb596f19c9432f6e2178f04c14777ed859657f13e140"
+      },
+      "receptor_sha": "bbb139f3e3c697e067be7fc043fc000a5576f53776204689f5a1c1be70c285d0",
+      "local_archive_sha": "105f9cdd6d227532fe40bf592bfa669eaad22c6dabad87be8ace6bfb1c4db45d"
+    },
+    "56": {
+      "center": [
+        7.245499610900879,
+        12.010499954223633,
+        32.06800079345703
+      ],
+      "size": [
+        37.31700134277344,
+        34.28300094604492,
+        36.50199890136719
+      ],
+      "protein": {
+        "standard": 31,
+        "complete": 31,
+        "input_sha": "95f7ff1da1825d9c4acea44e02aa0cbf31d4036e6cf9b62505349e524a9c853e",
+        "prepared_pdb_sha": "754005480fe09cfb009c80f879523f52889761f518fc308626c7e9cb818b4520"
+      },
+      "receptor_sha": "afdc6f3f107d30c11591cd68981a2c9a88f2c66bdb7b09ec534e78d895f0907f",
+      "local_archive_sha": "687045c5593511833b2e5f277255b0fff2bbbfc6f75ccddc27a006158c26a45b"
+    },
+    "57": {
+      "center": [
+        12.272500038146973,
+        14.774499893188477,
+        34.88399887084961
+      ],
+      "size": [
+        44.375,
+        39.856998443603516,
+        41.95600128173828
+      ],
+      "protein": {
+        "standard": 47,
+        "complete": 47,
+        "input_sha": "63ee38509c91bee5991c680601a04cd6c6f8b10b6aa65877da9873ed06192017",
+        "prepared_pdb_sha": "9f46e1641596075ae5ea7ba0cdcb6ff3d55912908178a41854a3ebc7ee86d228"
+      },
+      "receptor_sha": "8bc7d4becf6d958e914ad0cd833e028cf9154ccc48068d52a4fa3fe2179546e6",
+      "local_archive_sha": "38bdd9da8b10ae025046a6a21f42f11bab109e1994f3dcd0bd847ecb9a93f34d"
+    },
+    "58": {
+      "center": [
+        0.8270001411437988,
+        26.530000686645508,
+        12.510000228881836
+      ],
+      "size": [
+        34.400001525878906,
+        39.11800003051758,
+        41.36800003051758
+      ],
+      "protein": {
+        "standard": 50,
+        "complete": 49,
+        "input_sha": "a0d5d934bc16b29213281fcac8d6cd6ef89d49520999e3c83feef1e9ae32c5ee",
+        "prepared_pdb_sha": "dd553ee4f2daf9535e38d23004f233c74c34e06227dc18cf5d1fb55d77e5b459"
+      },
+      "receptor_sha": "8cac605594f86e9a38999eb55b813c38b70076f1deded047e618069b48af7e3d",
+      "local_archive_sha": "16b89af92ea34e8de0ccd34d1c2357fc82e13323d99fd6faf8da7a9660a52e3b"
+    },
+    "59": {
+      "center": [
+        30.965999603271484,
+        50.765499114990234,
+        81.14700317382812
+      ],
+      "size": [
+        41.426002502441406,
+        44.75299835205078,
+        35.72200012207031
+      ],
+      "protein": {
+        "standard": 68,
+        "complete": 68,
+        "input_sha": "751f3d91fe8682f65be1037376414d537324bc66ccdd76737f835b9acbad8fc1",
+        "prepared_pdb_sha": "6f740d23171f16f130228b8e04844430f5fd1f5d2ebea53fd71cc1593d35b77a"
+      },
+      "receptor_sha": "91d1c469b5a103cfe5220fbd6e036efda4e298da50285a9030be21bf689cc3e2",
+      "local_archive_sha": "09aa85d17bee6023acb5ac9f3cd5be11f7016375006a252df9c7b50af3c62119"
+    },
+    "60": {
+      "center": [
+        -19.8385009765625,
+        -8.974000930786133,
+        11.017499923706055
+      ],
+      "size": [
+        39.87300109863281,
+        40.45199966430664,
+        44.59299850463867
+      ],
+      "protein": {
+        "standard": 68,
+        "complete": 68,
+        "input_sha": "3e44b02a8e719b8830bd5b0495c313e459bd6aba65683c5efa2ef0b18e1ece18",
+        "prepared_pdb_sha": "c4fe7274133cc7627400fc1352d649a71b07da64033405c8db01b53e547c918b"
+      },
+      "receptor_sha": "67dc71dc059125052548f0ce672940d99dcfc464eef0a29d638fbfd7df9b6c24",
+      "local_archive_sha": "d06900ad7053e202fc8ad1070a5b2dc8e0f38bf2c8115a16358149bfa7981842"
+    },
+    "61": {
+      "center": [
+        7.607500076293945,
+        -16.957500457763672,
+        -8.169499397277832
+      ],
+      "size": [
+        36.64099884033203,
+        35.91899871826172,
+        30.086999893188477
+      ],
+      "protein": {
+        "standard": 19,
+        "complete": 19,
+        "input_sha": "c113eb2a2f7dc82684de547e6879c9452ccdc2bceb55ea3882a96840a79234fe",
+        "prepared_pdb_sha": "577add17882210fc93509b09f87361f106f6eb2df142abb6faa51f596e30325f"
+      },
+      "receptor_sha": "f9362fba620197b2e3c472cbd4bb1cf58053a3ad79590e5dcb1ca329154e870d",
+      "local_archive_sha": "2cec160cba111757c771995ba28e5553928dbcd03c07d64b01c99cde8fcd374f"
+    },
+    "62": {
+      "center": [
+        20.140499114990234,
+        0.025499820709228516,
+        2.622000217437744
+      ],
+      "size": [
+        38.051002502441406,
+        39.96099853515625,
+        39.00400161743164
+      ],
+      "protein": {
+        "standard": 43,
+        "complete": 43,
+        "input_sha": "d31152e6eeacc08389e9be7592a8bc419baff9032fb95bc0c31ad265f24a4558",
+        "prepared_pdb_sha": "6a65d477defac26f52fd0bf3e0d8e235f5d2fc73f400cbed78e27c86aacc3a75"
+      },
+      "receptor_sha": "afac11f231742a37467365c193ce94c1591c88e4cc73cbdb589423c79877cf95",
+      "local_archive_sha": "27bfe25db0181bc9bb46ea233a3f4b70961f3405cd0e462b253547d8f269b83a"
+    },
+    "63": {
+      "center": [
+        -37.56449890136719,
+        32.95600128173828,
+        -19.19849967956543
+      ],
+      "size": [
+        34.887001037597656,
+        41.46399688720703,
+        37.31500244140625
+      ],
+      "protein": {
+        "standard": 32,
+        "complete": 31,
+        "input_sha": "5c9eb75101d05a42154460d768b49bee301f032218ad70857daabf8fb1f9fc98",
+        "prepared_pdb_sha": "7a15e6d11212e0529e5ab1d87d44d65a5bb39b321b67e811756daf18c9227743"
+      },
+      "receptor_sha": "8fc50263679e5b37d8a6b7efffe82b666e7bdc53c2a2366ba8f1d60375ddb21d",
+      "local_archive_sha": "f8fd965e41f2fbcb689044f8e5ae0bc60c8a61f81d2c778fb3baecea3ad56f9c"
+    },
+    "64": {
+      "center": [
+        28.570499420166016,
+        14.002999305725098,
+        20.032501220703125
+      ],
+      "size": [
+        37.801002502441406,
+        35.678001403808594,
+        36.125
+      ],
+      "protein": {
+        "standard": 49,
+        "complete": 49,
+        "input_sha": "a3ed833b993a587752839ab6f26d81d282046250fee1bca06f03698543c1090a",
+        "prepared_pdb_sha": "8aa77798e0efc8c21f4e5cbe9efc09e76525dd4f0c20326295cbfd01bc214ab0"
+      },
+      "receptor_sha": "de27a51276d4883fdc4ccbff9951bfc11e06e5c2a09b9c314b608eb57ef16321",
+      "local_archive_sha": "1b722ba130fea0df7eef7d425298afef789949802cbfb48713d8910c2301f9d7"
+    },
+    "65": {
+      "center": [
+        5.643499851226807,
+        -11.100000381469727,
+        -16.082500457763672
+      ],
+      "size": [
+        34.249000549316406,
+        34.79800033569336,
+        38.375
+      ],
+      "protein": {
+        "standard": 40,
+        "complete": 40,
+        "input_sha": "5483134e9d6e46ff44af2c6276c25cad432ee56068ac4e5a3e1239ca5af8c6d1",
+        "prepared_pdb_sha": "f4841bbf2990b91bdb40e624b0b269bd16446f27f2fe24164208ffa0c6b34324"
+      },
+      "receptor_sha": "c629e81433b25e3dd8078a4bde59641f44c5003ad1b8ba7376f68f2dcfbf6136",
+      "local_archive_sha": "9aea5aa96d5d1963c7029e69461c22ac7fefdd241cf769c9dd45930b45189a7a"
+    },
+    "66": {
+      "center": [
+        6.432000160217285,
+        -12.767000198364258,
+        -12.67549991607666
+      ],
+      "size": [
+        37.54399871826172,
+        37.86199951171875,
+        33.35099792480469
+      ],
+      "protein": {
+        "standard": 39,
+        "complete": 39,
+        "input_sha": "7cef2e45b3461437da28b334076003f2904335fd1b0651e4f85221d3d7ece711",
+        "prepared_pdb_sha": "1d758b668596c9a6b9a75956a6cc7504a5c385d19b8a5841d65b241a1856a1b7"
+      },
+      "receptor_sha": "97ed5629a2c7495aa5a20d2547f2ea666f64dbfbca9946d19c651ac49673ad29",
+      "local_archive_sha": "cb9d7c4ca3f3178032b718130e0acd20a864fe169713e3ed784b103e6d1c27c7"
+    },
+    "67": {
+      "center": [
+        46.45650100708008,
+        -11.373000144958496,
+        23.720500946044922
+      ],
+      "size": [
+        38.792999267578125,
+        41.38999938964844,
+        34.845001220703125
+      ],
+      "protein": {
+        "standard": 43,
+        "complete": 43,
+        "input_sha": "a983655e1b1672538c829ea21192c34eff8068074a0537f6d9b68a0b910f165d",
+        "prepared_pdb_sha": "b61ceab9ca8d173980be631ec2c786407cc50352fca33c929f7a76f54a1834f8"
+      },
+      "receptor_sha": "0cc868058c3d1f3a1b7be04ace4eb795c43ad915519cf428ea4778699b732633",
+      "local_archive_sha": "0166e78afd9ec235fc28cb8fe90de9a5d889eab13f2824c019ca4eb5241d59be"
+    },
+    "68": {
+      "center": [
+        24.60849952697754,
+        30.36199951171875,
+        -10.496000289916992
+      ],
+      "size": [
+        38.538997650146484,
+        36.19200134277344,
+        38.7239990234375
+      ],
+      "protein": {
+        "standard": 53,
+        "complete": 53,
+        "input_sha": "1f224d31ac42d5ec4d63b7cf7e65ab061dc5ec9ae2168fae6f4379fbe3bddffb",
+        "prepared_pdb_sha": "8d65b24ebac5cce3e8110971a1951e43de9f0a1c7b716b4aeee500a34ded418a"
+      },
+      "receptor_sha": "3120a0ad8c5cdc469fce80bbfa6bf2277ec442072d21e4b5e847d71d41b49c6c",
+      "local_archive_sha": "648e148a9d8c68de0c8c837eea1ecb1ac84feecc78a280ded261a0ebd61212b6"
+    },
+    "69": {
+      "center": [
+        32.742000579833984,
+        -9.565499305725098,
+        -74.65799713134766
+      ],
+      "size": [
+        33.51599884033203,
+        36.13500213623047,
+        33.279998779296875
+      ],
+      "protein": {
+        "standard": 36,
+        "complete": 36,
+        "input_sha": "13cbac85a6d3516e8f1677c8e613b8d34ece6af0cc131127243f73258c364e32",
+        "prepared_pdb_sha": "b460aa0723ff85409f8202c3571147888ca7ec4b9247e86baa5a1b91217cd79b"
+      },
+      "receptor_sha": "b62ea76aa1396c1db1bdbcbb86e0f7429700cee740642932c56ec5500e42870d",
+      "local_archive_sha": "da826f5ee3a8b9d755b3fefb705feee6236ed71812ea36247bf82310faa48b91"
+    },
+    "70": {
+      "center": [
+        35.29399871826172,
+        51.83100128173828,
+        40.62699890136719
+      ],
+      "size": [
+        46.246002197265625,
+        47.619998931884766,
+        43.87000274658203
+      ],
+      "protein": {
+        "standard": 78,
+        "complete": 78,
+        "input_sha": "a0f63052da26f8da96d359b5716f16b831bc1d65be4b0ed826e6de5434f1863e",
+        "prepared_pdb_sha": "1447b44e907fffc01e018038184014a0781c8f53cc051acdabcac6f4b41457f2"
+      },
+      "receptor_sha": "927d5ceadda3a14631d362466341a787af213b4e018ff2026dae5424522c9af2",
+      "local_archive_sha": "41909d1fe166f0a439997dd1ef5c8efefac322f251fb9f48b347a9c85d878092"
+    },
+    "71": {
+      "center": [
+        4.373499870300293,
+        -4.330999851226807,
+        -21.958499908447266
+      ],
+      "size": [
+        24.14900016784668,
+        31.709999084472656,
+        35.532997131347656
+      ],
+      "protein": {
+        "standard": 23,
+        "complete": 18,
+        "input_sha": "7f99dd72c0577d1775dd9c9da25dddaa5193ba8ce65da1dfe70320d5556b3b88",
+        "prepared_pdb_sha": "c5893be225cdc8d3f2449781f8031f567f0608f8d7f73d84807f11efd3a92d2c"
+      },
+      "receptor_sha": "501ef3d1d97bb3f48da09a3b941738c095abf93ff3ae64e4af627ef9836d01ef",
+      "local_archive_sha": "ef9d01a556d58d1b17e0ff93ebcadc82c41bf32d7c28c5eea1e823b1fa210f41"
+    },
+    "72": {
+      "center": [
+        -15.338500022888184,
+        17.878999710083008,
+        -9.682999610900879
+      ],
+      "size": [
+        39.63099670410156,
+        39.51000213623047,
+        47.03199768066406
+      ],
+      "protein": {
+        "standard": 63,
+        "complete": 63,
+        "input_sha": "466711b63e966f9692535beaa8971f0a5349204fa4b44e19644b1a1417e636c2",
+        "prepared_pdb_sha": "5650f1ea21f84e911244e140d1baa22790ee23f56ea9d7588a86873c3787cf21"
+      },
+      "receptor_sha": "598d824ec55f03875fd1a2e81ec66c0fc00392c1ab163e7f322f20378f40ad49",
+      "local_archive_sha": "995673fc7577fd30836b12430c3012774c196caf7d32a2d383a7abfdd2552f5c"
+    },
+    "73": {
+      "center": [
+        -38.01250076293945,
+        -7.036999702453613,
+        11.357500076293945
+      ],
+      "size": [
+        38.66899871826172,
+        39.795997619628906,
+        32.42300033569336
+      ],
+      "protein": {
+        "standard": 48,
+        "complete": 48,
+        "input_sha": "b1cab0d5b1e2b51f1341b14429a1e024d55bb4b48a062cdbd9d9930e5cc1fa66",
+        "prepared_pdb_sha": "abf15a24b7a92b3787dc6164ee90a8e7acd512da62b7d6f60e8367b1e1b33059"
+      },
+      "receptor_sha": "8586d8dc05357d5fd5424ea3cb6a182eec547ed740ff4d2c45ecb3ca4ac8978b",
+      "local_archive_sha": "e018fa94d56f595620e92d4da0b4a3ad5958831575ca6917ade3c5b44f336668"
+    },
+    "74": {
+      "center": [
+        23.4375,
+        17.35650062561035,
+        32.303001403808594
+      ],
+      "size": [
+        37.836997985839844,
+        34.9370002746582,
+        40.821998596191406
+      ],
+      "protein": {
+        "standard": 45,
+        "complete": 41,
+        "input_sha": "c042d450bcbd38c0da36f5e0b12075df3e580090ae2b8c77a09148cb29b0b327",
+        "prepared_pdb_sha": "fdbf071e2491b70e75decf38b2ae41e9b10eed7d9a4b7d2a46c1fd7969dbdeb2"
+      },
+      "receptor_sha": "6a9b4b5d56ddbc1273d09dd9830765913ef9e552bada8c8b64b9534f8c809758",
+      "local_archive_sha": "ac662f0b958961bb49f2f0d09db754a1f4c62bd91f918a333bb0cb1124fc2a06"
+    },
+    "75": {
+      "center": [
+        0.3835000991821289,
+        22.348499298095703,
+        -31.087501525878906
+      ],
+      "size": [
+        41.36499786376953,
+        44.03900146484375,
+        37.23699951171875
+      ],
+      "protein": {
+        "standard": 56,
+        "complete": 56,
+        "input_sha": "1328c8ff4b3a82d7af63684e1dfdf078602c7783c245f44db2c172e0fd09cf30",
+        "prepared_pdb_sha": "f117e1284255f6017a207b5872157e6a732a8a14b9e0434792a82ec0c6384c0e"
+      },
+      "receptor_sha": "2cdefc7d4ea88a4955861eaf2070b57195d9fbe84674180c120b85877580dc8b",
+      "local_archive_sha": "ab5a5cac057d52eeb709636e0b54668d6978ed66756652d1058a1b6a1238a982"
+    },
+    "76": {
+      "center": [
+        10.986000061035156,
+        6.672499656677246,
+        22.52400016784668
+      ],
+      "size": [
+        39.36800003051758,
+        33.56700134277344,
+        43.59199905395508
+      ],
+      "protein": {
+        "standard": 51,
+        "complete": 51,
+        "input_sha": "6fcce140a023c0ddaf2676efe280eaed6511f854244c90dc9d3eaa1b5f92ca13",
+        "prepared_pdb_sha": "2ee1557fa5ccea8d836c200a462d2dec8b0a50ddeffd95dfdb5238131405db34"
+      },
+      "receptor_sha": "4e31136458d426a83c990649c5118e2b0272774b64584853026e77d649b1cc61",
+      "local_archive_sha": "8f40066e2cf17110ddad58e564bda5bfc51f7dd710b865ca2572f5f606715850"
+    },
+    "77": {
+      "center": [
+        -12.459500312805176,
+        -8.295499801635742,
+        23.508499145507812
+      ],
+      "size": [
+        35.474998474121094,
+        32.027000427246094,
+        35.16699981689453
+      ],
+      "protein": {
+        "standard": 32,
+        "complete": 32,
+        "input_sha": "cad23f373ecf975c736121e7172dc59bd9f400dd7eca3d46c724794e177b10ae",
+        "prepared_pdb_sha": "0af4fef9d599768ef095c9de250382c77bd09305a6e430211b0eb84bb12c10df"
+      },
+      "receptor_sha": "34cacc35d5e9d87eba77dde3465bcc2326a706b21ec186870a4c5ac46f011d44",
+      "local_archive_sha": "a24f3424a3c08b950911ec30cf47c16f1241fab3063691c1aa49cd9e94f2dac9"
+    },
+    "78": {
+      "center": [
+        18.121000289916992,
+        -12.865500450134277,
+        3.2760000228881836
+      ],
+      "size": [
+        38.20199966430664,
+        36.23100280761719,
+        30.73200035095215
+      ],
+      "protein": {
+        "standard": 27,
+        "complete": 27,
+        "input_sha": "7175140c1af70f4e2fea9004a6dfe82b2c82fcbd639678bc8257a88451b326c6",
+        "prepared_pdb_sha": "62437382922f6738aca9d1b42b865899f4bce048695cbcc22cb81e16e0567d6c"
+      },
+      "receptor_sha": "b8d72a801d5c59b1931d36869da82985ce563ff1bb0eaf89204d6d4e8853229d",
+      "local_archive_sha": "c1697d0b23b288588f088e79aa49a6f2ff62dd554264f67177ad473ff548627c"
+    },
+    "79": {
+      "center": [
+        -19.583999633789062,
+        32.79999923706055,
+        4.212500095367432
+      ],
+      "size": [
+        40.944000244140625,
+        34.891998291015625,
+        38.637001037597656
+      ],
+      "protein": {
+        "standard": 45,
+        "complete": 45,
+        "input_sha": "9c1eab9f9e2fd93223c6ee9ff86f919c73d35dde0854af56b6a9c35819369267",
+        "prepared_pdb_sha": "8bac5f62a2bbc837b7719bf6ec87fb0c7311d8e5113e9f357d36be576b168841"
+      },
+      "receptor_sha": "2367a239b280f34925f25557527501e1d9601cae1a9be365e3e04fb9b8ea6666",
+      "local_archive_sha": "6870d3247bc17861252a219477b652e0f94086327f632257abf9e83869ad2a48"
+    },
+    "80": {
+      "center": [
+        34.13199996948242,
+        43.20000076293945,
+        17.29599952697754
+      ],
+      "size": [
+        46.019996643066406,
+        41.720001220703125,
+        41.869998931884766
+      ],
+      "protein": {
+        "standard": 70,
+        "complete": 70,
+        "input_sha": "6a9c979337542cf0a979035049c28c9ee4be96a34326be92a91f6df433c13643",
+        "prepared_pdb_sha": "8d74438d5520aaf68aabd3fa4a596789db5e270304c70177f4075ba3d13012d8"
+      },
+      "receptor_sha": "a404578e9e9b6e16c464ce3fb619bc11299e815e85a55babda586199f725adcf",
+      "local_archive_sha": "e76b5c2eb419b3b4db0bf6ffeaf200c9107f5375cbfb6dab6628298498a68de6"
+    },
+    "81": {
+      "center": [
+        4.191999912261963,
+        0.9985003471374512,
+        44.11050033569336
+      ],
+      "size": [
+        37.124000549316406,
+        39.87699890136719,
+        52.183006286621094
+      ],
+      "protein": {
+        "standard": 77,
+        "complete": 77,
+        "input_sha": "45636f970736adbe009da664c2f31537b9d8480bed9a53e95d30d8c0e54d4354",
+        "prepared_pdb_sha": "9364f7eed8ed0e655d2af7261a253d0639496e07dd5a63cbc3b53a897699414c"
+      },
+      "receptor_sha": "d85b44b7625af87d5c84a05352172e7205e01835f6d6b95d5f3e85fd2fdfcafa",
+      "local_archive_sha": "10a792840f08ce065f8a7e60b57392ed628ee9b340399f7a70b2f3fa5f42f5b1"
+    },
+    "82": {
+      "center": [
+        14.417999267578125,
+        10.340499877929688,
+        36.428001403808594
+      ],
+      "size": [
+        40.72200012207031,
+        37.361000061035156,
+        33.05799865722656
+      ],
+      "protein": {
+        "standard": 46,
+        "complete": 46,
+        "input_sha": "ec99a67ebbbfed89655d819aae5fbdd1de56648ffbac4b42a3e436564ce3827c",
+        "prepared_pdb_sha": "b72f85189e2b465e0a56d72518a3eed2aa000ed12e8595a1fb542b566a6bdaa7"
+      },
+      "receptor_sha": "5d35ebc1ba30118620763ea9bab83a6564044ba84d6121e633d2680d37725aea",
+      "local_archive_sha": "8c2e2f4e57af966c75d1eda5f88ab270cd822db22bb52306f3050a1f8ca9102f"
+    },
+    "83": {
+      "center": [
+        4.257500648498535,
+        27.71649932861328,
+        49.91400146484375
+      ],
+      "size": [
+        40.551002502441406,
+        43.09700012207031,
+        42.63999938964844
+      ],
+      "protein": {
+        "standard": 64,
+        "complete": 64,
+        "input_sha": "3869a3438d73bd6b994fde7c689c6402b2593d55d559fa98f3e650115b99241e",
+        "prepared_pdb_sha": "c42f8cf3fdb1d612c6390b1e9b3fc506ead257d8c56356b5a3498d92265c7435"
+      },
+      "receptor_sha": "dc1374adb64474259bd8f02d53add69b5dffcad038d77e4e61bacc5f97dafd55",
+      "local_archive_sha": "0db3e31eaf600a68b4af695c6c134a8143271b7fc034666a83c79e37e8e68cf8"
+    },
+    "84": {
+      "center": [
+        36.80699920654297,
+        -35.38349914550781,
+        8.535499572753906
+      ],
+      "size": [
+        38.055999755859375,
+        37.71900177001953,
+        39.222999572753906
+      ],
+      "protein": {
+        "standard": 50,
+        "complete": 50,
+        "input_sha": "758386579a57587641e19e6fd09cf94e001a7baeddd2452616fddbb38c72ca58",
+        "prepared_pdb_sha": "33166bb81d611c414f611a829f3aa87a6c17cc45c2a5703bc5ab6c15f876adea"
+      },
+      "receptor_sha": "3569ea7c5f810ad68e44c76fea42f6b3c7410f1d99c1180958732c37aa047810",
+      "local_archive_sha": "1761f1fc9bff70ebb7e574a16cc43e525468ec210cf10fff61bee0e0750d7c22"
+    },
+    "85": {
+      "center": [
+        2.688499927520752,
+        -10.654500007629395,
+        16.429000854492188
+      ],
+      "size": [
+        37.84299850463867,
+        38.07099914550781,
+        42.263999938964844
+      ],
+      "protein": {
+        "standard": 62,
+        "complete": 62,
+        "input_sha": "dc7655e23ea722ab2eab379a50c848713109043009c571bbb6659df5c4e80200",
+        "prepared_pdb_sha": "d4a228556e6c29426945a5aad547a4b45706644d53cd7a8b4f866e5ec1395f65"
+      },
+      "receptor_sha": "30a0b5abb72f679bc2e86a8d4c8f0e1bc543e11944bf2bdef34ec0a5bfca9525",
+      "local_archive_sha": "f1b5699270b58d541f62f1f95a931b9c6aa9696bed8cb3f620afabfc3997647c"
+    },
+    "86": {
+      "center": [
+        -13.90999984741211,
+        -25.666000366210938,
+        -1.3310003280639648
+      ],
+      "size": [
+        36.96799850463867,
+        37.512001037597656,
+        38.645999908447266
+      ],
+      "protein": {
+        "standard": 50,
+        "complete": 50,
+        "input_sha": "e867b67fde26c5a2d64e6b161fd2a85e142171dcca87220c941898c996469907",
+        "prepared_pdb_sha": "d7acdcaf42c0552aae749d63ad84b52b32279d1dc5829f9913bf3eb1db9e14d9"
+      },
+      "receptor_sha": "e7482737f208f20492b73ea4965862a6f8f3874f41e7e21c1a1620111e57a544",
+      "local_archive_sha": "56e074e94048a18e8031844fdebaf24ccba5cb8bb5224c9ba1d489c6d3a40d72"
+    },
+    "87": {
+      "center": [
+        35.18050003051758,
+        58.79199981689453,
+        33.50450134277344
+      ],
+      "size": [
+        35.06500244140625,
+        33.007999420166016,
+        36.336997985839844
+      ],
+      "protein": {
+        "standard": 36,
+        "complete": 36,
+        "input_sha": "e49f9d8cd00b1ef2ffd24f9abfddfb07f65a2a2face9cfaea5a60b8db62c94e7",
+        "prepared_pdb_sha": "cd762158772bd1ce8a573ecd5908cf03d6104324ed2d22d6ed26d6e38f35aef6"
+      },
+      "receptor_sha": "2a1c620716bae99378430b38f4a14555826b1756f2dce69abbbeb289afc47c4e",
+      "local_archive_sha": "2e1cba91fb2ce254003b798aefa4a02e607c6c808c0b1cf1cb42c7549ea90e00"
+    },
+    "88": {
+      "center": [
+        32.33549880981445,
+        59.916500091552734,
+        35.3745002746582
+      ],
+      "size": [
+        39.20500183105469,
+        36.60700225830078,
+        37.724998474121094
+      ],
+      "protein": {
+        "standard": 48,
+        "complete": 43,
+        "input_sha": "1f265a7859506c1a3a3c6e10b41ef2a7c9300b8d0bc52e93a0f57493213a17fc",
+        "prepared_pdb_sha": "0b1b5d5a7f54bd9164324214bcc75b1c4f94db2edadb9cc0fcbe77645e9a38f9"
+      },
+      "receptor_sha": "5c28f4a94aac9dda1772eea68b3a5238e098bc57dcea20fcd44f2f4e448fda9b",
+      "local_archive_sha": "00d3234ea693b9cccb796d2605533657464b5b405a19104303940e280218396c"
+    },
+    "89": {
+      "center": [
+        91.52799987792969,
+        70.92649841308594,
+        -3.73799991607666
+      ],
+      "size": [
+        37.582000732421875,
+        38.430999755859375,
+        35.35199737548828
+      ],
+      "protein": {
+        "standard": 36,
+        "complete": 36,
+        "input_sha": "b8111841d3c36a6ce653dffedeb20491e469615b1c7d0942b928f8b41c5bc4da",
+        "prepared_pdb_sha": "2bc6d053e76e66444778e5d2e93b055468ed5ef1b4e22122cb18afc1cb8b4fb2"
+      },
+      "receptor_sha": "aa52ec84262cd3e5bb903b27bdf143b58dbaff9be73c7851486e5d2a3cbabc7a",
+      "local_archive_sha": "1e37140fa4107c17f206d72f48d2faed3a798a6ff649c4a0bd1dbd036248defc"
+    },
+    "90": {
+      "center": [
+        46.8120002746582,
+        56.052001953125,
+        -0.0030002593994140625
+      ],
+      "size": [
+        33.566001892089844,
+        28.5780029296875,
+        33.854000091552734
+      ],
+      "protein": {
+        "standard": 23,
+        "complete": 23,
+        "input_sha": "94343a585724037d28eece086a6ec9f9a7cc47b0ce8a225ec7fcbcfe30c17407",
+        "prepared_pdb_sha": "d68525387d21a611daeeaac04d0dffbb0b74f2c32d18c53b511d2f0b29070923"
+      },
+      "receptor_sha": "aba5eb4657fc8579369cba9127a81c6290c046d464f4221dcd33e110f8705f2c",
+      "local_archive_sha": "8bf47ca72c22f2278541de9172a36034ca66bd45edfdbb01ece8b66824520a86"
+    },
+    "91": {
+      "center": [
+        -21.62849998474121,
+        -2.933000087738037,
+        -29.625999450683594
+      ],
+      "size": [
+        38.1089973449707,
+        37.970001220703125,
+        34.384002685546875
+      ],
+      "protein": {
+        "standard": 40,
+        "complete": 40,
+        "input_sha": "368ceb8f916ff36471aeda694877e5afafd361a9b9af096ea43a14c7e4dab680",
+        "prepared_pdb_sha": "e60c05ed15cb5084b57684d353482ec4719540eb8bc5511ed32e77c7958798fd"
+      },
+      "receptor_sha": "3ba7dd289f11c8c6b9e4f9e608b6109dbbd978c5fa2f8aacc45ec0f6b3be7618",
+      "local_archive_sha": "eafa7b34c3e939ce23da6d69b184a2406ccbfd15adbea2d5132b18aa8ae891dc"
+    },
+    "92": {
+      "center": [
+        -23.37799835205078,
+        1.8854999542236328,
+        -31.770000457763672
+      ],
+      "size": [
+        42.81999969482422,
+        46.32500076293945,
+        42.74800109863281
+      ],
+      "protein": {
+        "standard": 67,
+        "complete": 67,
+        "input_sha": "392e2a4e10f99c7af82e8d38e2a148c444e2e384a528ec33f7a909f38023884c",
+        "prepared_pdb_sha": "64b75c522b6c7ca975a2d75d2dd12030c1e194d30112886b26888e9089aedbf5"
+      },
+      "receptor_sha": "aad483ccdf40e019b17decf4273f3ad2c37d7455a64b7fa7cb7cb7e06240bf53",
+      "local_archive_sha": "1caafdd74d34eab6643f7b34aa551521052dbf1fa79dc5d7363f2cdd604a84ef"
+    },
+    "93": {
+      "center": [
+        -6.787500381469727,
+        -51.75299835205078,
+        -18.263999938964844
+      ],
+      "size": [
+        37.229000091552734,
+        43.94199752807617,
+        37.23400115966797
+      ],
+      "protein": {
+        "standard": 57,
+        "complete": 57,
+        "input_sha": "5c9bed600541ca40cdb66cbf2efe6857daf266ff2f23df7e00b18da7833b48da",
+        "prepared_pdb_sha": "52540dcaba3a133cfe629e252575dedad1f1f4325d3116f12161b940548d0d1f"
+      },
+      "receptor_sha": "050d4c089ff9b5890fe85fd4e4c2f35493cc5d46d947a4bef3946f944470490f",
+      "local_archive_sha": "6dd667c99dda0781dca74558f9125a931560f8ced282d49583f841a7443ecef7"
+    },
+    "94": {
+      "center": [
+        60.06449890136719,
+        99.57949829101562,
+        26.693500518798828
+      ],
+      "size": [
+        30.39699935913086,
+        36.527000427246094,
+        31.34099769592285
+      ],
+      "protein": {
+        "standard": 32,
+        "complete": 32,
+        "input_sha": "3fd0c504ca260bc8c1330ac29fbd39bdc599aee3f048d1351ecbe8eaa65cad01",
+        "prepared_pdb_sha": "2a9767b0050963ebfcc05e48ef9b938fd4cfc6447fb23d9beeba9b286a96c341"
+      },
+      "receptor_sha": "5c27ba1161d56cc9d298afff660f61e256e20e29185bfb343da53a28440463de",
+      "local_archive_sha": "16aba7e0849fdfa77f95cb7d66ca28028fbbe429c42e880faf9bb25f87111d7a"
+    },
+    "95": {
+      "center": [
+        3.2965002059936523,
+        -2.368000030517578,
+        18.442501068115234
+      ],
+      "size": [
+        31.177000045776367,
+        38.69599914550781,
+        40.22100067138672
+      ],
+      "protein": {
+        "standard": 54,
+        "complete": 54,
+        "input_sha": "8179d804d6378b50d09e97f1360fee069b4baf9d9a0c2749216b487f2c1f997b",
+        "prepared_pdb_sha": "dd732ed25ca33a721aac523ed231e7e000ecbb849f2e3d19ab8deab4fd0348e4"
+      },
+      "receptor_sha": "b8c810f9d533e74fc184c1bf62de40c5eaefe8d97f096ac2fbf624dec10eceb9",
+      "local_archive_sha": "467429f6c0c056d134ef516a6923c6494a2426d154dc323a22e1823b8f62c7d4"
+    },
+    "96": {
+      "center": [
+        14.667499542236328,
+        -60.70499801635742,
+        -0.3210000991821289
+      ],
+      "size": [
+        33.64699935913086,
+        34.959999084472656,
+        33.624000549316406
+      ],
+      "protein": {
+        "standard": 40,
+        "complete": 40,
+        "input_sha": "d43b052c33d083a206d1d3aa70ccf8eacad5c01004dac4a39975f3d4882b6d54",
+        "prepared_pdb_sha": "20b2803470826d629e9ddc7f056a8f5b402645e0249cf0e3527344b4b9879bf9"
+      },
+      "receptor_sha": "91177e4f374b1c877fe60f7d2ef8f46bfdc842d2d21180a009ecb5eb3ac37329",
+      "local_archive_sha": "600938617296f677b4fd81814cf6b55b9fe3d4b6fdcf7621697717e0c520d7ce"
+    },
+    "97": {
+      "center": [
+        -23.940000534057617,
+        12.726000785827637,
+        -1.6180000305175781
+      ],
+      "size": [
+        38.17000198364258,
+        37.12799835205078,
+        36.54800033569336
+      ],
+      "protein": {
+        "standard": 39,
+        "complete": 39,
+        "input_sha": "45406f59254e5a3c4b0ea9da001cb5b55dd2972b378b6416bbdaa8d4aa2cff0c",
+        "prepared_pdb_sha": "0cbe734690ca913baa08432e0e4d2e9f218cdeb6352fc72764ff40acf885b6f7"
+      },
+      "receptor_sha": "3a9780751564f8bd1e43a7cb031f6992347b1f9ea5f871d1a39869a3079b7ed8",
+      "local_archive_sha": "4aad2c3d1d9af86334ed9de3162d2e2995ba6891ef0c4788e027ac74c2ced6d9"
+    },
+    "98": {
+      "center": [
+        45.574501037597656,
+        12.51550006866455,
+        17.089500427246094
+      ],
+      "size": [
+        41.527000427246094,
+        36.207000732421875,
+        37.45500183105469
+      ],
+      "protein": {
+        "standard": 52,
+        "complete": 51,
+        "input_sha": "99e4ca53c0f0b1cc2de7971a72c870ac64c1af798494abacee3c5c7348d32520",
+        "prepared_pdb_sha": "b5a29245a9639fab0c18af775899873dbdf8b26ad26bbe5df5eeb450417a75c6"
+      },
+      "receptor_sha": "508888277c77c8657d4008b51e8c37a7f2bf4ab1a991ab940d17ea7c84d88951",
+      "local_archive_sha": "e3c15a8dadfdcff2062caaea8bcf9d2deb7b54a29cc765b547203eb3bfdfd685"
+    },
+    "99": {
+      "center": [
+        25.879501342773438,
+        3.318000316619873,
+        -7.161500453948975
+      ],
+      "size": [
+        35.79499816894531,
+        36.65800094604492,
+        39.840999603271484
+      ],
+      "protein": {
+        "standard": 43,
+        "complete": 43,
+        "input_sha": "9c1fbe663acea9ef52f4757d650a1409a106f7646c1a62788d104381c5a4e041",
+        "prepared_pdb_sha": "8059cca190dba78aff4c4ee1e530c80b06a6588a614e9dc4cca7910badd07c80"
+      },
+      "receptor_sha": "9a5b8c2f0b4f59bd4bb221a22109a169a3ebef7c33dd2d0957dcf6eab8d8ad9a",
+      "local_archive_sha": "159b0ad4c76e14df7107d4be46e61c04fe51f839fc05cfad5cbc0cc144fb97f8"
+    }
+  },
+  "settings": {
+    "reference": {
+      "engine": "vina",
+      "detected": {
+        "vina": "5ed67f8fc65ab0a89c75e1954f8ca5b0fd4e9c61a8d5109855ffb25e844a2b40",
+        "mk_prepare_receptor.py": "1ff3b9647f06d5b386a0debddf537a7d6fc5ee43e4b43e63e5cee0278cc613e0",
+        "mk_prepare_ligand.py": "c75912a1bd4c7a373242048d2b3ad8acec759778f5c158ed237391fe06e493de"
+      },
+      "gnina": false,
+      "smina": false,
+      "receptor": "target pocket PDB, Meeko --read_pdb rigid Gasteiger, retain complete residues only, no geometry fitting",
+      "protonation": "RDKit AddHs(addCoords=True) at existing formal charges, Meeko Gasteiger and ligand index map",
+      "scoring": "vina",
+      "center": "protein heavy-atom bounding-box midpoint",
+      "size": "span + 12 A, per axis, minimum 24 A",
+      "spacing": 0.375,
+      "optimization": "one local optimize(max_steps=200), no global search",
+      "seed": 642014,
+      "cpu_per_job": 1,
+      "targets": "all gate-passing tasks, their assembled cores, and matched native reference, no pose alignment or backfill"
+    },
+    "versions": {
+      "rdkit": "2025.09.1",
+      "vina": "1.2.5",
+      "meeko": "0.7.1"
+    },
+    "local_steps": 200,
+    "dock_exhaustiveness": 8,
+    "limit_seconds": 2100,
+    "dock_pilot": "10 MW decile midpoints (among passing finals), mean wall seconds * (all passing finals + 100) / workers; if >2100 first three passing in seed order per ID per arm + all native; exclude unselected pilots",
+    "HA": "lower than matched native, same scoring mode; only valid matched scores",
+    "dock_input": "original world coordinates, no local pose carryover"
+  },
+  "id24": "NA, no receptor override",
+  "input_sha": "22b4c2475e9191dc47fbd3d64f690a7c5d9362fcdb4aab8d1c939c242777bd20",
+  "base_details": "b9672dd45f4f6b1d9234e3c6ca01881ad1c3198947b418531bfd1335d161855e"
+}

@@ -1,0 +1,24 @@
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T21:45:48+08:00', 'message': 'CPU 核验封存资产、主轨和原子映射，尚未初始化 CUDA'}
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T21:46:41+08:00', 'message': '启动物理 GPU [3, 4]，先做六槽回归与符号、等变测试'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:47:24+08:00', 'message': '硬门控全过，开始全量 A3_D0 与次要诊断 A3_D2'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:48:32+08:00', 'message': '完成 50/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:49:17+08:00', 'message': '完成 100/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:50:01+08:00', 'message': '完成 150/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:51:06+08:00', 'message': '完成 200/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:51:49+08:00', 'message': '完成 250/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:52:45+08:00', 'message': '完成 300/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:53:34+08:00', 'message': '完成 350/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:54:32+08:00', 'message': '完成 400/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:55:19+08:00', 'message': '完成 450/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:56:18+08:00', 'message': '完成 500/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:57:10+08:00', 'message': '完成 550/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:57:57+08:00', 'message': '完成 600/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:59:00+08:00', 'message': '完成 650/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T21:59:42+08:00', 'message': '完成 700/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T22:00:35+08:00', 'message': '完成 750/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T22:01:23+08:00', 'message': '完成 800/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T22:02:21+08:00', 'message': '完成 850/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T22:03:15+08:00', 'message': '完成 900/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T22:04:12+08:00', 'message': '完成 950/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T22:05:24+08:00', 'message': '完成 1000/1000 个固定槽位'}
+{'status': 'RUNNING', 'stage': '1', 'time': '2026-12-19T22:05:27+08:00', 'message': '已完成 1,000 槽，冻结权重与原始主轨 SHA256 复核通过，GPU 已释放'}

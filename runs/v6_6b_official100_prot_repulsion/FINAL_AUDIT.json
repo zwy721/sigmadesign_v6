@@ -1,0 +1,25 @@
+{
+  "status": "COMPLETED",
+  "training_updates": 0,
+  "history_same": true,
+  "history_method": "file path, inode, mode, size and nanosecond mtime under V5, sigmadesign6 and all previous runs excluding .git. Input manifests, weights and main archives also checked bytewise.",
+  "pinned": 403,
+  "rechecked_archives": 2706,
+  "main": 1000,
+  "paired_slots": 1000,
+  "records": 3000,
+  "score_records": 5094,
+  "unique_new_global": 692,
+  "world_sdf_records": {
+    "GENERATED_WORLD.sdf.gz": 3340,
+    "VINA_MIN_WORLD.sdf.gz": 3304
+  },
+  "ci_rows": 9207,
+  "test_dev_used": false,
+  "case_sdf": 20,
+  "case_max_error_A": 8.419623061302927e-05,
+  "report_sha": "6afce79dceb3095a2a0e91ae12ebc78d3c12c38284018df9bbc2bd48a854c956",
+  "frozen_unchanged": true,
+  "base_tables_reproduced": true,
+  "independent_paired_score_CI": 9
+}

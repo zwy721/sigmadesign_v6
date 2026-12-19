@@ -1,0 +1,21 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': '2统计', 'time': '2026-12-19T22:27:16+08:00', 'message': '按封存三层分组核对 Base，区分各自通过集与共同槽'}
+{'status': 'FAILED_INTEGRITY', 'stage': '2统计', 'time': '2026-12-19T22:27:17+08:00', 'message': '已停机，详见 STOP.json'}
+Traceback (most recent call last):
+  File "$V6/runs/v6_6b_official100_prot_repulsion/code/stats6b.py", line 236, in <module>
+    if __name__=='__main__':stop('2统计',aggregate)
+                            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_6b_official100_prot_repulsion/code/common6b.py", line 38, in stop
+    try:fn()
+        ^^^^
+  File "$V6/runs/v6_6b_official100_prot_repulsion/code/stats6b.py", line 208, in aggregate
+    assert v==prev,[key for key in v if v[key]!=prev[key]]
+           ^^^^^^^
+AssertionError: ['failure']

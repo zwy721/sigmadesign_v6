@@ -1,0 +1,78 @@
+{
+  "sigmadesign_v5": [
+    115743,
+    "77a5b409bf0685bff6e227b3e7d5b49788ade40420d3077ba837929f99213560"
+  ],
+  "sigmadesign6": [
+    17,
+    "c957b9347d4852e5088fde2bd55a2d164b39b28743a73050d4ddc61818ecf9de"
+  ],
+  "stopped_005743": [
+    38,
+    "212e874abf97768c23b2f205a9bbed94e914e942ec5eecf6d26f0bcb669e1746"
+  ],
+  "v6_0_audit": [
+    18,
+    "903c8cbe9b12a1834131e418a95f35b69c102c31cd4c01b542d31bded30466f7"
+  ],
+  "v6_1_decoration": [
+    59,
+    "714c7892dee83511936297a3cc82f4fc1bf5aba66d6df6e2acd9f20d2dbaefd5"
+  ],
+  "v6_1a_geom_and_e2e": [
+    502,
+    "d32dc0d9a0f9b2e1837487d3ee24f5eb3460006fe5d5db63d2de200bc0e1b2fd"
+  ],
+  "v6_2a_bare_port_union": [
+    973,
+    "a31f84e536a8a2eed48850fd9c43301d0f316029d4079173f0583c03f933be0a"
+  ],
+  "v6_2b_geom_cache": [
+    54,
+    "1dfc249089cb0aee7adc1cd6010a8695caa8b50a7727bc185b0c14a9f8c0c0d2"
+  ],
+  "v6_2b_geom_probe": [
+    34,
+    "7389d6b5d378300398df88232015010d5e89bb59a880a7b7edf53ae6792f50cf"
+  ],
+  "v6_2c_deco_v15": [
+    468,
+    "b2e76b1e9980973ad6c980b52a428ea3bc4e983f8f1e4a87ba7fe4a32585cc19"
+  ],
+  "v6_2c_linker_c1": [
+    78,
+    "add3df6aba58eb7ea63f1896bbb0016b47c2ca0780e8868b2de1f32ee2727f3b"
+  ],
+  "v6_2d_deco_ft": [
+    154,
+    "935bd2cd5815c98a6d0d0bb80ecc179e225936388387f30869993e8ae783a5a8"
+  ],
+  "v6_2d_linker_c1b": [
+    86,
+    "4a464d0aae32dc7abcc53b38f21c835d82f50afa45889f4465726aeb0d8cf900"
+  ],
+  "v6_2e_official_pk": [
+    156,
+    "99be60a6c49a9d986725678470dc3f27b8530d7d8e783f4097db4da60fcbfabc"
+  ],
+  "v6_4a_pocket_proposer": [
+    651,
+    "2be718fea7ae2b73b71155bb7204a62a30ee676188ff55a32665a13cbc69c58e"
+  ],
+  "v6_4b_proposer_upgrade": [
+    428,
+    "5835eb952083aa4a7ab234eae038bce6f3b57443222b364191232958dc53a59a"
+  ],
+  "v6_4b_r1_eval30": [
+    212,
+    "7457a87076a5956d9985b98864446aed27e6ea7ab81a3e75a4b7ac4da33e7021"
+  ],
+  "v6_5_official100_denovo": [
+    479,
+    "d2e3dc2def2df8fa8edd22c700d898b55c44cb4c7e9950e6b31fb22fc6d96eab"
+  ],
+  "v6_6a_prot_soft_repulsion": [
+    4873,
+    "37a7880ca5e126974d50e642a552b576a0f0ac4a5400f89f45a1f5a7f15ca296"
+  ]
+}

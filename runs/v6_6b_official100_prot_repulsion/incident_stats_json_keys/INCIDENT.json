@@ -1,0 +1,77 @@
+{
+  "phase": "statistics",
+  "cause": "Integer keys from Counter(attempts) compared to JSON object string keys. All 1000 baseline output objects, attempt counts and rejection details equal the archive.",
+  "fix": "Compare JSON keys as strings only for attempts_histogram. Require exact equality of every baseline field, no new generation or scoring.",
+  "proof": {
+    "all": {
+      "in_memory_integer_pairs": [
+        [
+          1,
+          979
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "archive": {
+        "1": 979,
+        "2": 19,
+        "3": 2
+      }
+    },
+    "missing23": {
+      "in_memory_integer_pairs": [
+        [
+          1,
+          227
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "archive": {
+        "1": 227,
+        "2": 3
+      }
+    },
+    "strict": {
+      "in_memory_integer_pairs": [
+        [
+          1,
+          363
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "archive": {
+        "1": 363,
+        "2": 6,
+        "3": 1
+      }
+    }
+  },
+  "inputs": {
+    "TASKS.jsonl": "c3723fc4ced7cfc4f156a153909a5768aae5d558c03803d78097bb256bf4644a",
+    "VINA_DETAILS.jsonl.gz": "d2034328ed4dcbed2b0caf9f614b1c7d22fba8a1d71fc216b0a3197b4c12d19c",
+    "SCORE_DONE.json": "30a6dc602077ecd43e4084d53e8d1532014f1b2b81bfd310613157c44ca439ed",
+    "MOLECULES.jsonl": "507d49ab62c41742a9b8e33ace171eb4ce33c9033b6a2fec65d9c6711914b4bc"
+  },
+  "hashes": {
+    "STOP.json": "386fadd80f7a663b3b204a462b60686c4f37181bf8913babe272abd8de21e27b",
+    "stats6b.py": "cb2e115c0104c5d9ac179baead15be3ef9c145b553a44b5f46c1baac7ec40a05",
+    "stats.log": "49c54f0ad9d28212bac569f0d31160199ebc5526eee7bd26b620927ea322e614",
+    "STATE.json": "58447540a19c29584950b996c045a8c4d137ad4ce0d1c0f013919f4dfecdb1b3"
+  }
+}

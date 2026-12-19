@@ -1,0 +1,7 @@
+{
+  "phase": "2统计",
+  "time": "2026-12-19T22:27:17+08:00",
+  "kind": "AssertionError",
+  "error": "['failure']",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_6b_official100_prot_repulsion/code/common6b.py\", line 38, in stop\n    try:fn()\n        ^^^^\n  File \"$V6/runs/v6_6b_official100_prot_repulsion/code/stats6b.py\", line 208, in aggregate\n    assert v==prev,[key for key in v if v[key]!=prev[key]]\n           ^^^^^^^\nAssertionError: ['failure']\n"
+}
