@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-19T21:07:45+08:00",
+  "stage": "3报告",
+  "error": "report.<locals>.actual() missing 1 required positional argument: 'k'",
+  "kind": "TypeError",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_6a_prot_soft_repulsion/code/common6.py\", line 128, in stop\n    try:func()\n        ^^^^^^\n  File \"$V6/runs/v6_6a_prot_soft_repulsion/code/report6.py\", line 104, in report\n    [a,form(a,'success'),form(a,'strict'),g[a]['modified_actions'],actual(a),full(a,'Score'),full(a,'Min'),\n                                                                   ^^^^^^^^^\nTypeError: report.<locals>.actual() missing 1 required positional argument: 'k'\n"
+}

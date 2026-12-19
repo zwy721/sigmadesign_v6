@@ -1,0 +1,43 @@
+{
+  "arms": {
+    "Base": {
+      "steps": 1737,
+      "scaled": 36,
+      "degenerate": 0
+    },
+    "A1_Ref_B85_L": {
+      "steps": 2079,
+      "scaled": 48,
+      "degenerate": 0,
+      "active_channel_steps": 549,
+      "contact_steps": 487,
+      "protein_steps_scaled": 48
+    },
+    "A2_Ref_B85_M": {
+      "steps": 2079,
+      "scaled": 86,
+      "degenerate": 0,
+      "active_channel_steps": 549,
+      "contact_steps": 486,
+      "protein_steps_scaled": 86
+    },
+    "A3_Ref_B90_M": {
+      "steps": 2169,
+      "scaled": 125,
+      "degenerate": 0,
+      "active_channel_steps": 639,
+      "contact_steps": 597,
+      "protein_steps_scaled": 125
+    },
+    "A4_Main_B85_L": {
+      "steps": 2061,
+      "scaled": 180,
+      "degenerate": 0,
+      "active_channel_steps": 1611,
+      "contact_steps": 1330,
+      "protein_steps_scaled": 180
+    }
+  },
+  "passed": true,
+  "sha": "72ccc5a605990ebe5234e82fc0bf19f3b05ca8b8ec91632fc668c8b8691abee2"
+}

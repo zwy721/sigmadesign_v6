@@ -1,0 +1,1 @@
+{"phase":"3报告","kind":"unused required argument in report formatter","change":"Removed unused k from local actual(a,k). No modification to inference, numerical checks, scores or selection.","verification":"results_before.sha256 from run directory"}

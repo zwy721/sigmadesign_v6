@@ -1,0 +1,41 @@
+{
+  "python": "3.12.13",
+  "cudnn": 91900,
+  "cuda": "12.8",
+  "driver": "570.124.06",
+  "torch": "2.11.0+cu128",
+  "packages": {
+    "numpy": "2.4.4",
+    "scipy": "1.17.1",
+    "torch-geometric": "2.8.0",
+    "rdkit": "2026.3.3",
+    "e3nn": "0.6.0"
+  },
+  "seed": 20261218,
+  "streams": {
+    "split": 20261218,
+    "frame": "sha256(stable pocket id)",
+    "transform": 642000,
+    "probe_init": 642001,
+    "formal_init": 642002,
+    "geom_init": 642003,
+    "cd_batches": 642004,
+    "cd_drop": 642005,
+    "geom_batches": 642006,
+    "probe_model": 642007,
+    "A_model": 642008,
+    "GEOM_model": 642009,
+    "B_model": 642010,
+    "bootstrap": 642011,
+    "proposal": "hash(pocket,seed,proposal,retry)",
+    "backend": "v5 per-task streams with target id and fixed seed",
+    "smoke": 642013
+  },
+  "env": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "CUDA_VISIBLE_DEVICES": "7",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "PYTHONHASHSEED": "0",
+    "NVIDIA_TF32_OVERRIDE": "0"
+  }
+}

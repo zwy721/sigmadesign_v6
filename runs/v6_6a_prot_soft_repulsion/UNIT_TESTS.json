@@ -1,0 +1,180 @@
+{
+  "passed": true,
+  "zero": [
+    {
+      "slot": 0,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "M2_OPEN_W1_SPARSE": 0.0,
+        "bare_world": 0.0
+      }
+    },
+    {
+      "slot": 4,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "bare_world": 0.0
+      }
+    },
+    {
+      "slot": 8,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "bare_world": 0.0
+      }
+    },
+    {
+      "slot": 12,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "bare_world": 0.0
+      }
+    },
+    {
+      "slot": 16,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "bare_world": 0.0
+      }
+    },
+    {
+      "slot": 20,
+      "diff": {
+        "M2_OPEN_BASE": 0.0,
+        "bare_world": 0.0
+      }
+    }
+  ],
+  "sign": [
+    {
+      "slot": 56,
+      "nearest_before": 1.6731131076812744,
+      "pair": [
+        2,
+        103
+      ],
+      "control": {
+        "minimum": 1.7532354593276978,
+        "pair_distance": 1.7532354593276978,
+        "alpha": 0.12724007666110992,
+        "pairs_active": 0,
+        "hop3_active": 0,
+        "near_zero": 0,
+        "factor": 1.0,
+        "dT_bound_A": 0.0,
+        "dR_bound_rad": 0.0,
+        "rep_max": 0.0,
+        "rep_rms": 0.0,
+        "native_rms": 0.6689618229866028
+      },
+      "protein": {
+        "minimum": 1.844472885131836,
+        "pair_distance": 1.844472885131836,
+        "alpha": 0.12724007666110992,
+        "pairs_active": 0,
+        "hop3_active": 0,
+        "near_zero": 0,
+        "factor": 1.0,
+        "dT_bound_A": 0.036871179938316345,
+        "dR_bound_rad": 0.03717946633696556,
+        "rep_max": 0.48515641689300537,
+        "rep_rms": 0.12663443386554718,
+        "prot_active": 5,
+        "prot_degenerate": 0,
+        "prot_atom_cap": 0,
+        "prot_max": 0.48515641689300537,
+        "prot_alpha": 0.3817202299833298,
+        "prot_c": 0.85,
+        "prot_dummy": 5,
+        "prot_dummy_force": 0.0,
+        "native_rms": 0.6689618229866028
+      },
+      "se3_errors": [
+        6.705522537231445e-08,
+        1.1920928955078125e-07,
+        2.384185791015625e-07
+      ]
+    },
+    {
+      "slot": 104,
+      "nearest_before": 1.8493951559066772,
+      "pair": [
+        29,
+        197
+      ],
+      "control": {
+        "minimum": 1.7448869943618774,
+        "pair_distance": 1.7448869943618774,
+        "alpha": 0.12724007666110992,
+        "pairs_active": 1,
+        "hop3_active": 1,
+        "near_zero": 0,
+        "factor": 1.0,
+        "dT_bound_A": 0.0016191015020012856,
+        "dR_bound_rad": 0.007073620799928904,
+        "rep_max": 0.008113773539662361,
+        "rep_rms": 0.001967879245057702,
+        "native_rms": 0.6802098751068115
+      },
+      "protein": {
+        "minimum": 1.7538416385650635,
+        "pair_distance": 1.7538416385650635,
+        "alpha": 0.12724007666110992,
+        "pairs_active": 1,
+        "hop3_active": 1,
+        "near_zero": 0,
+        "factor": 1.0,
+        "dT_bound_A": 0.007498769089579582,
+        "dR_bound_rad": 0.007073620799928904,
+        "rep_max": 0.28041359782218933,
+        "rep_rms": 0.048130784183740616,
+        "prot_active": 1,
+        "prot_degenerate": 0,
+        "prot_atom_cap": 0,
+        "prot_max": 0.28041359782218933,
+        "prot_alpha": 0.3817202299833298,
+        "prot_c": 0.85,
+        "prot_dummy": 11,
+        "prot_dummy_force": 0.0,
+        "native_rms": 0.6802098751068115
+      },
+      "se3_errors": [
+        1.4901161193847656e-07,
+        1.7881393432617188e-07,
+        1.043081283569336e-07
+      ]
+    }
+  ],
+  "no_leak": {
+    "access": [
+      "complete",
+      "eligible",
+      "hard_overlaps",
+      "min_nonbond_A",
+      "nonbond_clashes",
+      "pocket_clashes",
+      "success"
+    ],
+    "geometry_only": true,
+    "functions": [
+      {
+        "name": "trigger",
+        "sha256": "1949f98a2ca73bb6bbd8d378c2a2ae17a67912012c6cfc64eb30af89a476dab2",
+        "calls": [
+          "bool"
+        ]
+      },
+      {
+        "name": "choose_prot",
+        "sha256": "a0dbf492f37bf780c7f93bafbdda86ad5a7b1b42d0e2c25a6226cb7b75d2fb5e",
+        "calls": [
+          "int",
+          "key",
+          "key",
+          "sum",
+          "float"
+        ]
+      }
+    ]
+  }
+}

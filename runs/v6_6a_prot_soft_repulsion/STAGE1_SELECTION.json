@@ -1,0 +1,57 @@
+{
+  "winner": "A3_Ref_B90_M",
+  "stage1": {
+    "Base": {
+      "n": 76,
+      "scoreable": 76,
+      "Score": -3.38371052631579,
+      "Min": -6.011802631578948,
+      "eligible": true
+    },
+    "A1_Ref_B85_L": {
+      "n": 77,
+      "scoreable": 77,
+      "Score": -4.172714285714286,
+      "Min": -6.149493506493506,
+      "eligible": true
+    },
+    "A2_Ref_B85_M": {
+      "n": 77,
+      "scoreable": 77,
+      "Score": -4.40487012987013,
+      "Min": -6.235532467532467,
+      "eligible": true
+    },
+    "A3_Ref_B90_M": {
+      "n": 76,
+      "scoreable": 76,
+      "Score": -4.518986842105264,
+      "Min": -6.321789473684211,
+      "eligible": true
+    },
+    "A4_Main_B85_L": {
+      "n": 76,
+      "scoreable": 76,
+      "Score": -4.415960526315788,
+      "Min": -6.3663684210526315,
+      "eligible": true
+    }
+  },
+  "rule": "pool full passes per arm. require successes >= Base and mean Min <= Base, minimize mean Score, ties by Min then arm order. Base eligible",
+  "decoration": "D0",
+  "scoreable_differences_vs_archive": {
+    "Score": {
+      "n": 152,
+      "max_abs": 0.0
+    },
+    "Min": {
+      "n": 152,
+      "max_abs": 0.0
+    }
+  },
+  "decision_inputs": {
+    "CONFIG.json": "de3479a1b3f9e9af51166922ebc3c53776c7b62da0d79d9294d2e5aa3273395a",
+    "STAGE1.jsonl": "a625405b3d06fb18c233397291b2b0869d3158bac27727978f66952841c1a9db",
+    "scores_score1.jsonl.gz": "d19549cbed8e84656a676eeac8a5e328f120d068d109fc58530d2eb675b856b3"
+  }
+}

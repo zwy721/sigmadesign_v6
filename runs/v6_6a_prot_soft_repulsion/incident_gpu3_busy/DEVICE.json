@@ -1,0 +1,27 @@
+{
+  "index": 3,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "total_MiB": 81920,
+  "used_MiB": 1,
+  "util_percent": 0,
+  "driver": "570.124.06",
+  "checked": "2026-12-19T20:38:57+08:00",
+  "checks": [
+    {
+      "stage": "v6-6a",
+      "time": "2026-12-19T20:39:04+08:00",
+      "before": [
+        "3",
+        "NVIDIA A100-SXM4-80GB",
+        "<device uuid>",
+        "<pci bus>",
+        "81920",
+        "4981",
+        "4",
+        "570.124.06"
+      ]
+    }
+  ],
+  "uuid_sha256": "7b6b5f759a50d76a2afeae0158133e434ec886e9bee62872aacada564fafdc70",
+  "bus_sha256": "2b881f418a5e873244ecb9633a20c5c7d73c1cb0cff0ba97c1d3346454b2146e"
+}

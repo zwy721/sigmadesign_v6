@@ -1,0 +1,19 @@
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T20:38:57+08:00', 'message': '核验开发集快照、冻结资产与运行边界'}
+{'status': 'FAILED_INTEGRITY', 'stage': '0/1', 'time': '2026-12-19T20:39:04+08:00', 'message': '实验硬停，见 STOP.json'}
+Traceback (most recent call last):
+  File "$V6/runs/v6_6a_prot_soft_repulsion/code/gpu6.py", line 362, in <module>
+    if __name__=='__main__':stop('0/1',run)
+                            ^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_6a_prot_soft_repulsion/code/common6.py", line 128, in stop
+    try:func()
+        ^^^^^^
+  File "$HOME/anaconda3/envs/sigmadock/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_6a_prot_soft_repulsion/code/gpu6.py", line 334, in run
+    dev=gpu4.gpu('v6-6a')
+        ^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4a_pocket_proposer/code/gpu4.py", line 17, in gpu
+    if int(q[5])>=1024 or int(q[6])>=10:raise Blocked('GPU 3 memory or utilization gate')
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+base4.Blocked: GPU 3 memory or utilization gate

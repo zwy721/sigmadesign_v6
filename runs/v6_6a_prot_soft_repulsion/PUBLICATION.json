@@ -1,0 +1,73 @@
+{
+  "status": "COMPLETED",
+  "base": "38697e97d9c82242bae9c9232ed4f93d417f0f8c",
+  "source_count": 77,
+  "source_manifest_sha256": "2170131b6af75bd1cbb199c7655ddcb6108ddd1f9d24ce65b5277b59136a0735",
+  "changed": {
+    "DEVICE.json": {
+      "local_sha256": "38e35d9166ab9eb8cce6b8d70c72a8ce898c7d4bd2e78836555dea43fb7bcbec",
+      "published_sha256": "5d801830c678fbc4a210f6bb5e9954c7cc4aa4e4639e7c2043d9cbcce67eb747"
+    },
+    "HISTORY_AFTER.json": {
+      "local_sha256": "cbc7d382aa78599a0edbb29b2af764e726dca16cd5527e240f9ed456acc3bad2",
+      "published_sha256": "5fdbd608f0e2f4f4733417752d5aab53fea09b1d1ebed68fc3aee6d4b91a9ff9"
+    },
+    "HISTORY_BEFORE.json": {
+      "local_sha256": "cbc7d382aa78599a0edbb29b2af764e726dca16cd5527e240f9ed456acc3bad2",
+      "published_sha256": "5fdbd608f0e2f4f4733417752d5aab53fea09b1d1ebed68fc3aee6d4b91a9ff9"
+    },
+    "INPUT_LOCK.json": {
+      "local_sha256": "c7102d8b9d437f87b3652f6443329163cef4f48efd505a55d45e66c508c2e4be",
+      "published_sha256": "907b2ba0c8de76bf5ac2dfce284579a1c6cb62b32a8e7d1d94919f0bf68f0295"
+    },
+    "code/common6.py": {
+      "local_sha256": "918c3f82594925886ecfc043792324e183000cbeea1a0a1d2e444c704ec6a2a4",
+      "published_sha256": "213427686b23331afcf405a370dcd70f20a5baf49b1c34749649ee85c408ed9e"
+    },
+    "code/gpu6.py": {
+      "local_sha256": "a3ee77f5fb1215720bc426672203c4d228e376f8a08bcf050c2aa7cd7217ab43",
+      "published_sha256": "26187f2be59a7e81a3574070db9aad5e57a51c179382e2c17a4ca973861a544c"
+    },
+    "incident_gpu3_busy/DEVICE.json": {
+      "local_sha256": "72febce27848ce3816bc274ad8928c55f1f1bdcb3527cdaf8b30d1cc1adb941e",
+      "published_sha256": "8a256112829df01c107462bdbd3ef3c73144452a32897933f236fcd1fdb8cbc9"
+    },
+    "incident_gpu3_busy/HISTORY_BEFORE.json": {
+      "local_sha256": "cbc7d382aa78599a0edbb29b2af764e726dca16cd5527e240f9ed456acc3bad2",
+      "published_sha256": "5fdbd608f0e2f4f4733417752d5aab53fea09b1d1ebed68fc3aee6d4b91a9ff9"
+    },
+    "incident_gpu3_busy/INPUT_LOCK.json": {
+      "local_sha256": "c7102d8b9d437f87b3652f6443329163cef4f48efd505a55d45e66c508c2e4be",
+      "published_sha256": "907b2ba0c8de76bf5ac2dfce284579a1c6cb62b32a8e7d1d94919f0bf68f0295"
+    },
+    "incident_gpu3_busy/STOP.json": {
+      "local_sha256": "6e9da30e94800f463ab181abd741e3425fd1adff6450aa03f767756eda65aeeb",
+      "published_sha256": "356ae234f664e6d993effdf5cff926372bdcf04a7da64d3fe9f0e31a3fdd3df1"
+    },
+    "incident_gpu3_busy/gpu.log": {
+      "local_sha256": "7445fb25bdcb35ec49f6e9d8ece91202c6505f842ad1c276e630f32a47f6321c",
+      "published_sha256": "fec348f2e758521551cd4b2d304b82adf61619ca82055ded5e0985a869f6f19c"
+    },
+    "incident_report_signature/STOP.json": {
+      "local_sha256": "aa278f84b2ed22b00b385d6bca42be0d9100098b74e154a41abff05c4986d954",
+      "published_sha256": "97df7c5fb02e453f6cab68716a0f8d60e5d18de9565e73adc094ed53c6ea65a5"
+    },
+    "logs/gpu.log": {
+      "local_sha256": "4146333712f377c2b850502f78efb8af00145aef96d0d457b03834cb7ee6e88b",
+      "published_sha256": "c03d4c7da23f782d04dfbe92244104bef67d6897fe042ad04990954e601057f1"
+    },
+    "logs/score.log": {
+      "local_sha256": "5cf6581985acc3ee2958c34c81ff301a3baedb3d0c8d9842d23a5e1a95a433b9",
+      "published_sha256": "ec0d72e7d0dfbf205952e3db996c612ad84f6bab61e30371b9ba05e47c790b94"
+    },
+    "logs/stat.log": {
+      "local_sha256": "082fe7cf70d9d7cc73ec1b267e795c427e1523e307e8eb0516b1a4e883ce362c",
+      "published_sha256": "73537a83b8742cdf6119d7d163aa9a653d6488dcf9b69c5bd28eb2b38b51d1e6"
+    }
+  },
+  "excluded": [
+    "tmp/",
+    "External feature shards, frozen assets, intermediate trajectories, scratch directories and credentials"
+  ],
+  "note": "The publication manifest covers every file except itself. Device UUID and PCI bus pins are expressed as SHA256 checks on public release. Actual UUIDs, process IDs, system paths and private GPU identifiers remain local. The scientific protocol, results, report and SDF files are unchanged. All pretrained assets and temporary caches remain external."
+}

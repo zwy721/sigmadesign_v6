@@ -1,0 +1,8 @@
+{
+  "remote":"zwy721/sigmadesign_v6",
+  "branch":"main",
+  "base":"38697e97d9c82242bae9c9232ed4f93d417f0f8c",
+  "workspace":"Existing source directory has no usable Git checkout. Publish from a separate shallow, blob-filtered repository under this run. No checkout of historical files.",
+  "incident":"GPU 3 occupied before CUDA initialization. No unit test ran on that device. See incident_gpu3_busy. GPU 7 was confirmed idle and separately authorized.",
+  "access":"Development R1 Real slots only. No benchmark records or benchmark files. Shared implementation functions are frozen."
+}

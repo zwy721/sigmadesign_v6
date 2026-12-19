@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETED",
+  "training_updates": 0,
+  "official_access": false,
+  "stage1": 450,
+  "stage2": 270,
+  "paired_slots": 90,
+  "unit_tests_passed": true,
+  "history_same": true,
+  "history_scope": "Metadata in enumerated non-sealed source and run trees, excluding temporary, test and sealed inputs. Byte-level pins for reused inputs. No enumeration of the sealed benchmark.",
+  "frozen_same": true,
+  "check_rows": 778,
+  "winner": "A3_Ref_B90_M",
+  "cases": 3,
+  "report_sha": "8642a65552f515120b533ec5b68df8c43a795861520c07c9efbe365f3c67dccc"
+}
