@@ -1,0 +1,21 @@
+{
+  "id": 24,
+  "kind": "Meeko 0.7.1 disulfide template mismatch",
+  "time": "2026-12-19T19:13:58+08:00",
+  "stopped": true,
+  "accepted_scores": 0,
+  "generation_finished": 2000,
+  "measurements": "SG A29 to A45 2.0323 A. Both residues retained by the pinned receptor filter.",
+  "prepared_inputs": 3406,
+  "files": {
+    "MOLECULES.jsonl": "35b1cc75aad529148b557f8d77626a934a2e0db7b6ba8294fb4b224b04ca33d0",
+    "GENERATED_WORLD.sdf.gz": "62ed5e5276cae4a8a953121c13cad20497bb29c38c25d69a94cfce71604cd97b",
+    "VINA_INPUTS.json": "22b4c2475e9191dc47fbd3d64f690a7c5d9362fcdb4aab8d1c939c242777bd20",
+    "GENERATION_DONE.json": "85eb98dc5a13099b50be1a29915d75d181de87cf724478e2a76d0cc81df6b381",
+    "TASK_AUDIT.json": "84f08f37eb7281c1d740d40d32ad659bf411895b594c1a9f25bcffa892f4adc6",
+    "INPUT_LOCK.json": "94a7f7800087b7b02d5004c690784ba63e39d333d930a7da6a47ee026d3d94d1",
+    "CONFIG.json": "4b38ee9d7bb8ea56831fe3a0f105131ff7a8103cc47e7a041f92cc55efcdc7bb",
+    "STAGE2_CODE.sha256": "6ba9db6ae2eecf4832b4ebfe99e82a4d1caebcd9f2d0cbdc36bf65eb3acd9cde",
+    "incident_03/WORKSPACE_SHA.json": "83c6e8a5f180d4c3a8f3ff060594a259ded3856c84086394fb01c321a0a2a94f"
+  }
+}

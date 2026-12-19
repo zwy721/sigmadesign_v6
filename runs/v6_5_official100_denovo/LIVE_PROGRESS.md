@@ -1,0 +1,17 @@
+- 2026-12-19T17:45:02+08:00　RUNNING　preflight　主进程已核验 GPU 3 与 4 的型号、总显存、UUID、PCI、占用和利用率
+- 2026-12-19T17:45:11+08:00　RUNNING　0-audit　全部冻结权重、源码及清单锁验通过，开始 100 口袋复核
+- 2026-12-19T17:45:29+08:00　RUNNING　0-audit　100 口袋和原生文件摘要已核对，76 份原图重建逐位一致。开始独立暴露审计
+- 2026-12-19T17:45:49+08:00　RUNNING　0-audit　提议器训练重合检查通过，旧后端与提议器训练均严格双未见 37 例
+- 2026-12-19T17:45:50+08:00　RUNNING　0-protein　主进程已核验 GPU 3 与 4 的型号、总显存、UUID、PCI、占用和利用率
+- 2026-12-19T17:46:00+08:00　BLOCKED　GPU-coordinator　busy GPU 3
+- 2026-12-19T17:49:54+08:00　RUNNING　1-generation　主进程已核验 GPU 3 与 4 的型号、总显存、UUID、PCI、占用和利用率
+- 2026-12-19T19:12:18+08:00　RUNNING　1-complete　两卡均已释放，2000 个任务的索引、种子和权重已核对
+- 2026-12-19T19:12:29+08:00　RUNNING　2-chem　核查原生配体、世界坐标结构和 CD+GEOM 新颖度，准备全量 Vina 打分
+- 2026-12-19T19:12:41+08:00　RUNNING　2-vina　启动单线程 Vina 的 CPU 多进程打分、测速与预算判定
+- 2026-12-19T19:12:44+08:00　FAILED_INTEGRITY　2-score　Command '['$HOME/anaconda3/envs/vina_work/bin/python', '-B', '-u', '$V6/runs/v6_5_official100_denovo/code/vina5.py']' returned non-zero exit status 1.
+- 2026-12-19T19:15:19+08:00　RUNNING　2-resume　保持原受体命令，ID 24 评分缺失，其他任务按原协议继续。所有输入和生成记录摘要复核通过
+- 2026-12-19T19:35:58+08:00　RUNNING　2-check　复查优化前后结构、几何、碰撞与立体信息
+- 2026-12-19T19:36:28+08:00　RUNNING　2-complete　CPU 打分和优化后几何复核完成
+- 2026-12-19T19:36:36+08:00　RUNNING　2-summary　开始按口袋配对自举，核对分母和汇总口径
+- 2026-12-19T19:36:55+08:00　RUNNING　2-sdf　已核验 10 组共 30 份 SDF 及全部配对统计
+- 2026-12-19T19:40:13+08:00　COMPLETED　complete　两组 2000 槽及评分、30 份案例文件、冻结资产与保护目录核验完成

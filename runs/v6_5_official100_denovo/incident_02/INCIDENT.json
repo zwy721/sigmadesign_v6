@@ -1,0 +1,1 @@
+{"stage":"1-generation","info":"GPU 3 still reported 43% utilization at 1 MiB just after feature process exit. No generation worker started. Both devices rechecked idle at 1 MiB, 0% before generation request. Reuse sealed features, no change to thresholds.","slots":0}

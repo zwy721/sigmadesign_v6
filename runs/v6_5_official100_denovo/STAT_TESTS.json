@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "artificial_only": true,
+  "max_abs_error": 2.220446049250313e-16,
+  "draws": 2000,
+  "compared_to_explicit_expansion": 101,
+  "checks": [
+    "pooled",
+    "macro",
+    "both medians",
+    "empty group",
+    "repeated clusters",
+    "pairwise Morgan diversity",
+    "identical arms CI"
+  ]
+}

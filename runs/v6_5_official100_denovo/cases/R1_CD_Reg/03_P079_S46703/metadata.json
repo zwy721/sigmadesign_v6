@@ -1,0 +1,123 @@
+{
+  "method": "R1_CD_Reg",
+  "id": 79,
+  "slot": 792,
+  "seed": 46703,
+  "preference": "strict",
+  "folder": "cases/R1_CD_Reg/03_P079_S46703",
+  "strict": true,
+  "missing": false,
+  "added": 2,
+  "score": -11.016,
+  "min": -11.484,
+  "dock": -11.795,
+  "native_min": -7.673,
+  "delta_min": -3.811,
+  "max_error_A": 6.477871276883111e-05,
+  "pocket": "9c1eab9f9e2fd93223c6ee9ff86f919c73d35dde0854af56b6a9c35819369267",
+  "files": {
+    "bare_assembled": {
+      "max_error_A": 6.477871276883111e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 22,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "c1ccc(-c2ccc3ncc(-c4ccccc4)cc3c2)cc1",
+      "sha256": "a3ef5905e8e8a0cd80f24c3f1b5dfa391e54945b592a31bdf391177592a20127"
+    },
+    "e2e_decorated": {
+      "max_error_A": 6.477871276883111e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 24,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Fc1ccc(-c2ccc3ncc(-c4ccc(F)cc4)cc3c2)cc1",
+      "sha256": "d730c4358bbedd09349a3ec22e4d6d599768c5b7efc185999c2c0489e86496bd"
+    },
+    "native_ligand": {
+      "max_error_A": 0.0,
+      "atom_order": "input index, 0 based",
+      "atoms": 21,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(/C=C/c1ccc(O)c(O)c1)OCCc1ccccc1",
+      "sha256": "be030a6aee005331e7e64ecacabd30b761e8657c642995809df4a25ff71e8ed4"
+    }
+  },
+  "frame": "World angstrom. xyz = local @ axes.T + origin. No reference alignment.",
+  "origin": [
+    -19.33278465270996,
+    33.36648941040039,
+    4.329495906829834
+  ],
+  "axes": [
+    [
+      0.8612360440366803,
+      0.4566622690639945,
+      0.2230068350194074
+    ],
+    [
+      -0.1759853409026332,
+      0.6796507342198974,
+      -0.7121123782534176
+    ],
+    [
+      -0.4767616136387589,
+      0.5740509136720178,
+      0.6657055747647668
+    ]
+  ],
+  "target": "AK1BA_HUMAN",
+  "pdb": "5liu",
+  "protein_file": "AK1BA_HUMAN_1_316_0/5liu_X_rec_4gq0_qap_lig_tt_min_0_pocket10.pdb",
+  "ligand_file": "AK1BA_HUMAN_1_316_0/5liu_X_rec_4gq0_qap_lig_tt_min_0.sdf",
+  "native_sha": "18fbe5bf3c2642455dcc1eae3d7a075871008aab12297820262a1a1634243dfc",
+  "bare_fragment": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "bare_to_full": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ]
+}

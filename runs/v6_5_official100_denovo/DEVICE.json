@@ -1,0 +1,201 @@
+{
+  "history": [
+    {
+      "time": "2026-12-19T17:45:02+08:00",
+      "stage": "preflight",
+      "devices": {
+        "3": {
+          "index": 3,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_MiB": 81920,
+          "used_MiB": 1,
+          "util_percent": 0,
+          "driver": "570.124.06",
+          "uuid_and_pci_verified": true,
+          "device_sha256": "9077e7064dbd4593c87fc67739a05d178d70af2994242f13008bc4c294a4cafc"
+        },
+        "4": {
+          "index": 4,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_MiB": 81920,
+          "used_MiB": 1,
+          "util_percent": 0,
+          "driver": "570.124.06",
+          "uuid_and_pci_verified": true,
+          "device_sha256": "573f9a20b2d8c4b8a86df55704e41ba94f7c69ba4201559fab57d018b20fae9f"
+        }
+      }
+    },
+    {
+      "time": "2026-12-19T17:45:50+08:00",
+      "stage": "0-protein",
+      "devices": {
+        "3": {
+          "index": 3,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_MiB": 81920,
+          "used_MiB": 1,
+          "util_percent": 0,
+          "driver": "570.124.06",
+          "uuid_and_pci_verified": true,
+          "device_sha256": "9077e7064dbd4593c87fc67739a05d178d70af2994242f13008bc4c294a4cafc"
+        },
+        "4": {
+          "index": 4,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_MiB": 81920,
+          "used_MiB": 1,
+          "util_percent": 0,
+          "driver": "570.124.06",
+          "uuid_and_pci_verified": true,
+          "device_sha256": "573f9a20b2d8c4b8a86df55704e41ba94f7c69ba4201559fab57d018b20fae9f"
+        }
+      }
+    },
+    {
+      "time": "2026-12-19T17:46:00+08:00",
+      "stage": "1-generation",
+      "devices": {
+        "3": {
+          "index": 3,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_MiB": 81920,
+          "used_MiB": 1,
+          "util_percent": 43,
+          "driver": "570.124.06",
+          "uuid_and_pci_verified": true,
+          "device_sha256": "9077e7064dbd4593c87fc67739a05d178d70af2994242f13008bc4c294a4cafc"
+        },
+        "4": {
+          "index": 4,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_MiB": 81920,
+          "used_MiB": 1,
+          "util_percent": 0,
+          "driver": "570.124.06",
+          "uuid_and_pci_verified": true,
+          "device_sha256": "573f9a20b2d8c4b8a86df55704e41ba94f7c69ba4201559fab57d018b20fae9f"
+        }
+      }
+    },
+    {
+      "time": "2026-12-19T17:49:54+08:00",
+      "stage": "1-generation",
+      "devices": {
+        "3": {
+          "index": 3,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_MiB": 81920,
+          "used_MiB": 1,
+          "util_percent": 0,
+          "driver": "570.124.06",
+          "uuid_and_pci_verified": true,
+          "device_sha256": "9077e7064dbd4593c87fc67739a05d178d70af2994242f13008bc4c294a4cafc"
+        },
+        "4": {
+          "index": 4,
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_MiB": 81920,
+          "used_MiB": 1,
+          "util_percent": 0,
+          "driver": "570.124.06",
+          "uuid_and_pci_verified": true,
+          "device_sha256": "573f9a20b2d8c4b8a86df55704e41ba94f7c69ba4201559fab57d018b20fae9f"
+        }
+      }
+    }
+  ],
+  "devices": {
+    "3": {
+      "index": 3,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "uuid_and_pci_verified": true,
+      "device_sha256": "9077e7064dbd4593c87fc67739a05d178d70af2994242f13008bc4c294a4cafc"
+    },
+    "4": {
+      "index": 4,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "uuid_and_pci_verified": true,
+      "device_sha256": "573f9a20b2d8c4b8a86df55704e41ba94f7c69ba4201559fab57d018b20fae9f"
+    }
+  },
+  "runtime": {
+    "protein": {
+      "index": 3,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "visible_count": 1,
+      "torch_version": "2.11.0+cu128",
+      "cuda": "12.8",
+      "python": "3.12.13",
+      "model_dtype": "FP32",
+      "device": "cuda:0",
+      "runtime_checked": true,
+      "matmul_tf32": false,
+      "cudnn_tf32": false,
+      "amp": false,
+      "deterministic": true,
+      "cudnn_benchmark": false,
+      "recorded": "2026-12-19T17:45:52+08:00",
+      "uuid_and_pci_verified": true,
+      "device_sha256": "9077e7064dbd4593c87fc67739a05d178d70af2994242f13008bc4c294a4cafc"
+    },
+    "4a-B": {
+      "index": 3,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "visible_count": 1,
+      "torch_version": "2.11.0+cu128",
+      "cuda": "12.8",
+      "python": "3.12.13",
+      "model_dtype": "FP32",
+      "device": "cuda:0",
+      "runtime_checked": true,
+      "matmul_tf32": false,
+      "cudnn_tf32": false,
+      "amp": false,
+      "deterministic": true,
+      "cudnn_benchmark": false,
+      "recorded": "2026-12-19T17:49:59+08:00",
+      "uuid_and_pci_verified": true,
+      "device_sha256": "9077e7064dbd4593c87fc67739a05d178d70af2994242f13008bc4c294a4cafc"
+    },
+    "R1_CD_Reg": {
+      "index": 4,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "total_MiB": 81920,
+      "used_MiB": 1,
+      "util_percent": 0,
+      "driver": "570.124.06",
+      "visible_count": 1,
+      "torch_version": "2.11.0+cu128",
+      "cuda": "12.8",
+      "python": "3.12.13",
+      "model_dtype": "FP32",
+      "device": "cuda:0",
+      "runtime_checked": true,
+      "matmul_tf32": false,
+      "cudnn_tf32": false,
+      "amp": false,
+      "deterministic": true,
+      "cudnn_benchmark": false,
+      "recorded": "2026-12-19T17:49:59+08:00",
+      "uuid_and_pci_verified": true,
+      "device_sha256": "573f9a20b2d8c4b8a86df55704e41ba94f7c69ba4201559fab57d018b20fae9f"
+    }
+  }
+}

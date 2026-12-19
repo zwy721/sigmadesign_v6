@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_INTEGRITY",
+  "stage": "0-audit",
+  "time": "2026-12-19T17:36:14+08:00",
+  "kind": "AssertionError",
+  "detail": "",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_4a_pocket_proposer/code/base4.py\", line 46, in execute\n    fn()\n  File \"$V6/runs/v6_5_official100_denovo/code/audit5.py\", line 192, in audit\n    assert torch.isfinite(g['pos']).all() and int((g['node_entity']==4).sum())==len(pk['element'])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n",
+  "previous": {
+    "status": "RUNNING",
+    "stage": "0-audit",
+    "time": "2026-12-19T17:36:08+08:00",
+    "message": "全部冻结权重、源码及清单锁验通过，开始 100 口袋复核"
+  }
+}

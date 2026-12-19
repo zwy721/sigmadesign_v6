@@ -1,0 +1,4 @@
+{'status': 'RUNNING', 'stage': '1-generation', 'time': '2026-12-19T17:49:54+08:00', 'message': '主进程已核验 GPU 3 与 4 的型号、总显存、UUID、PCI、占用和利用率'}
+2026-12-19T17:49:54+08:00 4a-B <redacted>
+2026-12-19T17:49:54+08:00 R1_CD_Reg <redacted>
+{'status': 'RUNNING', 'stage': '1-complete', 'time': '2026-12-19T19:12:18+08:00', 'message': '两卡均已释放，2000 个任务的索引、种子和权重已核对'}

@@ -1,0 +1,12 @@
+INFO:matplotlib.font_manager:generated new fontManager
+{'status': 'FAILED_INTEGRITY', 'stage': '0-audit', 'time': '2026-12-19T17:36:14+08:00', 'message': 'AssertionError'}
+Traceback (most recent call last):
+  File "$V6/runs/v6_5_official100_denovo/code/audit5.py", line 211, in <module>
+    if __name__=='__main__':execute('0-audit',audit)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4a_pocket_proposer/code/base4.py", line 46, in execute
+    fn()
+  File "$V6/runs/v6_5_official100_denovo/code/audit5.py", line 192, in audit
+    assert torch.isfinite(g['pos']).all() and int((g['node_entity']==4).sum())==len(pk['element'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,15 @@
+{
+  "status": "FAILED_INTEGRITY",
+  "stage": "2-score",
+  "time": "2026-12-19T19:12:44+08:00",
+  "kind": "CalledProcessError",
+  "detail": "Command '['$HOME/anaconda3/envs/vina_work/bin/python', '-B', '-u', '$V6/runs/v6_5_official100_denovo/code/vina5.py']' returned non-zero exit status 1.",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_4a_pocket_proposer/code/base4.py\", line 46, in execute\n    fn()\n  File \"$V6/runs/v6_5_official100_denovo/code/score5.py\", line 200, in run\n    subprocess.run([str(VINA/'python'),'-B','-u',str(R/'code/vina5.py')],env=env,check=True)\n  File \"$HOME/anaconda3/envs/sigmadock/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['$HOME/anaconda3/envs/vina_work/bin/python', '-B', '-u', '$V6/runs/v6_5_official100_denovo/code/vina5.py']' returned non-zero exit status 1.\n",
+  "previous": {
+    "status": "RUNNING",
+    "stage": "2-vina",
+    "time": "2026-12-19T19:12:41+08:00",
+    "message": "启动单线程 Vina 的 CPU 多进程打分、测速与预算判定",
+    "n": 3406
+  }
+}

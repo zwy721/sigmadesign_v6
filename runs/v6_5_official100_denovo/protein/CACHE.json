@@ -1,0 +1,708 @@
+{
+  "n": 100,
+  "sha": "f91c7509cdc78237b700e700c09a4144d09ed0bf0c573abc9aeef217817a71c4",
+  "index": {
+    "792b936f7e0c92d8bf790cb117b59b59652d5e3e93a7d929982f4f8212edf18b": {
+      "graph": "6ece90d86c4fca34a29551991c152b8d805f4067ee9bff40b01b619a3d5d8b45",
+      "nodes": 409,
+      "real": 356,
+      "rg": 10.540328979492188,
+      "sha": "a5f5c1aca5ff2741520a3142cc367aa87cf9cf0a17ee52a0dbdebb0801758ed4"
+    },
+    "647edad4f5379023c6394c31436bb984f4459018c8aa74282e6674c6c8e065aa": {
+      "graph": "0e423117963eb0690e32d9603c665f6c61113c1f169aca7da8fd48a639db11ec",
+      "nodes": 393,
+      "real": 340,
+      "rg": 10.552733421325684,
+      "sha": "8d44cc7dfb14bf14284849e0c4bd7554093c9c382428361f4863eb5298850fdb"
+    },
+    "4842b562ae860051f463c4a90df8dda3f7c1fe219ded184ea1a5acdb078ae5cf": {
+      "graph": "ff2ad12508db060f2060aa3cdf4636f396a9a6438292ffb5dbd32dd7d70bb76d",
+      "nodes": 440,
+      "real": 382,
+      "rg": 11.566004753112793,
+      "sha": "212a5a6d83404d8d08ac232a583188d8b47f9ebd623602832af625c9e6a219f5"
+    },
+    "9606d66d77139767f3efc2e606164eefa602a2f477982e7d14bb505b77c2e92b": {
+      "graph": "1f6b919e6a89cb2f0ea04e22fc7d1cb94ab998cbd70e434bcf15f20d9fc00be8",
+      "nodes": 255,
+      "real": 223,
+      "rg": 9.674545288085938,
+      "sha": "cd261d27e4ad4460f71ca62e13b7e3c71c54c007da0b1e46016478ef11e01c69"
+    },
+    "2b4341747f359cbf12ba61b5365bc8d8af45732497d4a1f50332d3f57a3f3e2b": {
+      "graph": "518746f067e1c9808912549386b2bfc7d09a088f49dd11fe239b92dbbfdb2fc8",
+      "nodes": 423,
+      "real": 371,
+      "rg": 10.376606941223145,
+      "sha": "b73ec3f1cc9911c67bfee2bd22ac4a05ab0ad8e72745076e93d60ceb812e46a6"
+    },
+    "9c0c3872fc818120a473662af81146d9ed38419aead578321b65f6f4059ea9dc": {
+      "graph": "83101f4ae6e51358989cd80ace2a650b96ee243ced9bb839ea39ce639a325e90",
+      "nodes": 247,
+      "real": 212,
+      "rg": 9.075249671936035,
+      "sha": "6768cdc979c9ccca9e8eff6bda9b0358e0dd1b33ebe33745ef77016f251fdd3b"
+    },
+    "a84f24cec8377dc708589a076945eee78541c518fc7c143d29c0fbd1e14d6a4a": {
+      "graph": "2aaa272a93070f3b8db8fb8ca72bb21a209627a796728f8e3e88cd6927b81931",
+      "nodes": 386,
+      "real": 333,
+      "rg": 10.8407564163208,
+      "sha": "a20b0a7d9fe8680f2d622947f928b7fc0fbe3ffc69f34d90cb76471f5dfb6b9a"
+    },
+    "dcfef8243b80111dd7a5b6d7f3c413a32f2f81f2398ab472e129e063a6724b98": {
+      "graph": "32c1ffc2e901406dd5f59d9c8b1a8dea0aebb8c7eadee92f9b42f8f8b9ea4d34",
+      "nodes": 530,
+      "real": 459,
+      "rg": 11.971880912780762,
+      "sha": "cce8cadd08b8e1a639fed9beb8ace7ebac49e8892b352af9b2eb9b95d7404e22"
+    },
+    "e3e4e485cb687174fd8fc227afb63f8ca7934a006bfc80bfcc79a9bb930d37dd": {
+      "graph": "4c3da55f568cb1063a159d5916f19fdef4c47a2ac4ee20882c505f7b60774018",
+      "nodes": 310,
+      "real": 269,
+      "rg": 9.502704620361328,
+      "sha": "ab64d5dd9c18ebef366d869203da1bf022db26738ac14bac438a69da12f4e66e"
+    },
+    "ad4d396b3b35bf07c65b1e669935ebce70570879edfebf07ac1866b9635b5e38": {
+      "graph": "eee6f5ca239efa752acbf10d7d769cc8c3ce97924779b1b553f7d66cad2c1581",
+      "nodes": 413,
+      "real": 362,
+      "rg": 11.268325805664062,
+      "sha": "1d4e2d00956fc136d7c6619f4dcb3ada61456acae6d41288d924852f40f60875"
+    },
+    "e9977c03b930c0bd782c7a98cbb060843ccf3d141587bb27a093bfd1c27f78f4": {
+      "graph": "70e011b689962c75245e1e67d8dcaff6d31cb5faf0d22ebb46dc2bb776a3be69",
+      "nodes": 447,
+      "real": 392,
+      "rg": 11.256546020507812,
+      "sha": "3349f631f9db6d85d9e90ae003bbac5e14695a02066a2d016c70cee422723254"
+    },
+    "bfb4f6f887b88b83a666cfb13cf6b146f2388ca6c904335adc2f024680b43d9d": {
+      "graph": "a05d94854f666efc94cb9f93f257e16e8564cf0c6a7e6dcbbc14b3b2a709c3a8",
+      "nodes": 447,
+      "real": 390,
+      "rg": 10.856853485107422,
+      "sha": "f3e8cf580e5baf0ee3d0c952a502ab8ac28e0dc198682caef5bf73a1b379d14e"
+    },
+    "ffdd0ad48dae9022f5e0ab80f243757a18439da72820b2381fc14df4a07639f0": {
+      "graph": "22c1ad44c736362fd5c8f943fcc6ff0833aff97d889230bb2d42e55b5d29ecb1",
+      "nodes": 410,
+      "real": 355,
+      "rg": 10.820528030395508,
+      "sha": "c3de1109e2958e000a005248f2bfc97f3e217e14eb159d3a37be25d54c7b9494"
+    },
+    "144d1d35910791b14b792eaff9f1f06bdff4c119a888ff0c8af1613011a24332": {
+      "graph": "75a22cd0d49a842973743b2475c3fc56ef9f6f9fac8872ce6c337816111405c6",
+      "nodes": 348,
+      "real": 301,
+      "rg": 10.030719757080078,
+      "sha": "33057e39c8e4a2a415826cf22c22ba5052cc230323536e95bb1e13bdd5fa17a4"
+    },
+    "81631f4a2c2744213aa4aec938da612bf85b434e72ff0b32293f34d1f5582bb9": {
+      "graph": "5caf7762f98d48d828039ac25d3acbfb5696d60591a13b470bba76ab45877c60",
+      "nodes": 218,
+      "real": 191,
+      "rg": 8.0625,
+      "sha": "edc6709257a70aa842a660b5218f75ed5712aa9d534a2b7e3a93ef6c72feb8d3"
+    },
+    "9f7603d52eeab88c38139fb35c864673c80ac477ff4c4749c8bcba6576c7be9a": {
+      "graph": "d37ceab5b7a7d7dd6c3df5be004db09cd54ef63fe485a577e92fa5c2a24810b8",
+      "nodes": 267,
+      "real": 234,
+      "rg": 9.528852462768555,
+      "sha": "e2ac7f93d0c77c050fa682205e38ed942f1f2073fb6bb607d3bca5584f44becd"
+    },
+    "6f91d86d6deb62c518a8ede1d685fa89b477ca79d5496f4ff0839ce59e3456cb": {
+      "graph": "953c747c1de0f78520a1dc14d48645f0e4b8cba2256833c6f48eac016e509f12",
+      "nodes": 472,
+      "real": 409,
+      "rg": 10.85470199584961,
+      "sha": "50f1592558113ad895289f8a4acd216835ffcf57c560a66469f0b55f9c273756"
+    },
+    "bcbdddaec4b1451ee17f679b5b29170006af98897e12d50cf769f17ba640965a": {
+      "graph": "22fa521b7c9a26152b2eb8c579ddd460c1f43aa14e6adb14c7b41db999e84e63",
+      "nodes": 397,
+      "real": 341,
+      "rg": 11.270292282104492,
+      "sha": "22ca0c67811b1c209929e83136c3b720a7d23bd6d9a7bb2eff20fc6d23c58f6c"
+    },
+    "c9f9853b338856301adb446470e01256939d2052121fa1e68482bf3764532427": {
+      "graph": "24d73f022bb890839662cc208fbb7af11e91c4c15b659c6a46c3a25beca9688c",
+      "nodes": 402,
+      "real": 350,
+      "rg": 11.120625495910645,
+      "sha": "bf67f82dca06f3aabe6a1bb4051f080e9c8344dfa01fc7768ac8048fc1178fd5"
+    },
+    "4e509c712394047231597e6f1ae473a79c2315cd7649f5ef30b57c5ea1e8d645": {
+      "graph": "71d05add28c401b0b3364f4cdc1313ad97cd0d091063ec119260b3d77f9d7cca",
+      "nodes": 439,
+      "real": 384,
+      "rg": 10.752535820007324,
+      "sha": "6ada636253315afb23f50d49e3e5747550064751b748d95e7814111ee89f1300"
+    },
+    "249424c6a64c952e02dc79d0a631b6a5607ac12857b9d6781dc6f42088b53da3": {
+      "graph": "c8228abea2eb10ec8159f02790d79643368701d15ed7f6209a8796582b05c498",
+      "nodes": 223,
+      "real": 196,
+      "rg": 10.242660522460938,
+      "sha": "a335dee69aaf164681292cbcb5ab53dbfaf9d4b092d45e676a8e53fc09c2fccf"
+    },
+    "7d569a6b16611926a751f39e38f8418f102e9f59ffeca105fe887d8cad7738a4": {
+      "graph": "6ae3727fe66c2ea06ae54f6c8a6144bf4d57b54636975ba87072229757480cb7",
+      "nodes": 389,
+      "real": 339,
+      "rg": 10.695423126220703,
+      "sha": "67796d6dbf76d03fe07e16d288e71278291ee8e41fbe504aa8f884a30f01bae7"
+    },
+    "ce32659c1009dcde2fc9e83f95db638d954e34648cf608a0098bfc8ec70e688b": {
+      "graph": "85f64623dca2d49e1b11adbc16adbb8bfdf964a0dc0f3e981cd9d3aa949072a6",
+      "nodes": 584,
+      "real": 515,
+      "rg": 12.071742057800293,
+      "sha": "d618261136351bf47cde19212508385a859edf8eef05e81853339b47ddc21514"
+    },
+    "7bd45e011f55e02bff0dd1eafa029e1ebfeaaf000749a2c565335038f17f14d2": {
+      "graph": "1047423de56fc746d42fa45ae79a4c4d380d0aa3bf6bb19ec8304a3b27ab8df6",
+      "nodes": 378,
+      "real": 335,
+      "rg": 10.090408325195312,
+      "sha": "d60cc68cfd7fac9c440a1ec7015a1209a078b9629a5bb5744cbb73f6fe1354a6"
+    },
+    "f6edc91a435f7b4003a2e6490a8e00534bf5126295bcf5a038b601054cd35e7b": {
+      "graph": "79aef2d5b3cc90e48151e2e6815e2e65f83e049d73e98869cafc5d7e520776d8",
+      "nodes": 389,
+      "real": 340,
+      "rg": 10.462986946105957,
+      "sha": "60dbfe0dbf944ac7523fdabeee102c1b3b07fc28d5725c9e5afe00a644884f32"
+    },
+    "0e351338cb9eed087a11b7df62804dadb289b03811bf68f3744f5eac103b3b78": {
+      "graph": "87aba7a77bb295b41efbe5997d5156d436611f1b6a32e81a10f19627f7d08834",
+      "nodes": 316,
+      "real": 272,
+      "rg": 9.964696884155273,
+      "sha": "949c2d6df31a241b76d46f66d2a8e02907538220543bbe11315328a6930171e0"
+    },
+    "baaef1fa6f07d2fd8dfd3ea6783d64ab41c15ceb4c1b2b588688371907a70b16": {
+      "graph": "a9737c0508349954f1081d4520bc5d6a37b5fdb2ace5aa136d7335d1093bfdb9",
+      "nodes": 482,
+      "real": 422,
+      "rg": 11.360888481140137,
+      "sha": "1e87aec2700d9e9ee0d7a7c7712f628560b16b86a8005988a421ee682bec994c"
+    },
+    "b066fb93311d15ce5c60ea1678c0f230c840fbfd06e8d7282e6873b81ab65dab": {
+      "graph": "752f5195a3685d51c591e90765dcf4085554a52baea89c1014d3929b22de2ff9",
+      "nodes": 413,
+      "real": 362,
+      "rg": 10.84907341003418,
+      "sha": "700dddf717236b2ecc807ba320069296dcae0d76cd68e1e480865ed4bc959385"
+    },
+    "8a8538dc6d53314cc9aa098aa2e181d18ff58223cf0214220f797d396cd4f258": {
+      "graph": "c01cde1a9063f2be379de43149df5669f3bd471cac08eee1c486352cee6701be",
+      "nodes": 224,
+      "real": 193,
+      "rg": 9.55385684967041,
+      "sha": "d92e079b116660dd1a37b63bf1e32b748c86a9e9b088ef8cb5e74bd5a2bc769e"
+    },
+    "51ffe39bc1062ce57241eec4109b6770ad58a59b8091be7de291ed10731ef2a3": {
+      "graph": "17cc8753d24e0c88e4fc82d57e9606e2dd5f427bbda0ccb0881b5fafcc783902",
+      "nodes": 311,
+      "real": 271,
+      "rg": 10.00169563293457,
+      "sha": "8e99ce75e478aa0e03b3bce339fde0e0f02c1b9a7366a6a69449b387427ef433"
+    },
+    "cd584cc216c22ffd51c81291217fdbc97d419d99ce48102114e4c67fa53e5102": {
+      "graph": "28d3ca12064ec0929cda539625201fa14abb98dcff86c7c9123dd066efb8c4dd",
+      "nodes": 367,
+      "real": 317,
+      "rg": 10.667081832885742,
+      "sha": "38243578b4b4176093f815268ffb3436ac26af7accd8e17c19df47b74cfbb7a6"
+    },
+    "37c3582b079ba200a202fd74635946eee26d54c684c240fc1c93237dc52f2cdf": {
+      "graph": "754e76e4b0acf98d8518b8f2f9f3943276103fba819431463eede0b0939378c0",
+      "nodes": 465,
+      "real": 405,
+      "rg": 11.930432319641113,
+      "sha": "a17da37e7f9127d0c795fb9cb453fcec7e1b18a4a343013914594cc20d5194ae"
+    },
+    "8c109b076fc16a3608318007f050d440767ef25a720aba8b402bcce21376d734": {
+      "graph": "f5b0d06aee43e54a45b4ec55f18d48473a9f8f0aaebe6a7bc1751c5c38967c15",
+      "nodes": 355,
+      "real": 308,
+      "rg": 10.683805465698242,
+      "sha": "bf458256ac4ea55124283ddec9f2433304d6c0610b93e120445afe088dd35a33"
+    },
+    "f0ea7b82ae0150c8ff26c476fb0f03f16a8a271ac7065ef5e2aaca8d9a4e3814": {
+      "graph": "fdd53f648b14869a5d268e919b796b77c1b77c77b24a6ed9890678f0b461c543",
+      "nodes": 341,
+      "real": 299,
+      "rg": 10.81899356842041,
+      "sha": "cd29c300a6be25b6d403e635dde6177bb98f6455ce51e7e73f15dc510e6cad71"
+    },
+    "c0074db7580fe6bcebdf62e321e05f2fdf406cd4a5aac16c488e96b1a43b63c2": {
+      "graph": "83d0262d385e6c0ed05ac2471f0fa1f33aff18e654d5519528af79535c201b9f",
+      "nodes": 272,
+      "real": 239,
+      "rg": 9.141255378723145,
+      "sha": "636f1ffe42f890f8c154723f8d86df655e99a5ba156242c85cc5538bd6219c04"
+    },
+    "44f8aafc46a436fa2b0bef4739a922ae967f2d70726a5293659bceb634a62418": {
+      "graph": "69151577cfafec96ab4b33e92ec381830415b319817776161cd85ac46442d6ef",
+      "nodes": 389,
+      "real": 336,
+      "rg": 9.96109676361084,
+      "sha": "8e447083610ef0245982318757a6a76ce6780c3373a1bc364cc934a8681a44a4"
+    },
+    "e4582d8c39bcd0c6c3afd96a50672b5b9fac6b703f2ee5ef6f6a452414abfab1": {
+      "graph": "351fc8c17775b7b9fb9afd0fbc64eaf96aba1d6f9d18da362fcb622c77407d72",
+      "nodes": 442,
+      "real": 388,
+      "rg": 10.807567596435547,
+      "sha": "fa104bcc2548564422b987b6c032c63de22079128901eb87db0124dc14c09aa2"
+    },
+    "c5fa41c69a8941ffe01e457dd8365a49aff814185e6642ac2988ec9142fc20fb": {
+      "graph": "47ee759b52e183a0b9b55451acef346ea61fe7f4987ed1f6c8f616f77217e949",
+      "nodes": 358,
+      "real": 311,
+      "rg": 10.701163291931152,
+      "sha": "4aa4e7b1d4c8c0b68a45ce2d0b41faab77acb76baf631e77a338b01479fe2983"
+    },
+    "46ed96681402eb42166f370a078ce43b7c62aa3f8c4f6f3e557919f8b40435e5": {
+      "graph": "ecaf1e04dd9f039b3ac168a3b9460452db3af86d0b880a33524599dfe75d8763",
+      "nodes": 153,
+      "real": 132,
+      "rg": 8.979251861572266,
+      "sha": "371522451ceac27989ba81c1ffe448edc3d6b805be701226986e6337304e34f7"
+    },
+    "1acfe95bdf7723e9685c3049a551d7bb8408ca2d1d5f0f4487b8cbc25f56c214": {
+      "graph": "54dc86c1c5e395c36507638da003c8d214a90c867bbb9e235e694e3198ae573f",
+      "nodes": 421,
+      "real": 371,
+      "rg": 10.42713451385498,
+      "sha": "0e2ccd0cfe6a3295d5c54cd8aba0e773dffaef0243b38c748a027ae0c106d6f4"
+    },
+    "8aa7a3ff2f888de844e703b3c3cbaeff77ef85ad6b9a1a962b9d256b56fd6a7e": {
+      "graph": "79553feae10a7c860c293ca4f643af49f3d3386bc09c0eb519a7bdb4a6f4da6d",
+      "nodes": 365,
+      "real": 315,
+      "rg": 9.888383865356445,
+      "sha": "61cd9e64468eb89434a9f060d0fabc72e38b3a9490d4eb60738b5ccb0206c0ff"
+    },
+    "c30feb98f01b19c32edfe17a8225cc97673387187be6eb60137a3322e873d42d": {
+      "graph": "baeb554b561feabba030b3ae4cce1c09b949c5a7dbe9fa1c5d41e801d3b234b4",
+      "nodes": 379,
+      "real": 331,
+      "rg": 11.169417381286621,
+      "sha": "2d3af3e959f75f8766d50f0f623460f292c9e8553add148ae1cf4454f0fa91f1"
+    },
+    "39233e76f3bbeb5f64e287ba716785712eff18e58145e2d6c265c085bb37e46f": {
+      "graph": "df8d01464a524dd850cebdbd100e007fcf069386be342c53b052c9b92524ff5b",
+      "nodes": 472,
+      "real": 413,
+      "rg": 10.57372760772705,
+      "sha": "e7f06e3036ed74aa1da1a79b7bc61e19a3313f3e3daf8da71ce888931e31bf9a"
+    },
+    "cf3c70f378e6600c1f95de4ce8306a84f5f729fe9a49d7c26cda52d86324b3e9": {
+      "graph": "7c70baa9ae6ce446c4bfda8f42cdf0d352d31dcfb40a3669f6ea5c05516a6b7b",
+      "nodes": 208,
+      "real": 184,
+      "rg": 8.579133033752441,
+      "sha": "8430658100e03f549dc44788443852b9ff50db59bb7eff111f5d537fa23704d2"
+    },
+    "a6d3623e53a91e5a7a123ea1201f841b037d95452725f71a657673feea4e7485": {
+      "graph": "2ede062ddfc3f0f2f837aae29587e4902c23c058063db58c12c3b165dadd4784",
+      "nodes": 506,
+      "real": 436,
+      "rg": 11.322773933410645,
+      "sha": "5cc03daf6a6f63264ed1dc7ced205c03b909954a2f1d8fb4f67d77a0b9a07e3d"
+    },
+    "1493ca0e4bb5559937d91de775ad78af26ac6e349b7961eafa42cb607250ae4d": {
+      "graph": "9ddd06a3ac079ae52f936547bd5507fee1f15fb565286f3b76b7408835a5a359",
+      "nodes": 333,
+      "real": 292,
+      "rg": 10.173884391784668,
+      "sha": "14058ff0b5bc260daab594c599b28cb4be2543f811199b9a9b853246f0489a81"
+    },
+    "a6a938315d432744f43e5a6d9e1297b33f09d82b161385537c56962baf59a3fe": {
+      "graph": "1f2d3c950628c88dafee090480c21df4f5a7855455b0e526f387e95e8f6b9228",
+      "nodes": 310,
+      "real": 268,
+      "rg": 9.868194580078125,
+      "sha": "077ab56c8ab97b96f47dc175216a5d94116fcc8c5f1fb31f550fb1375e961730"
+    },
+    "fe272d295514925b9ff8991edaba7673db4829404066b49db048bc02e7a4ba72": {
+      "graph": "ab31262a12153d9e454f1af91e6d39b177b82323bd859fe66f1986228d0ccd7d",
+      "nodes": 290,
+      "real": 252,
+      "rg": 9.640982627868652,
+      "sha": "391ca085fd8581950960a570f93435af7c1f90dce81bae0e08fe4debd4f838ba"
+    },
+    "a35e1f9152f21cc4a53640c84065b01c6af1ebe922a24c42546a7794ca477a16": {
+      "graph": "627eb42f544b7436715062cca6fef8a63b6b8808f22e525b7694b3095189a724",
+      "nodes": 359,
+      "real": 315,
+      "rg": 10.733071327209473,
+      "sha": "184fad847d790ed368c8bb96f8fbc2cd2c685b5ddabfa6bb487a36444f807804"
+    },
+    "7b5014dc067d4095c275586d98365375f9cf0ebf2189646eb64bb07363be9c91": {
+      "graph": "cffad4304abb056a263de0dde07b8af070c8c7fa7337cc9d59bd65f0dd12ff83",
+      "nodes": 599,
+      "real": 524,
+      "rg": 11.771553039550781,
+      "sha": "b09493b898575791b63960d3d74499a04215e0647222c4b5e34a8bd227d77eae"
+    },
+    "392b991ebc5dbe8023e076275e7a704830f6d345e1a5576529932b0a07ddfef7": {
+      "graph": "7cc9693720dfe4809b0cdc57f0b60204f6798bd0991b73bee02400653c9f45c3",
+      "nodes": 201,
+      "real": 174,
+      "rg": 8.86154556274414,
+      "sha": "69b8ab7398d514cb5d92a7940d31b532c25f69419473167e36bde6472cb2f50d"
+    },
+    "5c7377cf6eacb31ee74d99cbd28c7cb25456a379ffe4ffc2d4d024c0de37d73b": {
+      "graph": "b46de6de68c41cb5cca25a942d6f2b451151a1debbde6df352a56acda7df7477",
+      "nodes": 430,
+      "real": 371,
+      "rg": 11.53538990020752,
+      "sha": "6939e9b1e7c4d258bb51175e1806d5a3767a3b87b4bbad5cc1fd7c3943973662"
+    },
+    "1bcf37c2d2b53d07ffbd4e4767333596c56a407fb0569f4ba7cbeed0e24260ee": {
+      "graph": "57d45e0a2de97d2a71f38685dea4cd24c75894d9d0e99545c6a8df2fa0b0a510",
+      "nodes": 386,
+      "real": 337,
+      "rg": 11.035457611083984,
+      "sha": "581e658b0dfb70e239819613a63092982233a1b413e60f831e3d901c55514682"
+    },
+    "452e2c06b49b89715ef76e36aae22dd2dca62a3a8191cd3e20385a0b73ec2bc1": {
+      "graph": "37b36f842b21cd637b551e50340294ade613593bcf7d01ce846db7c7a4fd99f3",
+      "nodes": 417,
+      "real": 367,
+      "rg": 12.071115493774414,
+      "sha": "07528ee38bc1afedfd4836f4c34da17407fcc05eca47c10c5235107f299aa0af"
+    },
+    "8b92ae054b24a1c63bac1493ca3d2cb8a64b5a20ecc57c406f6fadafa2ac4a2a": {
+      "graph": "2457f6d17515d9e4998d56ec9723c88b57bbb859b918452235457d829e329efa",
+      "nodes": 432,
+      "real": 380,
+      "rg": 12.000630378723145,
+      "sha": "58cadca35d1821ac6012cba4975a715e7117126094ee62220b2cdbd46b05793d"
+    },
+    "619b9a2f14d6e12fa921bf457da048d614964a9a1f3f9efca624879058712d09": {
+      "graph": "41bdb1302d4b22af44eb52f803d37a891ab7dcfbf27d247095d65b107d5bf02f",
+      "nodes": 264,
+      "real": 232,
+      "rg": 9.712845802307129,
+      "sha": "3d552cae0b8cb6f81b91b8b4381272855851a05b32c04e284d6e4f366fb214e0"
+    },
+    "95f7ff1da1825d9c4acea44e02aa0cbf31d4036e6cf9b62505349e524a9c853e": {
+      "graph": "9f7bec5589bd8f01e70c2650a3f4cfdee2ebb2a7612c75a20653a64d16f0a5ed",
+      "nodes": 247,
+      "real": 216,
+      "rg": 9.472962379455566,
+      "sha": "f38387c8f60dde8fe0cd6d9a58e8259562135c72ff0f7b54c51e590fc1400b13"
+    },
+    "63ee38509c91bee5991c680601a04cd6c6f8b10b6aa65877da9873ed06192017": {
+      "graph": "3bf6e52cacd7ddfbd0fcb05ef9d77a51759b33337169bcb38f870b6773a5f02f",
+      "nodes": 398,
+      "real": 351,
+      "rg": 11.64967155456543,
+      "sha": "47491c7d4173de19efbad9544b55a0dc826006a428b73bb2f608e9239c78ad26"
+    },
+    "a0d5d934bc16b29213281fcac8d6cd6ef89d49520999e3c83feef1e9ae32c5ee": {
+      "graph": "c3f1cf21fd4e8fc466fdf7f7cee640d0fd4264523de46f48be49765d3148f25c",
+      "nodes": 373,
+      "real": 323,
+      "rg": 10.373666763305664,
+      "sha": "8a421d6cea6949f1470d942b14f4c2952c815a4e9c5578e8e3d394f1e2136392"
+    },
+    "751f3d91fe8682f65be1037376414d537324bc66ccdd76737f835b9acbad8fc1": {
+      "graph": "3b925e168e9929dafa21d35331ddf5af9ab122e2e04dfed91e6aefe38d039301",
+      "nodes": 521,
+      "real": 453,
+      "rg": 11.404984474182129,
+      "sha": "d50571685982fd4dd46ad41b17d975f84b726d6c2016a63340970addeb0e88e7"
+    },
+    "3e44b02a8e719b8830bd5b0495c313e459bd6aba65683c5efa2ef0b18e1ece18": {
+      "graph": "0bc50add2ae47e2f429996a2c43dc343b8d65bba705660b287c36a3820053941",
+      "nodes": 573,
+      "real": 505,
+      "rg": 11.504586219787598,
+      "sha": "7ceb6fe810e06f383df506730808a58633f64d5ad646967b2e9f1b90da2de16f"
+    },
+    "c113eb2a2f7dc82684de547e6879c9452ccdc2bceb55ea3882a96840a79234fe": {
+      "graph": "b6075be405c8882fc5336c2535782efa104652307266a32ed5697c8355815393",
+      "nodes": 146,
+      "real": 127,
+      "rg": 8.633200645446777,
+      "sha": "98ccf76b5b9e35869a9dd9271386329ce0aeb5316dfa003d690a6f23b16549a0"
+    },
+    "d31152e6eeacc08389e9be7592a8bc419baff9032fb95bc0c31ad265f24a4558": {
+      "graph": "7e3eca2b71159604aedf218a1c2cea7d646a25f3ae94adea02d92fe1386c9eff",
+      "nodes": 351,
+      "real": 308,
+      "rg": 9.981765747070312,
+      "sha": "0bf9981c4646ddce25729491acd79a651b46902a9b83b7f810cfde46d9028bae"
+    },
+    "5c9eb75101d05a42154460d768b49bee301f032218ad70857daabf8fb1f9fc98": {
+      "graph": "4fbc21eadd38db86f45d592181f02f342ffa324af87a06da090fd39fe7e81f0e",
+      "nodes": 236,
+      "real": 204,
+      "rg": 9.754876136779785,
+      "sha": "272148c9e9cdbe301188c4c65def899580dce67abe7102345ff92fa24ab682a9"
+    },
+    "a3ed833b993a587752839ab6f26d81d282046250fee1bca06f03698543c1090a": {
+      "graph": "292be1cf365e824046c769612ce1f7cfaaceaea5af64fcd760883b59029ac7fa",
+      "nodes": 345,
+      "real": 296,
+      "rg": 9.901806831359863,
+      "sha": "0ea86364e04221b748f9bf27c4199eedd73f29c45ffabdcb2cf9afb35b19750a"
+    },
+    "5483134e9d6e46ff44af2c6276c25cad432ee56068ac4e5a3e1239ca5af8c6d1": {
+      "graph": "9e966bdb3af93720bd9815053a0705e9de72f613ba165709d9d7bb9257e4c20e",
+      "nodes": 272,
+      "real": 232,
+      "rg": 9.767341613769531,
+      "sha": "a609a37ed9430a87a25e9d472097e70f2f75af7e4b7eca25a4e63529319713c9"
+    },
+    "7cef2e45b3461437da28b334076003f2904335fd1b0651e4f85221d3d7ece711": {
+      "graph": "c6bb0b5c1ab133bb72db4775a84e91845ff498479179a55bdea5d56883464937",
+      "nodes": 270,
+      "real": 231,
+      "rg": 9.34897232055664,
+      "sha": "fc1a545f896f4ef130859725d419f126df1e387369ca553b40c9e68295f91c4d"
+    },
+    "a983655e1b1672538c829ea21192c34eff8068074a0537f6d9b68a0b910f165d": {
+      "graph": "f362527b13de959909a33b23fdef329044aeaa71cd8a781eb9dbc19754f6f72a",
+      "nodes": 312,
+      "real": 269,
+      "rg": 10.874491691589355,
+      "sha": "96239c48ec1a1db773b06022b2be05f28496c2f50c4b2f16caef006ee2cbcaea"
+    },
+    "1f224d31ac42d5ec4d63b7cf7e65ab061dc5ec9ae2168fae6f4379fbe3bddffb": {
+      "graph": "2e666e615d818da9ba7e3b854d732506b16d031d0300dc5289ac7567a390cd9c",
+      "nodes": 401,
+      "real": 348,
+      "rg": 11.077274322509766,
+      "sha": "7609fe19c2b56c5c08bfbdb6343ff158c3b236ec27ff88b87e6c36fcc75534c2"
+    },
+    "13cbac85a6d3516e8f1677c8e613b8d34ece6af0cc131127243f73258c364e32": {
+      "graph": "1d254caad823a443682dc23a74b282cfd5ff3a30198345e4740aba2b9fa19210",
+      "nodes": 281,
+      "real": 245,
+      "rg": 9.303572654724121,
+      "sha": "314926059f0ab24b4ac9680f584d6f63a9998b672a33a24487cd3de9e86560a1"
+    },
+    "a0f63052da26f8da96d359b5716f16b831bc1d65be4b0ed826e6de5434f1863e": {
+      "graph": "79e25fcf9eec796c036f6c4f411d4da1a4f4360205d6b75a343cf56ff172479b",
+      "nodes": 616,
+      "real": 538,
+      "rg": 12.555868148803711,
+      "sha": "da7db7c148e02560f52cf648585f206a38f32eb8bf058a75427369afd05694ab"
+    },
+    "7f99dd72c0577d1775dd9c9da25dddaa5193ba8ce65da1dfe70320d5556b3b88": {
+      "graph": "4c1777ab837f7a97927574ff9ec3ec25aa40f2d4b18ba17d33b2977decb28c9f",
+      "nodes": 161,
+      "real": 138,
+      "rg": 7.824463367462158,
+      "sha": "c1cba5668b81ce865b275ef40431feaa11619bb753e7175d9e084e88f1d70515"
+    },
+    "466711b63e966f9692535beaa8971f0a5349204fa4b44e19644b1a1417e636c2": {
+      "graph": "8ace8de5961c94c24cde6f6c840ac99c08fb0aeff93fc4a647eb857dc248131e",
+      "nodes": 484,
+      "real": 421,
+      "rg": 11.397998809814453,
+      "sha": "eeda614091087ff44a54780905d3fead4941fdf221b53f359b056cb7ba8cffbc"
+    },
+    "b1cab0d5b1e2b51f1341b14429a1e024d55bb4b48a062cdbd9d9930e5cc1fa66": {
+      "graph": "34afb42b95e58736d62a9496b25058eeffd9adb3ea19f5c2a05fc4b8594c42f3",
+      "nodes": 366,
+      "real": 318,
+      "rg": 10.516383171081543,
+      "sha": "b19e8b8e224a1cacb39cb2528e182d87c557302bc1451c31b80c6a32e46781e3"
+    },
+    "c042d450bcbd38c0da36f5e0b12075df3e580090ae2b8c77a09148cb29b0b327": {
+      "graph": "f6839969b024be609e81b9225fba7c562065ed9d9a5b5ea85b0d58a249d2d434",
+      "nodes": 326,
+      "real": 281,
+      "rg": 10.255407333374023,
+      "sha": "8e1134b419e06c69c50eb9cf1836011cbac982703b41f704ebd8dc5c5bca9be9"
+    },
+    "1328c8ff4b3a82d7af63684e1dfdf078602c7783c245f44db2c172e0fd09cf30": {
+      "graph": "7b3391759c549465696a9419c2196b65088dba98437f1936aa69cf1854b490af",
+      "nodes": 430,
+      "real": 374,
+      "rg": 10.855252265930176,
+      "sha": "cf7a723a358a21d995295ca95445db25ea6c177139c8254f05f1aea55d8a0dfb"
+    },
+    "6fcce140a023c0ddaf2676efe280eaed6511f854244c90dc9d3eaa1b5f92ca13": {
+      "graph": "5eb92a8973a4725e11235f0d748f4cb3c0a0d029ca7ff6a559765af08fdacb54",
+      "nodes": 396,
+      "real": 345,
+      "rg": 10.865519523620605,
+      "sha": "3c2978f710e3d449dff0574cfd25c858ea17fd71f99b6c0362b0236d9c2b4dc6"
+    },
+    "cad23f373ecf975c736121e7172dc59bd9f400dd7eca3d46c724794e177b10ae": {
+      "graph": "3941aae33e213259bac8b213cf373015d06e35f5d83f2792c61c3469170dd8fb",
+      "nodes": 278,
+      "real": 246,
+      "rg": 9.412549018859863,
+      "sha": "11cc40b25c5903cc4495bb09009d47ac90cf29abcc824fe1dbebd139257ce48e"
+    },
+    "7175140c1af70f4e2fea9004a6dfe82b2c82fcbd639678bc8257a88451b326c6": {
+      "graph": "729baf64f672b5adb151b85ec36cd3f2d2e5bd5c54957114a7b7eb9f625fef1e",
+      "nodes": 220,
+      "real": 193,
+      "rg": 9.682374000549316,
+      "sha": "db34830c086a18ddb8e2714e86a1d226dd24867f264154aea56614c2946ec7d7"
+    },
+    "9c1eab9f9e2fd93223c6ee9ff86f919c73d35dde0854af56b6a9c35819369267": {
+      "graph": "88669318627278742bc3e874651a383debf1a2bc4e448d1269d88d9d7ad83de6",
+      "nodes": 371,
+      "real": 326,
+      "rg": 10.69381046295166,
+      "sha": "d0e786b295b520715ee8cd609bf84965f73627913ad247737f970971df34e3f8"
+    },
+    "6a9c979337542cf0a979035049c28c9ee4be96a34326be92a91f6df433c13643": {
+      "graph": "00df19208e83ee6a2ba7098df8bd508c142d07bb9dd987128e6c14605bd7eabc",
+      "nodes": 585,
+      "real": 515,
+      "rg": 12.43112564086914,
+      "sha": "4808afa887afa3139c9bf79b74d193e29cdc12e688da9a693d250459e8ca0e3c"
+    },
+    "45636f970736adbe009da664c2f31537b9d8480bed9a53e95d30d8c0e54d4354": {
+      "graph": "6de667d5c0775c4578f12ea21272c90303f1e3b6275fafb6f26f509cb493e6a6",
+      "nodes": 654,
+      "real": 577,
+      "rg": 12.971148490905762,
+      "sha": "6022c01ddd10f0e5829c3c5ba8b1254c329fa585403644fa844628e14aafd0d2"
+    },
+    "ec99a67ebbbfed89655d819aae5fbdd1de56648ffbac4b42a3e436564ce3827c": {
+      "graph": "5dbf0cc745ca626724eba418246bc5ffbc41656550450336a8d03aabab123e71",
+      "nodes": 339,
+      "real": 293,
+      "rg": 10.17198657989502,
+      "sha": "e5dd06bd7726366c833b398c531e675cc6a3b7003f0ccd32ee6625322f267a53"
+    },
+    "3869a3438d73bd6b994fde7c689c6402b2593d55d559fa98f3e650115b99241e": {
+      "graph": "53f1c363e021475493b5ce4d9d6114c5ababc556d5df1514a140ebfabde33280",
+      "nodes": 474,
+      "real": 410,
+      "rg": 11.880773544311523,
+      "sha": "e67160721202291e1a6386c5d3bb5fc48930e460842c3add3dc9e69b1b0ef9e6"
+    },
+    "758386579a57587641e19e6fd09cf94e001a7baeddd2452616fddbb38c72ca58": {
+      "graph": "6c6bbbea6329c57deb769c5016c256c03974981c54b1ab9bf744550a20c6807c",
+      "nodes": 357,
+      "real": 307,
+      "rg": 10.289140701293945,
+      "sha": "ff9644f2223804e7b0e73dcb3009a02aff5b32e81616336b2ab6605401e61703"
+    },
+    "dc7655e23ea722ab2eab379a50c848713109043009c571bbb6659df5c4e80200": {
+      "graph": "0b2fe4d743d40d0733b4ce8651fb11a58b61e5b3f8654ba83d8af098fd98dd38",
+      "nodes": 512,
+      "real": 450,
+      "rg": 11.163558959960938,
+      "sha": "fa3370d604226a8cab6905f257103ac827a2f21784eef271042aefaad102dc90"
+    },
+    "e867b67fde26c5a2d64e6b161fd2a85e142171dcca87220c941898c996469907": {
+      "graph": "4a119187e59d4fb40900b9eb362b61093a610caef8a567f3e9262830f1ac197d",
+      "nodes": 392,
+      "real": 342,
+      "rg": 10.425729751586914,
+      "sha": "6eb8385a2cd996fa8036706a42b1778f7c46614a7ca42f231aec0aac098dc0bf"
+    },
+    "e49f9d8cd00b1ef2ffd24f9abfddfb07f65a2a2face9cfaea5a60b8db62c94e7": {
+      "graph": "88cecad5522ecc86b3d90fbe9ad7e7001195cc3eb1d108501b41e00571fd8c43",
+      "nodes": 287,
+      "real": 251,
+      "rg": 9.496282577514648,
+      "sha": "6f0056575b2289a09de1a5bcc1f65530f259404382a8be3e1ee9b4990aa70f51"
+    },
+    "1f265a7859506c1a3a3c6e10b41ef2a7c9300b8d0bc52e93a0f57493213a17fc": {
+      "graph": "7b098622d024d13d4b02196e00dfbe338c7b6a446c32600330a95c7745272e15",
+      "nodes": 350,
+      "real": 302,
+      "rg": 10.237510681152344,
+      "sha": "36f86f5880dba077aa7dd66176052a6487b5464dc3f9bf288f383e1bc6eb1bb4"
+    },
+    "b8111841d3c36a6ce653dffedeb20491e469615b1c7d0942b928f8b41c5bc4da": {
+      "graph": "fdaf48baa8423cbb4bc995393f9ccbfd10121b51b4c4479043b80379b1357a9a",
+      "nodes": 300,
+      "real": 264,
+      "rg": 9.533286094665527,
+      "sha": "2e98b2cdf77204ede317b6202239a777653d25713c426a6512cb6ebcf2c19c15"
+    },
+    "94343a585724037d28eece086a6ec9f9a7cc47b0ce8a225ec7fcbcfe30c17407": {
+      "graph": "63fd7f67dc701848b9c98efd5e352f19558c1fd6b5e64dbbbaf99c2e531f04ef",
+      "nodes": 185,
+      "real": 162,
+      "rg": 8.128808975219727,
+      "sha": "40ec7a7f1bd2d95ee41eb8166fd73645ede2fc497359148fb5a2d951eced4830"
+    },
+    "368ceb8f916ff36471aeda694877e5afafd361a9b9af096ea43a14c7e4dab680": {
+      "graph": "cf706bdd9c569954b4cb67c387e19598e7784900ed689eff560416725ba037cf",
+      "nodes": 331,
+      "real": 291,
+      "rg": 9.822264671325684,
+      "sha": "2a6cb7c06df0c08214397516994c89c10fa70673f7eebc8c9fe21fd6c618616d"
+    },
+    "392e2a4e10f99c7af82e8d38e2a148c444e2e384a528ec33f7a909f38023884c": {
+      "graph": "d381b22048fc970991756d1da9356cea1c26d6e9ca3ae9a9603f689cc4196205",
+      "nodes": 545,
+      "real": 478,
+      "rg": 12.21888542175293,
+      "sha": "2e688ae99f52e3f83c9a88ff6887b8773f7339236db4c4c8e4008c3d9b4ba671"
+    },
+    "5c9bed600541ca40cdb66cbf2efe6857daf266ff2f23df7e00b18da7833b48da": {
+      "graph": "6dbddc6fdd876d82bace9a3b4c0c5d8cbc7ed2ff6d500c0818d631910b6abc75",
+      "nodes": 444,
+      "real": 387,
+      "rg": 11.843612670898438,
+      "sha": "d30c97761efdb26bf1b27cfac93b220198d19e6afddcfac52cb5395f8343f7ba"
+    },
+    "3fd0c504ca260bc8c1330ac29fbd39bdc599aee3f048d1351ecbe8eaa65cad01": {
+      "graph": "e1b2b4ec56866d7990fef8f1b984ca5ff4d950d48fc69270f6ecbce88b03b746",
+      "nodes": 234,
+      "real": 202,
+      "rg": 8.51041316986084,
+      "sha": "061388af1487cb0553fdcb814106d608b6a2c21b9682413d50a423675c2f2123"
+    },
+    "8179d804d6378b50d09e97f1360fee069b4baf9d9a0c2749216b487f2c1f997b": {
+      "graph": "d647472200487f5db35c2af597e625b5f66132c24c46171345bcc5aeae6f23d0",
+      "nodes": 373,
+      "real": 319,
+      "rg": 10.062677383422852,
+      "sha": "a110a28e631c3dd239be8e056eeb8154b45b45cb21754aeab370cdec2769c32f"
+    },
+    "d43b052c33d083a206d1d3aa70ccf8eacad5c01004dac4a39975f3d4882b6d54": {
+      "graph": "efb285df8e1f5239deb4f3b078779fb1cea3046f6e77a77e5daf21357ec0bad8",
+      "nodes": 295,
+      "real": 255,
+      "rg": 9.046757698059082,
+      "sha": "1f2040050d6fc27737cd19c55346186a385c20e703cd71b3bd4cdce21759adcc"
+    },
+    "45406f59254e5a3c4b0ea9da001cb5b55dd2972b378b6416bbdaa8d4aa2cff0c": {
+      "graph": "2bdd388f1a75e8c4f61027030d35039ca7b958f71a7d08cd5965e9c36a9f65a9",
+      "nodes": 330,
+      "real": 291,
+      "rg": 10.064255714416504,
+      "sha": "6cbf652f30c2afdf6899d8f9d65df0af2aa0d08b50aab9ceb23094129f227910"
+    },
+    "99e4ca53c0f0b1cc2de7971a72c870ac64c1af798494abacee3c5c7348d32520": {
+      "graph": "f3bead63b218bd35bfcbd39ac9965bc800247541c465fb4b15c453fc08158262",
+      "nodes": 401,
+      "real": 349,
+      "rg": 10.467702865600586,
+      "sha": "b3ee662d309f9135273ecce42a88da11b8c9193ca2ddbf4e6360f80b08120707"
+    },
+    "9c1fbe663acea9ef52f4757d650a1409a106f7646c1a62788d104381c5a4e041": {
+      "graph": "d93b64b75b77ecd7d99d37d428e9b3f2bcfcc29890628f8b92186b2053f7c9e2",
+      "nodes": 351,
+      "real": 308,
+      "rg": 9.701563835144043,
+      "sha": "3d4f1a5d9b6e2f22e061916ad1fad9d1c9a4cfcddb8642bf0ad36b53ffc08643"
+    }
+  },
+  "feature": "FP32 [:,0:128], protein4 t=1, sha-derived frame",
+  "after": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d"
+}

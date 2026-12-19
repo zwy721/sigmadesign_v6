@@ -1,0 +1,14 @@
+{
+  "status": "BLOCKED",
+  "stage": "GPU-coordinator",
+  "time": "2026-12-19T17:46:00+08:00",
+  "kind": "Blocked",
+  "detail": "busy GPU 3",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_4a_pocket_proposer/code/base4.py\", line 46, in execute\n    fn()\n  File \"$V6/runs/v6_5_official100_denovo/code/launch5.py\", line 80, in run\n    devices('1-generation')\n  File \"$V6/runs/v6_5_official100_denovo/code/launch5.py\", line 22, in devices\n    if x['used_MiB']>=1024 or x['util_percent']>=10:raise Blocked('busy GPU '+k)\n                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nbase4.Blocked: busy GPU 3\n",
+  "previous": {
+    "status": "RUNNING",
+    "stage": "0-protein",
+    "time": "2026-12-19T17:45:50+08:00",
+    "message": "主进程已核验 GPU 3 与 4 的型号、总显存、UUID、PCI、占用和利用率"
+  }
+}

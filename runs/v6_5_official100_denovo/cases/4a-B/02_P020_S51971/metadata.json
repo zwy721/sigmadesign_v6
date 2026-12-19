@@ -1,0 +1,127 @@
+{
+  "method": "4a-B",
+  "id": 20,
+  "slot": 203,
+  "seed": 51971,
+  "preference": "missing23",
+  "folder": "cases/4a-B/02_P020_S51971",
+  "strict": true,
+  "missing": true,
+  "added": 9,
+  "score": -3.55,
+  "min": -7.308,
+  "dock": -7.066,
+  "native_min": -3.147,
+  "delta_min": -4.161,
+  "max_error_A": 7.576428046388852e-05,
+  "pocket": "249424c6a64c952e02dc79d0a631b6a5607ac12857b9d6781dc6f42088b53da3",
+  "files": {
+    "bare_assembled": {
+      "max_error_A": 7.576428046388852e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 24,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "CCC[C@H](C(=O)O)[C@H]1CC[C@H]2[C@@H]3CC[C@@H]4CCCC[C@@H]4[C@H]3CC[C@@H]21",
+      "sha256": "86b5fdc614dbb93b45c267222543279fcba7b672accda268db6a51896a15de5d"
+    },
+    "e2e_decorated": {
+      "max_error_A": 7.576428046388852e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 33,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "CCC[C@H](C(=O)O)[C@H]1CC[C@H]2[C@H]3[C@](C)([C@@H](O)[C@@H](O)[C@]12C)[C@@]1(C)C[C@H](C)[C@H](O)C[C@H]1C[C@]3(C)O",
+      "sha256": "e7e8a5b8cce9008facdd69627466d0dc196006045ab65e3ca69015355f0638b6"
+    },
+    "native_ligand": {
+      "max_error_A": 0.0,
+      "atom_order": "input index, 0 based",
+      "atoms": 21,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Cn1c(/C=C/CO)c(CO)c2c1C(=O)C=C(N1CC1)C2=O",
+      "sha256": "15015aaecbc78aad9286e63ffed9fbf7391cc7075b5acd3c4f068c68b56337ed"
+    }
+  },
+  "frame": "World angstrom. xyz = local @ axes.T + origin. No reference alignment.",
+  "origin": [
+    -18.288436889648438,
+    12.913919448852539,
+    -27.774734497070312
+  ],
+  "axes": [
+    [
+      -0.7183726427097399,
+      -0.6188268503678346,
+      -0.3177956504895087
+    ],
+    [
+      0.4344437056688605,
+      -0.04228958466893081,
+      -0.8997056505509108
+    ],
+    [
+      0.5433225679197698,
+      -0.7843882458912517,
+      0.2992251107389086
+    ]
+  ],
+  "target": "NQO1_HUMAN",
+  "pdb": "1dxo",
+  "protein_file": "NQO1_HUMAN_2_274_0/1dxo_C_rec_1gg5_e09_lig_tt_min_0_pocket10.pdb",
+  "ligand_file": "NQO1_HUMAN_2_274_0/1dxo_C_rec_1gg5_e09_lig_tt_min_0.sdf",
+  "native_sha": "56e276695eda4f0eae9df674f29dd871176d5fa922a821c5b2ee406290279557",
+  "bare_fragment": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+  ],
+  "bare_to_full": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ]
+}

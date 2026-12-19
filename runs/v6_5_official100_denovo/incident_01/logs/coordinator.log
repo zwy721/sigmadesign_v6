@@ -1,0 +1,16 @@
+{'status': 'RUNNING', 'stage': 'preflight', 'time': '2026-12-19T17:35:58+08:00', 'message': '主进程已核验 GPU 3 与 4 的型号、总显存、UUID、PCI、占用和利用率'}
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+{'status': 'RUNNING', 'stage': '0-audit', 'time': '2026-12-19T17:36:08+08:00', 'message': '全部冻结权重、源码及清单锁验通过，开始 100 口袋复核'}
+2026-12-19T17:36:08+08:00 audit <redacted>
+{'status': 'FAILED_INTEGRITY', 'stage': 'GPU-coordinator', 'time': '2026-12-19T17:36:15+08:00', 'message': 'audit stopped (1), see logs/audit.log'}
+Traceback (most recent call last):
+  File "$V6/runs/v6_5_official100_denovo/code/launch5.py", line 90, in <module>
+    if __name__=='__main__':execute('GPU-coordinator',run)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4a_pocket_proposer/code/base4.py", line 46, in execute
+    fn()
+  File "$V6/runs/v6_5_official100_denovo/code/launch5.py", line 71, in run
+    run_group(['audit'])
+  File "$V6/runs/v6_5_official100_denovo/code/launch5.py", line 51, in run_group
+    raise RuntimeError(f'{k} stopped ({p.returncode}), see logs/{k}.log')
+RuntimeError: audit stopped (1), see logs/audit.log

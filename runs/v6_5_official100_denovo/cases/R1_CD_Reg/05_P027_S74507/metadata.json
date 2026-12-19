@@ -1,0 +1,125 @@
+{
+  "method": "R1_CD_Reg",
+  "id": 27,
+  "slot": 275,
+  "seed": 74507,
+  "preference": "all",
+  "folder": "cases/R1_CD_Reg/05_P027_S74507",
+  "strict": false,
+  "missing": false,
+  "added": 1,
+  "score": -7.669,
+  "min": -9.268,
+  "dock": -9.757,
+  "native_min": -3.782,
+  "delta_min": -5.486000000000001,
+  "max_error_A": 6.808434938445996e-05,
+  "pocket": "b066fb93311d15ce5c60ea1678c0f230c840fbfd06e8d7282e6873b81ab65dab",
+  "files": {
+    "bare_assembled": {
+      "max_error_A": 6.808434938445996e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 23,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(NO)C1(c2ccc(Oc3ccccc3)cc2)CCOCC1",
+      "sha256": "7253a1b7d48a98d9c099f471688bade83fa9246aa77b53915aa868c70da1753c"
+    },
+    "e2e_decorated": {
+      "max_error_A": 6.808434938445996e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 24,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(NO)C1(c2ccc(Oc3ccc(Cl)cc3)cc2)CCOCC1",
+      "sha256": "ef81888b9688fbbf97dfa87c204d833b1e27ef1781dde3803b47ef635600ac8f"
+    },
+    "native_ligand": {
+      "max_error_A": 0.0,
+      "atom_order": "input index, 0 based",
+      "atoms": 13,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "OCCOCCOCCOCCO",
+      "sha256": "ebc283b2b0624e8c4c5728c188a5f1cfc49826e6fa2f6c4ffbe2967fba8e7638"
+    }
+  },
+  "frame": "World angstrom. xyz = local @ axes.T + origin. No reference alignment.",
+  "origin": [
+    65.04521179199219,
+    -6.4437360763549805,
+    -66.88990783691406
+  ],
+  "axes": [
+    [
+      0.5258153939069905,
+      -0.5339308239952552,
+      -0.66214503450391
+    ],
+    [
+      0.8505555890140507,
+      0.3378823663036167,
+      0.40297729035025043
+    ],
+    [
+      0.00856513440628648,
+      -0.7750828224962907,
+      0.631801596028204
+    ]
+  ],
+  "target": "PHP_SULSO",
+  "pdb": "4keu",
+  "protein_file": "PHP_SULSO_1_314_0/4keu_A_rec_4ket_pg4_lig_tt_min_0_pocket10.pdb",
+  "ligand_file": "PHP_SULSO_1_314_0/4keu_A_rec_4ket_pg4_lig_tt_min_0.sdf",
+  "native_sha": "8ba4d3bc9612f60eeb13f19182ecfb0f44736c9bcc1d544ea34a809ff7a0e0f5",
+  "bare_fragment": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    4
+  ],
+  "bare_to_full": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ]
+}

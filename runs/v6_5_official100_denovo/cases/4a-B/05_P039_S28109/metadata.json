@@ -1,0 +1,121 @@
+{
+  "method": "4a-B",
+  "id": 39,
+  "slot": 391,
+  "seed": 28109,
+  "preference": "all",
+  "folder": "cases/4a-B/05_P039_S28109",
+  "strict": false,
+  "missing": false,
+  "added": 5,
+  "score": -11.255,
+  "min": -13.244,
+  "dock": -13.332,
+  "native_min": -5.688,
+  "delta_min": -7.556,
+  "max_error_A": 7.120448084499446e-05,
+  "pocket": "1acfe95bdf7723e9685c3049a551d7bb8408ca2d1d5f0f4487b8cbc25f56c214",
+  "files": {
+    "bare_assembled": {
+      "max_error_A": 7.120448084499446e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 21,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "CC(=O)[C@H]1CC[C@H]2[C@@H]3CCC4=CC(=O)CC[C@@H]4[C@H]3CC[C@@H]21",
+      "sha256": "5bd5ac8226630dd139e262147b4dfe4f04bdbacb311f5e189c165b87b6775bfb"
+    },
+    "e2e_decorated": {
+      "max_error_A": 7.120448084499446e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 26,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "CC(=O)[C@H]1CC[C@H]2[C@H]3[C@H]([C@H](O)C[C@]12C)[C@@]1(C)CCC(=O)C(C)=C1C[C@@H]3C",
+      "sha256": "143315eff6910157cd82825159b52d351b95ded8c05fdd134df3704b20a09825"
+    },
+    "native_ligand": {
+      "max_error_A": 0.0,
+      "atom_order": "input index, 0 based",
+      "atoms": 15,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "CCCCCCCC(=O)OC[C@@H](O)CO",
+      "sha256": "03e1f71ea944ba4fd4c0626917d233c1f2d8a828e3c63c4a0fe620cc51fcccbf"
+    }
+  },
+  "frame": "World angstrom. xyz = local @ axes.T + origin. No reference alignment.",
+  "origin": [
+    -25.13243865966797,
+    33.99882125854492,
+    -44.523677825927734
+  ],
+  "axes": [
+    [
+      0.06187165690849337,
+      0.9857241060580549,
+      -0.1565882652290588
+    ],
+    [
+      -0.7874718099208706,
+      0.1446059720040227,
+      0.599147111685202
+    ],
+    [
+      0.6132373493610331,
+      0.08623862010039465,
+      0.7851769569669209
+    ]
+  ],
+  "target": "SDIA_ECOLI",
+  "pdb": "4lfu",
+  "protein_file": "SDIA_ECOLI_1_171_0/4lfu_A_rec_4y13_480_lig_tt_min_0_pocket10.pdb",
+  "ligand_file": "SDIA_ECOLI_1_171_0/4lfu_A_rec_4y13_480_lig_tt_min_0.sdf",
+  "native_sha": "c5cfa5dbe22380c4b14646c0cec5ac05291bded3c6bcd0d67ee439c43a57d4d2",
+  "bare_fragment": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "bare_to_full": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ]
+}

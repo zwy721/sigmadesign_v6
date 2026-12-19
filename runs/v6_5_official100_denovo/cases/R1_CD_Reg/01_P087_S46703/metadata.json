@@ -1,0 +1,101 @@
+{
+  "method": "R1_CD_Reg",
+  "id": 87,
+  "slot": 872,
+  "seed": 46703,
+  "preference": "strict",
+  "folder": "cases/R1_CD_Reg/01_P087_S46703",
+  "strict": true,
+  "missing": false,
+  "added": 1,
+  "score": -6.404,
+  "min": -6.73,
+  "dock": -6.846,
+  "native_min": -2.223,
+  "delta_min": -4.507000000000001,
+  "max_error_A": 6.51256579425517e-05,
+  "pocket": "e49f9d8cd00b1ef2ffd24f9abfddfb07f65a2a2face9cfaea5a60b8db62c94e7",
+  "files": {
+    "bare_assembled": {
+      "max_error_A": 6.25116112279623e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 11,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "c1ccc(-c2cc[nH]n2)cc1",
+      "sha256": "91ac57893c30c225ebedd6f73aadb896c37369e6508358802824f93506511261"
+    },
+    "e2e_decorated": {
+      "max_error_A": 6.51256579425517e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 12,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Cc1cc(-c2ccccc2)n[nH]1",
+      "sha256": "3410e8172ecc794b3eb61d5c36c3302494863c55bc9006fa759abd450c23e41f"
+    },
+    "native_ligand": {
+      "max_error_A": 0.0,
+      "atom_order": "input index, 0 based",
+      "atoms": 16,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(C1=NC=CC1)c1nc2ccccc2[nH]1",
+      "sha256": "59101a7a2f56a0108f3808b30026cb9eff0de71ddc94d4527eb00e92886e9f2f"
+    }
+  },
+  "frame": "World angstrom. xyz = local @ axes.T + origin. No reference alignment.",
+  "origin": [
+    34.98731231689453,
+    59.38736343383789,
+    34.876220703125
+  ],
+  "axes": [
+    [
+      -0.7177298968586763,
+      -0.6534493970873771,
+      -0.24055702151751288
+    ],
+    [
+      0.696250344078275,
+      -0.6685278565275273,
+      -0.261354095850043
+    ],
+    [
+      0.009962606391778058,
+      -0.35506955726005734,
+      0.9347867970724818
+    ]
+  ],
+  "target": "CDK6_HUMAN",
+  "pdb": "4aua",
+  "protein_file": "CDK6_HUMAN_1_312_0/4aua_A_rec_4aua_4au_lig_it2_tt_docked_7_pocket10.pdb",
+  "ligand_file": "CDK6_HUMAN_1_312_0/4aua_A_rec_4aua_4au_lig_it2_tt_docked_7.sdf",
+  "native_sha": "16ff2f8406f492a5ebd71bac888c47c2b1e8c35d0589d6d4058e28f5103a377c",
+  "bare_fragment": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "bare_to_full": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ]
+}

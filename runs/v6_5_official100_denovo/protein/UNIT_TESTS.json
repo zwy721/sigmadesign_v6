@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "seed": 642000,
+  "t": 1.0,
+  "tests": [
+    {
+      "id": 0,
+      "tamper": 0.0,
+      "rigid": 0.0
+    },
+    {
+      "id": 1,
+      "tamper": 0.0,
+      "rigid": 0.0
+    },
+    {
+      "id": 2,
+      "tamper": 0.0,
+      "rigid": 0.0
+    }
+  ],
+  "before": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d"
+}

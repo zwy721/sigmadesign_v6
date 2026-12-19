@@ -1,0 +1,73 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': '2-chem', 'time': '2026-12-19T19:12:29+08:00', 'message': '核查原生配体、世界坐标结构和 CD+GEOM 新颖度，准备全量 Vina 打分'}
+{'status': 'RUNNING', 'stage': '2-vina', 'time': '2026-12-19T19:12:41+08:00', 'message': '启动单线程 Vina 的 CPU 多进程打分、测速与预算判定', 'n': 3406}
+<frozen importlib._bootstrap>:228: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:228: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+resources {'logical': 152, 'physical': 76, 'load1': 14.89306640625, 'mem_GiB': 199.26956939697266, 'quota_limited': 76, 'workers': 61} versions {'vina': '1.2.5', 'rdkit': '2025.09.1', 'meeko': '0.7.1'}
+WARNING: Search space volume is greater than 27000 Angstrom^3 (See FAQ)
+WARNING: Search space volume is greater than 27000 Angstrom^3 (See FAQ)
+WARNING: Search space volume is greater than 27000 Angstrom^3 (See FAQ)
+multiprocessing.pool.RemoteTraceback:
+"""
+Traceback (most recent call last):
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+  File "$V6/runs/v6_5_official100_denovo/code/vina5.py", line 32, in local
+    else:v4.run(d)
+  File "$V6/runs/v6_4a_pocket_proposer/code/vina_worker4.py", line 72, in run
+    if not any(s in text.lower() for s in ('polymercreationerror','failed to match','no residues','bad residues','no valid residues','failed to prepare','no atom','missing atom','template not found','could not be matched')):raise RuntimeError('unknown receptor prep failure '+text[-700:])
+RuntimeError: unknown receptor prep failure /python3.9/site-packages/meeko/cli/mk_prepare_receptor.py", line 628, in main
+    polymer = Polymer.from_pdb_string(
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/site-packages/meeko/polymer.py", line 1139, in from_pdb_string
+    polymer = cls(
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/site-packages/meeko/polymer.py", line 931, in __init__
+    padded_mols = self._build_padded_mols(self.monomers, bonds, padders)
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/site-packages/meeko/polymer.py", line 1801, in _build_padded_mols
+    raise RuntimeError(err_msg)
+RuntimeError: Expected 2 paddings for (A:29, A:45) with bonds [(9, 9)], but got 1
+
+
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$V6/runs/v6_5_official100_denovo/code/vina5.py", line 137, in <module>
+    if __name__=='__main__':run()
+  File "$V6/runs/v6_5_official100_denovo/code/vina5.py", line 98, in run
+    local_status=parallel(local,list(range(100)),min(count,32),'local')
+  File "$V6/runs/v6_5_official100_denovo/code/vina5.py", line 72, in parallel
+    for item in pool.imap_unordered(fn,jobs,chunksize=1):
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/multiprocessing/pool.py", line 870, in next
+    raise value
+RuntimeError: unknown receptor prep failure /python3.9/site-packages/meeko/cli/mk_prepare_receptor.py", line 628, in main
+    polymer = Polymer.from_pdb_string(
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/site-packages/meeko/polymer.py", line 1139, in from_pdb_string
+    polymer = cls(
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/site-packages/meeko/polymer.py", line 931, in __init__
+    padded_mols = self._build_padded_mols(self.monomers, bonds, padders)
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/site-packages/meeko/polymer.py", line 1801, in _build_padded_mols
+    raise RuntimeError(err_msg)
+RuntimeError: Expected 2 paddings for (A:29, A:45) with bonds [(9, 9)], but got 1
+
+
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+{'status': 'FAILED_INTEGRITY', 'stage': '2-score', 'time': '2026-12-19T19:12:44+08:00', 'message': "Command '['$HOME/anaconda3/envs/vina_work/bin/python', '-B', '-u', '$V6/runs/v6_5_official100_denovo/code/vina5.py']' returned non-zero exit status 1."}
+Traceback (most recent call last):
+  File "$V6/runs/v6_5_official100_denovo/code/score5.py", line 203, in <module>
+    if __name__=='__main__':execute('2-score',run)
+                            ^^^^^^^^^^^^^^^^^^^^^^
+  File "$V6/runs/v6_4a_pocket_proposer/code/base4.py", line 46, in execute
+    fn()
+  File "$V6/runs/v6_5_official100_denovo/code/score5.py", line 200, in run
+    subprocess.run([str(VINA/'python'),'-B','-u',str(R/'code/vina5.py')],env=env,check=True)
+  File "$HOME/anaconda3/envs/sigmadock/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['$HOME/anaconda3/envs/vina_work/bin/python', '-B', '-u', '$V6/runs/v6_5_official100_denovo/code/vina5.py']' returned non-zero exit status 1.

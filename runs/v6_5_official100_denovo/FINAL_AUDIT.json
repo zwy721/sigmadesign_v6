@@ -1,0 +1,53 @@
+{
+  "status": "COMPLETED",
+  "protocol_unchanged": true,
+  "history_matches": true,
+  "assets_rechecked": true,
+  "training_updates": 0,
+  "slots": 2000,
+  "casereads": 30,
+  "report_sha": "9192b70d9a3329f6d8f230c0688ce9013000c2d39edac6dc5e4673ca32f6e513",
+  "joint_bootstrap_draws": 2000,
+  "generation": {
+    "slots": 2000,
+    "training_steps": 0,
+    "arms": {
+      "4a-B": "5aae1477a00d56766c145a35a37c97d5c5de775f0cd526ffb8d5e838b8f3a35d",
+      "R1_CD_Reg": "76f58181adc0a4db2fdb1025c86d3ed253eb467baa9358e36c690bb118bcf24c"
+    }
+  },
+  "scoring": {
+    "counts": {
+      "attempted": 3406,
+      "local_valid_score": 3367,
+      "global_valid_score": 1733,
+      "global_requested": 1753
+    },
+    "elapsed": 1237.7302325852215,
+    "details_sha": "b9672dd45f4f6b1d9234e3c6ca01881ad1c3198947b418531bfd1335d161855e",
+    "molecules_sha": "35b1cc75aad529148b557f8d77626a934a2e0db7b6ba8294fb4b224b04ca33d0",
+    "budget_sha": "6fb874313d4623ffed358cc61dbd84c7d7cb0a570e8a97e4bcb29cf9b9a56c15"
+  },
+  "denominators": {
+    "all": [
+      100,
+      1000
+    ],
+    "missing23": [
+      23,
+      230
+    ],
+    "strict": [
+      37,
+      370
+    ],
+    "multi73": [
+      73,
+      730
+    ],
+    "single4": [
+      4,
+      40
+    ]
+  }
+}

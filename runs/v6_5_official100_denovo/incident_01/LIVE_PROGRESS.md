@@ -1,0 +1,4 @@
+- 2026-12-19T17:35:58+08:00　RUNNING　preflight　主进程已核验 GPU 3 与 4 的型号、总显存、UUID、PCI、占用和利用率
+- 2026-12-19T17:36:08+08:00　RUNNING　0-audit　全部冻结权重、源码及清单锁验通过，开始 100 口袋复核
+- 2026-12-19T17:36:14+08:00　FAILED_INTEGRITY　0-audit　AssertionError
+- 2026-12-19T17:36:15+08:00　FAILED_INTEGRITY　GPU-coordinator　audit stopped (1), see logs/audit.log

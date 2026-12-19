@@ -1,0 +1,130 @@
+{
+  "benchmark": "CrossDocked official 100, prelocalized, one pass",
+  "training_steps": 0,
+  "tuning": false,
+  "main": "4a-B",
+  "arms": {
+    "4a-B": {
+      "gpu": 3,
+      "temperature": 0.75,
+      "checkpoint": "$V6/runs/v6_4a_pocket_proposer/best_Proposer_B.pt",
+      "sha256": "ff352791c64b416cb3a60a4519ec9c81ed8186de11ea52a6763c709958e683c7"
+    },
+    "R1_CD_Reg": {
+      "gpu": 4,
+      "temperature": 0.85,
+      "checkpoint": "$V6/runs/v6_4b_proposer_upgrade/best_R1_CD_Reg.pt",
+      "sha256": "d7c3f17dfc74d9ae70f4effcf6d947951690e420c486ab5472bcde294665db53"
+    }
+  },
+  "seeds": [
+    14317,
+    28109,
+    46703,
+    51971,
+    63241,
+    74507,
+    85819,
+    97127,
+    108433,
+    119747
+  ],
+  "slots_per_arm": 1000,
+  "top_p": 0.9,
+  "retries": 8,
+  "N": [
+    2,
+    10
+  ],
+  "microbatch": 16,
+  "draw_batch": 100,
+  "solver_limit": 25000,
+  "layout_limit": 250000,
+  "solver_sha": "e1a2b735f581de24f27875c588f11b74a276bdda49b3eb6c580f2f136495720a",
+  "solver_verify": true,
+  "backend_sha": "9499459b16c8e17b4067e3cf43fc71bebb7ba95fdf921d0acace549bbf7523ed",
+  "backend": "Hybrid (C1b edge, C0 direction) + M2_W1_TRIG + Deco_ArmA",
+  "gate": {
+    "absolute_A": [
+      1.1,
+      2.0
+    ],
+    "target_error_A": 0.35,
+    "direction_min_cos": 0.35,
+    "direction_min_rank": 2,
+    "protein_A": 1.5,
+    "nonbond_A": 1.6,
+    "angle_added_deg": 85,
+    "radial": "0.85 * Rg + 1 A, each fragment nearest <=5 A",
+    "description": "v5 joint success and complete molecule validity, all nonbonded pairs (incl hop2) and protein distances. Check all hop2 angles, 85 degree threshold for new attachments. Report all-angle sensitivity separately."
+  },
+  "precision": "FP32, deterministic, TF32 AMP benchmark off. FP64 protein frames and statistical reductions.",
+  "random_streams": {
+    "split": 20261218,
+    "frame": "sha256(stable pocket id)",
+    "transform": 642000,
+    "probe_init": 642001,
+    "formal_init": 642002,
+    "geom_init": 642003,
+    "cd_batches": 642004,
+    "cd_drop": 642005,
+    "geom_batches": 642006,
+    "probe_model": 642007,
+    "A_model": 642008,
+    "GEOM_model": 642009,
+    "B_model": 642010,
+    "bootstrap": 642011,
+    "proposal": "hash(pocket,seed,proposal,retry)",
+    "backend": "v5 per-task streams with target id and fixed seed",
+    "smoke": 642013
+  },
+  "rigid_seed": 642000,
+  "bootstrap": {
+    "seed": 642011,
+    "draws": 2000,
+    "unit": "paired official ID, keep all ten slots per model"
+  },
+  "scoring": {
+    "reference": {
+      "engine": "vina",
+      "detected": {
+        "vina": "5ed67f8fc65ab0a89c75e1954f8ca5b0fd4e9c61a8d5109855ffb25e844a2b40",
+        "mk_prepare_receptor.py": "1ff3b9647f06d5b386a0debddf537a7d6fc5ee43e4b43e63e5cee0278cc613e0",
+        "mk_prepare_ligand.py": "c75912a1bd4c7a373242048d2b3ad8acec759778f5c158ed237391fe06e493de"
+      },
+      "gnina": false,
+      "smina": false,
+      "receptor": "target pocket PDB, Meeko --read_pdb rigid Gasteiger, retain complete residues only, no geometry fitting",
+      "protonation": "RDKit AddHs(addCoords=True) at existing formal charges, Meeko Gasteiger and ligand index map",
+      "scoring": "vina",
+      "center": "protein heavy-atom bounding-box midpoint",
+      "size": "span + 12 A, per axis, minimum 24 A",
+      "spacing": 0.375,
+      "optimization": "one local optimize(max_steps=200), no global search",
+      "seed": 642014,
+      "cpu_per_job": 1,
+      "targets": "all gate-passing tasks, their assembled cores, and matched native reference, no pose alignment or backfill"
+    },
+    "versions": {
+      "rdkit": "2025.09.1",
+      "vina": "1.2.5",
+      "meeko": "0.7.1"
+    },
+    "local_steps": 200,
+    "dock_exhaustiveness": 8,
+    "limit_seconds": 2100,
+    "dock_pilot": "10 MW decile midpoints (among passing finals), mean wall seconds * (all passing finals + 100) / workers; if >2100 first three passing in seed order per ID per arm + all native; exclude unselected pilots",
+    "HA": "lower than matched native, same scoring mode; only valid matched scores",
+    "dock_input": "original world coordinates, no local pose carryover"
+  },
+  "chemistry": {
+    "population": "gate-passing finals",
+    "sa_norm": "(10-SA)/9",
+    "lipinski": "MW <=500, logP <=5, HBD <=5, HBA <=10, zero violations; also report <=1 violation",
+    "novelty": "InChIKey14, achiral Murcko vs v6-4a CD+GEOM; empty scaffold retained",
+    "diversity": "1 - pairwise mean Morgan radius 2, 2048 bits, no chirality"
+  },
+  "exposure": "strict = no identity / InChIKey14 / achiral Murcko match in proposer train union, C0 training draws, C1b CD+GEOM draws, Deco_ArmA draws. Separately audit selection and unknowns.",
+  "cases": "per model, distinct pockets, prefer strict then missing then strict then missing then all, within stratum lowest paired Vina Min minus native, then lowest Min, id, seed index. Prefer decorated successes. If empty use remaining all.",
+  "release": "no native fields in protein cache or generation tasks; no selection across models"
+}

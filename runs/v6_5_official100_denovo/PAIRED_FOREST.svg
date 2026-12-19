@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1020" viewBox="0 0 1080 1020">
+<rect width="1080" height="1020" fill="#fbfcfe"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#10283f">
+<text x="34" y="44" font-size="27" fill="#10283f" font-weight="700" text-anchor="start">R1 与 4a-B 的配对差及 95% 置信区间</text>
+<text x="34" y="76" font-size="16" fill="#10283f" font-weight="400" text-anchor="start">R1 − 4a-B    ·    2,000 次口袋整组自举    ·    概率差以百分点计，Vina 差以 kcal/mol 计</text>
+<text x="34" y="109" font-size="17" fill="#104e8b" font-weight="600" text-anchor="start">全部 100 例</text>
+<text x="284" y="109" font-size="17" fill="#a65317" font-weight="600" text-anchor="start">v5 原缺库 23 例</text>
+<text x="534" y="109" font-size="17" fill="#13775c" font-weight="600" text-anchor="start">训练严格双未见 37 例</text>
+<text x="34" y="144" font-size="15" fill="#10283f" font-weight="600" text-anchor="start">百分点，右侧较高</text>
+<path d="M228 154 V652" stroke="#d7e2ed"/>
+<text x="228" y="144" font-size="14" fill="#10283f" font-weight="400" text-anchor="middle">-26.50</text>
+<path d="M355.5 154 V652" stroke="#d7e2ed"/>
+<text x="355.5" y="144" font-size="14" fill="#10283f" font-weight="400" text-anchor="middle">-13.25</text>
+<path d="M483 154 V652" stroke="#617487"/>
+<text x="483" y="144" font-size="14" fill="#10283f" font-weight="400" text-anchor="middle">0.00</text>
+<path d="M610.5 154 V652" stroke="#d7e2ed"/>
+<text x="610.5" y="144" font-size="14" fill="#10283f" font-weight="400" text-anchor="middle">13.25</text>
+<path d="M738 154 V652" stroke="#d7e2ed"/>
+<text x="738" y="144" font-size="14" fill="#10283f" font-weight="400" text-anchor="middle">26.50</text>
+<text x="34" y="195" font-size="16" fill="#10283f" font-weight="600" text-anchor="start">完整通过</text>
+<path d="M442.58490566037744 174 H527.2641509433962" stroke="#104e8b" stroke-width="3"/><circle cx="483.9622641509434" cy="174" r="5" fill="#104e8b"/>
+<text x="785" y="179" font-size="15" fill="#104e8b" font-weight="400" text-anchor="start">+0.1 [-4.2, +4.6]</text>
+<path d="M403.50861361771945 195 H621.0639868744873" stroke="#a65317" stroke-width="3"/><circle cx="508.10254306808866" cy="195" r="5" fill="#a65317"/>
+<text x="785" y="200" font-size="15" fill="#a65317" font-weight="400" text-anchor="start">+2.6 [-8.3, +14.3]</text>
+<path d="M423.11856195818456 216 H576.625701172871" stroke="#13775c" stroke-width="3"/><circle cx="496.00356960734314" cy="216" r="5" fill="#13775c"/>
+<text x="785" y="221" font-size="15" fill="#13775c" font-weight="400" text-anchor="start">+1.4 [-6.2, +9.7]</text>
+<text x="34" y="278" font-size="16" fill="#10283f" font-weight="600" text-anchor="start">新增修饰且通过</text>
+<path d="M399.2589622641509 257 H495.50943396226415" stroke="#104e8b" stroke-width="3"/><circle cx="448.3584905660377" cy="257" r="5" fill="#104e8b"/>
+<text x="785" y="262" font-size="15" fill="#104e8b" font-weight="400" text-anchor="start">-3.6 [-8.7, +1.3]</text>
+<path d="M324.01722723543895 278 H545.8609515996714" stroke="#a65317" stroke-width="3"/><circle cx="436.9786710418375" cy="278" r="5" fill="#a65317"/>
+<text x="785" y="283" font-size="15" fill="#a65317" font-weight="400" text-anchor="start">-4.8 [-16.5, +6.5]</text>
+<path d="M410.1800101988781 299 H561.0214176440592" stroke="#13775c" stroke-width="3"/><circle cx="485.60071392146864" cy="299" r="5" fill="#13775c"/>
+<text x="785" y="304" font-size="15" fill="#13775c" font-weight="400" text-anchor="start">+0.3 [-7.6, +8.1]</text>
+<text x="34" y="361" font-size="16" fill="#10283f" font-weight="600" text-anchor="start">骨架新颖度</text>
+<path d="M606.4018975700691 340 H716.1415926132232" stroke="#104e8b" stroke-width="3"/><circle cx="664.2125021468382" cy="340" r="5" fill="#104e8b"/>
+<text x="785" y="345" font-size="15" fill="#104e8b" font-weight="400" text-anchor="start">+18.8 [+12.8, +24.2]</text>
+<path d="M474.3785630955643 361 H735.4358127062904" stroke="#a65317" stroke-width="3"/><circle cx="604.6048102840556" cy="361" r="5" fill="#a65317"/>
+<text x="785" y="366" font-size="15" fill="#a65317" font-weight="400" text-anchor="start">+12.6 [-0.9, +26.2]</text>
+<path d="M499.45337842115885 382 H694.2045841296891" stroke="#13775c" stroke-width="3"/><circle cx="600.4092278420802" cy="382" r="5" fill="#13775c"/>
+<text x="785" y="387" font-size="15" fill="#13775c" font-weight="400" text-anchor="start">+12.2 [+1.7, +21.9]</text>
+<text x="34" y="444" font-size="16" fill="#10283f" font-weight="600" text-anchor="start">分子新颖度</text>
+<path d="M519.7085918884443 423 H606.9967907374426" stroke="#104e8b" stroke-width="3"/><circle cx="561.1162933594325" cy="423" r="5" fill="#104e8b"/>
+<text x="785" y="428" font-size="15" fill="#104e8b" font-weight="400" text-anchor="start">+8.1 [+3.8, +12.9]</text>
+<path d="M483.1377094230973 444 H692.7839171964001" stroke="#a65317" stroke-width="3"/><circle cx="579.1814179397479" cy="444" r="5" fill="#a65317"/>
+<text x="785" y="449" font-size="15" fill="#a65317" font-weight="400" text-anchor="start">+10.0 [+0.0, +21.8]</text>
+<path d="M489.29723279307325 465 H662.9811189249955" stroke="#13775c" stroke-width="3"/><circle cx="569.9668622165847" cy="465" r="5" fill="#13775c"/>
+<text x="785" y="470" font-size="15" fill="#13775c" font-weight="400" text-anchor="start">+9.0 [+0.7, +18.7]</text>
+<text x="34" y="527" font-size="16" fill="#10283f" font-weight="600" text-anchor="start">Min HA</text>
+<path d="M490.09120303499213 506 H571.7438544134916" stroke="#104e8b" stroke-width="3"/><circle cx="529.2269917423997" cy="506" r="5" fill="#104e8b"/>
+<text x="785" y="511" font-size="15" fill="#104e8b" font-weight="400" text-anchor="start">+4.8 [+0.7, +9.2]</text>
+<path d="M430.27585768464326 527 H588.7324449008703" stroke="#a65317" stroke-width="3"/><circle cx="509.2108425496623" cy="527" r="5" fill="#a65317"/>
+<text x="785" y="532" font-size="15" fill="#a65317" font-weight="400" text-anchor="start">+2.7 [-5.5, +11.0]</text>
+<path d="M440.3044001333337 548 H565.9582968289806" stroke="#13775c" stroke-width="3"/><circle cx="499.9086502525538" cy="548" r="5" fill="#13775c"/>
+<text x="785" y="553" font-size="15" fill="#13775c" font-weight="400" text-anchor="start">+1.8 [-4.4, +8.6]</text>
+<text x="34" y="610" font-size="16" fill="#10283f" font-weight="600" text-anchor="start">Dock HA</text>
+<path d="M542.0830423764844 589 H654.1620909202262" stroke="#104e8b" stroke-width="3"/><circle cx="598.3757438759976" cy="589" r="5" fill="#104e8b"/>
+<text x="785" y="594" font-size="15" fill="#104e8b" font-weight="400" text-anchor="start">+12.0 [+6.1, +17.8]</text>
+<path d="M434.64878226896303 610 H693.7367319485991" stroke="#a65317" stroke-width="3"/><circle cx="563.1511816164566" cy="610" r="5" fill="#a65317"/>
+<text x="785" y="615" font-size="15" fill="#a65317" font-weight="400" text-anchor="start">+8.3 [-5.0, +21.9]</text>
+<path d="M488.6227303777019 631 H675.9276522384454" stroke="#13775c" stroke-width="3"/><circle cx="581.1675689143582" cy="631" r="5" fill="#13775c"/>
+<text x="785" y="636" font-size="15" fill="#13775c" font-weight="400" text-anchor="start">+10.2 [+0.6, +20.0]</text>
+<text x="34" y="696" font-size="15" fill="#10283f" font-weight="600" text-anchor="start">打分，左侧更低</text>
+<path d="M228 706 V955" stroke="#d7e2ed"/>
+<text x="228" y="696" font-size="14" fill="#10283f" font-weight="400" text-anchor="middle">-2.00</text>
+<path d="M355.5 706 V955" stroke="#d7e2ed"/>
+<text x="355.5" y="696" font-size="14" fill="#10283f" font-weight="400" text-anchor="middle">-1.00</text>
+<path d="M483 706 V955" stroke="#617487"/>
+<text x="483" y="696" font-size="14" fill="#10283f" font-weight="400" text-anchor="middle">0.00</text>
+<path d="M610.5 706 V955" stroke="#d7e2ed"/>
+<text x="610.5" y="696" font-size="14" fill="#10283f" font-weight="400" text-anchor="middle">1.00</text>
+<path d="M738 706 V955" stroke="#d7e2ed"/>
+<text x="738" y="696" font-size="14" fill="#10283f" font-weight="400" text-anchor="middle">2.00</text>
+<text x="34" y="747" font-size="16" fill="#10283f" font-weight="600" text-anchor="start">Score</text>
+<path d="M447.291874464529 726 H570.5205886326099" stroke="#104e8b" stroke-width="3"/><circle cx="508.9129794468215" cy="726" r="5" fill="#104e8b"/>
+<text x="785" y="731" font-size="15" fill="#104e8b" font-weight="400" text-anchor="start">+0.203 [-0.280, +0.686]</text>
+<path d="M367.43442245428827 747 H734.4163296874455" stroke="#a65317" stroke-width="3"/><circle cx="546.4270019873743" cy="747" r="5" fill="#a65317"/>
+<text x="785" y="752" font-size="15" fill="#a65317" font-weight="400" text-anchor="start">+0.497 [-0.906, +1.972]</text>
+<path d="M330.8250911091549 768 H621.447808195328" stroke="#13775c" stroke-width="3"/><circle cx="468.83692076830727" cy="768" r="5" fill="#13775c"/>
+<text x="785" y="773" font-size="15" fill="#13775c" font-weight="400" text-anchor="start">-0.111 [-1.194, +1.086]</text>
+<text x="34" y="830" font-size="16" fill="#10283f" font-weight="600" text-anchor="start">Min</text>
+<path d="M436.4413906430779 809 H505.0312646722998" stroke="#104e8b" stroke-width="3"/><circle cx="468.95549511002446" cy="809" r="5" fill="#104e8b"/>
+<text x="785" y="814" font-size="15" fill="#104e8b" font-weight="400" text-anchor="start">-0.110 [-0.365, +0.173]</text>
+<path d="M429.5652174559156 830 H640.6785579026312" stroke="#a65317" stroke-width="3"/><circle cx="518.7611490238485" cy="830" r="5" fill="#a65317"/>
+<text x="785" y="835" font-size="15" fill="#a65317" font-weight="400" text-anchor="start">+0.280 [-0.419, +1.237]</text>
+<path d="M408.73430177366197 851 H570.3334483114334" stroke="#13775c" stroke-width="3"/><circle cx="479.72534213685475" cy="851" r="5" fill="#13775c"/>
+<text x="785" y="856" font-size="15" fill="#13775c" font-weight="400" text-anchor="start">-0.026 [-0.582, +0.685]</text>
+<text x="34" y="913" font-size="16" fill="#10283f" font-weight="600" text-anchor="start">Dock</text>
+<path d="M420.7377921776526 892 H464.8514936801526" stroke="#104e8b" stroke-width="3"/><circle cx="442.58011690097777" cy="892" r="5" fill="#104e8b"/>
+<text x="785" y="897" font-size="15" fill="#104e8b" font-weight="400" text-anchor="start">-0.317 [-0.488, -0.142]</text>
+<path d="M406.1611975238677 913 H515.8984853072133" stroke="#a65317" stroke-width="3"/><circle cx="457.0335384030864" cy="913" r="5" fill="#a65317"/>
+<text x="785" y="918" font-size="15" fill="#a65317" font-weight="400" text-anchor="start">-0.204 [-0.603, +0.258]</text>
+<path d="M406.5002183713226 934 H481.6890090738438" stroke="#13775c" stroke-width="3"/><circle cx="442.5136929771908" cy="934" r="5" fill="#13775c"/>
+<text x="785" y="939" font-size="15" fill="#13775c" font-weight="400" text-anchor="start">-0.318 [-0.600, -0.010]</text>
+<text x="34" y="993" font-size="15" fill="#10283f" font-weight="400" text-anchor="start">按分子汇总。通过率用全槽分母，打分与新颖度使用各组可评价分子。不同分层存在交集。</text>
+</g></svg>

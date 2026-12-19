@@ -1,0 +1,97 @@
+{
+  "resources": {
+    "logical": 152,
+    "physical": 76,
+    "load1": 12.9794921875,
+    "mem_GiB": 213.33965682983398,
+    "quota_limited": 76,
+    "workers": 63
+  },
+  "versions": {
+    "vina": "1.2.5",
+    "rdkit": "2025.09.1",
+    "meeko": "0.7.1"
+  },
+  "local_receptors_ok": 99,
+  "formula": "mean seconds per independent single-CPU task incl maps * full N / workers",
+  "max_seconds": 2100,
+  "pilot_wall_seconds": 43.035298850387335,
+  "pilot": [
+    {
+      "id": 66,
+      "tag": "R0667_full",
+      "MW": 126.11499999999998,
+      "seconds": 6.033090837299824,
+      "dock_seconds": 4.137893211096525
+    },
+    {
+      "id": 66,
+      "tag": "B0669_full",
+      "MW": 170.12,
+      "seconds": 10.618335664272308,
+      "dock_seconds": 8.926767367869616
+    },
+    {
+      "id": 34,
+      "tag": "R0348_full",
+      "MW": 204.18499999999997,
+      "seconds": 11.88026013597846,
+      "dock_seconds": 10.0916942730546
+    },
+    {
+      "id": 40,
+      "tag": "R0407_full",
+      "MW": 236.35499999999996,
+      "seconds": 11.222723133862019,
+      "dock_seconds": 9.031066957861185
+    },
+    {
+      "id": 64,
+      "tag": "R0640_full",
+      "MW": 272.3519999999999,
+      "seconds": 13.27043966948986,
+      "dock_seconds": 11.109026569873095
+    },
+    {
+      "id": 45,
+      "tag": "B0454_full",
+      "MW": 309.271,
+      "seconds": 39.670545402914286,
+      "dock_seconds": 37.51438846439123
+    },
+    {
+      "id": 63,
+      "tag": "B0632_full",
+      "MW": 338.20900000000006,
+      "seconds": 32.27497007697821,
+      "dock_seconds": 30.506417639553547
+    },
+    {
+      "id": 83,
+      "tag": "B0837_full",
+      "MW": 368.43600000000004,
+      "seconds": 34.7570042796433,
+      "dock_seconds": 32.287287533283234
+    },
+    {
+      "id": 48,
+      "tag": "B0489_full",
+      "MW": 414.53900000000016,
+      "seconds": 32.5211670845747,
+      "dock_seconds": 30.143558733165264
+    },
+    {
+      "id": 80,
+      "tag": "R0809_full",
+      "MW": 494.0160000000002,
+      "seconds": 42.88389164209366,
+      "dock_seconds": 39.32789121940732
+    }
+  ],
+  "full_n": 1753,
+  "projected_seconds": 654.2653113590761,
+  "full": true,
+  "selected_n": 1753,
+  "excluded_pilots": [],
+  "rule": "all passing per arm + 100 native"
+}

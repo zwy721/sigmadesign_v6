@@ -1,0 +1,21 @@
+{
+  "proposer_before_after": "6de3a5a121a2350ddfc7c920609e0e60601dcf7dd3ffa7a8c899d0573b2ff076",
+  "before": {
+    "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+    "C1b": "2d3486bdcc66041ad404f1c7d0b5dfa54eb94a48186a6072c4c7cc459c6dff0c",
+    "C0": "46d83389272e2246c67a55c2e9117fb045f02fd7e1c64894b148e7c841da0213",
+    "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f"
+  },
+  "after": {
+    "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+    "C1b": "2d3486bdcc66041ad404f1c7d0b5dfa54eb94a48186a6072c4c7cc459c6dff0c",
+    "C0": "46d83389272e2246c67a55c2e9117fb045f02fd7e1c64894b148e7c841da0213",
+    "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f"
+  },
+  "backend_sha": "9499459b16c8e17b4067e3cf43fc71bebb7ba95fdf921d0acace549bbf7523ed",
+  "jobs_sha": "5aae1477a00d56766c145a35a37c97d5c5de775f0cd526ffb8d5e838b8f3a35d",
+  "proposals_sha": "8e0d009436f68876377dc38ad073d6ef0e4017575fa594a737af487e86fd5997",
+  "tasks": 1000,
+  "calls": 1000,
+  "total_elapsed_s": 4856.524088073522
+}

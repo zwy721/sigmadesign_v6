@@ -1,0 +1,6 @@
+{
+  "status": "FAILED_INTEGRITY",
+  "stage": "2-score",
+  "time": "2026-12-19T19:12:44+08:00",
+  "message": "Command '['$HOME/anaconda3/envs/vina_work/bin/python', '-B', '-u', '$V6/runs/v6_5_official100_denovo/code/vina5.py']' returned non-zero exit status 1."
+}

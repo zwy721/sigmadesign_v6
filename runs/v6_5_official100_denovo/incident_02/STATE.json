@@ -1,0 +1,6 @@
+{
+  "status": "BLOCKED",
+  "stage": "GPU-coordinator",
+  "time": "2026-12-19T17:46:00+08:00",
+  "message": "busy GPU 3"
+}

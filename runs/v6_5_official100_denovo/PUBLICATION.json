@@ -1,0 +1,137 @@
+{
+  "status": "COMPLETED",
+  "base": "afdffe5acfffa94cb5ac0f4349e041b5f8431c3f",
+  "source_count": 153,
+  "source_manifest_sha256": "4275d74a1794051e609c806c4630e114a7db1ac072be5997198488412dbfda76",
+  "changed": {
+    "4a-B/RUNTIME.json": {
+      "local_sha256": "f1c7b2a5b34f464b4ea7d8be92f7d1b3b3e55ddd309b1de2c407087efff9a20b",
+      "published_sha256": "ec63ca61f762bbccd6f8e2d24183344a5dd3cfd353f7aaf216eda5c8981d4a19"
+    },
+    "DEVICE.json": {
+      "local_sha256": "c2b3b24a3d9f297b8e14b5b13591e5639e5cc58643c32df6d19ecc1e7db226d9",
+      "published_sha256": "0e9d7fe820584c066d7f83af346aacc8f85db6389a9ca8f97dcdf151155166ad"
+    },
+    "LIVE_PROGRESS.md": {
+      "local_sha256": "b05c59590409ce17ca6276dff9ed3559ec2d07aad935ee83c3f9e30d48c23423",
+      "published_sha256": "4d37d0f4d8dc810ff675e8be6da2c92f61597806231f30dac4ba9edd63e4e2ca"
+    },
+    "R1_CD_Reg/RUNTIME.json": {
+      "local_sha256": "d6a531e9d4dc394d6a25cb5f4a31a2f2d6960638119d9cc5dc920f35a2bb374e",
+      "published_sha256": "2c6e203d787f76b5051dc373a36cc2fa8a223da146095e18d6e9b952c580d9a4"
+    },
+    "STAGE0_SEAL.json": {
+      "local_sha256": "f4a15d51bdcce10342bd14f97c26eb2ff84253bbc8d3beeaf63092e2ad6fe2b9",
+      "published_sha256": "53aa146232b4e170055eeef895dedc0397473cd59ec5d45a5962c6223439170d"
+    },
+    "code/launch5.py": {
+      "local_sha256": "6569cccfdb859806fd8a33c0bcce815481b35f278dd70357924a12762b23fb4d",
+      "published_sha256": "6c82473731fc2aab02fb71b47d2d6d6fa45bd65db1ed18ff154191facae8ba62"
+    },
+    "incident_01/DEVICE.json": {
+      "local_sha256": "ad83e98b28713d241f2166499564c492bb415aab12532a10b027493aa6a9b75d",
+      "published_sha256": "0f7d99b10ad50d1848940c76ba2a5efb141e770978ee725a4ef67a2e90e82603"
+    },
+    "incident_01/ERROR.json": {
+      "local_sha256": "14d40a4ba68ac5069dd48be8f8a07d1bff99deae7a2199499dc357509dac4b79",
+      "published_sha256": "d1422f4ff3da3a730a1bc833b0c1fbdbdce575191ae926f4c280c527026a0c03"
+    },
+    "incident_01/code/launch5.py": {
+      "local_sha256": "f28317fb8918c0727e850e383f4040130e14cee0c87938853c41e0fff92e7374",
+      "published_sha256": "326db9ba32896116edb512930cccdd46ddc37e1ed5628bb73a0cdb952c0101c2"
+    },
+    "incident_01/logs/audit.log": {
+      "local_sha256": "8e79d9d78989776674dd63b807f07505bd52f565d3ea2cfb22bd68d88c412404",
+      "published_sha256": "621e273cbd59a4f299660e06a8c69c815f0c02585ed2fd6284da336c4edc3850"
+    },
+    "incident_01/logs/audit_error.json": {
+      "local_sha256": "88216b551b3e59576013f52da035067ac1b244071d8e77d11d8f297f3b6001be",
+      "published_sha256": "181765e8184332175c72463c4ed39ae8e7ebca57d1b1ef6502e0f37c8577f53e"
+    },
+    "incident_01/logs/coordinator.log": {
+      "local_sha256": "4736c9ac002b62337c029028b9139112415689e3784b8b0ffaaeeb7a2d847cc5",
+      "published_sha256": "32d15f7186646839acade95edb9cc1eb07c9da9c07110e88914d59a2f38a017d"
+    },
+    "incident_02/DEVICE.json": {
+      "local_sha256": "0d601409d38cd959de7f6884cea426c9bd67cc95898b01d4d019f2d14c6817b7",
+      "published_sha256": "774dd9ba40c360195b5ebf199064ca1fa0b75a9c4110a21c717ad7cf625d025c"
+    },
+    "incident_02/ERROR.json": {
+      "local_sha256": "8c8b7d7820b9c4b5fbf3c6d46dc24c21d13a09c542c8f289a14e7cbfcda8ac9f",
+      "published_sha256": "175e20e6ed51ad78542cf0651e3f851452d2d3d157b66470cef1a0bdd537b06d"
+    },
+    "incident_02/coordinator.log": {
+      "local_sha256": "0a264a34f31837ee278722a09ae93a167c67675c4db18853b286752f20b22baa",
+      "published_sha256": "20ffb7632a34175284337be6006bbf663caab6826cf9a5c6c81b4c5693eb955f"
+    },
+    "incident_03/COORDINATOR_ERROR.json": {
+      "local_sha256": "ef70fd804b95e0672ed65378a805126ba095c3d5cc0c616acccf6b0641642d1a",
+      "published_sha256": "dac611771587a598d73fa03ea9647c714b40f62335d8df53a137628f9a41fed3"
+    },
+    "incident_03/COORDINATOR_STATE.json": {
+      "local_sha256": "a38e49726e2e06b11bb0d6a3827ed49ea86a3def7c1ab2fdd7076193ef25ba55",
+      "published_sha256": "f11bb759d4e60926d2a37a346396cb6aaa86739d2aa9925f60d91656d6424a20"
+    },
+    "incident_03/ERROR.json": {
+      "local_sha256": "ef70fd804b95e0672ed65378a805126ba095c3d5cc0c616acccf6b0641642d1a",
+      "published_sha256": "dac611771587a598d73fa03ea9647c714b40f62335d8df53a137628f9a41fed3"
+    },
+    "incident_03/LIVE_PROGRESS.md": {
+      "local_sha256": "17cfe19622b978975f86de93363d0150abcdcb437321402046a9a38c8bd6dfe9",
+      "published_sha256": "fd15e9b00e15223af34f155a931c439d5702e8ab7f52ef6df5e19355055d0e91"
+    },
+    "incident_03/P024_meeko.log": {
+      "local_sha256": "219c603e73c221a1f51f019b0366d0b7db1c874c97689a1c64b461c60fa8d0f2",
+      "published_sha256": "08a6d4e6713459ac7a8fe25a6329fc45a576ee36efd838bad54b69df8134a7e8"
+    },
+    "incident_03/STATE.json": {
+      "local_sha256": "a38e49726e2e06b11bb0d6a3827ed49ea86a3def7c1ab2fdd7076193ef25ba55",
+      "published_sha256": "f11bb759d4e60926d2a37a346396cb6aaa86739d2aa9925f60d91656d6424a20"
+    },
+    "incident_03/stage2.log": {
+      "local_sha256": "7a982bc84a5fdc588343d125070c77b8e6abce53e032dfd99c442100ba1c37ec",
+      "published_sha256": "4518ecbdcd0eb64046b1fbc0a18c12e8c7bebab85ae21531490b29105cbc9e0d"
+    },
+    "logs/4a-B.log": {
+      "local_sha256": "30021339947f5de7110cd71464730085c86bf51e7334b28a9ad51740f52a03dc",
+      "published_sha256": "83075d5f6459143bfb1c4b1ac0ede27bed02048b73b2f0016b18188de9fc4130"
+    },
+    "logs/R1_CD_Reg.log": {
+      "local_sha256": "deaea40b10c4098c0f764bf102828688f1e0de8c55261da4a2d366191a4d1443",
+      "published_sha256": "11dd688c912a55f8e47cbec701389318110a8d004371452ec6402ac1bf1b65cc"
+    },
+    "logs/coordinator.log": {
+      "local_sha256": "0a264a34f31837ee278722a09ae93a167c67675c4db18853b286752f20b22baa",
+      "published_sha256": "20ffb7632a34175284337be6006bbf663caab6826cf9a5c6c81b4c5693eb955f"
+    },
+    "logs/generation.log": {
+      "local_sha256": "cbe6a5a6b76ded1a7dee23201fc586e347284fdfe0ea1a8419a627ebff0c2172",
+      "published_sha256": "affe740629babce4920393c02ac720845229b5106d3f457017506bd57b64d8ef"
+    },
+    "logs/protein.log": {
+      "local_sha256": "86648b6c10fd7aa2ec64df6391e688aa3ed3ab8398f9daa3cb07c403550001f2",
+      "published_sha256": "7b8ba72bf169d8aa97acb241027429e5973c0edd0b1948e82d2c169754804040"
+    },
+    "logs/scoring_na.log": {
+      "local_sha256": "3a907e5edc10242fcf640323b368448c1a6d2e7fbef23919bdd8415039874a4f",
+      "published_sha256": "1d7561777f4ebcac67aa7752db5cc6e7892150f9bacfeb97a6b03f63edf58c91"
+    },
+    "logs/stage2.log": {
+      "local_sha256": "7a982bc84a5fdc588343d125070c77b8e6abce53e032dfd99c442100ba1c37ec",
+      "published_sha256": "4518ecbdcd0eb64046b1fbc0a18c12e8c7bebab85ae21531490b29105cbc9e0d"
+    },
+    "logs/summary.log": {
+      "local_sha256": "0ccdc380a979b36622b7d68989f9cfe17d581335a69445537f9c3de604819338",
+      "published_sha256": "98ae509160aadf55fa744019b7f570c805a0052663303a2b50667725f5cb214f"
+    },
+    "protein/RUNTIME.json": {
+      "local_sha256": "161255ea13fbc08882cb3ad4f4c309f845f2ea915659e36a8d4faf89bdc2e8cc",
+      "published_sha256": "5fbcaf2a19c67a171fd6ea94cfc182aca610c41e2762cf4fc7d2447b56d169de"
+    }
+  },
+  "excluded": [
+    "tmp/",
+    "External feature shards, frozen assets, intermediate trajectories, scratch directories and credentials"
+  ],
+  "note": "The publication manifest covers all published files except itself. Hardware IDs, PIDs and home paths were redacted. Log trailing spaces were normalized. The public launcher compares SHA256 of each UUID and PCI pair, equivalent to its local literal check. STAGE0_SEAL tracks this file change. The report, model settings, metrics and SDF files match the local records. All pretrained assets remain external."
+}

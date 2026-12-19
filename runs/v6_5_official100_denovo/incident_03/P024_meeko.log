@@ -1,0 +1,13 @@
+matched with excess inter-residue bond(s): A:45
+Traceback (most recent call last):
+  File "$HOME/anaconda3/envs/vina_work/bin/mk_prepare_receptor.py", line 7, in <module>
+    sys.exit(main())
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/site-packages/meeko/cli/mk_prepare_receptor.py", line 628, in main
+    polymer = Polymer.from_pdb_string(
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/site-packages/meeko/polymer.py", line 1139, in from_pdb_string
+    polymer = cls(
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/site-packages/meeko/polymer.py", line 931, in __init__
+    padded_mols = self._build_padded_mols(self.monomers, bonds, padders)
+  File "$HOME/anaconda3/envs/vina_work/lib/python3.9/site-packages/meeko/polymer.py", line 1801, in _build_padded_mols
+    raise RuntimeError(err_msg)
+RuntimeError: Expected 2 paddings for (A:29, A:45) with bonds [(9, 9)], but got 1

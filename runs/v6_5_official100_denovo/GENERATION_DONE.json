@@ -1,0 +1,8 @@
+{
+  "slots": 2000,
+  "training_steps": 0,
+  "arms": {
+    "4a-B": "5aae1477a00d56766c145a35a37c97d5c5de775f0cd526ffb8d5e838b8f3a35d",
+    "R1_CD_Reg": "76f58181adc0a4db2fdb1025c86d3ed253eb467baa9358e36c690bb118bcf24c"
+  }
+}

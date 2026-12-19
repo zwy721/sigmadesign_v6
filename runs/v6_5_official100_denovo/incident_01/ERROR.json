@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_INTEGRITY",
+  "stage": "GPU-coordinator",
+  "time": "2026-12-19T17:36:15+08:00",
+  "kind": "RuntimeError",
+  "detail": "audit stopped (1), see logs/audit.log",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_4a_pocket_proposer/code/base4.py\", line 46, in execute\n    fn()\n  File \"$V6/runs/v6_5_official100_denovo/code/launch5.py\", line 71, in run\n    run_group(['audit'])\n  File \"$V6/runs/v6_5_official100_denovo/code/launch5.py\", line 51, in run_group\n    raise RuntimeError(f'{k} stopped ({p.returncode}), see logs/{k}.log')\nRuntimeError: audit stopped (1), see logs/audit.log\n",
+  "previous": {
+    "status": "FAILED_INTEGRITY",
+    "stage": "0-audit",
+    "time": "2026-12-19T17:36:14+08:00",
+    "message": "AssertionError"
+  }
+}

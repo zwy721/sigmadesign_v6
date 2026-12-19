@@ -1,0 +1,5899 @@
+{
+  "settings": {
+    "reference": {
+      "engine": "vina",
+      "detected": {
+        "vina": "5ed67f8fc65ab0a89c75e1954f8ca5b0fd4e9c61a8d5109855ffb25e844a2b40",
+        "mk_prepare_receptor.py": "1ff3b9647f06d5b386a0debddf537a7d6fc5ee43e4b43e63e5cee0278cc613e0",
+        "mk_prepare_ligand.py": "c75912a1bd4c7a373242048d2b3ad8acec759778f5c158ed237391fe06e493de"
+      },
+      "gnina": false,
+      "smina": false,
+      "receptor": "target pocket PDB, Meeko --read_pdb rigid Gasteiger, retain complete residues only, no geometry fitting",
+      "protonation": "RDKit AddHs(addCoords=True) at existing formal charges, Meeko Gasteiger and ligand index map",
+      "scoring": "vina",
+      "center": "protein heavy-atom bounding-box midpoint",
+      "size": "span + 12 A, per axis, minimum 24 A",
+      "spacing": 0.375,
+      "optimization": "one local optimize(max_steps=200), no global search",
+      "seed": 642014,
+      "cpu_per_job": 1,
+      "targets": "all gate-passing tasks, their assembled cores, and matched native reference, no pose alignment or backfill"
+    },
+    "versions": {
+      "rdkit": "2025.09.1",
+      "vina": "1.2.5",
+      "meeko": "0.7.1"
+    },
+    "local_steps": 200,
+    "dock_exhaustiveness": 8,
+    "limit_seconds": 2100,
+    "dock_pilot": "10 MW decile midpoints (among passing finals), mean wall seconds * (all passing finals + 100) / workers; if >2100 first three passing in seed order per ID per arm + all native; exclude unselected pilots",
+    "HA": "lower than matched native, same scoring mode; only valid matched scores",
+    "dock_input": "original world coordinates, no local pose carryover"
+  },
+  "budget": {
+    "resources": {
+      "logical": 152,
+      "physical": 76,
+      "load1": 12.9794921875,
+      "mem_GiB": 213.33965682983398,
+      "quota_limited": 76,
+      "workers": 63
+    },
+    "versions": {
+      "vina": "1.2.5",
+      "rdkit": "2025.09.1",
+      "meeko": "0.7.1"
+    },
+    "local_receptors_ok": 99,
+    "formula": "mean seconds per independent single-CPU task incl maps * full N / workers",
+    "max_seconds": 2100,
+    "pilot_wall_seconds": 43.035298850387335,
+    "pilot": [
+      {
+        "id": 66,
+        "tag": "R0667_full",
+        "MW": 126.11499999999998,
+        "seconds": 6.033090837299824,
+        "dock_seconds": 4.137893211096525
+      },
+      {
+        "id": 66,
+        "tag": "B0669_full",
+        "MW": 170.12,
+        "seconds": 10.618335664272308,
+        "dock_seconds": 8.926767367869616
+      },
+      {
+        "id": 34,
+        "tag": "R0348_full",
+        "MW": 204.18499999999997,
+        "seconds": 11.88026013597846,
+        "dock_seconds": 10.0916942730546
+      },
+      {
+        "id": 40,
+        "tag": "R0407_full",
+        "MW": 236.35499999999996,
+        "seconds": 11.222723133862019,
+        "dock_seconds": 9.031066957861185
+      },
+      {
+        "id": 64,
+        "tag": "R0640_full",
+        "MW": 272.3519999999999,
+        "seconds": 13.27043966948986,
+        "dock_seconds": 11.109026569873095
+      },
+      {
+        "id": 45,
+        "tag": "B0454_full",
+        "MW": 309.271,
+        "seconds": 39.670545402914286,
+        "dock_seconds": 37.51438846439123
+      },
+      {
+        "id": 63,
+        "tag": "B0632_full",
+        "MW": 338.20900000000006,
+        "seconds": 32.27497007697821,
+        "dock_seconds": 30.506417639553547
+      },
+      {
+        "id": 83,
+        "tag": "B0837_full",
+        "MW": 368.43600000000004,
+        "seconds": 34.7570042796433,
+        "dock_seconds": 32.287287533283234
+      },
+      {
+        "id": 48,
+        "tag": "B0489_full",
+        "MW": 414.53900000000016,
+        "seconds": 32.5211670845747,
+        "dock_seconds": 30.143558733165264
+      },
+      {
+        "id": 80,
+        "tag": "R0809_full",
+        "MW": 494.0160000000002,
+        "seconds": 42.88389164209366,
+        "dock_seconds": 39.32789121940732
+      }
+    ],
+    "full_n": 1753,
+    "projected_seconds": 654.2653113590761,
+    "full": true,
+    "selected_n": 1753,
+    "excluded_pilots": [],
+    "rule": "all passing per arm + 100 native"
+  },
+  "audit": {
+    "counts": {
+      "attempted": 3406,
+      "local_valid_score": 3367,
+      "global_valid_score": 1733,
+      "global_requested": 1753
+    },
+    "elapsed": 1237.7302325852215,
+    "details_sha": "b9672dd45f4f6b1d9234e3c6ca01881ad1c3198947b418531bfd1335d161855e",
+    "molecules_sha": "35b1cc75aad529148b557f8d77626a934a2e0db7b6ba8294fb4b224b04ca33d0",
+    "budget_sha": "6fb874313d4623ffed358cc61dbd84c7d7cb0a570e8a97e4bcb29cf9b9a56c15"
+  },
+  "skipped": {
+    "Meeko receptor CLI failed: asymmetric residue padding, no template override": 39
+  },
+  "groups": {
+    "all": {
+      "native": {
+        "score": {
+          "n": 99,
+          "pockets": 99,
+          "mean": -6.648404040404041,
+          "median": -6.554,
+          "macro_mean": -6.648404040404041,
+          "macro_median": -6.554,
+          "median_of_pocket_medians": -6.554,
+          "reason": null
+        },
+        "min": {
+          "n": 99,
+          "pockets": 99,
+          "mean": -6.723575757575759,
+          "median": -6.476,
+          "macro_mean": -6.723575757575759,
+          "macro_median": -6.476,
+          "median_of_pocket_medians": -6.476,
+          "reason": null
+        },
+        "dock": {
+          "n": 99,
+          "pockets": 99,
+          "mean": -7.14678787878788,
+          "median": -7.111,
+          "macro_mean": -7.14678787878788,
+          "macro_median": -7.111,
+          "median_of_pocket_medians": -7.111,
+          "reason": null
+        },
+        "optimized_valid": {
+          "n": 99,
+          "pockets": 99,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "unchanged_stereo": {
+          "n": 99,
+          "pockets": 99,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "MW": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 332.61922000000015,
+          "median": 320.5725,
+          "macro_mean": 332.61922000000015,
+          "macro_median": 320.5725,
+          "median_of_pocket_medians": 320.5725,
+          "reason": null
+        },
+        "QED": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 0.47599607386819964,
+          "median": 0.46756970485171556,
+          "macro_mean": 0.47599607386819964,
+          "macro_median": 0.46756970485171556,
+          "median_of_pocket_medians": 0.46756970485171556,
+          "reason": null
+        },
+        "SA": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 3.452400683615755,
+          "median": 3.321448769913011,
+          "macro_mean": 3.452400683615755,
+          "macro_median": 3.321448769913011,
+          "median_of_pocket_medians": 3.321448769913011,
+          "reason": null
+        },
+        "SA_norm": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 0.7275110351538051,
+          "median": 0.7420612477874433,
+          "macro_mean": 0.7275110351538051,
+          "macro_median": 0.7420612477874433,
+          "median_of_pocket_medians": 0.7420612477874433,
+          "reason": null
+        },
+        "LogP": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 0.894341600000001,
+          "median": 1.0878999999999996,
+          "macro_mean": 0.894341600000001,
+          "macro_median": 1.0878999999999996,
+          "median_of_pocket_medians": 1.0878999999999996,
+          "reason": null
+        },
+        "HBD": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 3.35,
+          "median": 3.0,
+          "macro_mean": 3.35,
+          "macro_median": 3.0,
+          "median_of_pocket_medians": 3.0,
+          "reason": null
+        },
+        "HBA": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 5.83,
+          "median": 5.0,
+          "macro_mean": 5.83,
+          "macro_median": 5.0,
+          "median_of_pocket_medians": 5.0,
+          "reason": null
+        },
+        "heavy": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 22.75,
+          "median": 21.5,
+          "macro_mean": 22.75,
+          "macro_median": 21.5,
+          "median_of_pocket_medians": 21.5,
+          "reason": null
+        },
+        "Lipinski": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 0.68,
+          "median": 1.0,
+          "macro_mean": 0.68,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "Lipinski_le1": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 0.82,
+          "median": 1.0,
+          "macro_mean": 0.82,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "molecule_novel": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "scaffold_novel": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 0.54,
+          "median": 1.0,
+          "macro_mean": 0.54,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "undefined_stereo": {
+          "n": 100,
+          "pockets": 100,
+          "mean": 0.12,
+          "median": 0.0,
+          "macro_mean": 0.12,
+          "macro_median": 0.0,
+          "median_of_pocket_medians": 0.0,
+          "reason": null
+        }
+      },
+      "arms": {
+        "4a-B": {
+          "full.undefined_stereo": {
+            "n": 826,
+            "pockets": 99,
+            "mean": 0.05690072639225181,
+            "median": 0.0,
+            "macro_mean": 0.05445727112393779,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.undefined_stereo": {
+            "n": 826,
+            "pockets": 99,
+            "mean": 0.05690072639225181,
+            "median": 0.0,
+            "macro_mean": 0.05445727112393779,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.unchanged_stereo": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_valid": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.8700980392156863,
+            "median": 1.0,
+            "macro_mean": 0.8555393586005833,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check.protein": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.intra": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_protein": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_intra": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.added_angles_lt85": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.8700980392156863,
+            "median": 1.0,
+            "macro_mean": 0.8555393586005833,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_check.protein": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0024509803921568627,
+            "median": 0.0,
+            "macro_mean": 0.002551020408163265,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.intra": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0024509803921568627,
+            "median": 0.0,
+            "macro_mean": 0.0021541950113378684,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_protein": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0012254901960784314,
+            "median": 0.0,
+            "macro_mean": 0.0012755102040816326,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_intra": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0012254901960784314,
+            "median": 0.0,
+            "macro_mean": 0.0010204081632653062,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.added_angles_lt85": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.unchanged_stereo": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_valid": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.8700980392156863,
+            "median": 1.0,
+            "macro_mean": 0.8578433754454162,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check.protein": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.intra": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_protein": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_intra": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.added_angles_lt85": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.8700980392156863,
+            "median": 1.0,
+            "macro_mean": 0.8578433754454162,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_check.protein": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.intra": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0012254901960784314,
+            "median": 0.0,
+            "macro_mean": 0.0011337868480725624,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_protein": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_intra": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.added_angles_lt85": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score": {
+            "n": 816,
+            "pockets": 98,
+            "mean": -2.839273284313726,
+            "median": -3.439,
+            "macro_mean": -2.6331751700680273,
+            "macro_median": -3.0640857142857145,
+            "median_of_pocket_medians": -3.5207499999999996,
+            "reason": null
+          },
+          "score.vs_native": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 3.533878676470588,
+            "median": 2.6245000000000003,
+            "macro_mean": 3.989437074829932,
+            "macro_median": 3.5243888888888883,
+            "median_of_pocket_medians": 2.91225,
+            "reason": null
+          },
+          "score.HA": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.14215686274509803,
+            "median": 0.0,
+            "macro_mean": 0.13135730482669258,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score.top1": {
+            "n": 98,
+            "pockets": 98,
+            "mean": -5.6372755102040815,
+            "median": -5.591,
+            "macro_mean": -5.6372755102040815,
+            "macro_median": -5.591,
+            "median_of_pocket_medians": -5.591,
+            "reason": null
+          },
+          "score.bare": {
+            "n": 816,
+            "pockets": 98,
+            "mean": -2.7709362745098036,
+            "median": -3.316,
+            "macro_mean": -2.581671582442501,
+            "macro_median": -2.9971999999999994,
+            "median_of_pocket_medians": -3.2035,
+            "reason": null
+          },
+          "score.delta": {
+            "n": 816,
+            "pockets": 98,
+            "mean": -0.06833700980392156,
+            "median": -0.0025000000000000022,
+            "macro_mean": -0.0515035876255264,
+            "macro_median": -0.11134999999999995,
+            "median_of_pocket_medians": -0.05750000000000005,
+            "reason": null
+          },
+          "score.delta_added": {
+            "n": 521,
+            "pockets": 95,
+            "mean": -0.10703071017274471,
+            "median": -0.30299999999999994,
+            "macro_mean": -0.11890550960735168,
+            "macro_median": -0.23560000000000003,
+            "median_of_pocket_medians": -0.278,
+            "reason": null
+          },
+          "min": {
+            "n": 816,
+            "pockets": 98,
+            "mean": -5.4644313725490194,
+            "median": -5.3725000000000005,
+            "macro_mean": -5.541825214609654,
+            "macro_median": -5.5188,
+            "median_of_pocket_medians": -5.5365,
+            "reason": null
+          },
+          "min.vs_native": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.9890772058823529,
+            "median": 0.7669999999999999,
+            "macro_mean": 1.1575319282474896,
+            "macro_median": 1.0849571428571427,
+            "median_of_pocket_medians": 0.8865,
+            "reason": null
+          },
+          "min.HA": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.35171568627450983,
+            "median": 0.0,
+            "macro_mean": 0.33143424036281177,
+            "macro_median": 0.18333333333333335,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.top1": {
+            "n": 98,
+            "pockets": 98,
+            "mean": -7.264244897959183,
+            "median": -6.9205000000000005,
+            "macro_mean": -7.264244897959183,
+            "macro_median": -6.9205000000000005,
+            "median_of_pocket_medians": -6.9205000000000005,
+            "reason": null
+          },
+          "min.bare": {
+            "n": 816,
+            "pockets": 98,
+            "mean": -5.3755428921568615,
+            "median": -5.282500000000001,
+            "macro_mean": -5.458016148364107,
+            "macro_median": -5.250642857142857,
+            "median_of_pocket_medians": -5.342499999999999,
+            "reason": null
+          },
+          "min.delta": {
+            "n": 816,
+            "pockets": 98,
+            "mean": -0.08888848039215684,
+            "median": 0.0,
+            "macro_mean": -0.08380906624554582,
+            "macro_median": -0.09025000000000005,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.delta_added": {
+            "n": 521,
+            "pockets": 95,
+            "mean": -0.13921880998080616,
+            "median": -0.20500000000000007,
+            "macro_mean": -0.11655289891395153,
+            "macro_median": -0.23028571428571418,
+            "median_of_pocket_medians": -0.2094999999999998,
+            "reason": null
+          },
+          "dock": {
+            "n": 816,
+            "pockets": 98,
+            "mean": -6.929355392156863,
+            "median": -6.567,
+            "macro_mean": -7.07125914723032,
+            "macro_median": -6.799083333333334,
+            "median_of_pocket_medians": -6.853,
+            "reason": null
+          },
+          "dock.vs_native": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.014121323529411796,
+            "median": 0.11149999999999993,
+            "macro_mean": 0.05423064868804671,
+            "macro_median": 0.13687142857142845,
+            "median_of_pocket_medians": 0.11949999999999994,
+            "reason": null
+          },
+          "dock.HA": {
+            "n": 816,
+            "pockets": 98,
+            "mean": 0.46078431372549017,
+            "median": 0.0,
+            "macro_mean": 0.45581875607385813,
+            "macro_median": 0.4722222222222222,
+            "median_of_pocket_medians": 0.25,
+            "reason": null
+          },
+          "dock.top1": {
+            "n": 98,
+            "pockets": 98,
+            "mean": -8.089561224489797,
+            "median": -7.9879999999999995,
+            "macro_mean": -8.089561224489797,
+            "macro_median": -7.9879999999999995,
+            "median_of_pocket_medians": -7.9879999999999995,
+            "reason": null
+          }
+        },
+        "R1_CD_Reg": {
+          "full.undefined_stereo": {
+            "n": 827,
+            "pockets": 100,
+            "mean": 0.06529625151148731,
+            "median": 0.0,
+            "macro_mean": 0.06757142857142857,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.undefined_stereo": {
+            "n": 827,
+            "pockets": 100,
+            "mean": 0.06529625151148731,
+            "median": 0.0,
+            "macro_mean": 0.06812698412698412,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.unchanged_stereo": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_valid": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.8569682151589242,
+            "median": 1.0,
+            "macro_mean": 0.8459716209716209,
+            "macro_median": 0.8888888888888888,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check.protein": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.intra": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_protein": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_intra": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.added_angles_lt85": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.8569682151589242,
+            "median": 1.0,
+            "macro_mean": 0.8459716209716209,
+            "macro_median": 0.8888888888888888,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_check.protein": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.intra": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0012224938875305623,
+            "median": 0.0,
+            "macro_mean": 0.0016835016835016834,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_protein": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_intra": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0012224938875305623,
+            "median": 0.0,
+            "macro_mean": 0.0016835016835016834,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.added_angles_lt85": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.unchanged_stereo": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_valid": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.8569682151589242,
+            "median": 1.0,
+            "macro_mean": 0.8420955587622254,
+            "macro_median": 0.8888888888888888,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check.protein": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.intra": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_protein": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_intra": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.added_angles_lt85": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.8569682151589242,
+            "median": 1.0,
+            "macro_mean": 0.8420955587622254,
+            "macro_median": 0.8888888888888888,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_check.protein": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.intra": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_protein": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_intra": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.added_angles_lt85": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score": {
+            "n": 818,
+            "pockets": 99,
+            "mean": -2.6360342298288506,
+            "median": -3.5069999999999997,
+            "macro_mean": -2.503813949013949,
+            "macro_median": -3.1471111111111107,
+            "median_of_pocket_medians": -3.8385,
+            "reason": null
+          },
+          "score.vs_native": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 3.7733422982885085,
+            "median": 2.83,
+            "macro_mean": 4.144590091390092,
+            "macro_median": 3.5231666666666666,
+            "median_of_pocket_medians": 2.946999999999999,
+            "reason": null
+          },
+          "score.HA": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.1552567237163814,
+            "median": 0.0,
+            "macro_mean": 0.13930575597242265,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score.top1": {
+            "n": 99,
+            "pockets": 99,
+            "mean": -5.810696969696969,
+            "median": -5.949,
+            "macro_mean": -5.810696969696969,
+            "macro_median": -5.949,
+            "median_of_pocket_medians": -5.949,
+            "reason": null
+          },
+          "score.bare": {
+            "n": 818,
+            "pockets": 99,
+            "mean": -2.5245171149144254,
+            "median": -3.3645,
+            "macro_mean": -2.3931857984607987,
+            "macro_median": -3.029,
+            "median_of_pocket_medians": -3.7539999999999996,
+            "reason": null
+          },
+          "score.delta": {
+            "n": 818,
+            "pockets": 99,
+            "mean": -0.11151711491442544,
+            "median": 0.0,
+            "macro_mean": -0.11062815055315055,
+            "macro_median": -0.15720000000000006,
+            "median_of_pocket_medians": -0.034999999999999254,
+            "reason": null
+          },
+          "score.delta_added": {
+            "n": 487,
+            "pockets": 99,
+            "mean": -0.18731211498973308,
+            "median": -0.2919999999999998,
+            "macro_mean": -0.172576595318262,
+            "macro_median": -0.2529999999999999,
+            "median_of_pocket_medians": -0.29300000000000004,
+            "reason": null
+          },
+          "min": {
+            "n": 818,
+            "pockets": 99,
+            "mean": -5.57458435207824,
+            "median": -5.792,
+            "macro_mean": -5.683735682219015,
+            "macro_median": -5.7602,
+            "median_of_pocket_medians": -5.9085,
+            "reason": null
+          },
+          "min.vs_native": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.918096577017115,
+            "median": 0.5855000000000001,
+            "macro_mean": 1.039840075356742,
+            "macro_median": 0.6337999999999995,
+            "median_of_pocket_medians": 0.5700000000000007,
+            "reason": null
+          },
+          "min.HA": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.39975550122249387,
+            "median": 0.0,
+            "macro_mean": 0.3795013628346962,
+            "macro_median": 0.25,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.top1": {
+            "n": 99,
+            "pockets": 99,
+            "mean": -7.572,
+            "median": -7.486,
+            "macro_mean": -7.572,
+            "macro_median": -7.486,
+            "median_of_pocket_medians": -7.486,
+            "reason": null
+          },
+          "min.bare": {
+            "n": 818,
+            "pockets": 99,
+            "mean": -5.47180684596577,
+            "median": -5.67,
+            "macro_mean": -5.548332431457433,
+            "macro_median": -5.734800000000001,
+            "median_of_pocket_medians": -5.9195,
+            "reason": null
+          },
+          "min.delta": {
+            "n": 818,
+            "pockets": 99,
+            "mean": -0.10277750611246943,
+            "median": 0.0,
+            "macro_mean": -0.13540325076158408,
+            "macro_median": -0.0812222222222223,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.delta_added": {
+            "n": 487,
+            "pockets": 99,
+            "mean": -0.17263244353182752,
+            "median": -0.21300000000000008,
+            "macro_mean": -0.2303652356902357,
+            "macro_median": -0.12599999999999967,
+            "median_of_pocket_medians": -0.2400000000000002,
+            "reason": null
+          },
+          "dock": {
+            "n": 818,
+            "pockets": 99,
+            "mean": -7.2463740831295835,
+            "median": -7.141,
+            "macro_mean": -7.394331721981723,
+            "macro_median": -7.34075,
+            "median_of_pocket_medians": -7.464,
+            "reason": null
+          },
+          "dock.vs_native": {
+            "n": 818,
+            "pockets": 99,
+            "mean": -0.25637652811735934,
+            "median": -0.26199999999999957,
+            "macro_mean": -0.24754384319384315,
+            "macro_median": -0.25962499999999966,
+            "median_of_pocket_medians": -0.25150000000000006,
+            "reason": null
+          },
+          "dock.HA": {
+            "n": 818,
+            "pockets": 99,
+            "mean": 0.5806845965770171,
+            "median": 1.0,
+            "macro_mean": 0.5855459355459355,
+            "macro_median": 0.6666666666666666,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "dock.top1": {
+            "n": 99,
+            "pockets": 99,
+            "mean": -8.644363636363636,
+            "median": -8.683,
+            "macro_mean": -8.644363636363636,
+            "macro_median": -8.683,
+            "median_of_pocket_medians": -8.683,
+            "reason": null
+          }
+        }
+      }
+    },
+    "missing23": {
+      "native": {
+        "score": {
+          "n": 23,
+          "pockets": 23,
+          "mean": -7.797695652173913,
+          "median": -7.73,
+          "macro_mean": -7.797695652173913,
+          "macro_median": -7.73,
+          "median_of_pocket_medians": -7.73,
+          "reason": null
+        },
+        "min": {
+          "n": 23,
+          "pockets": 23,
+          "mean": -7.811956521739129,
+          "median": -7.64,
+          "macro_mean": -7.811956521739129,
+          "macro_median": -7.64,
+          "median_of_pocket_medians": -7.64,
+          "reason": null
+        },
+        "dock": {
+          "n": 23,
+          "pockets": 23,
+          "mean": -8.19582608695652,
+          "median": -8.06,
+          "macro_mean": -8.19582608695652,
+          "macro_median": -8.06,
+          "median_of_pocket_medians": -8.06,
+          "reason": null
+        },
+        "optimized_valid": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "unchanged_stereo": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "MW": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 420.8657826086957,
+          "median": 406.29799999999994,
+          "macro_mean": 420.8657826086957,
+          "macro_median": 406.29799999999994,
+          "median_of_pocket_medians": 406.29799999999994,
+          "reason": null
+        },
+        "QED": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 0.45611715654525103,
+          "median": 0.46942210360554637,
+          "macro_mean": 0.45611715654525103,
+          "macro_median": 0.46942210360554637,
+          "median_of_pocket_medians": 0.46942210360554637,
+          "reason": null
+        },
+        "SA": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 4.35661864306307,
+          "median": 4.068223461280975,
+          "macro_mean": 4.35661864306307,
+          "macro_median": 4.068223461280975,
+          "median_of_pocket_medians": 4.068223461280975,
+          "reason": null
+        },
+        "SA_norm": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 0.6270423729929924,
+          "median": 0.6590862820798917,
+          "macro_mean": 0.6270423729929924,
+          "macro_median": 0.6590862820798917,
+          "median_of_pocket_medians": 0.6590862820798917,
+          "reason": null
+        },
+        "LogP": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 1.6999426086956542,
+          "median": 2.2089000000000003,
+          "macro_mean": 1.6999426086956542,
+          "macro_median": 2.2089000000000003,
+          "median_of_pocket_medians": 2.2089000000000003,
+          "reason": null
+        },
+        "HBD": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 3.3043478260869565,
+          "median": 3.0,
+          "macro_mean": 3.3043478260869565,
+          "macro_median": 3.0,
+          "median_of_pocket_medians": 3.0,
+          "reason": null
+        },
+        "HBA": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 6.565217391304348,
+          "median": 5.0,
+          "macro_mean": 6.565217391304348,
+          "macro_median": 5.0,
+          "median_of_pocket_medians": 5.0,
+          "reason": null
+        },
+        "heavy": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 29.73913043478261,
+          "median": 28.0,
+          "macro_mean": 29.73913043478261,
+          "macro_median": 28.0,
+          "median_of_pocket_medians": 28.0,
+          "reason": null
+        },
+        "Lipinski": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 0.5652173913043478,
+          "median": 1.0,
+          "macro_mean": 0.5652173913043478,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "Lipinski_le1": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 0.7391304347826086,
+          "median": 1.0,
+          "macro_mean": 0.7391304347826086,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "molecule_novel": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "scaffold_novel": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 0.782608695652174,
+          "median": 1.0,
+          "macro_mean": 0.782608695652174,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "undefined_stereo": {
+          "n": 23,
+          "pockets": 23,
+          "mean": 0.2608695652173913,
+          "median": 0.0,
+          "macro_mean": 0.2608695652173913,
+          "macro_median": 0.0,
+          "median_of_pocket_medians": 0.0,
+          "reason": null
+        }
+      },
+      "arms": {
+        "4a-B": {
+          "full.undefined_stereo": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.03296703296703297,
+            "median": 0.0,
+            "macro_mean": 0.0375,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.undefined_stereo": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.03296703296703297,
+            "median": 0.0,
+            "macro_mean": 0.0375,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.unchanged_stereo": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_valid": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.8516483516483516,
+            "median": 1.0,
+            "macro_mean": 0.8253787878787878,
+            "macro_median": 0.95,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check.protein": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.intra": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_protein": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_intra": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.added_angles_lt85": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.8516483516483516,
+            "median": 1.0,
+            "macro_mean": 0.8253787878787878,
+            "macro_median": 0.95,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_check.protein": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.intra": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_protein": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_intra": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.added_angles_lt85": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.unchanged_stereo": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_valid": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.8296703296703297,
+            "median": 1.0,
+            "macro_mean": 0.8011363636363634,
+            "macro_median": 0.8819444444444444,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check.protein": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.intra": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_protein": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_intra": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.added_angles_lt85": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.8296703296703297,
+            "median": 1.0,
+            "macro_mean": 0.8011363636363634,
+            "macro_median": 0.8819444444444444,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_check.protein": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.intra": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_protein": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_intra": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.added_angles_lt85": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score": {
+            "n": 182,
+            "pockets": 22,
+            "mean": -3.213456043956044,
+            "median": -4.211,
+            "macro_mean": -2.5641088383838384,
+            "macro_median": -3.9221777777777778,
+            "median_of_pocket_medians": -4.210500000000001,
+            "reason": null
+          },
+          "score.vs_native": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 4.114697802197802,
+            "median": 2.7260000000000004,
+            "macro_mean": 5.170936616161615,
+            "macro_median": 3.4438888888888886,
+            "median_of_pocket_medians": 2.907,
+            "reason": null
+          },
+          "score.HA": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.1043956043956044,
+            "median": 0.0,
+            "macro_mean": 0.09154040404040403,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score.top1": {
+            "n": 22,
+            "pockets": 22,
+            "mean": -5.9285,
+            "median": -6.1635,
+            "macro_mean": -5.9285,
+            "macro_median": -6.1635,
+            "median_of_pocket_medians": -6.1635,
+            "reason": null
+          },
+          "score.bare": {
+            "n": 182,
+            "pockets": 22,
+            "mean": -2.936258241758241,
+            "median": -3.7649999999999997,
+            "macro_mean": -2.30856755050505,
+            "macro_median": -3.5641,
+            "median_of_pocket_medians": -3.937,
+            "reason": null
+          },
+          "score.delta": {
+            "n": 182,
+            "pockets": 22,
+            "mean": -0.27719780219780216,
+            "median": -0.2030000000000003,
+            "macro_mean": -0.2555412878787879,
+            "macro_median": -0.2411111111111112,
+            "median_of_pocket_medians": -0.2320000000000011,
+            "reason": null
+          },
+          "score.delta_added": {
+            "n": 127,
+            "pockets": 21,
+            "mean": -0.3972440944881889,
+            "median": -0.35599999999999987,
+            "macro_mean": -0.33014268707482997,
+            "macro_median": -0.35140000000000005,
+            "median_of_pocket_medians": -0.3825000000000003,
+            "reason": null
+          },
+          "min": {
+            "n": 182,
+            "pockets": 22,
+            "mean": -6.097027472527472,
+            "median": -5.916,
+            "macro_mean": -6.172463383838385,
+            "macro_median": -6.03961111111111,
+            "median_of_pocket_medians": -5.84225,
+            "reason": null
+          },
+          "min.vs_native": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 1.242181318681319,
+            "median": 1.1249999999999998,
+            "macro_mean": 1.581082070707071,
+            "macro_median": 1.6401833333333329,
+            "median_of_pocket_medians": 1.4484999999999997,
+            "reason": null
+          },
+          "min.HA": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.3131868131868132,
+            "median": 0.0,
+            "macro_mean": 0.27424242424242423,
+            "macro_median": 0.05,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.top1": {
+            "n": 22,
+            "pockets": 22,
+            "mean": -7.8743181818181816,
+            "median": -7.657,
+            "macro_mean": -7.8743181818181816,
+            "macro_median": -7.657,
+            "median_of_pocket_medians": -7.657,
+            "reason": null
+          },
+          "min.bare": {
+            "n": 182,
+            "pockets": 22,
+            "mean": -5.8446483516483525,
+            "median": -5.7445,
+            "macro_mean": -5.91657638888889,
+            "macro_median": -5.7604999999999995,
+            "median_of_pocket_medians": -5.4895,
+            "reason": null
+          },
+          "min.delta": {
+            "n": 182,
+            "pockets": 22,
+            "mean": -0.2523791208791209,
+            "median": -0.08599999999999985,
+            "macro_mean": -0.2558869949494949,
+            "macro_median": -0.20733333333333326,
+            "median_of_pocket_medians": -0.055749999999999855,
+            "reason": null
+          },
+          "min.delta_added": {
+            "n": 127,
+            "pockets": 21,
+            "mean": -0.36167716535433064,
+            "median": -0.2759999999999998,
+            "macro_mean": -0.35646617535903247,
+            "macro_median": -0.3462000000000005,
+            "median_of_pocket_medians": -0.2400000000000002,
+            "reason": null
+          },
+          "dock": {
+            "n": 182,
+            "pockets": 22,
+            "mean": -7.513532967032968,
+            "median": -7.2155000000000005,
+            "macro_mean": -7.70898005050505,
+            "macro_median": -7.387766666666667,
+            "median_of_pocket_medians": -7.2715,
+            "reason": null
+          },
+          "dock.vs_native": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.3332527472527473,
+            "median": 0.5299999999999998,
+            "macro_mean": 0.4396563131313131,
+            "macro_median": 0.26672916666666735,
+            "median_of_pocket_medians": 0.3065,
+            "reason": null
+          },
+          "dock.HA": {
+            "n": 182,
+            "pockets": 22,
+            "mean": 0.3901098901098901,
+            "median": 0.0,
+            "macro_mean": 0.36489898989898994,
+            "macro_median": 0.275,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "dock.top1": {
+            "n": 22,
+            "pockets": 22,
+            "mean": -8.731045454545455,
+            "median": -8.3735,
+            "macro_mean": -8.731045454545455,
+            "macro_median": -8.3735,
+            "median_of_pocket_medians": -8.3735,
+            "reason": null
+          }
+        },
+        "R1_CD_Reg": {
+          "full.undefined_stereo": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.05319148936170213,
+            "median": 0.0,
+            "macro_mean": 0.05567632850241546,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.undefined_stereo": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.05319148936170213,
+            "median": 0.0,
+            "macro_mean": 0.05567632850241546,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.unchanged_stereo": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_valid": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.851063829787234,
+            "median": 1.0,
+            "macro_mean": 0.8271221532091098,
+            "macro_median": 0.8571428571428571,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check.protein": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.intra": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_protein": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_intra": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.added_angles_lt85": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.851063829787234,
+            "median": 1.0,
+            "macro_mean": 0.8271221532091098,
+            "macro_median": 0.8571428571428571,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_check.protein": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.intra": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_protein": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_intra": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.added_angles_lt85": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.unchanged_stereo": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_valid": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.8404255319148937,
+            "median": 1.0,
+            "macro_mean": 0.8047791580400276,
+            "macro_median": 0.8571428571428571,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check.protein": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.intra": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_protein": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_intra": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.added_angles_lt85": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.8404255319148937,
+            "median": 1.0,
+            "macro_mean": 0.8047791580400276,
+            "macro_median": 0.8571428571428571,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_check.protein": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.intra": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_protein": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_intra": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.added_angles_lt85": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score": {
+            "n": 188,
+            "pockets": 23,
+            "mean": -2.715989361702128,
+            "median": -4.013999999999999,
+            "macro_mean": -2.450757971014492,
+            "macro_median": -3.912125,
+            "median_of_pocket_medians": -4.283,
+            "reason": null
+          },
+          "score.vs_native": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 4.780718085106383,
+            "median": 3.4315,
+            "macro_mean": 5.34693768115942,
+            "macro_median": 3.734555555555555,
+            "median_of_pocket_medians": 3.829999999999999,
+            "reason": null
+          },
+          "score.HA": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.13829787234042554,
+            "median": 0.0,
+            "macro_mean": 0.11618357487922705,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score.top1": {
+            "n": 23,
+            "pockets": 23,
+            "mean": -5.755826086956523,
+            "median": -6.062,
+            "macro_mean": -5.755826086956523,
+            "macro_median": -6.062,
+            "median_of_pocket_medians": -6.062,
+            "reason": null
+          },
+          "score.bare": {
+            "n": 188,
+            "pockets": 23,
+            "mean": -2.645335106382979,
+            "median": -3.8815,
+            "macro_mean": -2.3673826777087648,
+            "macro_median": -3.6420000000000003,
+            "median_of_pocket_medians": -4.0729999999999995,
+            "reason": null
+          },
+          "score.delta": {
+            "n": 188,
+            "pockets": 23,
+            "mean": -0.07065425531914894,
+            "median": 0.0,
+            "macro_mean": -0.08337529330572806,
+            "macro_median": -0.08500000000000005,
+            "median_of_pocket_medians": -0.03300000000000036,
+            "reason": null
+          },
+          "score.delta_added": {
+            "n": 116,
+            "pockets": 23,
+            "mean": -0.11450862068965516,
+            "median": -0.2974999999999999,
+            "macro_mean": -0.08840160455486541,
+            "macro_median": -0.16160000000000013,
+            "median_of_pocket_medians": -0.3325,
+            "reason": null
+          },
+          "min": {
+            "n": 188,
+            "pockets": 23,
+            "mean": -5.816547872340426,
+            "median": -6.3425,
+            "macro_mean": -6.047588181504485,
+            "macro_median": -6.463625,
+            "median_of_pocket_medians": -6.689,
+            "reason": null
+          },
+          "min.vs_native": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 1.6817925531914892,
+            "median": 1.1845000000000003,
+            "macro_mean": 1.7643683402346446,
+            "macro_median": 1.2632499999999993,
+            "median_of_pocket_medians": 1.3990000000000005,
+            "reason": null
+          },
+          "min.HA": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.3404255319148936,
+            "median": 0.0,
+            "macro_mean": 0.32028985507246377,
+            "macro_median": 0.2,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.top1": {
+            "n": 23,
+            "pockets": 23,
+            "mean": -7.943652173913042,
+            "median": -7.561,
+            "macro_mean": -7.943652173913042,
+            "macro_median": -7.561,
+            "median_of_pocket_medians": -7.561,
+            "reason": null
+          },
+          "min.bare": {
+            "n": 188,
+            "pockets": 23,
+            "mean": -5.570186170212765,
+            "median": -5.9355,
+            "macro_mean": -5.692211525189786,
+            "macro_median": -5.760125,
+            "median_of_pocket_medians": -6.31,
+            "reason": null
+          },
+          "min.delta": {
+            "n": 188,
+            "pockets": 23,
+            "mean": -0.2463617021276596,
+            "median": 0.0,
+            "macro_mean": -0.3553766563146997,
+            "macro_median": -0.10824999999999996,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.delta_added": {
+            "n": 116,
+            "pockets": 23,
+            "mean": -0.3992758620689655,
+            "median": -0.29750000000000076,
+            "macro_mean": -0.4734084023464458,
+            "macro_median": -0.28866666666666657,
+            "median_of_pocket_medians": -0.29600000000000115,
+            "reason": null
+          },
+          "dock": {
+            "n": 188,
+            "pockets": 23,
+            "mean": -7.717191489361701,
+            "median": -7.862,
+            "macro_mean": -7.95185284679089,
+            "macro_median": -8.0568,
+            "median_of_pocket_medians": -8.166,
+            "reason": null
+          },
+          "dock.vs_native": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.27572340425531916,
+            "median": 0.1719999999999997,
+            "macro_mean": 0.24397324016563152,
+            "macro_median": -0.002749999999999808,
+            "median_of_pocket_medians": 0.21699999999999964,
+            "reason": null
+          },
+          "dock.HA": {
+            "n": 188,
+            "pockets": 23,
+            "mean": 0.4734042553191489,
+            "median": 0.0,
+            "macro_mean": 0.48604209799861964,
+            "macro_median": 0.5,
+            "median_of_pocket_medians": 0.5,
+            "reason": null
+          },
+          "dock.top1": {
+            "n": 23,
+            "pockets": 23,
+            "mean": -9.214608695652174,
+            "median": -9.181,
+            "macro_mean": -9.214608695652174,
+            "macro_median": -9.181,
+            "median_of_pocket_medians": -9.181,
+            "reason": null
+          }
+        }
+      }
+    },
+    "strict": {
+      "native": {
+        "score": {
+          "n": 37,
+          "pockets": 37,
+          "mean": -7.718459459459458,
+          "median": -7.989,
+          "macro_mean": -7.718459459459458,
+          "macro_median": -7.989,
+          "median_of_pocket_medians": -7.989,
+          "reason": null
+        },
+        "min": {
+          "n": 37,
+          "pockets": 37,
+          "mean": -7.804837837837837,
+          "median": -7.944,
+          "macro_mean": -7.804837837837837,
+          "macro_median": -7.944,
+          "median_of_pocket_medians": -7.944,
+          "reason": null
+        },
+        "dock": {
+          "n": 37,
+          "pockets": 37,
+          "mean": -8.21135135135135,
+          "median": -8.06,
+          "macro_mean": -8.21135135135135,
+          "macro_median": -8.06,
+          "median_of_pocket_medians": -8.06,
+          "reason": null
+        },
+        "optimized_valid": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "unchanged_stereo": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "MW": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 390.2985135135136,
+          "median": 370.4050000000001,
+          "macro_mean": 390.2985135135136,
+          "macro_median": 370.4050000000001,
+          "median_of_pocket_medians": 370.4050000000001,
+          "reason": null
+        },
+        "QED": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 0.5237763652816138,
+          "median": 0.5327115508294473,
+          "macro_mean": 0.5237763652816138,
+          "macro_median": 0.5327115508294473,
+          "median_of_pocket_medians": 0.5327115508294473,
+          "reason": null
+        },
+        "SA": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 3.660065769044622,
+          "median": 3.3131672797177387,
+          "macro_mean": 3.660065769044622,
+          "macro_median": 3.3131672797177387,
+          "median_of_pocket_medians": 3.3131672797177387,
+          "reason": null
+        },
+        "SA_norm": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 0.7044371367728198,
+          "median": 0.7429814133646957,
+          "macro_mean": 0.7044371367728198,
+          "macro_median": 0.7429814133646957,
+          "median_of_pocket_medians": 0.7429814133646957,
+          "reason": null
+        },
+        "LogP": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 2.522950810810812,
+          "median": 2.8218200000000015,
+          "macro_mean": 2.522950810810812,
+          "macro_median": 2.8218200000000015,
+          "median_of_pocket_medians": 2.8218200000000015,
+          "reason": null
+        },
+        "HBD": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 2.3513513513513513,
+          "median": 2.0,
+          "macro_mean": 2.3513513513513513,
+          "macro_median": 2.0,
+          "median_of_pocket_medians": 2.0,
+          "reason": null
+        },
+        "HBA": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 5.351351351351352,
+          "median": 5.0,
+          "macro_mean": 5.351351351351352,
+          "macro_median": 5.0,
+          "median_of_pocket_medians": 5.0,
+          "reason": null
+        },
+        "heavy": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 27.7027027027027,
+          "median": 26.0,
+          "macro_mean": 27.7027027027027,
+          "macro_median": 26.0,
+          "median_of_pocket_medians": 26.0,
+          "reason": null
+        },
+        "Lipinski": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 0.6486486486486487,
+          "median": 1.0,
+          "macro_mean": 0.6486486486486487,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "Lipinski_le1": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 0.8648648648648649,
+          "median": 1.0,
+          "macro_mean": 0.8648648648648649,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "molecule_novel": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "scaffold_novel": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "undefined_stereo": {
+          "n": 37,
+          "pockets": 37,
+          "mean": 0.16216216216216217,
+          "median": 0.0,
+          "macro_mean": 0.16216216216216217,
+          "macro_median": 0.0,
+          "median_of_pocket_medians": 0.0,
+          "reason": null
+        }
+      },
+      "arms": {
+        "4a-B": {
+          "full.undefined_stereo": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.05536332179930796,
+            "median": 0.0,
+            "macro_mean": 0.05667095667095666,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.undefined_stereo": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.05536332179930796,
+            "median": 0.0,
+            "macro_mean": 0.05667095667095666,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.unchanged_stereo": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_valid": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.8373702422145328,
+            "median": 1.0,
+            "macro_mean": 0.8277992277992279,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check.protein": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.intra": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_protein": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_intra": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.added_angles_lt85": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.8373702422145328,
+            "median": 1.0,
+            "macro_mean": 0.8277992277992279,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_check.protein": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.intra": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0034602076124567475,
+            "median": 0.0,
+            "macro_mean": 0.003003003003003003,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_protein": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_intra": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.added_angles_lt85": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.unchanged_stereo": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_valid": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.8200692041522492,
+            "median": 1.0,
+            "macro_mean": 0.8115401115401115,
+            "macro_median": 0.8888888888888888,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check.protein": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.intra": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_protein": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_intra": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.added_angles_lt85": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.8200692041522492,
+            "median": 1.0,
+            "macro_mean": 0.8115401115401115,
+            "macro_median": 0.8888888888888888,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_check.protein": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.intra": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0034602076124567475,
+            "median": 0.0,
+            "macro_mean": 0.003003003003003003,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_protein": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_intra": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.added_angles_lt85": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score": {
+            "n": 289,
+            "pockets": 37,
+            "mean": -2.8671211072664358,
+            "median": -3.8,
+            "macro_mean": -2.456558848133848,
+            "macro_median": -3.3191249999999997,
+            "median_of_pocket_medians": -3.895,
+            "reason": null
+          },
+          "score.vs_native": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 4.484214532871973,
+            "median": 3.123,
+            "macro_mean": 5.261900611325612,
+            "macro_median": 4.04975,
+            "median_of_pocket_medians": 3.6890000000000005,
+            "reason": null
+          },
+          "score.HA": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.1245674740484429,
+            "median": 0.0,
+            "macro_mean": 0.1073037323037323,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score.top1": {
+            "n": 37,
+            "pockets": 37,
+            "mean": -6.031486486486486,
+            "median": -6.563,
+            "macro_mean": -6.031486486486486,
+            "macro_median": -6.563,
+            "median_of_pocket_medians": -6.563,
+            "reason": null
+          },
+          "score.bare": {
+            "n": 289,
+            "pockets": 37,
+            "mean": -2.6965743944636675,
+            "median": -3.578,
+            "macro_mean": -2.29960474045474,
+            "macro_median": -3.2101111111111114,
+            "median_of_pocket_medians": -4.17,
+            "reason": null
+          },
+          "score.delta": {
+            "n": 289,
+            "pockets": 37,
+            "mean": -0.17054671280276815,
+            "median": -0.07599999999999962,
+            "macro_mean": -0.1569541076791077,
+            "macro_median": -0.10070000000000001,
+            "median_of_pocket_medians": -0.087,
+            "reason": null
+          },
+          "score.delta_added": {
+            "n": 183,
+            "pockets": 35,
+            "mean": -0.26933333333333337,
+            "median": -0.3330000000000002,
+            "macro_mean": -0.229773231292517,
+            "macro_median": -0.25625000000000003,
+            "median_of_pocket_medians": -0.32399999999999984,
+            "reason": null
+          },
+          "min": {
+            "n": 289,
+            "pockets": 37,
+            "mean": -6.091404844290658,
+            "median": -6.087,
+            "macro_mean": -6.098442181467181,
+            "macro_median": -6.077333333333333,
+            "median_of_pocket_medians": -6.411,
+            "reason": null
+          },
+          "min.vs_native": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 1.3446089965397925,
+            "median": 0.9020000000000001,
+            "macro_mean": 1.7063956563706566,
+            "macro_median": 1.7336999999999996,
+            "median_of_pocket_medians": 1.1855000000000002,
+            "reason": null
+          },
+          "min.HA": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.36678200692041524,
+            "median": 0.0,
+            "macro_mean": 0.32681252681252687,
+            "macro_median": 0.125,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.top1": {
+            "n": 37,
+            "pockets": 37,
+            "mean": -7.981918918918921,
+            "median": -7.794,
+            "macro_mean": -7.981918918918921,
+            "macro_median": -7.794,
+            "median_of_pocket_medians": -7.794,
+            "reason": null
+          },
+          "min.bare": {
+            "n": 289,
+            "pockets": 37,
+            "mean": -5.982553633217993,
+            "median": -5.937,
+            "macro_mean": -5.983852552552551,
+            "macro_median": -6.1368,
+            "median_of_pocket_medians": -6.58,
+            "reason": null
+          },
+          "min.delta": {
+            "n": 289,
+            "pockets": 37,
+            "mean": -0.10885121107266431,
+            "median": 0.0,
+            "macro_mean": -0.11458962891462886,
+            "macro_median": -0.08525000000000005,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.delta_added": {
+            "n": 183,
+            "pockets": 35,
+            "mean": -0.17190163934426225,
+            "median": -0.20599999999999952,
+            "macro_mean": -0.18367477324263032,
+            "macro_median": -0.24177777777777776,
+            "median_of_pocket_medians": -0.127,
+            "reason": null
+          },
+          "dock": {
+            "n": 289,
+            "pockets": 37,
+            "mean": -7.687667820069204,
+            "median": -7.596,
+            "macro_mean": -7.8144465358215385,
+            "macro_median": -8.035124999999999,
+            "median_of_pocket_medians": -7.96,
+            "reason": null
+          },
+          "dock.vs_native": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.2976297577854672,
+            "median": 0.30100000000000016,
+            "macro_mean": 0.39690481552981555,
+            "macro_median": 0.20419999999999944,
+            "median_of_pocket_medians": 0.25700000000000056,
+            "reason": null
+          },
+          "dock.HA": {
+            "n": 289,
+            "pockets": 37,
+            "mean": 0.4013840830449827,
+            "median": 0.0,
+            "macro_mean": 0.3874410124410124,
+            "macro_median": 0.3,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "dock.top1": {
+            "n": 37,
+            "pockets": 37,
+            "mean": -8.861756756756758,
+            "median": -8.686,
+            "macro_mean": -8.861756756756758,
+            "macro_median": -8.686,
+            "median_of_pocket_medians": -8.686,
+            "reason": null
+          }
+        },
+        "R1_CD_Reg": {
+          "full.undefined_stereo": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.06802721088435375,
+            "median": 0.0,
+            "macro_mean": 0.06539039039039038,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.undefined_stereo": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.06802721088435375,
+            "median": 0.0,
+            "macro_mean": 0.06539039039039038,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.unchanged_stereo": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_valid": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.8435374149659864,
+            "median": 1.0,
+            "macro_mean": 0.8376555126555125,
+            "macro_median": 0.875,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check.protein": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.intra": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_protein": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_intra": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.added_angles_lt85": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.8435374149659864,
+            "median": 1.0,
+            "macro_mean": 0.8376555126555125,
+            "macro_median": 0.875,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_check.protein": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.intra": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.003401360544217687,
+            "median": 0.0,
+            "macro_mean": 0.0045045045045045045,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_protein": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_intra": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.003401360544217687,
+            "median": 0.0,
+            "macro_mean": 0.0045045045045045045,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.added_angles_lt85": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.unchanged_stereo": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_valid": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.8333333333333334,
+            "median": 1.0,
+            "macro_mean": 0.8218897468897468,
+            "macro_median": 0.875,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check.protein": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.intra": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_protein": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_intra": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.added_angles_lt85": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.8333333333333334,
+            "median": 1.0,
+            "macro_mean": 0.8218897468897468,
+            "macro_median": 0.875,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_check.protein": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.intra": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_protein": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_intra": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.added_angles_lt85": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score": {
+            "n": 294,
+            "pockets": 37,
+            "mean": -2.978204081632653,
+            "median": -4.268,
+            "macro_mean": -2.7230814564564567,
+            "macro_median": -3.912125,
+            "median_of_pocket_medians": -4.3765,
+            "reason": null
+          },
+          "score.vs_native": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 4.422095238095238,
+            "median": 3.728,
+            "macro_mean": 4.995378003003004,
+            "macro_median": 4.765250000000001,
+            "median_of_pocket_medians": 4.3100000000000005,
+            "reason": null
+          },
+          "score.HA": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.1564625850340136,
+            "median": 0.0,
+            "macro_mean": 0.1303303303303303,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score.top1": {
+            "n": 37,
+            "pockets": 37,
+            "mean": -6.191675675675676,
+            "median": -6.693,
+            "macro_mean": -6.191675675675676,
+            "macro_median": -6.693,
+            "median_of_pocket_medians": -6.693,
+            "reason": null
+          },
+          "score.bare": {
+            "n": 294,
+            "pockets": 37,
+            "mean": -2.914017006802721,
+            "median": -4.2995,
+            "macro_mean": -2.6673295474045475,
+            "macro_median": -3.9685000000000006,
+            "median_of_pocket_medians": -4.402,
+            "reason": null
+          },
+          "score.delta": {
+            "n": 294,
+            "pockets": 37,
+            "mean": -0.06418707482993194,
+            "median": -0.003000000000000058,
+            "macro_mean": -0.05575190905190902,
+            "macro_median": -0.13980000000000004,
+            "median_of_pocket_medians": -0.020999999999999908,
+            "reason": null
+          },
+          "score.delta_added": {
+            "n": 184,
+            "pockets": 37,
+            "mean": -0.10255978260869562,
+            "median": -0.282,
+            "macro_mean": -0.09781396396396391,
+            "macro_median": -0.24799999999999972,
+            "median_of_pocket_medians": -0.29499999999999993,
+            "reason": null
+          },
+          "min": {
+            "n": 294,
+            "pockets": 37,
+            "mean": -6.11708843537415,
+            "median": -6.5535,
+            "macro_mean": -6.204124034749034,
+            "macro_median": -6.722624999999999,
+            "median_of_pocket_medians": -6.796,
+            "reason": null
+          },
+          "min.vs_native": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 1.380625850340136,
+            "median": 0.7555000000000001,
+            "macro_mean": 1.6007138030888033,
+            "macro_median": 1.2632499999999993,
+            "median_of_pocket_medians": 1.2429999999999997,
+            "reason": null
+          },
+          "min.HA": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.3843537414965986,
+            "median": 0.0,
+            "macro_mean": 0.3513513513513514,
+            "macro_median": 0.2,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.top1": {
+            "n": 37,
+            "pockets": 37,
+            "mean": -8.135972972972974,
+            "median": -8.013,
+            "macro_mean": -8.135972972972974,
+            "macro_median": -8.013,
+            "median_of_pocket_medians": -8.013,
+            "reason": null
+          },
+          "min.bare": {
+            "n": 294,
+            "pockets": 37,
+            "mean": -5.9506734693877545,
+            "median": -6.384499999999999,
+            "macro_mean": -5.978546728871729,
+            "macro_median": -6.355625,
+            "median_of_pocket_medians": -6.436,
+            "reason": null
+          },
+          "min.delta": {
+            "n": 294,
+            "pockets": 37,
+            "mean": -0.16641496598639458,
+            "median": 0.0,
+            "macro_mean": -0.22557730587730584,
+            "macro_median": -0.08814285714285676,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.delta_added": {
+            "n": 184,
+            "pockets": 37,
+            "mean": -0.2659021739130435,
+            "median": -0.23050000000000015,
+            "macro_mean": -0.2997429000429001,
+            "macro_median": -0.12599999999999967,
+            "median_of_pocket_medians": -0.2400000000000002,
+            "reason": null
+          },
+          "dock": {
+            "n": 294,
+            "pockets": 37,
+            "mean": -8.005207482993198,
+            "median": -7.992999999999999,
+            "macro_mean": -8.11896700986701,
+            "macro_median": -8.008833333333333,
+            "median_of_pocket_medians": -8.059,
+            "reason": null
+          },
+          "dock.vs_native": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.1149013605442177,
+            "median": -0.020999999999999908,
+            "macro_mean": 0.0923843414843415,
+            "macro_median": -0.08088888888888907,
+            "median_of_pocket_medians": -0.019000000000000128,
+            "reason": null
+          },
+          "dock.HA": {
+            "n": 294,
+            "pockets": 37,
+            "mean": 0.5034013605442177,
+            "median": 1.0,
+            "macro_mean": 0.5176748176748176,
+            "macro_median": 0.5555555555555556,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "dock.top1": {
+            "n": 37,
+            "pockets": 37,
+            "mean": -9.34427027027027,
+            "median": -9.491,
+            "macro_mean": -9.34427027027027,
+            "macro_median": -9.491,
+            "median_of_pocket_medians": -9.491,
+            "reason": null
+          }
+        }
+      }
+    },
+    "multi73": {
+      "native": {
+        "score": {
+          "n": 72,
+          "pockets": 72,
+          "mean": -6.294569444444445,
+          "median": -6.4125,
+          "macro_mean": -6.294569444444445,
+          "macro_median": -6.4125,
+          "median_of_pocket_medians": -6.4125,
+          "reason": null
+        },
+        "min": {
+          "n": 72,
+          "pockets": 72,
+          "mean": -6.395291666666667,
+          "median": -6.3565000000000005,
+          "macro_mean": -6.395291666666667,
+          "macro_median": -6.3565000000000005,
+          "median_of_pocket_medians": -6.3565000000000005,
+          "reason": null
+        },
+        "dock": {
+          "n": 72,
+          "pockets": 72,
+          "mean": -6.824763888888889,
+          "median": -6.746499999999999,
+          "macro_mean": -6.824763888888889,
+          "macro_median": -6.746499999999999,
+          "median_of_pocket_medians": -6.746499999999999,
+          "reason": null
+        },
+        "optimized_valid": {
+          "n": 72,
+          "pockets": 72,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "unchanged_stereo": {
+          "n": 72,
+          "pockets": 72,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "MW": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 311.34013698630145,
+          "median": 301.25100000000003,
+          "macro_mean": 311.34013698630145,
+          "macro_median": 301.25100000000003,
+          "median_of_pocket_medians": 301.25100000000003,
+          "reason": null
+        },
+        "QED": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 0.47853666814525414,
+          "median": 0.4657173060978848,
+          "macro_mean": 0.47853666814525414,
+          "macro_median": 0.4657173060978848,
+          "median_of_pocket_medians": 0.4657173060978848,
+          "reason": null
+        },
+        "SA": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 3.1629937643941233,
+          "median": 3.0897009229007795,
+          "macro_mean": 3.1629937643941233,
+          "macro_median": 3.0897009229007795,
+          "median_of_pocket_medians": 3.0897009229007795,
+          "reason": null
+        },
+        "SA_norm": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 0.7596673595117642,
+          "median": 0.76781100856658,
+          "macro_mean": 0.7596673595117642,
+          "macro_median": 0.76781100856658,
+          "median_of_pocket_medians": 0.76781100856658,
+          "reason": null
+        },
+        "LogP": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 0.616794246575343,
+          "median": 0.9089999999999998,
+          "macro_mean": 0.616794246575343,
+          "macro_median": 0.9089999999999998,
+          "median_of_pocket_medians": 0.9089999999999998,
+          "reason": null
+        },
+        "HBD": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 3.4657534246575343,
+          "median": 3.0,
+          "macro_mean": 3.4657534246575343,
+          "macro_median": 3.0,
+          "median_of_pocket_medians": 3.0,
+          "reason": null
+        },
+        "HBA": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 5.767123287671233,
+          "median": 4.0,
+          "macro_mean": 5.767123287671233,
+          "macro_median": 4.0,
+          "median_of_pocket_medians": 4.0,
+          "reason": null
+        },
+        "heavy": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 20.958904109589042,
+          "median": 20.0,
+          "macro_mean": 20.958904109589042,
+          "macro_median": 20.0,
+          "median_of_pocket_medians": 20.0,
+          "reason": null
+        },
+        "Lipinski": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 0.6986301369863014,
+          "median": 1.0,
+          "macro_mean": 0.6986301369863014,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "Lipinski_le1": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 0.8356164383561644,
+          "median": 1.0,
+          "macro_mean": 0.8356164383561644,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "molecule_novel": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "scaffold_novel": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 0.4520547945205479,
+          "median": 0.0,
+          "macro_mean": 0.4520547945205479,
+          "macro_median": 0.0,
+          "median_of_pocket_medians": 0.0,
+          "reason": null
+        },
+        "undefined_stereo": {
+          "n": 73,
+          "pockets": 73,
+          "mean": 0.0821917808219178,
+          "median": 0.0,
+          "macro_mean": 0.0821917808219178,
+          "macro_median": 0.0,
+          "median_of_pocket_medians": 0.0,
+          "reason": null
+        }
+      },
+      "arms": {
+        "4a-B": {
+          "full.undefined_stereo": {
+            "n": 606,
+            "pockets": 73,
+            "mean": 0.0627062706270627,
+            "median": 0.0,
+            "macro_mean": 0.05844205262013482,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.undefined_stereo": {
+            "n": 606,
+            "pockets": 73,
+            "mean": 0.0627062706270627,
+            "median": 0.0,
+            "macro_mean": 0.05844205262013482,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.unchanged_stereo": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_valid": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.8691275167785235,
+            "median": 1.0,
+            "macro_mean": 0.8581183862433863,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check.protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.added_angles_lt85": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.8691275167785235,
+            "median": 1.0,
+            "macro_mean": 0.8581183862433863,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_check.protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.003355704697986577,
+            "median": 0.0,
+            "macro_mean": 0.003472222222222222,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.003355704697986577,
+            "median": 0.0,
+            "macro_mean": 0.002932098765432099,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0016778523489932886,
+            "median": 0.0,
+            "macro_mean": 0.001736111111111111,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0016778523489932886,
+            "median": 0.0,
+            "macro_mean": 0.001388888888888889,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.added_angles_lt85": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.unchanged_stereo": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_valid": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.8741610738255033,
+            "median": 1.0,
+            "macro_mean": 0.8672729276895944,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check.protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.added_angles_lt85": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.8741610738255033,
+            "median": 1.0,
+            "macro_mean": 0.8672729276895944,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_check.protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0016778523489932886,
+            "median": 0.0,
+            "macro_mean": 0.0015432098765432098,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.added_angles_lt85": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -2.6656006711409392,
+            "median": -3.114,
+            "macro_mean": -2.5873016975308643,
+            "macro_median": -2.9231444444444445,
+            "median_of_pocket_medians": -3.30025,
+            "reason": null
+          },
+          "score.vs_native": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 3.4229194630872484,
+            "median": 2.6029999999999998,
+            "macro_mean": 3.7072677469135806,
+            "macro_median": 3.629378571428571,
+            "median_of_pocket_medians": 2.91225,
+            "reason": null
+          },
+          "score.HA": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.15436241610738255,
+            "median": 0.0,
+            "macro_mean": 0.14387676366843033,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score.top1": {
+            "n": 72,
+            "pockets": 72,
+            "mean": -5.535986111111111,
+            "median": -5.1535,
+            "macro_mean": -5.535986111111111,
+            "macro_median": -5.1535,
+            "median_of_pocket_medians": -5.1535,
+            "reason": null
+          },
+          "score.bare": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -2.6708456375838927,
+            "median": -3.073,
+            "macro_mean": -2.6084354717813047,
+            "macro_median": -2.7662250000000004,
+            "median_of_pocket_medians": -3.0992499999999996,
+            "reason": null
+          },
+          "score.delta": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.005244966442953034,
+            "median": 0.0,
+            "macro_mean": 0.02113377425044094,
+            "macro_median": -0.08662499999999995,
+            "median_of_pocket_medians": -0.01724999999999996,
+            "reason": null
+          },
+          "score.delta_added": {
+            "n": 372,
+            "pockets": 70,
+            "mean": 0.008403225806451635,
+            "median": -0.26949999999999985,
+            "macro_mean": -0.04164468820861676,
+            "macro_median": -0.20962500000000012,
+            "median_of_pocket_medians": -0.22625000000000006,
+            "reason": null
+          },
+          "min": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -5.277904362416107,
+            "median": -5.173,
+            "macro_mean": -5.353496897045855,
+            "macro_median": -5.312973214285715,
+            "median_of_pocket_medians": -5.431,
+            "reason": null
+          },
+          "min.vs_native": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.9195268456375839,
+            "median": 0.671,
+            "macro_mean": 1.0417947696208114,
+            "macro_median": 0.8595333333333335,
+            "median_of_pocket_medians": 0.7130000000000001,
+            "reason": null
+          },
+          "min.HA": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.3624161073825503,
+            "median": 0.0,
+            "macro_mean": 0.3475308641975309,
+            "macro_median": 0.2,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.top1": {
+            "n": 72,
+            "pockets": 72,
+            "mean": -7.105972222222222,
+            "median": -6.873,
+            "macro_mean": -7.105972222222222,
+            "macro_median": -6.873,
+            "median_of_pocket_medians": -6.873,
+            "reason": null
+          },
+          "min.bare": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -5.229229865771813,
+            "median": -5.092499999999999,
+            "macro_mean": -5.315025027557319,
+            "macro_median": -5.0745375,
+            "median_of_pocket_medians": -5.1165,
+            "reason": null
+          },
+          "min.delta": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -0.04867449664429531,
+            "median": 0.0,
+            "macro_mean": -0.03847186948853616,
+            "macro_median": -0.04791666666666665,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.delta_added": {
+            "n": 372,
+            "pockets": 70,
+            "mean": -0.07798387096774195,
+            "median": -0.1615000000000002,
+            "macro_mean": -0.05071969387755104,
+            "macro_median": -0.12333333333333338,
+            "median_of_pocket_medians": -0.1469999999999999,
+            "reason": null
+          },
+          "dock": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -6.781582214765101,
+            "median": -6.444,
+            "macro_mean": -6.906555698853615,
+            "macro_median": -6.498727777777778,
+            "median_of_pocket_medians": -6.485250000000001,
+            "reason": null
+          },
+          "dock.vs_native": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -0.10433053691275163,
+            "median": 0.04300000000000015,
+            "macro_mean": -0.08179180996472651,
+            "macro_median": 0.08532777777777772,
+            "median_of_pocket_medians": -0.013000000000000345,
+            "reason": null
+          },
+          "dock.HA": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.48322147651006714,
+            "median": 0.0,
+            "macro_mean": 0.4853119488536155,
+            "macro_median": 0.5,
+            "median_of_pocket_medians": 0.5,
+            "reason": null
+          },
+          "dock.top1": {
+            "n": 72,
+            "pockets": 72,
+            "mean": -7.927013888888889,
+            "median": -7.6365,
+            "macro_mean": -7.927013888888889,
+            "macro_median": -7.6365,
+            "median_of_pocket_medians": -7.6365,
+            "reason": null
+          }
+        },
+        "R1_CD_Reg": {
+          "full.undefined_stereo": {
+            "n": 605,
+            "pockets": 73,
+            "mean": 0.06776859504132231,
+            "median": 0.0,
+            "macro_mean": 0.06988475755599043,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.undefined_stereo": {
+            "n": 605,
+            "pockets": 73,
+            "mean": 0.06776859504132231,
+            "median": 0.0,
+            "macro_mean": 0.07064579256360079,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.unchanged_stereo": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_valid": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.8557046979865772,
+            "median": 1.0,
+            "macro_mean": 0.8486441798941798,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check.protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.added_angles_lt85": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.8557046979865772,
+            "median": 1.0,
+            "macro_mean": 0.8486441798941798,
+            "macro_median": 0.9,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_check.protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0016778523489932886,
+            "median": 0.0,
+            "macro_mean": 0.0023148148148148147,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0016778523489932886,
+            "median": 0.0,
+            "macro_mean": 0.0023148148148148147,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.added_angles_lt85": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.unchanged_stereo": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_valid": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.860738255033557,
+            "median": 1.0,
+            "macro_mean": 0.8521880511463844,
+            "macro_median": 0.8944444444444444,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check.protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.added_angles_lt85": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.860738255033557,
+            "median": 1.0,
+            "macro_mean": 0.8521880511463844,
+            "macro_median": 0.8944444444444444,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_check.protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_protein": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_intra": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.added_angles_lt85": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -2.620805369127517,
+            "median": -3.398,
+            "macro_mean": -2.5225944113756618,
+            "macro_median": -2.9889666666666668,
+            "median_of_pocket_medians": -3.553,
+            "reason": null
+          },
+          "score.vs_native": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 3.448917785234899,
+            "median": 2.6294999999999997,
+            "macro_mean": 3.7719750330687827,
+            "macro_median": 3.2724166666666665,
+            "median_of_pocket_medians": 2.65575,
+            "reason": null
+          },
+          "score.HA": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.16778523489932887,
+            "median": 0.0,
+            "macro_mean": 0.15269510582010581,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score.top1": {
+            "n": 72,
+            "pockets": 72,
+            "mean": -5.840833333333333,
+            "median": -5.7265,
+            "macro_mean": -5.840833333333333,
+            "macro_median": -5.7265,
+            "median_of_pocket_medians": -5.7265,
+            "reason": null
+          },
+          "score.bare": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -2.5058137583892615,
+            "median": -3.3,
+            "macro_mean": -2.4130290619488535,
+            "macro_median": -2.9331785714285714,
+            "median_of_pocket_medians": -3.40525,
+            "reason": null
+          },
+          "score.delta": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -0.11499161073825503,
+            "median": 0.0,
+            "macro_mean": -0.10956534942680775,
+            "macro_median": -0.15915000000000004,
+            "median_of_pocket_medians": -0.025749999999999607,
+            "reason": null
+          },
+          "score.delta_added": {
+            "n": 348,
+            "pockets": 72,
+            "mean": -0.1969396551724138,
+            "median": -0.28249999999999986,
+            "macro_mean": -0.18583293099647266,
+            "macro_median": -0.25749999999999995,
+            "median_of_pocket_medians": -0.2735000000000001,
+            "reason": null
+          },
+          "min": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -5.520790268456377,
+            "median": -5.7105,
+            "macro_mean": -5.591594505070546,
+            "macro_median": -5.6313125,
+            "median_of_pocket_medians": -5.7085,
+            "reason": null
+          },
+          "min.vs_native": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.6652080536912752,
+            "median": 0.3600000000000001,
+            "macro_mean": 0.8036971615961199,
+            "macro_median": 0.4809444444444447,
+            "median_of_pocket_medians": 0.28449999999999953,
+            "reason": null
+          },
+          "min.HA": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.4228187919463087,
+            "median": 0.0,
+            "macro_mean": 0.40074955908289245,
+            "macro_median": 0.3333333333333333,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.top1": {
+            "n": 72,
+            "pockets": 72,
+            "mean": -7.476333333333334,
+            "median": -7.3085,
+            "macro_mean": -7.476333333333334,
+            "macro_median": -7.3085,
+            "median_of_pocket_medians": -7.3085,
+            "reason": null
+          },
+          "min.bare": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -5.460288590604026,
+            "median": -5.641,
+            "macro_mean": -5.522358967151676,
+            "macro_median": -5.552200000000001,
+            "median_of_pocket_medians": -5.83325,
+            "reason": null
+          },
+          "min.delta": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -0.06050167785234899,
+            "median": 0.0,
+            "macro_mean": -0.06923553791887126,
+            "macro_median": -0.05131111111111103,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.delta_added": {
+            "n": 348,
+            "pockets": 72,
+            "mean": -0.10361781609195404,
+            "median": -0.19300000000000006,
+            "macro_mean": -0.16307208443562612,
+            "macro_median": -0.10070000000000003,
+            "median_of_pocket_medians": -0.20750000000000002,
+            "reason": null
+          },
+          "dock": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -7.133053691275168,
+            "median": -6.9945,
+            "macro_mean": -7.25500486111111,
+            "macro_median": -7.13775,
+            "median_of_pocket_medians": -7.13,
+            "reason": null
+          },
+          "dock.vs_native": {
+            "n": 596,
+            "pockets": 72,
+            "mean": -0.45116778523489925,
+            "median": -0.34699999999999953,
+            "macro_mean": -0.43024097222222213,
+            "macro_median": -0.3832874999999999,
+            "median_of_pocket_medians": -0.3345,
+            "reason": null
+          },
+          "dock.HA": {
+            "n": 596,
+            "pockets": 72,
+            "mean": 0.6308724832214765,
+            "median": 1.0,
+            "macro_mean": 0.6331955467372133,
+            "macro_median": 0.6833333333333333,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "dock.top1": {
+            "n": 72,
+            "pockets": 72,
+            "mean": -8.506847222222222,
+            "median": -8.489,
+            "macro_mean": -8.506847222222222,
+            "macro_median": -8.489,
+            "median_of_pocket_medians": -8.489,
+            "reason": null
+          }
+        }
+      }
+    },
+    "single4": {
+      "native": {
+        "score": {
+          "n": 4,
+          "pockets": 4,
+          "mean": -6.409000000000001,
+          "median": -6.9895,
+          "macro_mean": -6.409000000000001,
+          "macro_median": -6.9895,
+          "median_of_pocket_medians": -6.9895,
+          "reason": null
+        },
+        "min": {
+          "n": 4,
+          "pockets": 4,
+          "mean": -6.374499999999999,
+          "median": -6.9345,
+          "macro_mean": -6.374499999999999,
+          "macro_median": -6.9345,
+          "median_of_pocket_medians": -6.9345,
+          "reason": null
+        },
+        "dock": {
+          "n": 4,
+          "pockets": 4,
+          "mean": -6.91125,
+          "median": -7.478999999999999,
+          "macro_mean": -6.91125,
+          "macro_median": -7.478999999999999,
+          "median_of_pocket_medians": -7.478999999999999,
+          "reason": null
+        },
+        "optimized_valid": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "unchanged_stereo": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "MW": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 213.54474999999996,
+          "median": 238.82099999999997,
+          "macro_mean": 213.54474999999996,
+          "macro_median": 238.82099999999997,
+          "median_of_pocket_medians": 238.82099999999997,
+          "reason": null
+        },
+        "QED": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 0.5439340029189113,
+          "median": 0.551295973575376,
+          "macro_mean": 0.5439340029189113,
+          "macro_median": 0.551295973575376,
+          "median_of_pocket_medians": 0.551295973575376,
+          "reason": null
+        },
+        "SA": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 3.5348236925884895,
+          "median": 3.9306522495001497,
+          "macro_mean": 3.5348236925884895,
+          "macro_median": 3.9306522495001497,
+          "median_of_pocket_medians": 3.9306522495001497,
+          "reason": null
+        },
+        "SA_norm": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 0.7183529230457233,
+          "median": 0.6743719722777611,
+          "macro_mean": 0.7183529230457233,
+          "macro_median": 0.6743719722777611,
+          "median_of_pocket_medians": 0.6743719722777611,
+          "reason": null
+        },
+        "LogP": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 1.3273750000000022,
+          "median": 1.9562000000000013,
+          "macro_mean": 1.3273750000000022,
+          "macro_median": 1.9562000000000013,
+          "median_of_pocket_medians": 1.9562000000000013,
+          "reason": null
+        },
+        "HBD": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 1.5,
+          "median": 1.0,
+          "macro_mean": 1.5,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "HBA": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 2.75,
+          "median": 2.0,
+          "macro_mean": 2.75,
+          "macro_median": 2.0,
+          "median_of_pocket_medians": 2.0,
+          "reason": null
+        },
+        "heavy": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 15.25,
+          "median": 17.0,
+          "macro_mean": 15.25,
+          "macro_median": 17.0,
+          "median_of_pocket_medians": 17.0,
+          "reason": null
+        },
+        "Lipinski": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "Lipinski_le1": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "molecule_novel": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 1.0,
+          "median": 1.0,
+          "macro_mean": 1.0,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "scaffold_novel": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 0.75,
+          "median": 1.0,
+          "macro_mean": 0.75,
+          "macro_median": 1.0,
+          "median_of_pocket_medians": 1.0,
+          "reason": null
+        },
+        "undefined_stereo": {
+          "n": 4,
+          "pockets": 4,
+          "mean": 0.0,
+          "median": 0.0,
+          "macro_mean": 0.0,
+          "macro_median": 0.0,
+          "median_of_pocket_medians": 0.0,
+          "reason": null
+        }
+      },
+      "arms": {
+        "4a-B": {
+          "full.undefined_stereo": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.07894736842105263,
+            "median": 0.0,
+            "macro_mean": 0.075,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.undefined_stereo": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.07894736842105263,
+            "median": 0.0,
+            "macro_mean": 0.075,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.unchanged_stereo": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_valid": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.9736842105263158,
+            "median": 1.0,
+            "macro_mean": 0.975,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check.protein": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.intra": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_protein": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_intra": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.added_angles_lt85": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.9736842105263158,
+            "median": 1.0,
+            "macro_mean": 0.975,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_check.protein": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.intra": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_protein": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_intra": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.added_angles_lt85": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.unchanged_stereo": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_valid": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check.protein": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.intra": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_protein": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_intra": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.added_angles_lt85": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_check.protein": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.intra": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_protein": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_intra": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.added_angles_lt85": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score": {
+            "n": 38,
+            "pockets": 4,
+            "mean": -3.771052631578947,
+            "median": -3.7744999999999997,
+            "macro_mean": -3.8387625,
+            "macro_median": -4.139725,
+            "median_of_pocket_medians": -4.3005,
+            "reason": null
+          },
+          "score.vs_native": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 2.492368421052632,
+            "median": 2.6304999999999996,
+            "macro_mean": 2.5702375,
+            "macro_median": 2.7150499999999997,
+            "median_of_pocket_medians": 2.6889999999999996,
+            "reason": null
+          },
+          "score.HA": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.13157894736842105,
+            "median": 0.0,
+            "macro_mean": 0.125,
+            "macro_median": 0.05,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score.top1": {
+            "n": 4,
+            "pockets": 4,
+            "mean": -5.85875,
+            "median": -6.398,
+            "macro_mean": -5.85875,
+            "macro_median": -6.398,
+            "median_of_pocket_medians": -6.398,
+            "reason": null
+          },
+          "score.bare": {
+            "n": 38,
+            "pockets": 4,
+            "mean": -3.548973684210526,
+            "median": -3.3085,
+            "macro_mean": -3.6019937499999997,
+            "macro_median": -3.8121374999999995,
+            "median_of_pocket_medians": -4.231249999999999,
+            "reason": null
+          },
+          "score.delta": {
+            "n": 38,
+            "pockets": 4,
+            "mean": -0.22207894736842104,
+            "median": -0.06850000000000023,
+            "macro_mean": -0.23676875000000003,
+            "macro_median": -0.1991,
+            "median_of_pocket_medians": -0.16399999999999992,
+            "reason": null
+          },
+          "score.delta_added": {
+            "n": 22,
+            "pockets": 4,
+            "mean": -0.3835909090909091,
+            "median": -0.3255000000000001,
+            "macro_mean": -0.3619747023809524,
+            "macro_median": -0.3499285714285714,
+            "median_of_pocket_medians": -0.35199999999999987,
+            "reason": null
+          },
+          "min": {
+            "n": 38,
+            "pockets": 4,
+            "mean": -5.360157894736842,
+            "median": -5.184,
+            "macro_mean": -5.4632249999999996,
+            "macro_median": -5.36305,
+            "median_of_pocket_medians": -5.75475,
+            "reason": null
+          },
+          "min.vs_native": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.8676842105263156,
+            "median": 0.7989999999999999,
+            "macro_mean": 0.9112750000000001,
+            "macro_median": 1.4255,
+            "median_of_pocket_medians": 1.1695,
+            "reason": null
+          },
+          "min.HA": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.3684210526315789,
+            "median": 0.0,
+            "macro_mean": 0.35625,
+            "macro_median": 0.2125,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.top1": {
+            "n": 4,
+            "pockets": 4,
+            "mean": -6.75775,
+            "median": -6.898,
+            "macro_mean": -6.75775,
+            "macro_median": -6.898,
+            "median_of_pocket_medians": -6.898,
+            "reason": null
+          },
+          "min.bare": {
+            "n": 38,
+            "pockets": 4,
+            "mean": -5.42357894736842,
+            "median": -5.386,
+            "macro_mean": -5.509775,
+            "macro_median": -5.62955,
+            "median_of_pocket_medians": -5.52975,
+            "reason": null
+          },
+          "min.delta": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.06342105263157902,
+            "median": 0.0,
+            "macro_mean": 0.046550000000000064,
+            "macro_median": -0.17339999999999983,
+            "median_of_pocket_medians": -0.07650000000000001,
+            "reason": null
+          },
+          "min.delta_added": {
+            "n": 22,
+            "pockets": 4,
+            "mean": 0.1095454545454547,
+            "median": -0.2925,
+            "macro_mean": -0.009089285714285578,
+            "macro_median": -0.36892857142857116,
+            "median_of_pocket_medians": -0.3032499999999996,
+            "reason": null
+          },
+          "dock": {
+            "n": 38,
+            "pockets": 4,
+            "mean": -6.4491578947368415,
+            "median": -6.1129999999999995,
+            "macro_mean": -6.52845625,
+            "macro_median": -6.849500000000001,
+            "median_of_pocket_medians": -6.8942499999999995,
+            "reason": null
+          },
+          "dock.vs_native": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.3434736842105262,
+            "median": 0.28549999999999986,
+            "macro_mean": 0.38279374999999993,
+            "macro_median": 0.5406874999999999,
+            "median_of_pocket_medians": 0.2859999999999998,
+            "reason": null
+          },
+          "dock.HA": {
+            "n": 38,
+            "pockets": 4,
+            "mean": 0.4473684210526316,
+            "median": 0.0,
+            "macro_mean": 0.425,
+            "macro_median": 0.35,
+            "median_of_pocket_medians": 0.5,
+            "reason": null
+          },
+          "dock.top1": {
+            "n": 4,
+            "pockets": 4,
+            "mean": -7.48725,
+            "median": -7.8415,
+            "macro_mean": -7.48725,
+            "macro_median": -7.8415,
+            "median_of_pocket_medians": -7.8415,
+            "reason": null
+          }
+        },
+        "R1_CD_Reg": {
+          "full.undefined_stereo": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.08823529411764706,
+            "median": 0.0,
+            "macro_mean": 0.09375,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.undefined_stereo": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.08823529411764706,
+            "median": 0.0,
+            "macro_mean": 0.09375,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.unchanged_stereo": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_valid": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.9117647058823529,
+            "median": 1.0,
+            "macro_mean": 0.90625,
+            "macro_median": 0.9375,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.raw_check.protein": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.intra": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_protein": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.new_intra": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.raw_check.added_angles_lt85": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.9117647058823529,
+            "median": 1.0,
+            "macro_mean": 0.90625,
+            "macro_median": 0.9375,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "full.optimized_check.protein": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.intra": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_protein": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.new_intra": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "full.optimized_check.added_angles_lt85": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.unchanged_stereo": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_valid": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.8823529411764706,
+            "median": 1.0,
+            "macro_mean": 0.875,
+            "macro_median": 0.875,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 1.0,
+            "median": 1.0,
+            "macro_mean": 1.0,
+            "macro_median": 1.0,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.raw_check.protein": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.intra": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_protein": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.new_intra": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.raw_check.added_angles_lt85": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.8823529411764706,
+            "median": 1.0,
+            "macro_mean": 0.875,
+            "macro_median": 0.875,
+            "median_of_pocket_medians": 1.0,
+            "reason": null
+          },
+          "bare.optimized_check.protein": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.intra": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_protein": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.new_intra": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "bare.optimized_check.added_angles_lt85": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.0,
+            "median": 0.0,
+            "macro_mean": 0.0,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score": {
+            "n": 34,
+            "pockets": 4,
+            "mean": -2.4608823529411765,
+            "median": -3.105,
+            "macro_mean": -2.4708375,
+            "macro_median": -3.3556749999999997,
+            "median_of_pocket_medians": -3.73125,
+            "reason": null
+          },
+          "score.vs_native": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 3.890117647058823,
+            "median": 2.912,
+            "macro_mean": 3.9381625,
+            "macro_median": 3.9329999999999994,
+            "median_of_pocket_medians": 3.06025,
+            "reason": null
+          },
+          "score.HA": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.029411764705882353,
+            "median": 0.0,
+            "macro_mean": 0.03125,
+            "macro_median": 0.0,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "score.top1": {
+            "n": 4,
+            "pockets": 4,
+            "mean": -5.58375,
+            "median": -5.4955,
+            "macro_mean": -5.58375,
+            "macro_median": -5.4955,
+            "median_of_pocket_medians": -5.4955,
+            "reason": null
+          },
+          "score.bare": {
+            "n": 34,
+            "pockets": 4,
+            "mean": -2.184323529411765,
+            "median": -2.8979999999999997,
+            "macro_mean": -2.184375,
+            "macro_median": -3.1226875000000005,
+            "median_of_pocket_medians": -3.5625,
+            "reason": null
+          },
+          "score.delta": {
+            "n": 34,
+            "pockets": 4,
+            "mean": -0.27655882352941175,
+            "median": -0.21450000000000014,
+            "macro_mean": -0.2864625,
+            "macro_median": -0.317125,
+            "median_of_pocket_medians": -0.2795000000000001,
+            "reason": null
+          },
+          "score.delta_added": {
+            "n": 23,
+            "pockets": 4,
+            "mean": -0.4088260869565218,
+            "median": -0.3900000000000001,
+            "macro_mean": -0.41796875,
+            "macro_median": -0.40303749999999994,
+            "median_of_pocket_medians": -0.3340000000000001,
+            "reason": null
+          },
+          "min": {
+            "n": 34,
+            "pockets": 4,
+            "mean": -5.179647058823528,
+            "median": -5.0120000000000005,
+            "macro_mean": -5.250125000000001,
+            "macro_median": -5.171312500000001,
+            "median_of_pocket_medians": -5.3125,
+            "reason": null
+          },
+          "min.vs_native": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 1.1282941176470587,
+            "median": 1.1025000000000005,
+            "macro_mean": 1.1243749999999997,
+            "macro_median": 1.7631875,
+            "median_of_pocket_medians": 1.622,
+            "reason": null
+          },
+          "min.HA": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.3235294117647059,
+            "median": 0.0,
+            "macro_mean": 0.3375,
+            "macro_median": 0.175,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.top1": {
+            "n": 4,
+            "pockets": 4,
+            "mean": -7.157,
+            "median": -7.0375,
+            "macro_mean": -7.157,
+            "macro_median": -7.0375,
+            "median_of_pocket_medians": -7.0375,
+            "reason": null
+          },
+          "min.bare": {
+            "n": 34,
+            "pockets": 4,
+            "mean": -5.129735294117646,
+            "median": -4.9785,
+            "macro_mean": -5.188549999999999,
+            "macro_median": -5.1582875,
+            "median_of_pocket_medians": -5.29475,
+            "reason": null
+          },
+          "min.delta": {
+            "n": 34,
+            "pockets": 4,
+            "mean": -0.04991176470588234,
+            "median": 0.0,
+            "macro_mean": -0.061574999999999984,
+            "macro_median": -0.05581249999999993,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "min.delta_added": {
+            "n": 23,
+            "pockets": 4,
+            "mean": -0.07378260869565216,
+            "median": -0.25100000000000033,
+            "macro_mean": -0.04414374999999997,
+            "macro_median": -0.08929999999999988,
+            "median_of_pocket_medians": -0.27400000000000024,
+            "reason": null
+          },
+          "dock": {
+            "n": 34,
+            "pockets": 4,
+            "mean": -6.629470588235294,
+            "median": -6.2185,
+            "macro_mean": -6.69646875,
+            "macro_median": -6.661687499999999,
+            "median_of_pocket_medians": -6.58275,
+            "reason": null
+          },
+          "dock.vs_native": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.21599999999999991,
+            "median": 0.5774999999999992,
+            "macro_mean": 0.21478125,
+            "macro_median": 0.8173124999999997,
+            "median_of_pocket_medians": 0.9192499999999997,
+            "reason": null
+          },
+          "dock.HA": {
+            "n": 34,
+            "pockets": 4,
+            "mean": 0.29411764705882354,
+            "median": 0.0,
+            "macro_mean": 0.3,
+            "macro_median": 0.1,
+            "median_of_pocket_medians": 0.0,
+            "reason": null
+          },
+          "dock.top1": {
+            "n": 4,
+            "pockets": 4,
+            "mean": -7.84075,
+            "median": -8.014,
+            "macro_mean": -7.84075,
+            "macro_median": -8.014,
+            "median_of_pocket_medians": -8.014,
+            "reason": null
+          }
+        }
+      }
+    }
+  }
+}

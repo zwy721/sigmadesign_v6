@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "4a-B": {
+      "tasks": 1000,
+      "proposals": 1025,
+      "verified": 1000,
+      "first": 980,
+      "success": 826
+    },
+    "R1_CD_Reg": {
+      "tasks": 1000,
+      "proposals": 1023,
+      "verified": 1000,
+      "first": 979,
+      "success": 827
+    }
+  },
+  "paired_streams": 1000,
+  "denominators": [
+    1000,
+    100
+  ],
+  "W1": "in protocol only",
+  "training_steps": 0
+}

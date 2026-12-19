@@ -1,0 +1,23 @@
+{
+  "index": 3,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "total_MiB": 81920,
+  "used_MiB": 1,
+  "util_percent": 0,
+  "driver": "570.124.06",
+  "visible_count": 1,
+  "torch_version": "2.11.0+cu128",
+  "cuda": "12.8",
+  "python": "3.12.13",
+  "model_dtype": "FP32",
+  "device": "cuda:0",
+  "runtime_checked": true,
+  "matmul_tf32": false,
+  "cudnn_tf32": false,
+  "amp": false,
+  "deterministic": true,
+  "cudnn_benchmark": false,
+  "recorded": "2026-12-19T17:45:52+08:00",
+  "uuid_and_pci_verified": true,
+  "device_sha256": "9077e7064dbd4593c87fc67739a05d178d70af2994242f13008bc4c294a4cafc"
+}

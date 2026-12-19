@@ -1,0 +1,9 @@
+{
+  "ids": [
+    24
+  ],
+  "policy": "Receptor preparation failure = NA across all methods, native and all modes. Same CLI, no overrides. Generation and chemistry denominators unchanged.",
+  "log_sha": {
+    "24": "219c603e73c221a1f51f019b0366d0b7db1c874c97689a1c64b461c60fa8d0f2"
+  }
+}

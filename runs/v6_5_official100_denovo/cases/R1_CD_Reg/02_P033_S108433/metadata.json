@@ -1,0 +1,133 @@
+{
+  "method": "R1_CD_Reg",
+  "id": 33,
+  "slot": 338,
+  "seed": 108433,
+  "preference": "missing23",
+  "folder": "cases/R1_CD_Reg/02_P033_S108433",
+  "strict": true,
+  "missing": true,
+  "added": 5,
+  "score": -5.021,
+  "min": -7.506,
+  "dock": -8.413,
+  "native_min": -3.848,
+  "delta_min": -3.6580000000000004,
+  "max_error_A": 7.111455474810838e-05,
+  "pocket": "f0ea7b82ae0150c8ff26c476fb0f03f16a8a271ac7065ef5e2aaca8d9a4e3814",
+  "files": {
+    "bare_assembled": {
+      "max_error_A": 7.111455474810838e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 27,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(Oc1cccc(-c2ccccc2-c2ccccc2)c1)c1ns[nH]c1=O",
+      "sha256": "d252e63a2fc41a752ebab5238a0eea93f57ab5c7d2d4dfc12cdcc865f1ab95c5"
+    },
+    "e2e_decorated": {
+      "max_error_A": 7.111455474810838e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 32,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Cn1snc(C(=O)Oc2ccc(F)c(-c3cccc(Cl)c3-c3cccc(Cl)c3Cl)c2)c1=O",
+      "sha256": "671c7e2cfaf9a9c74196e08604a237fc42b391693ed13e99dd5988762d920f55"
+    },
+    "native_ligand": {
+      "max_error_A": 0.0,
+      "atom_order": "input index, 0 based",
+      "atoms": 15,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Nc1cc(N2CCCCC2)nc(N)[n+]1[O-]",
+      "sha256": "796b09deac1a6b1d45591d7d81753d81049703f862fd055590cac03d2a8a63d5"
+    }
+  },
+  "frame": "World angstrom. xyz = local @ axes.T + origin. No reference alignment.",
+  "origin": [
+    71.64335632324219,
+    54.25659942626953,
+    43.06454849243164
+  ],
+  "axes": [
+    [
+      0.015520241484857285,
+      0.15557742544635048,
+      -0.9877017701693851
+    ],
+    [
+      -0.9524784418866149,
+      0.302841907358803,
+      0.03273525452060193
+    ],
+    [
+      0.304210354599409,
+      0.9402565840443593,
+      0.15288432331581428
+    ]
+  ],
+  "target": "PTGIS_HUMAN",
+  "pdb": "3b6h",
+  "protein_file": "PTGIS_HUMAN_20_500_0/3b6h_A_rec_3b6h_mxd_lig_tt_min_0_pocket10.pdb",
+  "ligand_file": "PTGIS_HUMAN_20_500_0/3b6h_A_rec_3b6h_mxd_lig_tt_min_0.sdf",
+  "native_sha": "d30f5c13adb9d163c044c1e1d3e102504bc3b9822320d241c016162088cd7d71",
+  "bare_fragment": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4
+  ],
+  "bare_to_full": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ]
+}

@@ -1,0 +1,124 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+INFO:matplotlib.font_manager:generated new fontManager
+{'status': 'RUNNING', 'stage': 'gpu', 'time': '2026-12-19T17:49:59+08:00', 'message': '物理 GPU 3 的单卡进程已核验并通过小张量自检', 'pid': '<redacted>'}
+{'status': 'RUNNING', 'stage': '1-propose', 'time': '2026-12-19T17:50:04+08:00', 'message': '4a-B 已完成 100 个槽位的确定性提议筛选'}
+{'status': 'RUNNING', 'stage': '1-propose', 'time': '2026-12-19T17:50:05+08:00', 'message': '4a-B 已完成 200 个槽位的确定性提议筛选'}
+{'status': 'RUNNING', 'stage': '1-propose', 'time': '2026-12-19T17:50:06+08:00', 'message': '4a-B 已完成 300 个槽位的确定性提议筛选'}
+{'status': 'RUNNING', 'stage': '1-propose', 'time': '2026-12-19T17:50:07+08:00', 'message': '4a-B 已完成 400 个槽位的确定性提议筛选'}
+{'status': 'RUNNING', 'stage': '1-propose', 'time': '2026-12-19T17:50:08+08:00', 'message': '4a-B 已完成 500 个槽位的确定性提议筛选'}
+{'status': 'RUNNING', 'stage': '1-propose', 'time': '2026-12-19T17:50:09+08:00', 'message': '4a-B 已完成 600 个槽位的确定性提议筛选'}
+{'status': 'RUNNING', 'stage': '1-propose', 'time': '2026-12-19T17:50:09+08:00', 'message': '4a-B 已完成 700 个槽位的确定性提议筛选'}
+{'status': 'RUNNING', 'stage': '1-propose', 'time': '2026-12-19T17:50:10+08:00', 'message': '4a-B 已完成 800 个槽位的确定性提议筛选'}
+{'status': 'RUNNING', 'stage': '1-propose', 'time': '2026-12-19T17:50:11+08:00', 'message': '4a-B 已完成 900 个槽位的确定性提议筛选'}
+{'status': 'RUNNING', 'stage': '1-propose', 'time': '2026-12-19T17:50:12+08:00', 'message': '4a-B 已完成 1000 个槽位的确定性提议筛选'}
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in $CACHE_ROOT/v6_5_official100_denovo/4a-B/tmp/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:51:19+08:00', 'message': '4a-B 已完成 10 / 1000，调用冻结后端 10 次', 'seconds': 65.14160310849547, 'counts': Counter({'4a-B': 3})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:52:02+08:00', 'message': '4a-B 已完成 20 / 1000，调用冻结后端 20 次', 'seconds': 108.3089784681797, 'counts': Counter({'4a-B': 13})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:53:08+08:00', 'message': '4a-B 已完成 30 / 1000，调用冻结后端 30 次', 'seconds': 173.82064521685243, 'counts': Counter({'4a-B': 18})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:53:43+08:00', 'message': '4a-B 已完成 40 / 1000，调用冻结后端 40 次', 'seconds': 209.48197934404016, 'counts': Counter({'4a-B': 28})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:54:24+08:00', 'message': '4a-B 已完成 50 / 1000，调用冻结后端 50 次', 'seconds': 250.18781833723187, 'counts': Counter({'4a-B': 38})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:55:00+08:00', 'message': '4a-B 已完成 60 / 1000，调用冻结后端 60 次', 'seconds': 286.43600976094604, 'counts': Counter({'4a-B': 48})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:55:50+08:00', 'message': '4a-B 已完成 70 / 1000，调用冻结后端 70 次', 'seconds': 336.1082916855812, 'counts': Counter({'4a-B': 53})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:57:15+08:00', 'message': '4a-B 已完成 80 / 1000，调用冻结后端 80 次', 'seconds': 421.1022963374853, 'counts': Counter({'4a-B': 53})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:57:52+08:00', 'message': '4a-B 已完成 90 / 1000，调用冻结后端 90 次', 'seconds': 457.95245698839426, 'counts': Counter({'4a-B': 63})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:58:45+08:00', 'message': '4a-B 已完成 100 / 1000，调用冻结后端 100 次', 'seconds': 511.57479353249073, 'counts': Counter({'4a-B': 66})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T17:59:41+08:00', 'message': '4a-B 已完成 110 / 1000，调用冻结后端 110 次', 'seconds': 566.8085066191852, 'counts': Counter({'4a-B': 74})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:00:37+08:00', 'message': '4a-B 已完成 120 / 1000，调用冻结后端 120 次', 'seconds': 622.9970141686499, 'counts': Counter({'4a-B': 83})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:01:36+08:00', 'message': '4a-B 已完成 130 / 1000，调用冻结后端 130 次', 'seconds': 682.0637613348663, 'counts': Counter({'4a-B': 91})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:02:12+08:00', 'message': '4a-B 已完成 140 / 1000，调用冻结后端 140 次', 'seconds': 718.6804436892271, 'counts': Counter({'4a-B': 100})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:02:49+08:00', 'message': '4a-B 已完成 150 / 1000，调用冻结后端 150 次', 'seconds': 755.4467142745852, 'counts': Counter({'4a-B': 109})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:03:27+08:00', 'message': '4a-B 已完成 160 / 1000，调用冻结后端 160 次', 'seconds': 793.5109349675477, 'counts': Counter({'4a-B': 119})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:04:23+08:00', 'message': '4a-B 已完成 170 / 1000，调用冻结后端 170 次', 'seconds': 849.6765178255737, 'counts': Counter({'4a-B': 123})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:05:13+08:00', 'message': '4a-B 已完成 180 / 1000，调用冻结后端 180 次', 'seconds': 899.636467449367, 'counts': Counter({'4a-B': 133})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:05:57+08:00', 'message': '4a-B 已完成 190 / 1000，调用冻结后端 190 次', 'seconds': 942.711276575923, 'counts': Counter({'4a-B': 141})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:06:49+08:00', 'message': '4a-B 已完成 200 / 1000，调用冻结后端 200 次', 'seconds': 995.5464802645147, 'counts': Counter({'4a-B': 150})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:07:28+08:00', 'message': '4a-B 已完成 210 / 1000，调用冻结后端 210 次', 'seconds': 1034.4687729030848, 'counts': Counter({'4a-B': 160})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:08:20+08:00', 'message': '4a-B 已完成 220 / 1000，调用冻结后端 220 次', 'seconds': 1086.128301423043, 'counts': Counter({'4a-B': 170})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:09:25+08:00', 'message': '4a-B 已完成 230 / 1000，调用冻结后端 230 次', 'seconds': 1151.123482529074, 'counts': Counter({'4a-B': 178})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:10:03+08:00', 'message': '4a-B 已完成 240 / 1000，调用冻结后端 240 次', 'seconds': 1189.2615429721773, 'counts': Counter({'4a-B': 188})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:10:42+08:00', 'message': '4a-B 已完成 250 / 1000，调用冻结后端 250 次', 'seconds': 1227.9488848410547, 'counts': Counter({'4a-B': 198})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:11:21+08:00', 'message': '4a-B 已完成 260 / 1000，调用冻结后端 260 次', 'seconds': 1267.3542580716312, 'counts': Counter({'4a-B': 208})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:12:28+08:00', 'message': '4a-B 已完成 270 / 1000，调用冻结后端 270 次', 'seconds': 1334.4728886708617, 'counts': Counter({'4a-B': 213})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:13:16+08:00', 'message': '4a-B 已完成 280 / 1000，调用冻结后端 280 次', 'seconds': 1382.0599926151335, 'counts': Counter({'4a-B': 222})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:13:54+08:00', 'message': '4a-B 已完成 290 / 1000，调用冻结后端 290 次', 'seconds': 1419.7240226864815, 'counts': Counter({'4a-B': 232})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:14:43+08:00', 'message': '4a-B 已完成 300 / 1000，调用冻结后端 300 次', 'seconds': 1469.3872965425253, 'counts': Counter({'4a-B': 239})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:15:31+08:00', 'message': '4a-B 已完成 310 / 1000，调用冻结后端 310 次', 'seconds': 1517.3841102682054, 'counts': Counter({'4a-B': 248})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:16:34+08:00', 'message': '4a-B 已完成 320 / 1000，调用冻结后端 320 次', 'seconds': 1580.0397754348814, 'counts': Counter({'4a-B': 256})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:17:24+08:00', 'message': '4a-B 已完成 330 / 1000，调用冻结后端 330 次', 'seconds': 1629.9768737629056, 'counts': Counter({'4a-B': 263})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:18:16+08:00', 'message': '4a-B 已完成 340 / 1000，调用冻结后端 340 次', 'seconds': 1682.3613223843277, 'counts': Counter({'4a-B': 272})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:18:51+08:00', 'message': '4a-B 已完成 350 / 1000，调用冻结后端 350 次', 'seconds': 1717.685718074441, 'counts': Counter({'4a-B': 282})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:19:44+08:00', 'message': '4a-B 已完成 360 / 1000，调用冻结后端 360 次', 'seconds': 1769.8014680631459, 'counts': Counter({'4a-B': 288})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:20:31+08:00', 'message': '4a-B 已完成 370 / 1000，调用冻结后端 370 次', 'seconds': 1817.148881971836, 'counts': Counter({'4a-B': 297})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:21:14+08:00', 'message': '4a-B 已完成 380 / 1000，调用冻结后端 380 次', 'seconds': 1860.613627590239, 'counts': Counter({'4a-B': 305})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:21:54+08:00', 'message': '4a-B 已完成 390 / 1000，调用冻结后端 390 次', 'seconds': 1900.1980169154704, 'counts': Counter({'4a-B': 314})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:22:31+08:00', 'message': '4a-B 已完成 400 / 1000，调用冻结后端 400 次', 'seconds': 1937.142798036337, 'counts': Counter({'4a-B': 324})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:23:07+08:00', 'message': '4a-B 已完成 410 / 1000，调用冻结后端 410 次', 'seconds': 1973.3745156414807, 'counts': Counter({'4a-B': 334})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:24:03+08:00', 'message': '4a-B 已完成 420 / 1000，调用冻结后端 420 次', 'seconds': 2029.1428356952965, 'counts': Counter({'4a-B': 343})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:24:50+08:00', 'message': '4a-B 已完成 430 / 1000，调用冻结后端 430 次', 'seconds': 2076.476761918515, 'counts': Counter({'4a-B': 352})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:25:32+08:00', 'message': '4a-B 已完成 440 / 1000，调用冻结后端 440 次', 'seconds': 2117.7907758653164, 'counts': Counter({'4a-B': 361})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:26:14+08:00', 'message': '4a-B 已完成 450 / 1000，调用冻结后端 450 次', 'seconds': 2160.1466216631234, 'counts': Counter({'4a-B': 370})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:26:57+08:00', 'message': '4a-B 已完成 460 / 1000，调用冻结后端 460 次', 'seconds': 2202.883131597191, 'counts': Counter({'4a-B': 380})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:27:55+08:00', 'message': '4a-B 已完成 470 / 1000，调用冻结后端 470 次', 'seconds': 2261.3377349860966, 'counts': Counter({'4a-B': 387})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:28:37+08:00', 'message': '4a-B 已完成 480 / 1000，调用冻结后端 480 次', 'seconds': 2302.91913504526, 'counts': Counter({'4a-B': 396})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:29:34+08:00', 'message': '4a-B 已完成 490 / 1000，调用冻结后端 490 次', 'seconds': 2359.9205945134163, 'counts': Counter({'4a-B': 401})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:31:02+08:00', 'message': '4a-B 已完成 500 / 1000，调用冻结后端 500 次', 'seconds': 2447.933560695499, 'counts': Counter({'4a-B': 406})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:31:42+08:00', 'message': '4a-B 已完成 510 / 1000，调用冻结后端 510 次', 'seconds': 2488.2075743041933, 'counts': Counter({'4a-B': 416})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:32:41+08:00', 'message': '4a-B 已完成 520 / 1000，调用冻结后端 520 次', 'seconds': 2546.7694043181837, 'counts': Counter({'4a-B': 421})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:33:34+08:00', 'message': '4a-B 已完成 530 / 1000，调用冻结后端 530 次', 'seconds': 2599.7504288591444, 'counts': Counter({'4a-B': 429})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:34:35+08:00', 'message': '4a-B 已完成 540 / 1000，调用冻结后端 540 次', 'seconds': 2661.168263681233, 'counts': Counter({'4a-B': 439})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:35:23+08:00', 'message': '4a-B 已完成 550 / 1000，调用冻结后端 550 次', 'seconds': 2709.4256161525846, 'counts': Counter({'4a-B': 447})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:36:00+08:00', 'message': '4a-B 已完成 560 / 1000，调用冻结后端 560 次', 'seconds': 2745.9220839962363, 'counts': Counter({'4a-B': 457})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:36:37+08:00', 'message': '4a-B 已完成 570 / 1000，调用冻结后端 570 次', 'seconds': 2783.670547388494, 'counts': Counter({'4a-B': 467})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:37:24+08:00', 'message': '4a-B 已完成 580 / 1000，调用冻结后端 580 次', 'seconds': 2829.9634626843035, 'counts': Counter({'4a-B': 474})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:38:07+08:00', 'message': '4a-B 已完成 590 / 1000，调用冻结后端 590 次', 'seconds': 2873.3489278815687, 'counts': Counter({'4a-B': 482})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:38:57+08:00', 'message': '4a-B 已完成 600 / 1000，调用冻结后端 600 次', 'seconds': 2923.666082121432, 'counts': Counter({'4a-B': 490})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:40:03+08:00', 'message': '4a-B 已完成 610 / 1000，调用冻结后端 610 次', 'seconds': 2989.594068605453, 'counts': Counter({'4a-B': 498})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:40:47+08:00', 'message': '4a-B 已完成 620 / 1000，调用冻结后端 620 次', 'seconds': 3032.8780385516584, 'counts': Counter({'4a-B': 506})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:41:34+08:00', 'message': '4a-B 已完成 630 / 1000，调用冻结后端 630 次', 'seconds': 3080.419855017215, 'counts': Counter({'4a-B': 512})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:42:13+08:00', 'message': '4a-B 已完成 640 / 1000，调用冻结后端 640 次', 'seconds': 3119.3670432530344, 'counts': Counter({'4a-B': 522})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:42:58+08:00', 'message': '4a-B 已完成 650 / 1000，调用冻结后端 650 次', 'seconds': 3164.3011920563877, 'counts': Counter({'4a-B': 530})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:43:35+08:00', 'message': '4a-B 已完成 660 / 1000，调用冻结后端 660 次', 'seconds': 3200.983670838177, 'counts': Counter({'4a-B': 540})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:44:13+08:00', 'message': '4a-B 已完成 670 / 1000，调用冻结后端 670 次', 'seconds': 3239.368937727064, 'counts': Counter({'4a-B': 549})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:44:53+08:00', 'message': '4a-B 已完成 680 / 1000，调用冻结后端 680 次', 'seconds': 3279.3883149959147, 'counts': Counter({'4a-B': 559})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:45:37+08:00', 'message': '4a-B 已完成 690 / 1000，调用冻结后端 690 次', 'seconds': 3323.553577762097, 'counts': Counter({'4a-B': 566})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:46:13+08:00', 'message': '4a-B 已完成 700 / 1000，调用冻结后端 700 次', 'seconds': 3359.142406962812, 'counts': Counter({'4a-B': 576})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:47:32+08:00', 'message': '4a-B 已完成 710 / 1000，调用冻结后端 710 次', 'seconds': 3438.4404610320926, 'counts': Counter({'4a-B': 580})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:48:13+08:00', 'message': '4a-B 已完成 720 / 1000，调用冻结后端 720 次', 'seconds': 3478.996832240373, 'counts': Counter({'4a-B': 589})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:49:03+08:00', 'message': '4a-B 已完成 730 / 1000，调用冻结后端 730 次', 'seconds': 3529.090345043689, 'counts': Counter({'4a-B': 597})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:49:50+08:00', 'message': '4a-B 已完成 740 / 1000，调用冻结后端 740 次', 'seconds': 3575.7813518233597, 'counts': Counter({'4a-B': 607})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:50:33+08:00', 'message': '4a-B 已完成 750 / 1000，调用冻结后端 750 次', 'seconds': 3619.4069298170507, 'counts': Counter({'4a-B': 617})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:51:18+08:00', 'message': '4a-B 已完成 760 / 1000，调用冻结后端 760 次', 'seconds': 3663.8408269509673, 'counts': Counter({'4a-B': 624})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:52:22+08:00', 'message': '4a-B 已完成 770 / 1000，调用冻结后端 770 次', 'seconds': 3728.6554936282337, 'counts': Counter({'4a-B': 633})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:52:57+08:00', 'message': '4a-B 已完成 780 / 1000，调用冻结后端 780 次', 'seconds': 3763.228264104575, 'counts': Counter({'4a-B': 643})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:53:35+08:00', 'message': '4a-B 已完成 790 / 1000，调用冻结后端 790 次', 'seconds': 3801.1331562176347, 'counts': Counter({'4a-B': 653})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:54:19+08:00', 'message': '4a-B 已完成 800 / 1000，调用冻结后端 800 次', 'seconds': 3845.4753755517304, 'counts': Counter({'4a-B': 663})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:55:38+08:00', 'message': '4a-B 已完成 810 / 1000，调用冻结后端 810 次', 'seconds': 3924.1146123073995, 'counts': Counter({'4a-B': 668})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:56:51+08:00', 'message': '4a-B 已完成 820 / 1000，调用冻结后端 820 次', 'seconds': 3997.3875147514045, 'counts': Counter({'4a-B': 672})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:57:55+08:00', 'message': '4a-B 已完成 830 / 1000，调用冻结后端 830 次', 'seconds': 4061.3325802087784, 'counts': Counter({'4a-B': 673})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:58:54+08:00', 'message': '4a-B 已完成 840 / 1000，调用冻结后端 840 次', 'seconds': 4120.243535589427, 'counts': Counter({'4a-B': 683})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T18:59:41+08:00', 'message': '4a-B 已完成 850 / 1000，调用冻结后端 850 次', 'seconds': 4167.694710571319, 'counts': Counter({'4a-B': 693})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:00:46+08:00', 'message': '4a-B 已完成 860 / 1000，调用冻结后端 860 次', 'seconds': 4232.226166006178, 'counts': Counter({'4a-B': 701})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:01:27+08:00', 'message': '4a-B 已完成 870 / 1000，调用冻结后端 870 次', 'seconds': 4273.229656033218, 'counts': Counter({'4a-B': 711})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:02:10+08:00', 'message': '4a-B 已完成 880 / 1000，调用冻结后端 880 次', 'seconds': 4316.054529972374, 'counts': Counter({'4a-B': 720})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:02:49+08:00', 'message': '4a-B 已完成 890 / 1000，调用冻结后端 890 次', 'seconds': 4355.3452091775835, 'counts': Counter({'4a-B': 729})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:03:25+08:00', 'message': '4a-B 已完成 900 / 1000，调用冻结后端 900 次', 'seconds': 4391.263306871057, 'counts': Counter({'4a-B': 739})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:04:00+08:00', 'message': '4a-B 已完成 910 / 1000，调用冻结后端 910 次', 'seconds': 4426.383765526116, 'counts': Counter({'4a-B': 749})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:04:39+08:00', 'message': '4a-B 已完成 920 / 1000，调用冻结后端 920 次', 'seconds': 4465.525639150292, 'counts': Counter({'4a-B': 758})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:05:53+08:00', 'message': '4a-B 已完成 930 / 1000，调用冻结后端 930 次', 'seconds': 4538.763471964747, 'counts': Counter({'4a-B': 764})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:06:45+08:00', 'message': '4a-B 已完成 940 / 1000，调用冻结后端 940 次', 'seconds': 4591.417844496667, 'counts': Counter({'4a-B': 773})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:07:37+08:00', 'message': '4a-B 已完成 950 / 1000，调用冻结后端 950 次', 'seconds': 4642.704557586461, 'counts': Counter({'4a-B': 779})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:08:28+08:00', 'message': '4a-B 已完成 960 / 1000，调用冻结后端 960 次', 'seconds': 4694.485619068146, 'counts': Counter({'4a-B': 788})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:09:04+08:00', 'message': '4a-B 已完成 970 / 1000，调用冻结后端 970 次', 'seconds': 4729.795539241284, 'counts': Counter({'4a-B': 798})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:09:40+08:00', 'message': '4a-B 已完成 980 / 1000，调用冻结后端 980 次', 'seconds': 4765.859850987792, 'counts': Counter({'4a-B': 808})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:10:29+08:00', 'message': '4a-B 已完成 990 / 1000，调用冻结后端 990 次', 'seconds': 4815.632773440331, 'counts': Counter({'4a-B': 816})}
+{'status': 'RUNNING', 'stage': '1-3d', 'time': '2026-12-19T19:11:07+08:00', 'message': '4a-B 已完成 1000 / 1000，调用冻结后端 1000 次', 'seconds': 4853.016656491905, 'counts': Counter({'4a-B': 826})}
+{'status': 'COMPLETED', 'stage': '1', 'time': '2026-12-19T19:11:10+08:00', 'message': '4a-B 的 1000 个任务均有终态，已复核冻结模型与源码'}
