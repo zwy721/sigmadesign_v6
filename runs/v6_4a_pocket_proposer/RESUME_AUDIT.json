@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "base_commit": "92d82dcfe7da728f36154fd11c9feebc377b9cae",
+  "manifest": "3adb98a425ca49535aeb7e636ea2eb6ef1aa06780678985d59df3f32ca212898",
+  "stage0_sha256": {
+    "INPUT_LOCK": "3f16ba3952a10acf1bf72932e3d7c486f16256130c55c82f8c8efc1429a53a19",
+    "POCKET_SPLIT_AUDIT": "993dfad2dceedd32d0f96903b5f4ec91a8937ede66c3c5ca468ac286915107ea",
+    "VOCAB_AUDIT": "5258cbd812973cc0c7ee4bb70d162238cada156f3a858009b538c1d602919bb5",
+    "WITNESS_TESTS": "ff297d9139352c3cddd9be21e525f02d389754c16affc87b1f5eeb668bad60d8",
+    "UNIT_TESTS": "04250527f8a04a409ac30f55a4917b6981f132611db76c2057dc671760e424f1",
+    "CACHE_development": "ca6f69ce6457d686c95a5960004941da8bcdf863af48b3b7a82cd5fd273985a2"
+  },
+  "development_version": "5c4309b5f18b91c96c8288f9afe84fd6ce9c83d37dc744992b771f0ebe38ee98",
+  "pockets": 79541,
+  "shards": 311,
+  "regenerated": 0,
+  "all_shards_rehashed_and_finite": true,
+  "regression": {
+    "max_error_A": 0.0,
+    "atom_order": "input index, 0 based",
+    "atoms": 27,
+    "elements_bonds_charge_maps_stereo": true,
+    "all_atom_maps_zero": true,
+    "stereo_smiles": "O=c1ccn([C@H]2CC[C@@H](CO[P@@](=O)(O)N[P@](=O)(O)CP(=O)(O)O)O2)c(=O)[nH]1",
+    "sha256": "c403a3ef31cb754f2b226cf6f466400b2daea3995fd301d0e429ec453b245e28",
+    "source_sha": "a91375fb7b7f25713683a251db893a28d5d410eda5e8e7365dc7def562f15c43",
+    "mapped_tag": "CHI_TETRAHEDRAL_CW",
+    "normalized_tag": "CHI_UNSPECIFIED",
+    "phosphorus_index": 14,
+    "passed": true
+  },
+  "prior_smoke_unchanged": true
+}

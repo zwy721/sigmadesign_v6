@@ -1,0 +1,143 @@
+{
+  "source": {
+    "id": 73284,
+    "parent": 453,
+    "source_ligand_sha": "3759f3ef9412bb2d2591cbcf300f83c76cde823c3d119bb3d29c580eb6b7b3ce",
+    "source_pocket_sha": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+    "bare_to_ligand": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+    ],
+    "ligand_to_source_atom": [
+      8,
+      9,
+      10,
+      0,
+      1,
+      2,
+      6,
+      5,
+      7,
+      3,
+      4
+    ],
+    "canonical_hash": "aab34ef8f65a7aedddde6077a620c19d94e57195181f23c957e5ec47859a04d6",
+    "frame_blob_sha": "3c6e0b2f39b610def221840af13e9665ed82f84cb2ea1fcf3b808f272657e328"
+  },
+  "task": 84,
+  "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+  "seed": 14317,
+  "method": "Proposer-Real",
+  "tokens": [
+    1,
+    1209
+  ],
+  "source_hashes": {
+    "FINAL_SELECTION.json": "c1333f390c515eaf224a541aea02af7c26c5556dd29796fe896ac7daad38c0f6",
+    "TEST_REFERENCES.json": "fa33400b10c2fd73251ad184e67ae7b86e81570b4be5a5fc71cd9ed26bdbb99b",
+    "TASKS.jsonl": "7eef078cb73932cf5a7b04ab897a452c7597ff31213a7afbeaee1edbeff33145",
+    "BACKEND_LOCK.json": "9499459b16c8e17b4067e3cf43fc71bebb7ba95fdf921d0acace549bbf7523ed",
+    "code/smoke4.py": "3a14d69eea99dca7f062c58d6e3ecfc6a1d20c2e4b16324c690e543d073a0cce"
+  },
+  "inverse_protein_transform": {
+    "origin": [
+      9.20766830444336,
+      19.700193405151367,
+      -7.484288215637207
+    ],
+    "axes": [
+      [
+        -0.04438055381615913,
+        -0.027365297816318974,
+        0.998639828425842
+      ],
+      [
+        0.10531786500792063,
+        0.9939262951087766,
+        0.0319165662550741
+      ],
+      [
+        -0.9934477911562059,
+        0.10659108952799617,
+        -0.04122894468805009
+      ]
+    ],
+    "rule": "world row = local row @ axes.T + origin",
+    "anchors": [
+      193,
+      900
+    ]
+  },
+  "atom_indices": "zero based in SDF order. SDF AtomMapNum = 0.",
+  "heavy_bare_to_decorated": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "fragment_by_bare_index": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "added_indices": [
+    9,
+    10
+  ],
+  "checks": {
+    "bare_assembled": {
+      "max_error_A": 5.877178964571899e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 9,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(O)c1ccccc1",
+      "sha256": "352aa14ebb54791881f812ed8f90fe1fc7dd25eda2c257c4a4d17ea4f603526e"
+    },
+    "e2e_decorated": {
+      "max_error_A": 5.877178964571899e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 11,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Cc1cc(C(=O)O)ccc1N",
+      "sha256": "1a6580e14d48173ce468742b08fad2907807cd22948383d4acec8b619524b396"
+    },
+    "reference_bare": {
+      "max_error_A": 1.9035923679843515e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 9,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(O)c1ccccc1",
+      "sha256": "aa19e7c6fbf71dda99c58f783d59e9af3ba978cb326f6554e031ce0d049655cf"
+    },
+    "reference_ligand": {
+      "max_error_A": 1.9035923679843515e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 11,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(O)c1cccc(O)c1O",
+      "sha256": "b9048cf99307be32b12a826741ad4167b6607bc00cc7f362af26d9f0f5b5f161"
+    }
+  }
+}

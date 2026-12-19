@@ -1,0 +1,44 @@
+{
+  "version": {
+    "weight": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "time": 1.0,
+    "normalize": "protein farthest frame v1",
+    "frame": "sha256(edge_frame,stable_sha)",
+    "torch": "2.11.0+cu128",
+    "fp32": true,
+    "tf32": false,
+    "amp": false,
+    "code": {
+      "$V6/runs/v6_4a_pocket_proposer/code/protein4.py": "6a61b5acb38ad7a16686db46ffebd44ab5a29bac667954ff331a81f5a2bf53e1",
+      "$V6/runs/v6_4a_pocket_proposer/code/cache4.py": "eea489678783cfdcf921fe19899d2b5043b257e62a6b0da0817aa0354a372702",
+      "$V6/runs/v6_4a_pocket_proposer/code/gpu4.py": "c070d62ab051e238f857587e3023efbe3c6348fd7fc2591983f10760d6113506",
+      "$V6/runs/v6_4a_pocket_proposer/code/base4.py": "f9784c1e92c5caaffb1758ccfb71143dd22181450555f9afdecd9267a4424e52",
+      "$V5/experiments/2026-12/16/v5_final_milestone_review/run_232038/patch/sigmadesign5/connection_input.py": "a8f3284c3bfd8d192105465b08a5ce3b1d9715969e81e4f264646cc00beae405",
+      "$V5/experiments/2026-12/16/v5_final_milestone_review/run_232038/patch/sigmadesign5/net/model.py": "979b227cc4b373a6669cacf539ecaf71ea9888f944e7d43390b44879c04d46c6",
+      "$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/diff/denoiser.py": "9678b0e8069bc0d5e460a4e2c4987bc0c1bfe6b5762b135281cf13ba4a8c9ea4",
+      "$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/chem/processing.py": "5f664ed28eb434b068c2f456f40a031408fb3921e4603453b300f6b7bf12dbb0"
+    }
+  },
+  "version_sha": "5c4309b5f18b91c96c8288f9afe84fd6ce9c83d37dc744992b771f0ebe38ee98",
+  "format": "fp32 h128 pos3 x10 entity residue distance density3 global5",
+  "splits": {
+    "test_dev": {
+      "unique": 30,
+      "rows": 11824,
+      "percentiles": [
+        233.0,
+        387.0,
+        493.0,
+        517.9499999999999,
+        572.8900000000001,
+        590.0
+      ],
+      "index_sha": "23a7ac5a00ed82fe0f8fc92d6538f662baef00263b3f3f21836dc89b4bfb7184",
+      "protein_members_sha": "6692a4890ce53f3f1988905b7ca239d970b432949bfbce9ee2428c7113be7e4b",
+      "donor_sha": "27f8ddce81bef91331a14b248bcfc6eb4158f75c281b0a3722ccbcead3054f5f"
+    }
+  },
+  "frozen_sha": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+  "elapsed_s": 2.5348456352949142,
+  "peak_GiB": 1.8478784561157227
+}

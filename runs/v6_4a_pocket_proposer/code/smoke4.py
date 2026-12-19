@@ -44,26 +44,49 @@ def plan():
         entries=len(xs),bags=len(registered),sha=digest(sorted(registered))))
     print('smoke',[(row['kind'],row['bag'],row['known']) for row in items])
 
+def normalize_stereo(mol):
+    m=Chem.Mol(mol)
+    assert m.GetNumConformers()==1 and m.GetConformer().Is3D()
+    for atom in m.GetAtoms():atom.SetAtomMapNum(0)
+    Chem.RemoveStereochemistry(m)
+    Chem.AssignStereochemistryFrom3D(m,replaceExistingTags=True)
+    Chem.AssignStereochemistry(m,force=True,cleanIt=True)
+    return m
 def stereo_key(mol):
-    m=Chem.Mol(mol)
-    Chem.AssignStereochemistry(m,cleanIt=True,force=True)
-    return Chem.MolToSmiles(m,isomericSmiles=True,canonical=True)
+    assert all(a.GetAtomMapNum()==0 for a in mol.GetAtoms())
+    return Chem.MolToSmiles(mol,isomericSmiles=True,canonical=True)
 def sdf_check(mol,path,tag):
-    m=Chem.Mol(mol)
+    m=normalize_stereo(mol)
     m.SetProp('_Name',tag)
-    for i,a in enumerate(m.GetAtoms()):a.SetAtomMapNum(i+1)
-    Chem.AssignStereochemistry(m,cleanIt=True,force=True)
     with Chem.SDWriter(str(path)) as writer:writer.write(m)
     back,=list(Chem.SDMolSupplier(str(path),sanitize=True,removeHs=False,strictParsing=True))
     assert back is not None and back.GetProp('_Name')==tag
+    assert back.GetNumAtoms()==m.GetNumAtoms()==mol.GetNumAtoms()
+    assert all(a.GetAtomMapNum()==0 for a in back.GetAtoms())
+    back=normalize_stereo(back)
     def basic(x):
-        return ([(a.GetAtomMapNum(),a.GetAtomicNum(),a.GetFormalCharge(),a.GetIsotope()) for a in x.GetAtoms()],
+        return ([(a.GetAtomicNum(),a.GetFormalCharge(),a.GetIsotope()) for a in x.GetAtoms()],
           sorted((min(b.GetBeginAtomIdx(),b.GetEndAtomIdx()),max(b.GetBeginAtomIdx(),b.GetEndAtomIdx()),str(b.GetBondType())) for b in x.GetBonds()))
-    assert basic(m)==basic(back)
+    assert basic(mol)==basic(m)==basic(back)
     assert stereo_key(m)==stereo_key(back),(tag,stereo_key(m),stereo_key(back))
     diff=float(np.linalg.norm(m.GetConformer().GetPositions()-back.GetConformer().GetPositions(),axis=1).max())
     assert diff<1.e-4
-    return dict(max_error_A=diff,elements_bonds_charge_maps_stereo=True,sha256=sha(path))
+    return dict(max_error_A=diff,atom_order='input index, 0 based',atoms=m.GetNumAtoms(),
+        elements_bonds_charge_maps_stereo=True,all_atom_maps_zero=True,stereo_smiles=stereo_key(m),sha256=sha(path))
+def phosphate_regression():
+    src=R/'incident_smoke_atommap/smoke_sdf/smoke_1_bare.sdf'
+    old,=list(Chem.SDMolSupplier(str(src),sanitize=True,removeHs=False,strictParsing=True))
+    assert old.GetNumAtoms()==27 and old.GetAtomWithIdx(14).GetAtomMapNum()==15
+    assert old.GetAtomWithIdx(14).GetAtomicNum()==15
+    clean=normalize_stereo(old)
+    assert clean.GetAtomWithIdx(14).GetChiralTag()==Chem.ChiralType.CHI_UNSPECIFIED
+    path=R/'phosphate_regression.sdf'
+    info=sdf_check(clean,path,'phosphate_no_maps')
+    assert info['stereo_smiles']==stereo_key(clean)
+    info.update(source_sha=sha(src),mapped_tag=str(old.GetAtomWithIdx(14).GetChiralTag()),
+        normalized_tag=str(clean.GetAtomWithIdx(14).GetChiralTag()),phosphorus_index=14,passed=True)
+    write('PHOSPHATE_REGRESSION.json',info)
+    return info
 def negatives(sol,cap):
     invalid=sol([0,2185],cap)
     assert invalid['reason']=='constraint_inactive_token'
@@ -82,11 +105,13 @@ def run():
     assert (R/'logs/cache_dev.exit').read_text().strip()=='0'
     plan0=read('SMOKE_PLAN.json')
     state('0.5','冻结后端冒烟，5 个已锁定开发袋')
-    folder=BIG/'smoke'
+    folder=BIG/'smoke_unmapped'
     sol=Solver();source=Pockets()
     cap=read('CONFIG.json')['search_limit']
     out=dict(passed=False,inputs_sha=sha(R/'SMOKE_PLAN.json'),backend_sha=sha(R/'BACKEND_LOCK.json'),
-        backend_code=sha(R/'code/backend4.py'),negative=negatives(sol,cap),reference_geometry=False,plans=[],sdf_count=0)
+        backend_code=sha(R/'code/backend4.py'),negative=negatives(sol,cap),reference_geometry=False,plans=[],sdf_count=0,
+        phosphate=read('PHOSPHATE_REGRESSION.json'))
+    assert out['phosphate']['passed'] and read('RESUME_AUDIT.json')['passed']
     write('BACKEND_SMOKE_TEST.json',out)
     z,rc=protocol(folder/'run')
     dev=gpu('smoke')

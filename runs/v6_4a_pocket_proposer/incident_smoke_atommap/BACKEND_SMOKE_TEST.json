@@ -1,0 +1,366 @@
+{
+  "passed": false,
+  "inputs_sha": "43132a2ceeceefb2c0ab019120b1481c1f8af4cfefbe6c305674babfb57431f6",
+  "backend_sha": "9499459b16c8e17b4067e3cf43fc71bebb7ba95fdf921d0acace549bbf7523ed",
+  "backend_code": "774af15f121bc19183433b2885d988812d9fe20e60639b45c026e641f9902324",
+  "negative": {
+    "invalid": {
+      "status": "proven_infeasible",
+      "reason": "constraint_inactive_token",
+      "layout_total": null,
+      "nodes": 0,
+      "witness": null,
+      "seconds": 2.055242657661438e-05
+    },
+    "impossible": {
+      "status": "proven_infeasible",
+      "reason": "insufficient_degree",
+      "layout_total": null,
+      "nodes": 0,
+      "witness": null,
+      "seconds": 6.7390501499176025e-06
+    },
+    "collision": {
+      "status": "reject_collision",
+      "protein": 2,
+      "intra": 1,
+      "new_protein": 1,
+      "new_intra": 1,
+      "min_protein": 0.0,
+      "min_nonbond": 0.10000000149011612,
+      "min_angle": 0.0,
+      "hop2_angles": 1,
+      "angles_lt85": 1,
+      "cross_angles_lt85": 0,
+      "added_angles_lt85": 1
+    }
+  },
+  "reference_geometry": false,
+  "plans": [
+    {
+      "index": 0,
+      "kind": "dev_reference",
+      "pocket": "7ebc89a588cb4290a4abdbd99a80e4d6240fdda0e285d664c154fe289b3e8a15",
+      "bag": [
+        166,
+        1,
+        1090
+      ],
+      "seed": 642013,
+      "output": {
+        "backend": 1,
+        "stable_id": 367424625405501213,
+        "input_sha": "30047dee0db0b1df2f2a5a88b3ad2d3a39d5472b9182c22d150bf6d1627f97d2",
+        "prior_sha": "c870e605b9f002dfef7a7b11b809d28427f27e48539628ade2cc2d12ae8abe31",
+        "layout_total": 7332,
+        "seeds": {
+          "seed": 642013,
+          "prior": 48775447,
+          "deco": 1137283282342093838,
+          "deco_edge_frame": 20261217,
+          "reverse": [
+            2328708851,
+            209600491,
+            1074824490,
+            3849811882,
+            257733730,
+            2899516331,
+            1231420972,
+            547895906,
+            3970743560,
+            1026044532,
+            1478102678,
+            2128867156,
+            540808907,
+            2105939521,
+            1025687184,
+            3835607771,
+            4036609336
+          ],
+          "native_frame": [
+            1844829114,
+            1922762157,
+            1112046147,
+            1121557967,
+            1289456834,
+            2553111137,
+            4006060433,
+            1008502228,
+            2450567430,
+            2148575349,
+            3935755485,
+            4203288733,
+            3372690130,
+            1653716402,
+            555464653,
+            3584471084,
+            2358466946
+          ],
+          "connector": [
+            2547539007,
+            4106947532,
+            2662782404,
+            377440316,
+            4201784950,
+            4008092511,
+            2194714611,
+            1265040499,
+            3047068769,
+            3654636755,
+            4234076497,
+            2464416020,
+            3418242888,
+            3821151955,
+            1441629006,
+            4203669719,
+            2779727476,
+            67029369
+          ]
+        },
+        "trigger": 0,
+        "adopt": 0,
+        "connected": 1,
+        "physical": 1,
+        "bare_success": 1,
+        "valid_bare": 1,
+        "valid_final": 1,
+        "success": 1,
+        "strict": 1,
+        "added": 4,
+        "raw_s": 4.126248732209206,
+        "w1_s": 0.0,
+        "failure": [],
+        "status": "success",
+        "raw": {
+          "id": 367424625405501213,
+          "complex": 367424625405501213,
+          "parent": -1,
+          "seed": 642013,
+          "N": 3,
+          "mono": 0,
+          "panel": "dev",
+          "stratum": "2-3",
+          "arm": "M2_OPEN_BASE",
+          "status": "ok",
+          "error": "",
+          "init": "c870e605b9f002dfef7a7b11b809d28427f27e48539628ade2cc2d12ae8abe31",
+          "steps": 17,
+          "heads": 10,
+          "connector_nfe": 10,
+          "native_batches": 17,
+          "encoder_batches": 10,
+          "complete": 1,
+          "success": 1,
+          "physical": 1,
+          "cycles": 0,
+          "warnings": 0,
+          "locked_checks": 0,
+          "changes": 5,
+          "fallbacks": 0,
+          "last": "{\"25\": 32, \"36\": 427}",
+          "locked_hash": "",
+          "blocked": 0,
+          "terminal_blocked": 0,
+          "decode_ms": 158.0740548670292,
+          "start_jump_A": 0.0,
+          "valid": 1,
+          "sanitize": "SANITIZE_NONE",
+          "excess": 0,
+          "connected": 1,
+          "components": 1,
+          "geometry": 1,
+          "rigid": 1,
+          "short": 0,
+          "long": 0,
+          "bad_length": 0,
+          "bad_direction": 0,
+          "pred_min": 1.2791074514389038,
+          "pred_max": 1.3527946472167969,
+          "pred_MAE": 0.11469614505767822,
+          "bond_lengths_A": "[1.2791, 1.3528]",
+          "collision_ok": 1,
+          "hard_overlaps": 0,
+          "nonbond_clashes": 0,
+          "pocket_clashes": 0,
+          "min_nonbond_A": 2.2507517337799072,
+          "min_pocket_A": 2.74470591545105,
+          "region_ok": 1,
+          "escaped": 0,
+          "wall_radius_A": 9.278866195678711,
+          "max_radius_A": 3.6754724979400635,
+          "max_nearest_pocket_A": 3.4863803386688232,
+          "det_error": 1.7881393432617188e-06,
+          "ortho_error": 1.7881393432617188e-06,
+          "all_atoms": 1,
+          "absolute": 1,
+          "edges": 2,
+          "ok_target": 1,
+          "ok_direction": 1,
+          "ok_nonbond": 1,
+          "ok_protein": 1,
+          "ok_overlap": 1,
+          "n_targets_bad": 0,
+          "distance_sum_A": 2.6319022178649902,
+          "target_error_sum_A": 0.22939229011535645,
+          "terminal": "7d25ea4f3fe2cbbf37580260cbbacde078118edb24c5792bd8c3731dfb24dd52",
+          "output_hash": "4f67483fa00c55b54bdf",
+          "buildable": 1,
+          "eligible": 1,
+          "output": "{\"25\": 32, \"36\": 427}",
+          "last_success": 1,
+          "last_physical": 1,
+          "last_direction": 1,
+          "template_only_change": 0,
+          "endpoint_change": 0,
+          "final_k": 17,
+          "final_t": 1.0000001937626735e-09
+        },
+        "suffix": null,
+        "selected": "M2_OPEN_BASE",
+        "links": [
+          [
+            5,
+            16
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "frag": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "bare_contacts": {
+          "protein": 0,
+          "intra": 0,
+          "new_protein": 0,
+          "new_intra": 0,
+          "min_protein": 2.74470591545105,
+          "min_nonbond": 2.169147491455078,
+          "min_angle": 106.82596588134766,
+          "hop2_angles": 25,
+          "angles_lt85": 0,
+          "cross_angles_lt85": 0,
+          "added_angles_lt85": 0
+        },
+        "bare_stereo": {
+          "potential": [
+            [
+              "Bond_Double",
+              16,
+              "Specified"
+            ]
+          ],
+          "undefined": 0
+        },
+        "deco": {
+          "valid": 1,
+          "sanitize": "SANITIZE_NONE",
+          "attached": 4,
+          "fallbacks": 0,
+          "ambiguous_placements": 0,
+          "protein_min": 2.279634475708008,
+          "intra_min": 2.169147491455078,
+          "protein_clash": 0,
+          "intra_clash": 0,
+          "new_protein_clash": 0,
+          "new_intra_clash": 0,
+          "chiral_nonzero": 0,
+          "occupied_edits": 0,
+          "occupied": [
+            5,
+            14,
+            15,
+            16
+          ],
+          "ring_occupied": 2,
+          "actions": [
+            [
+              11,
+              11,
+              1,
+              1
+            ],
+            [
+              9,
+              9,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              4,
+              4
+            ],
+            [
+              13,
+              13,
+              2,
+              2
+            ]
+          ]
+        },
+        "final_contacts": {
+          "protein": 0,
+          "intra": 0,
+          "new_protein": 0,
+          "new_intra": 0,
+          "min_protein": 2.279634475708008,
+          "min_nonbond": 2.169147491455078,
+          "min_angle": 106.82596588134766,
+          "hop2_angles": 33,
+          "angles_lt85": 0,
+          "cross_angles_lt85": 0,
+          "added_angles_lt85": 0
+        },
+        "final_stereo": {
+          "potential": [
+            [
+              "Bond_Double",
+              16,
+              "Specified"
+            ]
+          ],
+          "undefined": 0
+        },
+        "all_angles_sensitivity": 1
+      },
+      "readback": {
+        "bare": {
+          "max_error_A": 6.637085483585831e-05,
+          "elements_bonds_charge_maps_stereo": true,
+          "sha256": "4fd9bc6381bcf95c0912a15b3a12c9cc1d2bae91901dfbcc4e9ad5d6f359a041"
+        },
+        "full": {
+          "max_error_A": 6.637085483585831e-05,
+          "elements_bonds_charge_maps_stereo": true,
+          "sha256": "4e252ed65608e6d515d1be574d6b871f28b75519488469d0fc82d3130363a386"
+        }
+      }
+    }
+  ],
+  "sdf_count": 2,
+  "before": {
+    "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+    "C1b": "2d3486bdcc66041ad404f1c7d0b5dfa54eb94a48186a6072c4c7cc459c6dff0c",
+    "C0": "46d83389272e2246c67a55c2e9117fb045f02fd7e1c64894b148e7c841da0213",
+    "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f"
+  }
+}

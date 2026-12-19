@@ -1,0 +1,38 @@
+{
+  "method": "EqV2 minus GeomOnly Real, 2000 paired resamples of all pocket identities, seed 642011",
+  "results": {
+    "all": {
+      "n": 5103,
+      "delta": -0.02081177235540282,
+      "ci95": [
+        -0.034724825367662936,
+        -0.007462251992130065
+      ],
+      "excludes_zero": true,
+      "valid_replicates": 2000,
+      "method": "mean paired difference"
+    },
+    "double_unseen": {
+      "n": 2361,
+      "delta": -0.017873967807205085,
+      "ci95": [
+        -0.03918962984368338,
+        0.00328827289038416
+      ],
+      "excludes_zero": false,
+      "valid_replicates": 2000,
+      "method": "mean paired difference"
+    },
+    "parent_unseen": {
+      "n": 4808,
+      "delta": -0.020520683803352313,
+      "ci95": [
+        -0.0348811990494093,
+        -0.0061834970614663785
+      ],
+      "excludes_zero": true,
+      "valid_replicates": 2000,
+      "method": "mean paired difference"
+    }
+  }
+}

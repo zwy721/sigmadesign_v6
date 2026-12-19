@@ -1,0 +1,165 @@
+{
+  "source": {
+    "id": 8679,
+    "parent": 4122,
+    "source_ligand_sha": "2ac9384d439117b70599d5267eef44888dd2453b84c06a676895725406ebdeee",
+    "source_pocket_sha": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+    "bare_to_ligand": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      15,
+      16
+    ],
+    "ligand_to_source_atom": [
+      14,
+      10,
+      9,
+      8,
+      7,
+      2,
+      1,
+      0,
+      16,
+      15,
+      5,
+      6,
+      3,
+      4,
+      12,
+      13,
+      11
+    ],
+    "canonical_hash": "b49523e35126db96781306fdc6f1eab38416d2faaf1d7f6dac2a1bcfad6db5ab",
+    "frame_blob_sha": "087430a7e23747d72eb5b9e34ad1b6442aa187571f6a41047224335b688724f8"
+  },
+  "task": 28,
+  "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+  "seed": 28109,
+  "method": "Proposer-Real",
+  "tokens": [
+    925,
+    1144,
+    1013
+  ],
+  "source_hashes": {
+    "FINAL_SELECTION.json": "c1333f390c515eaf224a541aea02af7c26c5556dd29796fe896ac7daad38c0f6",
+    "TEST_REFERENCES.json": "fa33400b10c2fd73251ad184e67ae7b86e81570b4be5a5fc71cd9ed26bdbb99b",
+    "TASKS.jsonl": "7eef078cb73932cf5a7b04ab897a452c7597ff31213a7afbeaee1edbeff33145",
+    "BACKEND_LOCK.json": "9499459b16c8e17b4067e3cf43fc71bebb7ba95fdf921d0acace549bbf7523ed",
+    "code/smoke4.py": "3a14d69eea99dca7f062c58d6e3ecfc6a1d20c2e4b16324c690e543d073a0cce"
+  },
+  "inverse_protein_transform": {
+    "origin": [
+      -26.02527618408203,
+      -12.976468086242676,
+      -22.336278915405273
+    ],
+    "axes": [
+      [
+        0.35157482887635555,
+        -0.7267559713392674,
+        -0.590102446888063
+      ],
+      [
+        0.9046375573029326,
+        0.10154752694914707,
+        0.41390698192649
+      ],
+      [
+        -0.24088592656596766,
+        -0.6793481124528353,
+        0.6931523010776385
+      ]
+    ],
+    "rule": "world row = local row @ axes.T + origin",
+    "anchors": [
+      824,
+      1410
+    ]
+  },
+  "atom_indices": "zero based in SDF order. SDF AtomMapNum = 0.",
+  "heavy_bare_to_decorated": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "fragment_by_bare_index": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2
+  ],
+  "added_indices": [
+    14,
+    15
+  ],
+  "checks": {
+    "bare_assembled": {
+      "max_error_A": 6.243532128554639e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 14,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=c1ncccn1[C@@H]1CC[C@@H](CO)O1",
+      "sha256": "5ba6385f246f1c275153669e025051719acf6024a9f68da9c2c3cd8fb652bdbd"
+    },
+    "e2e_decorated": {
+      "max_error_A": 6.243532128554639e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 16,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Nc1ccn([C@H]2O[C@H](CO)C[C@@H]2F)c(=O)n1",
+      "sha256": "dd97811a4c7ed7e0749abc048a1871441ebde168dbfadbb1abe559e362af271d"
+    },
+    "reference_bare": {
+      "max_error_A": 1.0669271806096764e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 14,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=c1ncccn1[C@H]1CC[C@@H](CO)O1",
+      "sha256": "d226475d29f37fb39563a85a4f48fe51d6bc0f12fd8c0a6cd0e4753e373d4ec3"
+    },
+    "reference_ligand": {
+      "max_error_A": 2.3372889692344012e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 17,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)[C@@H]2O)c(=O)n1",
+      "sha256": "cf7d84a8d85d7e57ca4e4006b99709f2e113fdf8b1dc57fa05c5ebc7d489f7e8"
+    }
+  }
+}

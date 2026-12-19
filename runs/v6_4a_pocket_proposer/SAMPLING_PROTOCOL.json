@@ -1,0 +1,23 @@
+{
+  "eval_T": 1.0,
+  "calibrate_only": "winner.Real",
+  "top_p": 0.9,
+  "offline_units": "3 paired seeds per val_select pocket, first and first accepted. Include EOS. Report equal parents within pocket, seed then pocket mean. Micro token from all records.",
+  "temperature_rule": "One-shot only. Descending first witness count, ascending bare heavy MAE, descending pocket macro average (1 - mean pairwise multiset Jaccard) between three seeds, ascending distance to T=1.",
+  "sampler": "Stable descending FP32 softmax. Shortest prefix with cumulative probability >=0.90. Sample by inverse CDF from renormalized nucleus. EOS after 2, required after 10. Duplicate cores allowed.",
+  "stream": "SHA256 JSON [target SHA, seed, proposal, zero-based attempt], first 60 bits to NumPy PCG64. One float32 uniform per token. Donor and Null keep target stream.",
+  "static_eval": "8 tries including first. Empirical draws one uniform CD canonical parent per proposal, lowest pair id per parent. Same search as proposer. Memoize validation only by exact canonical bag. Reference-Bag checked once per slot.",
+  "control": "Oracle is composition only. No reference labels, geometry, connections or witness in assembly. All four arms use the target pocket for assembly, decoration and scoring.",
+  "novelty": "Training CD+GEOM filtered union. Multiset by canonical tuple. Molecule by connectivity InChIKey14. Murcko no stereo, empty string as single sentinel. Morgan radius 2, 2048 bits, no chirality.",
+  "bootstrap": "2000 shared pocket draws with replacement, PCG64(642011), two-sided percentile 2.5%,97.5%. Pair comparable pocket means, keep all aligned seeds. Pearson r pooled using moments.",
+  "groups": [
+    "Proposer-Real",
+    "Proposer-Null",
+    "Proposer-Donor",
+    "Reference-Bag"
+  ],
+  "order": "TEST_REFERENCES.json order, then 14317/28109/46703, then listed groups",
+  "world": "Original v5 ProteinFrame. Local row @ axes.T + origin. 0-based atom indices, no maps in SDF. Same normalize_stereo and sdf_check as Stage 0.5.",
+  "gate": "M2_W1_TRIG selection exactly as sealed. All-atom protein and non-bond plus added angles; all-angle check separately. No rescoring selection.",
+  "cases": "First Proposer-Real strict pass for distinct targets in test reference order then listed seed order. Cap eight."
+}

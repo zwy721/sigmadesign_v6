@@ -168,5 +168,40 @@
     "seed": 642014,
     "cpu_per_job": 1,
     "targets": "all gate-passing tasks, their assembled cores, and matched native reference, no pose alignment or backfill"
-  }
+  },
+  "microbatch": 16,
+  "accumulation": 1,
+  "parameters": 7236778,
+  "memory": {
+    "effective": 16,
+    "microbatch": 16,
+    "accumulation": 1,
+    "largest_nodes": [
+      838,
+      836,
+      826,
+      821,
+      811,
+      808,
+      808,
+      801,
+      797,
+      734,
+      721,
+      717,
+      716,
+      710,
+      708,
+      706
+    ],
+    "p_max": 838,
+    "peak_bytes": 3986494464,
+    "device_total": 85095874560,
+    "before_free": 84266450944
+  },
+  "schema": "[h128 (zero for GeomOnly), train norm x10, entity16 residue16, train normalized radial1 density3 global5], real atom statistics. PAD ignore.",
+  "rbf": "24 Gaussian, 0..23 A, sigma 1 A",
+  "progress": "n/10, total bare heavy/50, average max degree/4",
+  "data_hash": "a3544adaf145f865920d80f99de603edc87920112c0fd970f9acf679f0b7a0b2",
+  "pre_smoke_config_sha": "b3fa391d0221ff20706417a8512db764bb2c11f048e93b003a928c0d2da7ba9f"
 }

@@ -1,0 +1,8 @@
+{
+  "input": "EqV2",
+  "eq_minus_geom": -0.02081177235540288,
+  "rule": "Real macro NLL min, abs difference <=1e-6 then higher Donor-Real then GeomOnly for probe; A for formal",
+  "source": "ad5687e95817609c3c35c7fbfd1eccf34e5db86082032611b0eef8d09a7a090c",
+  "weights_reused": false,
+  "all_nonpositive": false
+}

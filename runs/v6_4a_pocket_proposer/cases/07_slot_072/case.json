@@ -1,0 +1,174 @@
+{
+  "source": {
+    "id": 25855,
+    "parent": 1014,
+    "source_ligand_sha": "4120436f54e78f3bbe63f45b8a0f4fd117eff6d9a312f8f82e4c2aa18e62a265",
+    "source_pocket_sha": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+    "bare_to_ligand": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "ligand_to_source_atom": [
+      5,
+      4,
+      9,
+      0,
+      1,
+      2,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      8,
+      3
+    ],
+    "canonical_hash": "f3b8bf08f4a2fc9464570930425e2b6d4fdc6a76b9d54fec0a386a5a1c545773",
+    "frame_blob_sha": "47395dae216741653b5f44e0057ee479a266a16ea36f110814bf5775e410065f"
+  },
+  "task": 72,
+  "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+  "seed": 14317,
+  "method": "Proposer-Real",
+  "tokens": [
+    1307,
+    1308
+  ],
+  "source_hashes": {
+    "FINAL_SELECTION.json": "c1333f390c515eaf224a541aea02af7c26c5556dd29796fe896ac7daad38c0f6",
+    "TEST_REFERENCES.json": "fa33400b10c2fd73251ad184e67ae7b86e81570b4be5a5fc71cd9ed26bdbb99b",
+    "TASKS.jsonl": "7eef078cb73932cf5a7b04ab897a452c7597ff31213a7afbeaee1edbeff33145",
+    "BACKEND_LOCK.json": "9499459b16c8e17b4067e3cf43fc71bebb7ba95fdf921d0acace549bbf7523ed",
+    "code/smoke4.py": "3a14d69eea99dca7f062c58d6e3ecfc6a1d20c2e4b16324c690e543d073a0cce"
+  },
+  "inverse_protein_transform": {
+    "origin": [
+      -2.0430121421813965,
+      37.608638763427734,
+      16.670164108276367
+    ],
+    "axes": [
+      [
+        0.473301350159589,
+        0.5642169626570168,
+        -0.6764946792009532
+      ],
+      [
+        0.8072859087167834,
+        0.02951247716164535,
+        0.5894221537057295
+      ],
+      [
+        0.3525270110564967,
+        -0.8250989230037049,
+        -0.4415161081248325
+      ]
+    ],
+    "rule": "world row = local row @ axes.T + origin",
+    "anchors": [
+      811,
+      1325
+    ]
+  },
+  "atom_indices": "zero based in SDF order. SDF AtomMapNum = 0.",
+  "heavy_bare_to_decorated": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "fragment_by_bare_index": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "added_indices": [
+    19
+  ],
+  "checks": {
+    "bare_assembled": {
+      "max_error_A": 6.916267902184171e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 19,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=c1[nH]c2ccccc2n1-c1nc2ccccc2[nH]1",
+      "sha256": "869cbfca8d8b555d4e6ef330b6a247db535240694b18955f31c4f58c8461a9b2"
+    },
+    "e2e_decorated": {
+      "max_error_A": 6.916267902184171e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 20,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=c1[nH]c2ccccc2n1-c1nc2cc(O)ccc2[nH]1",
+      "sha256": "c59d319e98729edb3d5a14d01b4083d252af585e9d513ab5f08ab070f2089ade"
+    },
+    "reference_bare": {
+      "max_error_A": 2.5229612091562066e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 16,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C1N=CCc2oc(-c3ccncc3)cc21",
+      "sha256": "9260fe011d8c6418b70991683512142a28a8d1ceb2a77da3326b3267dc598a4b"
+    },
+    "reference_ligand": {
+      "max_error_A": 2.5229612091562066e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 16,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C1N=CCc2oc(-c3ccncc3)cc21",
+      "sha256": "8cf651b0e6738324080fb520ea183bd72eacfd6449c61e9c21a4065cfbf863ac"
+    }
+  }
+}

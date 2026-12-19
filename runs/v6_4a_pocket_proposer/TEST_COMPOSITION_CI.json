@@ -1,0 +1,75 @@
+{
+  "contrast": "Real minus control on first draws, 2000 paired pocket replicates. Descriptive secondary analysis only.",
+  "results": {
+    "Proposer-Null": {
+      "N_MAE": {
+        "n": 30,
+        "delta": -0.9222222222222223,
+        "ci95": [
+          -1.5333333333333337,
+          -0.3330555555555571
+        ],
+        "excludes_zero": true,
+        "valid_replicates": 2000,
+        "method": "mean paired difference"
+      },
+      "heavy_MAE": {
+        "n": 30,
+        "delta": -4.922222222222222,
+        "ci95": [
+          -7.033888888888888,
+          -3.0219444444444465
+        ],
+        "excludes_zero": true,
+        "valid_replicates": 2000,
+        "method": "mean paired difference"
+      },
+      "jaccard": {
+        "n": 30,
+        "delta": 0.21723242806576143,
+        "ci95": [
+          0.11107299876049874,
+          0.3329584204375871
+        ],
+        "excludes_zero": true,
+        "valid_replicates": 2000,
+        "method": "mean paired difference"
+      }
+    },
+    "Proposer-Donor": {
+      "N_MAE": {
+        "n": 30,
+        "delta": -0.5000000000000001,
+        "ci95": [
+          -1.1,
+          0.08888888888888886
+        ],
+        "excludes_zero": false,
+        "valid_replicates": 2000,
+        "method": "mean paired difference"
+      },
+      "heavy_MAE": {
+        "n": 30,
+        "delta": -2.988888888888888,
+        "ci95": [
+          -4.677777777777777,
+          -1.4777777777777776
+        ],
+        "excludes_zero": true,
+        "valid_replicates": 2000,
+        "method": "mean paired difference"
+      },
+      "jaccard": {
+        "n": 30,
+        "delta": 0.25547634464301133,
+        "ci95": [
+          0.15868114138947473,
+          0.36262161372578017
+        ],
+        "excludes_zero": true,
+        "valid_replicates": 2000,
+        "method": "mean paired difference"
+      }
+    }
+  }
+}

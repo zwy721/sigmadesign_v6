@@ -1,0 +1,61 @@
+{
+  "complete": true,
+  "checks_time": "2026-12-19T14:11:19+08:00",
+  "parent": "92d82dcfe7da728f36154fd11c9feebc377b9cae",
+  "changed_protected": [],
+  "new_untracked_roots": [],
+  "pinned_inputs": 7,
+  "frozen_ok": true,
+  "split_unchanged": true,
+  "training_updates": {
+    "EqV2": 8000,
+    "GeomOnly": 8000,
+    "Proposer_A": 20000,
+    "GEOM": 20000,
+    "Proposer_B": 15000
+  },
+  "updates": 71000,
+  "checkpoint_sha": {
+    "best_EqV2.pt": "efc138cff4847c31eb1d8b50edaeab83ebae074bd2b006e22d4d9d6a2c1fa46f",
+    "best_GeomOnly.pt": "45083f607cc7c488c5fee1b169f750a719846bf78f3a99f5d8f833a81035be9e",
+    "best_Proposer_A.pt": "e51aa2a7fb05a2952dd5609342941083989bbc97e0ae24cad1c9d8df6741b98d",
+    "best_GEOM.pt": "69ec7ecd5062a18fb2183d897f4df111a269e6fb2611d71d03fd60044e2b2d9e",
+    "best_Proposer_B.pt": "ff352791c64b416cb3a60a4519ec9c81ed8186de11ea52a6763c709958e683c7"
+  },
+  "reference_unchanged": true,
+  "selection": "c1333f390c515eaf224a541aea02af7c26c5556dd29796fe896ac7daad38c0f6",
+  "tasks": 360,
+  "proposals": 408,
+  "gpu3_released": true,
+  "methods": {
+    "Proposer-Real": {
+      "n": 90,
+      "pockets": 30,
+      "success": 79,
+      "pass3": 29
+    },
+    "Proposer-Null": {
+      "n": 90,
+      "pockets": 30,
+      "success": 76,
+      "pass3": 29
+    },
+    "Proposer-Donor": {
+      "n": 90,
+      "pockets": 30,
+      "success": 83,
+      "pass3": 29
+    },
+    "Reference-Bag": {
+      "n": 90,
+      "pockets": 30,
+      "success": 73,
+      "pass3": 25
+    }
+  },
+  "case_files": 32,
+  "strict_pockets": 0,
+  "scoring": "COMPLETED",
+  "frozen": "3a15757b8592debb73e74399bc27277dd71f93c086fa22f2ce33d0e3b9314b39",
+  "report": "fca1f247f6c03091e5eda1003befaccfc810b4a552a4b1852397ec86e76f4775"
+}

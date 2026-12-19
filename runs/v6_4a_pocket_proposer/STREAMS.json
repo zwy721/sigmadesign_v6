@@ -1,0 +1,30 @@
+{
+  "sha": "e767217661722842332708e6526f2806b9d75810f40f6ecc6cba3c145cbaa0d9",
+  "CD_ids": "1eb15d0f516b3c23b8c0abe3164fd0ada2c4afa5495c0febeea3c11fce649ead",
+  "dropped": "8c159e996cbdffae5fe46b2495a57df69fe3f93a2c024ea131f5608c6ad58dfc",
+  "shared_first_15000": "e4bd660b43f3cfa6ace85a2f7d2c78a7525e81c45f0458c6268092434d306d2b",
+  "shared_drop_first_15000": "2bb577ec052a018751e19ab25766eddf2078023fb6fef1c00c7440846d065e70",
+  "probe_first_8000": "2335f048a2e66a80441a3fa87c1d20e76993cc706623da58a23525cffa1f88b9",
+  "GEOM_ids": "449ce391bddd3782b643d4f0503722301ecc46184bf0566f2d1cbd569100afd8",
+  "numpy": "2.4.4",
+  "seeds": {
+    "split": 20261218,
+    "frame": "sha256(stable pocket id)",
+    "transform": 642000,
+    "probe_init": 642001,
+    "formal_init": 642002,
+    "geom_init": 642003,
+    "cd_batches": 642004,
+    "cd_drop": 642005,
+    "geom_batches": 642006,
+    "probe_model": 642007,
+    "A_model": 642008,
+    "GEOM_model": 642009,
+    "B_model": 642010,
+    "bootstrap": 642011,
+    "proposal": "hash(pocket,seed,proposal,retry)",
+    "backend": "v5 per-task streams with target id and fixed seed",
+    "smoke": 642013
+  },
+  "policy": "indices within sorted frozen split files. Uniform no replacement per CD batch. K=5 replacement within GEOM."
+}

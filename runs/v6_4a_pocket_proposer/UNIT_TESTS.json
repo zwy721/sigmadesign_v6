@@ -118,5 +118,98 @@
     "frozen_after": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
     "peak_GiB": 1.9489192962646484
   },
-  "training_steps": 0
+  "training_steps": 0,
+  "proposer": {
+    "passed": true,
+    "parameters": 7236778,
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "decoder_FP64": [
+      3.9968028886505635e-15,
+      3.552713678800501e-15,
+      3.9968028886505635e-15
+    ],
+    "batch_1_vs_8": [
+      1.1920928955078125e-06,
+      1.1920928955078125e-06,
+      1.430511474609375e-06,
+      1.0728836059570312e-06,
+      1.3113021850585938e-06,
+      1.1920928955078125e-06,
+      1.5497207641601562e-06,
+      1.3113021850585938e-06
+    ],
+    "raw_to_logits_FP32": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ligand_tamper_diff": 0.0,
+    "future_diff": 0.0,
+    "null_finite": true,
+    "null_pocket_independent": true,
+    "EOS": true,
+    "rank": true,
+    "repeated": true,
+    "geom_channel_isolated": true,
+    "witness_verified": true,
+    "frozen_backend": true,
+    "CD_grad_l1": {
+      "entity": 0.008746684528887272,
+      "residue": 0.008251364342868328,
+      "pocket_proj": 27.21273562312126,
+      "rbf": 0.002506990684196353,
+      "enc": 178.129966753826,
+      "enorm": 0.12495241314172745,
+      "aux": 0.7938088411465287,
+      "e_id": 0.37480878829956055,
+      "e_chem": 3.731769520789385,
+      "pos": 0.26052141189575195,
+      "progress": 0.3535454273223877,
+      "decoder": 345.83487750754284,
+      "norm": 0.173929363489151,
+      "classifier": 14.845823153853416,
+      "w_chem": 88.17094421386719,
+      "null_pocket": 0.018422836437821388
+    },
+    "GEOM_grad_norm": 25.899822235107422,
+    "frozen_grads": 0,
+    "frozen_unchanged": true,
+    "memory": {
+      "effective": 16,
+      "microbatch": 16,
+      "accumulation": 1,
+      "largest_nodes": [
+        838,
+        836,
+        826,
+        821,
+        811,
+        808,
+        808,
+        801,
+        797,
+        734,
+        721,
+        717,
+        716,
+        710,
+        708,
+        706
+      ],
+      "p_max": 838,
+      "peak_bytes": 3986494464,
+      "device_total": 85095874560,
+      "before_free": 84266450944
+    }
+  },
+  "passed": true
 }

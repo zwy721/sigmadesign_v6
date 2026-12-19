@@ -1,0 +1,73 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:16:54+08:00', 'message': '按真实口袋宏平均 NLL 锁定 Proposer_B，开始选模集离线评测'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:17:38+08:00', 'message': 'Proposer_A_Real 第 1 轮，余下未通过静态检查的任务 2016 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:17:42+08:00', 'message': 'Proposer_A_Real 第 2 轮，余下未通过静态检查的任务 644 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:17:44+08:00', 'message': 'Proposer_A_Real 第 3 轮，余下未通过静态检查的任务 353 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:17:45+08:00', 'message': 'Proposer_A_Real 第 4 轮，余下未通过静态检查的任务 236 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:17:45+08:00', 'message': 'Proposer_A_Real 第 5 轮，余下未通过静态检查的任务 184 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:17:46+08:00', 'message': 'Proposer_A_Real 第 6 轮，余下未通过静态检查的任务 153 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:17:46+08:00', 'message': 'Proposer_A_Real 第 7 轮，余下未通过静态检查的任务 114 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:17:47+08:00', 'message': 'Proposer_A_Real 第 8 轮，余下未通过静态检查的任务 97 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:18:19+08:00', 'message': 'Proposer_A_Null 第 1 轮，余下未通过静态检查的任务 1712 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:18:21+08:00', 'message': 'Proposer_A_Null 第 2 轮，余下未通过静态检查的任务 201 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:18:22+08:00', 'message': 'Proposer_A_Null 第 3 轮，余下未通过静态检查的任务 21 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:18:22+08:00', 'message': 'Proposer_A_Null 第 4 轮，余下未通过静态检查的任务 2 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:18:22+08:00', 'message': 'Proposer_A_Null 第 5 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:18:59+08:00', 'message': 'Proposer_A_Donor 第 1 轮，余下未通过静态检查的任务 1996 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:03+08:00', 'message': 'Proposer_A_Donor 第 2 轮，余下未通过静态检查的任务 666 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:04+08:00', 'message': 'Proposer_A_Donor 第 3 轮，余下未通过静态检查的任务 363 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:05+08:00', 'message': 'Proposer_A_Donor 第 4 轮，余下未通过静态检查的任务 243 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:06+08:00', 'message': 'Proposer_A_Donor 第 5 轮，余下未通过静态检查的任务 177 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:06+08:00', 'message': 'Proposer_A_Donor 第 6 轮，余下未通过静态检查的任务 138 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:06+08:00', 'message': 'Proposer_A_Donor 第 7 轮，余下未通过静态检查的任务 120 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:07+08:00', 'message': 'Proposer_A_Donor 第 8 轮，余下未通过静态检查的任务 102 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:47+08:00', 'message': 'Proposer_B_Real 第 1 轮，余下未通过静态检查的任务 1858 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:51+08:00', 'message': 'Proposer_B_Real 第 2 轮，余下未通过静态检查的任务 697 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:52+08:00', 'message': 'Proposer_B_Real 第 3 轮，余下未通过静态检查的任务 397 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:53+08:00', 'message': 'Proposer_B_Real 第 4 轮，余下未通过静态检查的任务 290 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:54+08:00', 'message': 'Proposer_B_Real 第 5 轮，余下未通过静态检查的任务 219 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:54+08:00', 'message': 'Proposer_B_Real 第 6 轮，余下未通过静态检查的任务 181 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:55+08:00', 'message': 'Proposer_B_Real 第 7 轮，余下未通过静态检查的任务 153 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:19:55+08:00', 'message': 'Proposer_B_Real 第 8 轮，余下未通过静态检查的任务 135 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:20:26+08:00', 'message': 'Proposer_B_Null 第 1 轮，余下未通过静态检查的任务 1454 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:20:28+08:00', 'message': 'Proposer_B_Null 第 2 轮，余下未通过静态检查的任务 162 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:20:28+08:00', 'message': 'Proposer_B_Null 第 3 轮，余下未通过静态检查的任务 15 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:20:28+08:00', 'message': 'Proposer_B_Null 第 4 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:04+08:00', 'message': 'Proposer_B_Donor 第 1 轮，余下未通过静态检查的任务 1785 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:07+08:00', 'message': 'Proposer_B_Donor 第 2 轮，余下未通过静态检查的任务 620 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:08+08:00', 'message': 'Proposer_B_Donor 第 3 轮，余下未通过静态检查的任务 352 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:09+08:00', 'message': 'Proposer_B_Donor 第 4 轮，余下未通过静态检查的任务 259 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:10+08:00', 'message': 'Proposer_B_Donor 第 5 轮，余下未通过静态检查的任务 205 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:10+08:00', 'message': 'Proposer_B_Donor 第 6 轮，余下未通过静态检查的任务 176 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:11+08:00', 'message': 'Proposer_B_Donor 第 7 轮，余下未通过静态检查的任务 154 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:11+08:00', 'message': 'Proposer_B_Donor 第 8 轮，余下未通过静态检查的任务 132 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:44+08:00', 'message': 'Proposer_B_Real_0.75 第 1 轮，余下未通过静态检查的任务 1595 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:47+08:00', 'message': 'Proposer_B_Real_0.75 第 2 轮，余下未通过静态检查的任务 714 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:48+08:00', 'message': 'Proposer_B_Real_0.75 第 3 轮，余下未通过静态检查的任务 458 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:49+08:00', 'message': 'Proposer_B_Real_0.75 第 4 轮，余下未通过静态检查的任务 373 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:50+08:00', 'message': 'Proposer_B_Real_0.75 第 5 轮，余下未通过静态检查的任务 320 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:51+08:00', 'message': 'Proposer_B_Real_0.75 第 6 轮，余下未通过静态检查的任务 294 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:51+08:00', 'message': 'Proposer_B_Real_0.75 第 7 轮，余下未通过静态检查的任务 266 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:21:52+08:00', 'message': 'Proposer_B_Real_0.75 第 8 轮，余下未通过静态检查的任务 242 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:25+08:00', 'message': 'Proposer_B_Real_0.9 第 1 轮，余下未通过静态检查的任务 1706 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:28+08:00', 'message': 'Proposer_B_Real_0.9 第 2 轮，余下未通过静态检查的任务 669 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:30+08:00', 'message': 'Proposer_B_Real_0.9 第 3 轮，余下未通过静态检查的任务 400 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:31+08:00', 'message': 'Proposer_B_Real_0.9 第 4 轮，余下未通过静态检查的任务 318 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:31+08:00', 'message': 'Proposer_B_Real_0.9 第 5 轮，余下未通过静态检查的任务 245 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:32+08:00', 'message': 'Proposer_B_Real_0.9 第 6 轮，余下未通过静态检查的任务 210 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:32+08:00', 'message': 'Proposer_B_Real_0.9 第 7 轮，余下未通过静态检查的任务 184 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:33+08:00', 'message': 'Proposer_B_Real_0.9 第 8 轮，余下未通过静态检查的任务 165 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:46+08:00', 'message': 'Empirical 第 1 轮，余下未通过静态检查的任务 2355 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:46+08:00', 'message': 'Empirical 第 2 轮，余下未通过静态检查的任务 393 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:46+08:00', 'message': 'Empirical 第 3 轮，余下未通过静态检查的任务 66 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:46+08:00', 'message': 'Empirical 第 4 轮，余下未通过静态检查的任务 11 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:46+08:00', 'message': 'Empirical 第 5 轮，余下未通过静态检查的任务 1 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:22:46+08:00', 'message': 'Empirical 第 6 轮，余下未通过静态检查的任务 0 / 15309'}
+{'status': 'RUNNING', 'stage': '3', 'time': '2026-12-19T12:23:20+08:00', 'message': '封存 Proposer_B 与 T=0.75，截至此处未提取 test_dev 口袋特征'}

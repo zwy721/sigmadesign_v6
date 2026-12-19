@@ -1,0 +1,200 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T10:55:59+08:00', 'message': 'EqV2 开始独立优化，预算 8000 步'}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T10:56:00+08:00', 'message': 'EqV2 已完成 1 / 8000 步', 'loss': 6.8740692138671875, 'nll': 5.801959991455078, 'elapsed': 0.5054914727807045}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T10:56:34+08:00', 'message': 'EqV2 已完成 500 / 8000 步', 'loss': 3.4014358520507812, 'nll': 3.102229356765747, 'elapsed': 35.043397068977356}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T10:57:09+08:00', 'message': 'EqV2 已完成 1000 / 8000 步', 'loss': 3.058189630508423, 'nll': 2.945136070251465, 'elapsed': 69.40825730189681}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T10:57:43+08:00', 'message': 'EqV2 已完成 1500 / 8000 步', 'loss': 2.7440171241760254, 'nll': 2.5332016944885254, 'elapsed': 103.88805766403675}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T10:58:18+08:00', 'message': 'EqV2 已完成 2000 / 8000 步', 'loss': 2.461544990539551, 'nll': 2.2862603664398193, 'elapsed': 138.32322677969933}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T10:58:23+08:00', 'message': 'EqV2 第 2000 步验证 NLL 2.767868，当前最佳第 2000 步'}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T10:58:58+08:00', 'message': 'EqV2 已完成 2500 / 8000 步', 'loss': 1.9275782108306885, 'nll': 1.812973976135254, 'elapsed': 178.711945746094}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T10:59:32+08:00', 'message': 'EqV2 已完成 3000 / 8000 步', 'loss': 1.8426079750061035, 'nll': 1.7077425718307495, 'elapsed': 213.01387388631701}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:00:07+08:00', 'message': 'EqV2 已完成 3500 / 8000 步', 'loss': 2.3747591972351074, 'nll': 2.1632368564605713, 'elapsed': 247.49497646838427}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:00:41+08:00', 'message': 'EqV2 已完成 4000 / 8000 步', 'loss': 1.7296513319015503, 'nll': 1.6145853996276855, 'elapsed': 282.19821866229177}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:00:47+08:00', 'message': 'EqV2 第 4000 步验证 NLL 2.597346，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:01:21+08:00', 'message': 'EqV2 已完成 4500 / 8000 步', 'loss': 1.0720540285110474, 'nll': 0.9748765230178833, 'elapsed': 322.036136418581}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:01:56+08:00', 'message': 'EqV2 已完成 5000 / 8000 步', 'loss': 1.562197208404541, 'nll': 1.449907660484314, 'elapsed': 356.4904709123075}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:02:30+08:00', 'message': 'EqV2 已完成 5500 / 8000 步', 'loss': 1.438981056213379, 'nll': 1.3332183361053467, 'elapsed': 391.2883641049266}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:03:05+08:00', 'message': 'EqV2 已完成 6000 / 8000 步', 'loss': 1.8263427019119263, 'nll': 1.6636347770690918, 'elapsed': 425.86456632241607}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:03:11+08:00', 'message': 'EqV2 第 6000 步验证 NLL 2.550421，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:03:45+08:00', 'message': 'EqV2 已完成 6500 / 8000 步', 'loss': 1.0918835401535034, 'nll': 1.0145878791809082, 'elapsed': 465.86073511838913}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:04:20+08:00', 'message': 'EqV2 已完成 7000 / 8000 步', 'loss': 0.9921700954437256, 'nll': 0.8407506942749023, 'elapsed': 500.4723735265434}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:04:54+08:00', 'message': 'EqV2 已完成 7500 / 8000 步', 'loss': 1.343243956565857, 'nll': 1.2503410577774048, 'elapsed': 535.0859075821936}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:05:29+08:00', 'message': 'EqV2 已完成 8000 / 8000 步', 'loss': 1.5024561882019043, 'nll': 1.371567726135254, 'elapsed': 569.823229227215}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:05:34+08:00', 'message': 'EqV2 第 8000 步验证 NLL 2.540119，当前最佳第 8000 步'}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:05:46+08:00', 'message': 'GeomOnly 开始独立优化，预算 8000 步'}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:05:46+08:00', 'message': 'GeomOnly 已完成 1 / 8000 步', 'loss': 6.8966522216796875, 'nll': 5.82597541809082, 'elapsed': 0.0653720535337925}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:06:21+08:00', 'message': 'GeomOnly 已完成 500 / 8000 步', 'loss': 3.4041242599487305, 'nll': 3.1223983764648438, 'elapsed': 34.41105852648616}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:06:55+08:00', 'message': 'GeomOnly 已完成 1000 / 8000 步', 'loss': 3.0737624168395996, 'nll': 2.9074416160583496, 'elapsed': 68.88944813609123}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:07:30+08:00', 'message': 'GeomOnly 已完成 1500 / 8000 步', 'loss': 2.6961212158203125, 'nll': 2.4961740970611572, 'elapsed': 103.47660344839096}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:08:04+08:00', 'message': 'GeomOnly 已完成 2000 / 8000 步', 'loss': 2.474933624267578, 'nll': 2.327779531478882, 'elapsed': 137.75043699145317}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:08:09+08:00', 'message': 'GeomOnly 第 2000 步验证 NLL 2.751062，当前最佳第 2000 步'}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:08:44+08:00', 'message': 'GeomOnly 已完成 2500 / 8000 步', 'loss': 1.9742558002471924, 'nll': 1.8612995147705078, 'elapsed': 178.05973862856627}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:09:19+08:00', 'message': 'GeomOnly 已完成 3000 / 8000 步', 'loss': 1.8230303525924683, 'nll': 1.6945956945419312, 'elapsed': 212.5689977966249}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:09:53+08:00', 'message': 'GeomOnly 已完成 3500 / 8000 步', 'loss': 2.281341314315796, 'nll': 2.068854570388794, 'elapsed': 246.95499749481678}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:10:28+08:00', 'message': 'GeomOnly 已完成 4000 / 8000 步', 'loss': 1.6812456846237183, 'nll': 1.5326762199401855, 'elapsed': 281.4891895055771}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:10:33+08:00', 'message': 'GeomOnly 第 4000 步验证 NLL 2.587730，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:11:08+08:00', 'message': 'GeomOnly 已完成 4500 / 8000 步', 'loss': 1.10508394241333, 'nll': 1.025749683380127, 'elapsed': 321.4586498476565}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:11:42+08:00', 'message': 'GeomOnly 已完成 5000 / 8000 步', 'loss': 1.4496314525604248, 'nll': 1.3268914222717285, 'elapsed': 356.14338184148073}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:12:17+08:00', 'message': 'GeomOnly 已完成 5500 / 8000 步', 'loss': 1.3084886074066162, 'nll': 1.1849305629730225, 'elapsed': 390.8695085979998}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:12:51+08:00', 'message': 'GeomOnly 已完成 6000 / 8000 步', 'loss': 1.774260401725769, 'nll': 1.627776861190796, 'elapsed': 425.24348118156195}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:12:57+08:00', 'message': 'GeomOnly 第 6000 步验证 NLL 2.569145，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:13:32+08:00', 'message': 'GeomOnly 已完成 6500 / 8000 步', 'loss': 1.0703707933425903, 'nll': 1.0047616958618164, 'elapsed': 465.47665094584227}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:14:06+08:00', 'message': 'GeomOnly 已完成 7000 / 8000 步', 'loss': 1.0327913761138916, 'nll': 0.8993998169898987, 'elapsed': 500.28284960612655}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:14:41+08:00', 'message': 'GeomOnly 已完成 7500 / 8000 步', 'loss': 1.2600343227386475, 'nll': 1.1694039106369019, 'elapsed': 534.7357351593673}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:15:15+08:00', 'message': 'GeomOnly 已完成 8000 / 8000 步', 'loss': 1.5586092472076416, 'nll': 1.4141653776168823, 'elapsed': 569.3528353795409}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:15:21+08:00', 'message': 'GeomOnly 第 8000 步验证 NLL 2.560931，当前最佳第 8000 步'}
+{'status': 'RUNNING', 'stage': 'Probe', 'time': '2026-12-19T11:15:33+08:00', 'message': '两组 8,000 步对照完成，选用 EqV2，正式训练重新初始化'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:15:33+08:00', 'message': 'Proposer_A 开始独立优化，预算 20000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:15:33+08:00', 'message': 'Proposer_A 已完成 1 / 20000 步', 'loss': 7.0624189376831055, 'nll': 5.991156578063965, 'elapsed': 0.06319141015410423}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:16:07+08:00', 'message': 'Proposer_A 已完成 500 / 20000 步', 'loss': 3.3613388538360596, 'nll': 3.0822806358337402, 'elapsed': 34.38877860829234}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:16:41+08:00', 'message': 'Proposer_A 已完成 1000 / 20000 步', 'loss': 3.136579751968384, 'nll': 2.96964693069458, 'elapsed': 68.5688678920269}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:17:16+08:00', 'message': 'Proposer_A 已完成 1500 / 20000 步', 'loss': 2.656698703765869, 'nll': 2.456087589263916, 'elapsed': 102.87243723869324}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:17:50+08:00', 'message': 'Proposer_A 已完成 2000 / 20000 步', 'loss': 2.457662582397461, 'nll': 2.306394577026367, 'elapsed': 137.2301887050271}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:17:55+08:00', 'message': 'Proposer_A 第 2000 步验证 NLL 2.792469，当前最佳第 2000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:18:30+08:00', 'message': 'Proposer_A 已完成 2500 / 20000 步', 'loss': 1.9742724895477295, 'nll': 1.8695290088653564, 'elapsed': 177.52488142251968}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:19:05+08:00', 'message': 'Proposer_A 已完成 3000 / 20000 步', 'loss': 1.8298102617263794, 'nll': 1.703689694404602, 'elapsed': 211.87978213652968}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:19:39+08:00', 'message': 'Proposer_A 已完成 3500 / 20000 步', 'loss': 2.3366475105285645, 'nll': 2.113891124725342, 'elapsed': 246.17198450118303}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:20:14+08:00', 'message': 'Proposer_A 已完成 4000 / 20000 步', 'loss': 1.762973427772522, 'nll': 1.6277573108673096, 'elapsed': 280.859859470278}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:20:19+08:00', 'message': 'Proposer_A 第 4000 步验证 NLL 2.654913，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:20:54+08:00', 'message': 'Proposer_A 已完成 4500 / 20000 步', 'loss': 1.35036301612854, 'nll': 1.2643394470214844, 'elapsed': 320.75818595662713}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:21:28+08:00', 'message': 'Proposer_A 已完成 5000 / 20000 步', 'loss': 1.4477099180221558, 'nll': 1.314966082572937, 'elapsed': 355.1744292676449}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:22:03+08:00', 'message': 'Proposer_A 已完成 5500 / 20000 步', 'loss': 1.4755319356918335, 'nll': 1.3283785581588745, 'elapsed': 389.74612376466393}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:22:37+08:00', 'message': 'Proposer_A 已完成 6000 / 20000 步', 'loss': 2.0227372646331787, 'nll': 1.8689953088760376, 'elapsed': 424.25487837567925}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:22:42+08:00', 'message': 'Proposer_A 第 6000 步验证 NLL 2.780734，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:23:17+08:00', 'message': 'Proposer_A 已完成 6500 / 20000 步', 'loss': 1.157915472984314, 'nll': 1.0509741306304932, 'elapsed': 464.2266147620976}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:23:51+08:00', 'message': 'Proposer_A 已完成 7000 / 20000 步', 'loss': 1.1566569805145264, 'nll': 1.0118062496185303, 'elapsed': 498.7181197665632}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:24:26+08:00', 'message': 'Proposer_A 已完成 7500 / 20000 步', 'loss': 1.2082610130310059, 'nll': 1.1095284223556519, 'elapsed': 533.2162224538624}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:25:01+08:00', 'message': 'Proposer_A 已完成 8000 / 20000 步', 'loss': 1.5505836009979248, 'nll': 1.4313571453094482, 'elapsed': 567.9335853084922}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:25:06+08:00', 'message': 'Proposer_A 第 8000 步验证 NLL 2.807577，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:25:40+08:00', 'message': 'Proposer_A 已完成 8500 / 20000 步', 'loss': 1.2240753173828125, 'nll': 1.071249008178711, 'elapsed': 607.6294650547206}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:26:15+08:00', 'message': 'Proposer_A 已完成 9000 / 20000 步', 'loss': 1.0173629522323608, 'nll': 0.9186896085739136, 'elapsed': 642.1017685867846}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:26:49+08:00', 'message': 'Proposer_A 已完成 9500 / 20000 步', 'loss': 1.0106216669082642, 'nll': 0.8880198001861572, 'elapsed': 676.619166161865}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:27:24+08:00', 'message': 'Proposer_A 已完成 10000 / 20000 步', 'loss': 0.7710469961166382, 'nll': 0.6767358779907227, 'elapsed': 711.2125435844064}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:27:29+08:00', 'message': 'Proposer_A 第 10000 步验证 NLL 2.851592，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:28:03+08:00', 'message': 'Proposer_A 已完成 10500 / 20000 步', 'loss': 0.6396051645278931, 'nll': 0.5783104300498962, 'elapsed': 750.6544679515064}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:28:38+08:00', 'message': 'Proposer_A 已完成 11000 / 20000 步', 'loss': 1.0032250881195068, 'nll': 0.9399764537811279, 'elapsed': 785.060733359307}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:29:12+08:00', 'message': 'Proposer_A 已完成 11500 / 20000 步', 'loss': 1.1616506576538086, 'nll': 0.9974963665008545, 'elapsed': 819.663582149893}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:29:47+08:00', 'message': 'Proposer_A 已完成 12000 / 20000 步', 'loss': 0.7277194261550903, 'nll': 0.630520224571228, 'elapsed': 854.1626786105335}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:29:52+08:00', 'message': 'Proposer_A 第 12000 步验证 NLL 2.901318，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:30:27+08:00', 'message': 'Proposer_A 已完成 12500 / 20000 步', 'loss': 0.6415528655052185, 'nll': 0.5587432384490967, 'elapsed': 893.869342956692}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:31:01+08:00', 'message': 'Proposer_A 已完成 13000 / 20000 步', 'loss': 0.7158384323120117, 'nll': 0.618098258972168, 'elapsed': 928.32221115008}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:31:35+08:00', 'message': 'Proposer_A 已完成 13500 / 20000 步', 'loss': 0.9013723731040955, 'nll': 0.8125904202461243, 'elapsed': 962.6339191496372}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:32:10+08:00', 'message': 'Proposer_A 已完成 14000 / 20000 步', 'loss': 0.7485594153404236, 'nll': 0.6456117630004883, 'elapsed': 997.2200005315244}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:32:15+08:00', 'message': 'Proposer_A 第 14000 步验证 NLL 2.964546，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:32:50+08:00', 'message': 'Proposer_A 已完成 14500 / 20000 步', 'loss': 0.9293537139892578, 'nll': 0.8409824371337891, 'elapsed': 1036.9456417560577}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:33:24+08:00', 'message': 'Proposer_A 已完成 15000 / 20000 步', 'loss': 0.8022699952125549, 'nll': 0.7065173387527466, 'elapsed': 1071.6528916433454}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:33:59+08:00', 'message': 'Proposer_A 已完成 15500 / 20000 步', 'loss': 0.9061543941497803, 'nll': 0.775783896446228, 'elapsed': 1106.1167851127684}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:34:33+08:00', 'message': 'Proposer_A 已完成 16000 / 20000 步', 'loss': 0.46864867210388184, 'nll': 0.37705355882644653, 'elapsed': 1140.3814570456743}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:34:39+08:00', 'message': 'Proposer_A 第 16000 步验证 NLL 3.011018，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:35:13+08:00', 'message': 'Proposer_A 已完成 16500 / 20000 步', 'loss': 0.7587667107582092, 'nll': 0.6196638345718384, 'elapsed': 1180.1431011483073}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:35:48+08:00', 'message': 'Proposer_A 已完成 17000 / 20000 步', 'loss': 0.575714647769928, 'nll': 0.508846640586853, 'elapsed': 1214.739336244762}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:36:22+08:00', 'message': 'Proposer_A 已完成 17500 / 20000 步', 'loss': 0.6538840532302856, 'nll': 0.5257390141487122, 'elapsed': 1249.4239059127867}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:36:57+08:00', 'message': 'Proposer_A 已完成 18000 / 20000 步', 'loss': 0.8361020088195801, 'nll': 0.7538894414901733, 'elapsed': 1283.83107996732}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:37:02+08:00', 'message': 'Proposer_A 第 18000 步验证 NLL 3.020851，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:37:36+08:00', 'message': 'Proposer_A 已完成 18500 / 20000 步', 'loss': 0.7558658719062805, 'nll': 0.6739934682846069, 'elapsed': 1323.210577890277}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:38:11+08:00', 'message': 'Proposer_A 已完成 19000 / 20000 步', 'loss': 0.7972028851509094, 'nll': 0.6918402314186096, 'elapsed': 1357.774989951402}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:38:45+08:00', 'message': 'Proposer_A 已完成 19500 / 20000 步', 'loss': 0.34395885467529297, 'nll': 0.2470567673444748, 'elapsed': 1392.1281099580228}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:39:19+08:00', 'message': 'Proposer_A 已完成 20000 / 20000 步', 'loss': 0.7436928749084473, 'nll': 0.5772392749786377, 'elapsed': 1426.3659673891962}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:39:24+08:00', 'message': 'Proposer_A 第 20000 步验证 NLL 3.017481，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:39:36+08:00', 'message': 'GEOM 开始独立优化，预算 20000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:39:36+08:00', 'message': 'GEOM 已完成 1 / 20000 步', 'loss': 5.61674690246582, 'nll': 5.61674690246582, 'elapsed': 0.04315759241580963}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:40:03+08:00', 'message': 'GEOM 已完成 500 / 20000 步', 'loss': 2.8459339141845703, 'nll': 2.8459339141845703, 'elapsed': 27.054867301136255}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:40:30+08:00', 'message': 'GEOM 已完成 1000 / 20000 步', 'loss': 2.536485195159912, 'nll': 2.536485195159912, 'elapsed': 54.408556673675776}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:40:58+08:00', 'message': 'GEOM 已完成 1500 / 20000 步', 'loss': 2.514235496520996, 'nll': 2.514235496520996, 'elapsed': 81.78373742848635}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:41:25+08:00', 'message': 'GEOM 已完成 2000 / 20000 步', 'loss': 2.6729354858398438, 'nll': 2.6729354858398438, 'elapsed': 109.52838414907455}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:41:26+08:00', 'message': 'GEOM 第 2000 步验证 NLL 2.792996，当前最佳第 2000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:41:54+08:00', 'message': 'GEOM 已完成 2500 / 20000 步', 'loss': 2.5501952171325684, 'nll': 2.5501952171325684, 'elapsed': 137.57049878686666}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:42:22+08:00', 'message': 'GEOM 已完成 3000 / 20000 步', 'loss': 2.4374117851257324, 'nll': 2.4374117851257324, 'elapsed': 165.60825685411692}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:42:50+08:00', 'message': 'GEOM 已完成 3500 / 20000 步', 'loss': 2.4386370182037354, 'nll': 2.4386370182037354, 'elapsed': 193.58530274033546}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:43:17+08:00', 'message': 'GEOM 已完成 4000 / 20000 步', 'loss': 2.3464651107788086, 'nll': 2.3464651107788086, 'elapsed': 221.50569294765592}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:43:18+08:00', 'message': 'GEOM 第 4000 步验证 NLL 2.791540，当前最佳第 4000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:43:45+08:00', 'message': 'GEOM 已完成 4500 / 20000 步', 'loss': 2.2808151245117188, 'nll': 2.2808151245117188, 'elapsed': 249.53632970526814}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:44:13+08:00', 'message': 'GEOM 已完成 5000 / 20000 步', 'loss': 2.3951337337493896, 'nll': 2.3951337337493896, 'elapsed': 277.5436808541417}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:44:41+08:00', 'message': 'GEOM 已完成 5500 / 20000 步', 'loss': 2.463202953338623, 'nll': 2.463202953338623, 'elapsed': 305.49793807789683}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:45:10+08:00', 'message': 'GEOM 已完成 6000 / 20000 步', 'loss': 2.278141736984253, 'nll': 2.278141736984253, 'elapsed': 333.56385435163975}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:45:10+08:00', 'message': 'GEOM 第 6000 步验证 NLL 2.691840，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:45:38+08:00', 'message': 'GEOM 已完成 6500 / 20000 步', 'loss': 2.448828935623169, 'nll': 2.448828935623169, 'elapsed': 361.66910057887435}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:46:06+08:00', 'message': 'GEOM 已完成 7000 / 20000 步', 'loss': 2.27339506149292, 'nll': 2.27339506149292, 'elapsed': 389.81212497130036}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:46:34+08:00', 'message': 'GEOM 已完成 7500 / 20000 步', 'loss': 2.4248099327087402, 'nll': 2.4248099327087402, 'elapsed': 417.747182469815}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:47:02+08:00', 'message': 'GEOM 已完成 8000 / 20000 步', 'loss': 2.607286214828491, 'nll': 2.607286214828491, 'elapsed': 445.73965118452907}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:47:02+08:00', 'message': 'GEOM 第 8000 步验证 NLL 2.713472，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:47:30+08:00', 'message': 'GEOM 已完成 8500 / 20000 步', 'loss': 2.3844540119171143, 'nll': 2.3844540119171143, 'elapsed': 473.5865877531469}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:47:57+08:00', 'message': 'GEOM 已完成 9000 / 20000 步', 'loss': 2.5525221824645996, 'nll': 2.5525221824645996, 'elapsed': 501.5287693589926}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:48:25+08:00', 'message': 'GEOM 已完成 9500 / 20000 步', 'loss': 2.2617945671081543, 'nll': 2.2617945671081543, 'elapsed': 529.5465165227652}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:48:54+08:00', 'message': 'GEOM 已完成 10000 / 20000 步', 'loss': 2.219529151916504, 'nll': 2.219529151916504, 'elapsed': 557.6102816164494}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:48:54+08:00', 'message': 'GEOM 第 10000 步验证 NLL 2.681742，当前最佳第 10000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:49:22+08:00', 'message': 'GEOM 已完成 10500 / 20000 步', 'loss': 2.292130947113037, 'nll': 2.292130947113037, 'elapsed': 585.78379355371}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:49:50+08:00', 'message': 'GEOM 已完成 11000 / 20000 步', 'loss': 2.3525326251983643, 'nll': 2.3525326251983643, 'elapsed': 613.6991604268551}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:50:17+08:00', 'message': 'GEOM 已完成 11500 / 20000 步', 'loss': 2.655773878097534, 'nll': 2.655773878097534, 'elapsed': 641.5133551321924}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:50:45+08:00', 'message': 'GEOM 已完成 12000 / 20000 步', 'loss': 2.5631749629974365, 'nll': 2.5631749629974365, 'elapsed': 669.4398179091513}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:50:46+08:00', 'message': 'GEOM 第 12000 步验证 NLL 2.650123，当前最佳第 12000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:51:13+08:00', 'message': 'GEOM 已完成 12500 / 20000 步', 'loss': 2.3925232887268066, 'nll': 2.3925232887268066, 'elapsed': 697.517687343061}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:51:41+08:00', 'message': 'GEOM 已完成 13000 / 20000 步', 'loss': 2.109389066696167, 'nll': 2.109389066696167, 'elapsed': 725.434408903122}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:52:09+08:00', 'message': 'GEOM 已完成 13500 / 20000 步', 'loss': 2.6352858543395996, 'nll': 2.6352858543395996, 'elapsed': 753.2278591841459}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:52:37+08:00', 'message': 'GEOM 已完成 14000 / 20000 步', 'loss': 2.485686779022217, 'nll': 2.485686779022217, 'elapsed': 781.0618753917515}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:52:37+08:00', 'message': 'GEOM 第 14000 步验证 NLL 2.636704，当前最佳第 14000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:53:05+08:00', 'message': 'GEOM 已完成 14500 / 20000 步', 'loss': 2.661424398422241, 'nll': 2.661424398422241, 'elapsed': 809.0213791206479}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:53:33+08:00', 'message': 'GEOM 已完成 15000 / 20000 步', 'loss': 2.4470531940460205, 'nll': 2.4470531940460205, 'elapsed': 836.9242029562593}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:54:01+08:00', 'message': 'GEOM 已完成 15500 / 20000 步', 'loss': 2.384094476699829, 'nll': 2.384094476699829, 'elapsed': 864.8314429298043}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:54:29+08:00', 'message': 'GEOM 已完成 16000 / 20000 步', 'loss': 2.209792375564575, 'nll': 2.209792375564575, 'elapsed': 892.577541731298}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:54:29+08:00', 'message': 'GEOM 第 16000 步验证 NLL 2.622975，当前最佳第 16000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:54:57+08:00', 'message': 'GEOM 已完成 16500 / 20000 步', 'loss': 2.3185267448425293, 'nll': 2.3185267448425293, 'elapsed': 920.6068643629551}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:55:24+08:00', 'message': 'GEOM 已完成 17000 / 20000 步', 'loss': 2.4804491996765137, 'nll': 2.4804491996765137, 'elapsed': 948.471486531198}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:55:52+08:00', 'message': 'GEOM 已完成 17500 / 20000 步', 'loss': 2.277477741241455, 'nll': 2.277477741241455, 'elapsed': 976.4327563308179}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:56:20+08:00', 'message': 'GEOM 已完成 18000 / 20000 步', 'loss': 2.441429615020752, 'nll': 2.441429615020752, 'elapsed': 1004.3555962815881}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:56:21+08:00', 'message': 'GEOM 第 18000 步验证 NLL 2.616232，当前最佳第 18000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:56:48+08:00', 'message': 'GEOM 已完成 18500 / 20000 步', 'loss': 2.369629144668579, 'nll': 2.369629144668579, 'elapsed': 1032.3033258244395}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:57:16+08:00', 'message': 'GEOM 已完成 19000 / 20000 步', 'loss': 2.266948699951172, 'nll': 2.266948699951172, 'elapsed': 1060.2031243219972}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:57:44+08:00', 'message': 'GEOM 已完成 19500 / 20000 步', 'loss': 2.345946788787842, 'nll': 2.345946788787842, 'elapsed': 1088.1294184662402}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:58:12+08:00', 'message': 'GEOM 已完成 20000 / 20000 步', 'loss': 2.374141216278076, 'nll': 2.374141216278076, 'elapsed': 1116.0066564120352}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:58:12+08:00', 'message': 'GEOM 第 20000 步验证 NLL 2.607995，当前最佳第 20000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:58:12+08:00', 'message': 'Proposer_B 开始独立优化，预算 15000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:58:13+08:00', 'message': 'Proposer_B 已完成 1 / 15000 步', 'loss': 5.734567642211914, 'nll': 4.591709136962891, 'elapsed': 0.07959218695759773}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:58:48+08:00', 'message': 'Proposer_B 已完成 500 / 15000 步', 'loss': 3.4490015506744385, 'nll': 3.0472540855407715, 'elapsed': 35.2214365079999}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:59:22+08:00', 'message': 'Proposer_B 已完成 1000 / 15000 步', 'loss': 3.0649731159210205, 'nll': 2.925053119659424, 'elapsed': 70.01592959836125}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T11:59:57+08:00', 'message': 'Proposer_B 已完成 1500 / 15000 步', 'loss': 2.683573007583618, 'nll': 2.4910621643066406, 'elapsed': 104.82814165204763}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:00:03+08:00', 'message': 'Proposer_B 第 1500 步验证 NLL 2.833950，当前最佳第 1500 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:00:37+08:00', 'message': 'Proposer_B 已完成 2000 / 15000 步', 'loss': 2.5910627841949463, 'nll': 2.458934783935547, 'elapsed': 144.99439384043217}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:01:12+08:00', 'message': 'Proposer_B 已完成 2500 / 15000 步', 'loss': 2.1425812244415283, 'nll': 1.9852073192596436, 'elapsed': 180.02455701306462}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:01:47+08:00', 'message': 'Proposer_B 已完成 3000 / 15000 步', 'loss': 1.9236438274383545, 'nll': 1.8003056049346924, 'elapsed': 214.69006184488535}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:01:53+08:00', 'message': 'Proposer_B 第 3000 步验证 NLL 2.706746，当前最佳第 3000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:02:28+08:00', 'message': 'Proposer_B 已完成 3500 / 15000 步', 'loss': 2.5039355754852295, 'nll': 2.3005082607269287, 'elapsed': 255.34004683420062}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:03:03+08:00', 'message': 'Proposer_B 已完成 4000 / 15000 步', 'loss': 1.9773579835891724, 'nll': 1.8434913158416748, 'elapsed': 290.3079595044255}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:03:37+08:00', 'message': 'Proposer_B 已完成 4500 / 15000 步', 'loss': 1.4174023866653442, 'nll': 1.3257415294647217, 'elapsed': 324.99445371702313}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:03:43+08:00', 'message': 'Proposer_B 第 4500 步验证 NLL 2.675764，当前最佳第 4500 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:04:18+08:00', 'message': 'Proposer_B 已完成 5000 / 15000 步', 'loss': 1.804959774017334, 'nll': 1.6673083305358887, 'elapsed': 365.44316283613443}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:04:53+08:00', 'message': 'Proposer_B 已完成 5500 / 15000 步', 'loss': 1.6064255237579346, 'nll': 1.4734416007995605, 'elapsed': 400.46755550801754}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:05:28+08:00', 'message': 'Proposer_B 已完成 6000 / 15000 步', 'loss': 2.1166021823883057, 'nll': 1.9542572498321533, 'elapsed': 435.32284527271986}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:05:33+08:00', 'message': 'Proposer_B 第 6000 步验证 NLL 2.636358，当前最佳第 6000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:06:08+08:00', 'message': 'Proposer_B 已完成 6500 / 15000 步', 'loss': 1.4205411672592163, 'nll': 1.3492320775985718, 'elapsed': 475.8191313035786}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:06:43+08:00', 'message': 'Proposer_B 已完成 7000 / 15000 步', 'loss': 1.2731525897979736, 'nll': 1.1365840435028076, 'elapsed': 510.8701545111835}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:07:18+08:00', 'message': 'Proposer_B 已完成 7500 / 15000 步', 'loss': 1.36209237575531, 'nll': 1.2758305072784424, 'elapsed': 545.7868948429823}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:07:24+08:00', 'message': 'Proposer_B 第 7500 步验证 NLL 2.624174，当前最佳第 7500 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:07:59+08:00', 'message': 'Proposer_B 已完成 8000 / 15000 步', 'loss': 1.6329988241195679, 'nll': 1.521364688873291, 'elapsed': 586.4029926732183}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:08:34+08:00', 'message': 'Proposer_B 已完成 8500 / 15000 步', 'loss': 1.548904299736023, 'nll': 1.389182686805725, 'elapsed': 621.1518304087222}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:09:09+08:00', 'message': 'Proposer_B 已完成 9000 / 15000 步', 'loss': 1.0627299547195435, 'nll': 0.9563108086585999, 'elapsed': 656.0902044065297}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:09:14+08:00', 'message': 'Proposer_B 第 9000 步验证 NLL 2.627035，当前最佳第 7500 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:09:49+08:00', 'message': 'Proposer_B 已完成 9500 / 15000 步', 'loss': 1.311901569366455, 'nll': 1.2104897499084473, 'elapsed': 696.2708996981382}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:10:24+08:00', 'message': 'Proposer_B 已完成 10000 / 15000 步', 'loss': 0.969110369682312, 'nll': 0.8861030340194702, 'elapsed': 731.1173119433224}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:10:58+08:00', 'message': 'Proposer_B 已完成 10500 / 15000 步', 'loss': 0.8435368537902832, 'nll': 0.7695695757865906, 'elapsed': 765.7480146959424}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:11:04+08:00', 'message': 'Proposer_B 第 10500 步验证 NLL 2.618736，当前最佳第 10500 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:11:39+08:00', 'message': 'Proposer_B 已完成 11000 / 15000 步', 'loss': 1.316419243812561, 'nll': 1.2488960027694702, 'elapsed': 806.2523804977536}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:12:14+08:00', 'message': 'Proposer_B 已完成 11500 / 15000 步', 'loss': 1.3794306516647339, 'nll': 1.190340518951416, 'elapsed': 841.1435758173466}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:12:48+08:00', 'message': 'Proposer_B 已完成 12000 / 15000 步', 'loss': 1.1360995769500732, 'nll': 1.0297513008117676, 'elapsed': 875.8701631054282}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:12:54+08:00', 'message': 'Proposer_B 第 12000 步验证 NLL 2.606181，当前最佳第 12000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:13:29+08:00', 'message': 'Proposer_B 已完成 12500 / 15000 步', 'loss': 0.871340811252594, 'nll': 0.794950008392334, 'elapsed': 916.3460201211274}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:14:04+08:00', 'message': 'Proposer_B 已完成 13000 / 15000 步', 'loss': 0.8406074047088623, 'nll': 0.7054515480995178, 'elapsed': 951.1760814115405}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:14:38+08:00', 'message': 'Proposer_B 已完成 13500 / 15000 步', 'loss': 1.4613158702850342, 'nll': 1.4006309509277344, 'elapsed': 985.8113284595311}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:14:44+08:00', 'message': 'Proposer_B 第 13500 步验证 NLL 2.622410，当前最佳第 12000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:15:18+08:00', 'message': 'Proposer_B 已完成 14000 / 15000 步', 'loss': 1.2540349960327148, 'nll': 1.1321974992752075, 'elapsed': 1025.9919131062925}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:15:53+08:00', 'message': 'Proposer_B 已完成 14500 / 15000 步', 'loss': 1.3783248662948608, 'nll': 1.28829026222229, 'elapsed': 1060.94426202029}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:16:28+08:00', 'message': 'Proposer_B 已完成 15000 / 15000 步', 'loss': 1.3219444751739502, 'nll': 1.2185065746307373, 'elapsed': 1095.9481523409486}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:16:34+08:00', 'message': 'Proposer_B 第 15000 步验证 NLL 2.618000，当前最佳第 12000 步'}
+{'status': 'RUNNING', 'stage': '2', 'time': '2026-12-19T12:16:47+08:00', 'message': '71,000 步更新完成，各阶段仅保留最佳权重'}

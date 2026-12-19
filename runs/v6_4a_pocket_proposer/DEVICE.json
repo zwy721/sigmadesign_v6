@@ -52,6 +52,72 @@
       "runtime_matched": true,
       "uuid_matched": true,
       "pci_matched": true
+    },
+    {
+      "stage": "smoke",
+      "time": "2026-12-19T10:54:29+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "runtime_matched": true,
+      "uuid_matched": true,
+      "pci_matched": true
+    },
+    {
+      "stage": "proposer-gates",
+      "time": "2026-12-19T10:55:03+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "runtime_matched": true,
+      "uuid_matched": true,
+      "pci_matched": true
+    },
+    {
+      "stage": "training",
+      "time": "2026-12-19T10:55:37+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "runtime_matched": true,
+      "uuid_matched": true,
+      "pci_matched": true
+    },
+    {
+      "stage": "offline",
+      "time": "2026-12-19T12:16:59+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "runtime_matched": true,
+      "uuid_matched": true,
+      "pci_matched": true
+    },
+    {
+      "stage": "cache-test_dev",
+      "time": "2026-12-19T12:23:26+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "runtime_matched": true,
+      "uuid_matched": true,
+      "pci_matched": true
+    },
+    {
+      "stage": "4-generation",
+      "time": "2026-12-19T12:23:40+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "runtime_matched": true,
+      "uuid_matched": true,
+      "pci_matched": true
     }
   ],
   "uuid_matched": true,

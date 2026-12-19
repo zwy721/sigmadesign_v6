@@ -1,0 +1,172 @@
+{
+  "version": "v6-4a.1",
+  "split_seed": 20261218,
+  "case_seeds": [
+    14317,
+    28109,
+    46703
+  ],
+  "hash": "SHA256(compact JSON array utf8)",
+  "parent": "sealed canonical isomeric SMILES; additionally exclude InChIKey14 hits against official and from GEOM",
+  "reference": "dedup canonical, take lowest record id then minimum SHA256([seed,pocket_sha256,canonical])",
+  "split": "Use original unseen val if >=80 pockets and >=300 rows. Else move ceil(10% train pockets) sorted by SHA(seed,holdout,pocket) once.",
+  "bands": [
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      7,
+      10
+    ]
+  ],
+  "sampling": "first ten per band by SHA(seed,test,band,pocket); fill deficit by global SHA(seed,fill,pocket)",
+  "donor": "exclude same SHA, known target and receptor PDB; minimize squared log ratios of real node count and radius of gyration, then SHA(20261218,donor,h,donor). Use same split.",
+  "target": "first two fields of CrossDocked directory, PDB stem. No sequence identity inference.",
+  "N": [
+    2,
+    10
+  ],
+  "M": 2183,
+  "BOS": 2183,
+  "EOS": 2184,
+  "PAD": 2185,
+  "EOS_class": 2183,
+  "ignore": -100,
+  "order": "-heavy atoms, -CD train count, id",
+  "geom_K": 5,
+  "layout_limit": 250000,
+  "random_streams": {
+    "split": 20261218,
+    "frame": "sha256(stable pocket id)",
+    "transform": 642000,
+    "probe_init": 642001,
+    "formal_init": 642002,
+    "geom_init": 642003,
+    "cd_batches": 642004,
+    "cd_drop": 642005,
+    "geom_batches": 642006,
+    "probe_model": 642007,
+    "A_model": 642008,
+    "GEOM_model": 642009,
+    "B_model": 642010,
+    "bootstrap": 642011,
+    "proposal": "hash(pocket,seed,proposal,retry)",
+    "backend": "v5 per-task streams with target id and fixed seed",
+    "smoke": 642013
+  },
+  "time": 1.0,
+  "precision": "FP32, no TF32/AMP, deterministic",
+  "effective_batch": 16,
+  "dim": 256,
+  "heads": 8,
+  "ffn": 1024,
+  "encoder_layers": 2,
+  "decoder_layers": 4,
+  "dropout": 0.1,
+  "huber": 0.1,
+  "p_drop": 0.05,
+  "wd": 0.0001,
+  "clip": 1,
+  "optimizer": "AdamW, cosine inclusive endpoints",
+  "stages": {
+    "EqV2": [
+      8000,
+      2000,
+      0.0003,
+      1e-06
+    ],
+    "GeomOnly": [
+      8000,
+      2000,
+      0.0003,
+      1e-06
+    ],
+    "Proposer_A": [
+      20000,
+      2000,
+      0.0003,
+      1e-06
+    ],
+    "GEOM": [
+      20000,
+      2000,
+      0.0003,
+      1e-05
+    ],
+    "Proposer_B": [
+      15000,
+      1500,
+      0.0001,
+      1e-06
+    ]
+  },
+  "metric": "sequence avg NLL (EOS included) then record mean by pair, parent mean by pocket, pocket mean. Earlier checkpoint on exact tie.",
+  "choice": "Real macro NLL min, abs difference <=1e-6 then higher Donor-Real then GeomOnly for probe; A for formal",
+  "temperatures": [
+    0.75,
+    0.9,
+    1.0
+  ],
+  "top_p": 0.9,
+  "retries": 8,
+  "temperature_order": [
+    "max witness first",
+    "min heavy MAE",
+    "max bag diversity",
+    "min abs(T-1)"
+  ],
+  "bootstrap": 2000,
+  "novelty": "key multiset, InChIKey14, nonstereo Murcko including one empty sentinel; molecular similarity Morgan r=2 2048 nonstereo",
+  "inputs": "all nodes with h, x, entity, residue; real-only centroid, log count, descending centered singular values/sqrt(n) in A, Rg in A, densities among real atoms excluding self; assigned to all nodes; train z-scores",
+  "engines": [
+    "gnina",
+    "smina",
+    "vina"
+  ],
+  "cases": "first successful new decoration by fixed test order and seed, unique pocket, at most 8",
+  "search_limit": 25000,
+  "solver_order": "lowest degree root, deterministic cut DFS, directions in FastLayouts order",
+  "solver_count": "one per entered state and examined pair of slots",
+  "solver_calibration": "96 development bags. clamp(4*ceil(p95 nodes),2048,25000)",
+  "backend_sha": "9499459b16c8e17b4067e3cf43fc71bebb7ba95fdf921d0acace549bbf7523ed",
+  "witness_sha": "423f7501c77d473a028c2e4ea1462c38b3fa20f66283fc156bc22250b95ed758",
+  "gate": {
+    "absolute_A": [
+      1.1,
+      2.0
+    ],
+    "target_error_A": 0.35,
+    "direction_min_cos": 0.35,
+    "direction_min_rank": 2,
+    "protein_A": 1.5,
+    "nonbond_A": 1.6,
+    "angle_added_deg": 85,
+    "radial": "0.85 * Rg + 1 A, each fragment nearest <=5 A",
+    "description": "v5 joint success and complete molecule validity, all nonbonded pairs (incl hop2) and protein distances. Check all hop2 angles, 85 degree threshold for new attachments. Report all-angle sensitivity separately."
+  },
+  "scoring": {
+    "engine": "vina",
+    "detected": {
+      "vina": "5ed67f8fc65ab0a89c75e1954f8ca5b0fd4e9c61a8d5109855ffb25e844a2b40",
+      "mk_prepare_receptor.py": "1ff3b9647f06d5b386a0debddf537a7d6fc5ee43e4b43e63e5cee0278cc613e0",
+      "mk_prepare_ligand.py": "c75912a1bd4c7a373242048d2b3ad8acec759778f5c158ed237391fe06e493de"
+    },
+    "gnina": false,
+    "smina": false,
+    "receptor": "target pocket PDB, Meeko --read_pdb rigid Gasteiger, retain complete residues only, no geometry fitting",
+    "protonation": "RDKit AddHs(addCoords=True) at existing formal charges, Meeko Gasteiger and ligand index map",
+    "scoring": "vina",
+    "center": "protein heavy-atom bounding-box midpoint",
+    "size": "span + 12 A, per axis, minimum 24 A",
+    "spacing": 0.375,
+    "optimization": "one local optimize(max_steps=200), no global search",
+    "seed": 642014,
+    "cpu_per_job": 1,
+    "targets": "all gate-passing tasks, their assembled cores, and matched native reference, no pose alignment or backfill"
+  }
+}

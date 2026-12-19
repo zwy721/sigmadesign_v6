@@ -1,0 +1,14 @@
+{
+  "max_error_A": 0.0,
+  "atom_order": "input index, 0 based",
+  "atoms": 27,
+  "elements_bonds_charge_maps_stereo": true,
+  "all_atom_maps_zero": true,
+  "stereo_smiles": "O=c1ccn([C@H]2CC[C@@H](CO[P@@](=O)(O)N[P@](=O)(O)CP(=O)(O)O)O2)c(=O)[nH]1",
+  "sha256": "c403a3ef31cb754f2b226cf6f466400b2daea3995fd301d0e429ec453b245e28",
+  "source_sha": "a91375fb7b7f25713683a251db893a28d5d410eda5e8e7365dc7def562f15c43",
+  "mapped_tag": "CHI_TETRAHEDRAL_CW",
+  "normalized_tag": "CHI_UNSPECIFIED",
+  "phosphorus_index": 14,
+  "passed": true
+}

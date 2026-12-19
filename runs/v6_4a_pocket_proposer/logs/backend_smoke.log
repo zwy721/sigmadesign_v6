@@ -6,22 +6,13 @@ $SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: Future
   @torch.cuda.amp.autocast(enabled=False)
 $SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
   @torch.cuda.amp.autocast(enabled=False)
-{'status': 'RUNNING', 'stage': '0.5', 'time': '2026-12-19T00:54:41+08:00', 'message': '冻结后端冒烟，5 个已锁定开发袋'}
+{'status': 'RUNNING', 'stage': '0.5', 'time': '2026-12-19T10:54:25+08:00', 'message': '冻结后端冒烟，5 个已锁定开发袋'}
 [WARNING] Using provided HPARAMS that could be modified from oracle.py
 [INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
 Using cached IGSO3 in $V6/runs/v6_4a_pocket_proposer/tmp/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
 outcome 0 dev_reference success []
-{'status': 'FAILED_INTEGRITY', 'stage': '0.5', 'time': '2026-12-19T00:54:57+08:00', 'message': "('smoke_1_bare', '[O:1]=[c:2]1[cH:3][cH:4][n:5]([C@H:13]2[CH2:9][CH2:10][C@@H:11]([CH2:26][O:27][P@@:19]([NH:18][P@:23]([CH2:22][P:15](=[O:14])([OH:16])[OH:17])(=[O:24])[OH:25])(=[O:20])[OH:21])[O:12]2)[c:6](=[O:7])[nH:8]1', '[O:1]=[c:2]1[cH:3][cH:4][n:5]([C@H:13]2[CH2:9][CH2:10][C@@H:11]([CH2:26][O:27][P@@:19]([NH:18][P@:23]([CH2:22][P@:15](=[O:14])([OH:16])[OH:17])(=[O:24])[OH:25])(=[O:20])[OH:21])[O:12]2)[c:6](=[O:7])[nH:8]1')"}
-Traceback (most recent call last):
-  File "$V6/runs/v6_4a_pocket_proposer/code/smoke4.py", line 120, in <module>
-    elif sys.argv[1:]==['run']:execute('0.5',run)
-                               ^^^^^^^^^^^^^^^^^^
-  File "$V6/runs/v6_4a_pocket_proposer/code/base4.py", line 46, in execute
-    fn()
-  File "$V6/runs/v6_4a_pocket_proposer/code/smoke4.py", line 107, in run
-    checks[key]=sdf_check(to_world(m,p['frame']),R/'smoke_sdf'/(tag+'.sdf'),tag)
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "$V6/runs/v6_4a_pocket_proposer/code/smoke4.py", line 63, in sdf_check
-    assert stereo_key(m)==stereo_key(back),(tag,stereo_key(m),stereo_key(back))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: ('smoke_1_bare', '[O:1]=[c:2]1[cH:3][cH:4][n:5]([C@H:13]2[CH2:9][CH2:10][C@@H:11]([CH2:26][O:27][P@@:19]([NH:18][P@:23]([CH2:22][P:15](=[O:14])([OH:16])[OH:17])(=[O:24])[OH:25])(=[O:20])[OH:21])[O:12]2)[c:6](=[O:7])[nH:8]1', '[O:1]=[c:2]1[cH:3][cH:4][n:5]([C@H:13]2[CH2:9][CH2:10][C@@H:11]([CH2:26][O:27][P@@:19]([NH:18][P@:23]([CH2:22][P@:15](=[O:14])([OH:16])[OH:17])(=[O:24])[OH:25])(=[O:20])[OH:21])[O:12]2)[c:6](=[O:7])[nH:8]1')
+outcome 1 dev_reference success []
+outcome 2 recombined success []
+outcome 3 recombined success []
+outcome 4 recombined success []
+{'status': 'RUNNING', 'stage': '0.5', 'time': '2026-12-19T10:54:57+08:00', 'message': '后端冒烟与预期拒绝检查完成', 'exports': 10}

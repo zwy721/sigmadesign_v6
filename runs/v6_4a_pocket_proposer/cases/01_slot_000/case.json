@@ -1,0 +1,143 @@
+{
+  "source": {
+    "id": 62822,
+    "parent": 453,
+    "source_ligand_sha": "3f45a2f2cfeb49e01696ac6ccb47842a81e9d42251286414371984ff972f9c0a",
+    "source_pocket_sha": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+    "bare_to_ligand": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+    ],
+    "ligand_to_source_atom": [
+      8,
+      9,
+      10,
+      0,
+      1,
+      2,
+      6,
+      5,
+      7,
+      3,
+      4
+    ],
+    "canonical_hash": "aab34ef8f65a7aedddde6077a620c19d94e57195181f23c957e5ec47859a04d6",
+    "frame_blob_sha": "e06116d037fa85234a564e2d45e8d355ce95c202008ac75896228203d387bab6"
+  },
+  "task": 0,
+  "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+  "seed": 14317,
+  "method": "Proposer-Real",
+  "tokens": [
+    1,
+    1382
+  ],
+  "source_hashes": {
+    "FINAL_SELECTION.json": "c1333f390c515eaf224a541aea02af7c26c5556dd29796fe896ac7daad38c0f6",
+    "TEST_REFERENCES.json": "fa33400b10c2fd73251ad184e67ae7b86e81570b4be5a5fc71cd9ed26bdbb99b",
+    "TASKS.jsonl": "7eef078cb73932cf5a7b04ab897a452c7597ff31213a7afbeaee1edbeff33145",
+    "BACKEND_LOCK.json": "9499459b16c8e17b4067e3cf43fc71bebb7ba95fdf921d0acace549bbf7523ed",
+    "code/smoke4.py": "3a14d69eea99dca7f062c58d6e3ecfc6a1d20c2e4b16324c690e543d073a0cce"
+  },
+  "inverse_protein_transform": {
+    "origin": [
+      53.33353805541992,
+      42.30396270751953,
+      44.889244079589844
+    ],
+    "axes": [
+      [
+        -0.8296947128829538,
+        0.3007808078962275,
+        0.4702526863457194
+      ],
+      [
+        -0.4072795322374825,
+        0.249923927876079,
+        -0.8784426064891263
+      ],
+      [
+        -0.38174607533606725,
+        -0.9203634803034533,
+        -0.08485869483573581
+      ]
+    ],
+    "rule": "world row = local row @ axes.T + origin",
+    "anchors": [
+      594,
+      1298
+    ]
+  },
+  "atom_indices": "zero based in SDF order. SDF AtomMapNum = 0.",
+  "heavy_bare_to_decorated": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "fragment_by_bare_index": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "added_indices": [
+    9,
+    10
+  ],
+  "checks": {
+    "bare_assembled": {
+      "max_error_A": 7.783939319322686e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 9,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "NC(=O)c1ccccc1",
+      "sha256": "c873f3ee7c4b9965dc6415b2b6ff6aeeb6db76651f8854ef830e1cc73881afb4"
+    },
+    "e2e_decorated": {
+      "max_error_A": 7.783939319322686e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 11,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "NC(=O)c1cccc(O)c1O",
+      "sha256": "d31e4bde7f18880bbd89801e699790df6f77b0f665494049a6cb7ea79a4cbc34"
+    },
+    "reference_bare": {
+      "max_error_A": 1.0811044033932515e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 9,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(O)c1ccccc1",
+      "sha256": "f60b72b72da7e494c91269e097cc6f7798ace111952460dc5c6f128862bf8b16"
+    },
+    "reference_ligand": {
+      "max_error_A": 2.2994825194207783e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 11,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(O)c1cccc(O)c1O",
+      "sha256": "8f6cccbe3b77d38cbd834837b0535c48127f6f5047b8ff14111bae7b9fb31bf8"
+    }
+  }
+}
