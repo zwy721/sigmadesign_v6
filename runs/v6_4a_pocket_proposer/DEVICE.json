@@ -1,0 +1,59 @@
+{
+  "index": 3,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "total_MiB": 81920,
+  "used_MiB": 1,
+  "util_percent": 0,
+  "driver": "570.124.06",
+  "source": "nvidia-smi -i 3",
+  "recorded": "2026-12-19T00:03:15+08:00",
+  "expected_from": "runs/v6_2d_deco_ft/DEVICE.json",
+  "runtime_checked": true,
+  "visible_count": 1,
+  "torch_version": "2.11.0+cu128",
+  "cuda": "12.8",
+  "model_dtype": "FP32",
+  "device": "cuda:0",
+  "matmul_tf32": false,
+  "cudnn_tf32": false,
+  "amp": false,
+  "deterministic": true,
+  "cudnn_benchmark": false,
+  "checks": [
+    {
+      "stage": "protein",
+      "time": "2026-12-19T00:14:28+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "runtime_matched": true,
+      "uuid_matched": true,
+      "pci_matched": true
+    },
+    {
+      "stage": "cache-development",
+      "time": "2026-12-19T00:16:00+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "runtime_matched": true,
+      "uuid_matched": true,
+      "pci_matched": true
+    },
+    {
+      "stage": "smoke",
+      "time": "2026-12-19T00:54:46+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "runtime_matched": true,
+      "uuid_matched": true,
+      "pci_matched": true
+    }
+  ],
+  "uuid_matched": true,
+  "pci_matched": true
+}

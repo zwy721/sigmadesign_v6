@@ -1,0 +1,40 @@
+{
+  "remote": "zwy721/sigmadesign_v6",
+  "main": "4aea3ee6fdf265de0b2bcc4307eb4011cd5fb2bc",
+  "worktree": "local source directory without usable .git. git status -sb returned 128. No checkout or reset.",
+  "existing_run": false,
+  "existing_cache": false,
+  "root_before": [
+    ".agents",
+    ".aws",
+    ".codex",
+    ".git",
+    "AGENTS.md",
+    "ARTIFACTS.sha256",
+    "MEMORY_V5_TO_V6.md",
+    "MORNING_REPORT_ZH.md",
+    "check_clash.py",
+    "env.sh",
+    "launch.sh",
+    "logs",
+    "runs",
+    "sigmadesign6",
+    "tmp",
+    "verify_decoration.py"
+  ],
+  "runs_before": [
+    "stopped_005743",
+    "v6_0_audit",
+    "v6_1_decoration",
+    "v6_1a_geom_and_e2e",
+    "v6_2a_bare_port_union",
+    "v6_2b_geom_cache",
+    "v6_2b_geom_probe",
+    "v6_2c_deco_v15",
+    "v6_2c_linker_c1",
+    "v6_2d_deco_ft",
+    "v6_2d_linker_c1b",
+    "v6_2e_official_pk"
+  ],
+  "time": "2026-12-19T00:05:58+08:00"
+}

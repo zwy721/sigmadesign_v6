@@ -1,0 +1,3756 @@
+{
+  "test_pockets": 30,
+  "strict_pockets": [],
+  "strict_n": 0,
+  "strict_metrics": null,
+  "definitions": "Parent = sealed canonical stereo. GEOM InChIKey14 misses prove no exact match, hits alone do not prove exact stereo match. Selection covers known evaluation pools. Draws count even when pocket dropped.",
+  "limitations": [
+    "SigmaDock train/selection and complete C0 model-selection lists not certified. Unknown is never clean.",
+    "Vocabulary/port library derives from release and v6-2a + v6-2b training-only expansion. CD source coverage is the upstream train + val candidate inventory, not proof that every row contributed a template. Full donor provenance not established.",
+    "Hybrid and fixed sampler were chosen in an earlier project context. No match-level historical selection roster assumed.",
+    "Target identity is not determined by hash. Test-dev is a proposer pocket holdout, not a full-pipeline blind panel."
+  ],
+  "logs": {
+    "original": {
+      "visits": 120000,
+      "unique": 94283,
+      "sha": "5464bfb5c85ca316678753bd004b5a35052b52b8185553194eaca18777d40383"
+    },
+    "template": {
+      "visits": 12000,
+      "unique": 12000,
+      "sha": "91cd3e53846c356acc8012227ced4d4d8f1d35cbb52b3c08acfa8b68f000927d"
+    },
+    "edge": {
+      "visits": 120000,
+      "unique": 94290,
+      "sha": "c91b06f3bb8e1b93c755afa679d0e8c0f54a6e20d4916accb5b50eeb0123d593"
+    },
+    "v6_2c_linker_c1": {
+      "through_step": 21000,
+      "matched_cumulative_drops": 0
+    },
+    "v6_2d_linker_c1b": {
+      "through_step": 16000,
+      "matched_cumulative_drops": 5530
+    }
+  },
+  "C0_missing_pocket_ids": 0,
+  "visits_unique": {
+    "cd": 59140,
+    "ge": 90401,
+    "arm": 79684
+  },
+  "summary": {
+    "SigmaDock_train": {
+      "pocket": {
+        "unknown": 30
+      },
+      "parent": {
+        "unknown": 30
+      },
+      "inchi14": {
+        "unknown": 30
+      },
+      "scaffold": {
+        "unknown": 30
+      }
+    },
+    "SigmaDock_selection": {
+      "pocket": {
+        "unknown": 30
+      },
+      "parent": {
+        "unknown": 30
+      },
+      "inchi14": {
+        "unknown": 30
+      },
+      "scaffold": {
+        "unknown": 30
+      }
+    },
+    "C0_train": {
+      "pocket": {
+        "exposed": 30
+      },
+      "parent": {
+        "exposed": 30
+      },
+      "inchi14": {
+        "exposed": 30
+      },
+      "scaffold": {
+        "exposed": 30
+      }
+    },
+    "C0_selection": {
+      "pocket": {
+        "unknown": 30
+      },
+      "parent": {
+        "unknown": 30
+      },
+      "inchi14": {
+        "unknown": 30
+      },
+      "scaffold": {
+        "unknown": 30
+      }
+    },
+    "C1b_CD_train": {
+      "pocket": {
+        "clean": 30
+      },
+      "parent": {
+        "clean": 30
+      },
+      "inchi14": {
+        "clean": 23,
+        "exposed": 7
+      },
+      "scaffold": {
+        "exposed": 21,
+        "clean": 9
+      }
+    },
+    "C1b_GEOM_train": {
+      "pocket": {
+        "not_applicable": 30
+      },
+      "parent": {
+        "clean": 30
+      },
+      "inchi14": {
+        "clean": 30
+      },
+      "scaffold": {
+        "clean": 30
+      }
+    },
+    "C1b_CD_selection": {
+      "pocket": {
+        "exposed": 30
+      },
+      "parent": {
+        "exposed": 30
+      },
+      "inchi14": {
+        "exposed": 30
+      },
+      "scaffold": {
+        "exposed": 30
+      }
+    },
+    "C1b_GEOM_selection": {
+      "pocket": {
+        "not_applicable": 30
+      },
+      "parent": {
+        "clean": 30
+      },
+      "inchi14": {
+        "clean": 30
+      },
+      "scaffold": {
+        "clean": 30
+      }
+    },
+    "Deco_ArmA_train": {
+      "pocket": {
+        "clean": 30
+      },
+      "parent": {
+        "clean": 30
+      },
+      "inchi14": {
+        "clean": 23,
+        "exposed": 7
+      },
+      "scaffold": {
+        "exposed": 21,
+        "clean": 9
+      }
+    },
+    "Deco_ArmA_selection": {
+      "pocket": {
+        "exposed": 30
+      },
+      "parent": {
+        "exposed": 30
+      },
+      "inchi14": {
+        "exposed": 30
+      },
+      "scaffold": {
+        "exposed": 30
+      }
+    },
+    "Proposer_CD_train": {
+      "pocket": {
+        "clean": 30
+      },
+      "parent": {
+        "clean": 30
+      },
+      "inchi14": {
+        "clean": 23,
+        "exposed": 7
+      },
+      "scaffold": {
+        "exposed": 21,
+        "clean": 9
+      }
+    },
+    "Proposer_GEOM_train": {
+      "pocket": {
+        "not_applicable": 30
+      },
+      "parent": {
+        "clean": 30
+      },
+      "inchi14": {
+        "clean": 30
+      },
+      "scaffold": {
+        "clean": 30
+      }
+    },
+    "Proposer_CD_selection": {
+      "pocket": {
+        "clean": 30
+      },
+      "parent": {
+        "exposed": 30
+      },
+      "inchi14": {
+        "exposed": 30
+      },
+      "scaffold": {
+        "exposed": 30
+      }
+    },
+    "Proposer_GEOM_selection": {
+      "pocket": {
+        "not_applicable": 30
+      },
+      "parent": {
+        "clean": 30
+      },
+      "inchi14": {
+        "clean": 30
+      },
+      "scaffold": {
+        "clean": 30
+      }
+    },
+    "template_CD_candidate_inventory": {
+      "pocket": {
+        "exposed": 30
+      },
+      "parent": {
+        "exposed": 30
+      },
+      "inchi14": {
+        "exposed": 30
+      },
+      "scaffold": {
+        "exposed": 30
+      }
+    },
+    "template_CD_donors": {
+      "pocket": {
+        "unknown": 30
+      },
+      "parent": {
+        "unknown": 30
+      },
+      "inchi14": {
+        "unknown": 30
+      },
+      "scaffold": {
+        "unknown": 30
+      }
+    },
+    "template_GEOM_donors": {
+      "pocket": {
+        "not_applicable": 30
+      },
+      "parent": {
+        "unknown": 30
+      },
+      "inchi14": {
+        "unknown": 30
+      },
+      "scaffold": {
+        "unknown": 30
+      }
+    },
+    "preexisting_protocol_selection": {
+      "pocket": {
+        "unknown": 30
+      },
+      "parent": {
+        "unknown": 30
+      },
+      "inchi14": {
+        "unknown": 30
+      },
+      "scaffold": {
+        "unknown": 30
+      }
+    }
+  },
+  "per_pocket": [
+    {
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "reference_id": 62822,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "reference_id": 16058,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "reference_id": 8679,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "reference_id": 99127,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "reference_id": 20964,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "reference_id": 12708,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "reference_id": 25855,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "reference_id": 73284,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "reference_id": 88633,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "reference_id": 54875,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "reference_id": 23610,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "reference_id": 24874,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "reference_id": 707,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "reference_id": 33200,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "reference_id": 19046,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "reference_id": 16851,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "reference_id": 30945,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "reference_id": 14715,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "reference_id": 49923,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "reference_id": 62158,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "reference_id": 39766,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "reference_id": 26377,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "reference_id": 3486,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "reference_id": 22227,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "reference_id": 21837,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "reference_id": 76678,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "reference_id": 62526,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "reference_id": 47595,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "reference_id": 65959,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    },
+    {
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "reference_id": 10394,
+      "components": {
+        "SigmaDock_train": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "SigmaDock_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C0_train": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C0_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "C1b_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "C1b_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "C1b_CD_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "C1b_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Deco_ArmA_selection": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_CD_train": {
+          "pocket": "clean",
+          "parent": "clean",
+          "scaffold": "exposed",
+          "inchi14": "clean"
+        },
+        "Proposer_GEOM_train": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "Proposer_CD_selection": {
+          "pocket": "clean",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "Proposer_GEOM_selection": {
+          "pocket": "not_applicable",
+          "parent": "clean",
+          "scaffold": "clean",
+          "inchi14": "clean"
+        },
+        "template_CD_candidate_inventory": {
+          "pocket": "exposed",
+          "parent": "exposed",
+          "scaffold": "exposed",
+          "inchi14": "exposed"
+        },
+        "template_CD_donors": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "template_GEOM_donors": {
+          "pocket": "not_applicable",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        },
+        "preexisting_protocol_selection": {
+          "pocket": "unknown",
+          "parent": "unknown",
+          "scaffold": "unknown",
+          "inchi14": "unknown"
+        }
+      },
+      "strict": false
+    }
+  ]
+}

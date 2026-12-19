@@ -1,0 +1,44 @@
+{
+  "$CACHE_ROOT/v6_2b_geom_cache/bodies_bare_geom_union.pt": {
+    "bytes": 13833937,
+    "actual": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05",
+    "expected": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05",
+    "match": true
+  },
+  "$CACHE_ROOT/v6_2b_geom_cache/cd_linker_bare.sqlite": {
+    "bytes": 344981504,
+    "actual": "39e14d50dde38dc4e5f0b88389ea5892556ddff095e54489d8de9af7cc0d77df",
+    "expected": "39e14d50dde38dc4e5f0b88389ea5892556ddff095e54489d8de9af7cc0d77df",
+    "match": true
+  },
+  "$CACHE_ROOT/v6_2b_geom_cache/geom_linker.sqlite": {
+    "bytes": 730705920,
+    "actual": "1997d7878ae25e67be603fcdfeec5e01d32df39937d7a9902c6fee2e29948adb",
+    "expected": "1997d7878ae25e67be603fcdfeec5e01d32df39937d7a9902c6fee2e29948adb",
+    "match": true
+  },
+  "$SIGMADOCK_CHECKPOINT": {
+    "bytes": 242097065,
+    "actual": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "expected": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "match": true
+  },
+  "$V6/runs/v6_2d_linker_c1b/best_linker_c1b.pt": {
+    "bytes": 15240893,
+    "actual": "a76ee789530e4f3cfa327572efb805fba3bbf8cbbad9972be0332d51a20c5d9a",
+    "expected": "a76ee789530e4f3cfa327572efb805fba3bbf8cbbad9972be0332d51a20c5d9a",
+    "match": true
+  },
+  "$V5/experiments/2026-12/13/shared_connector_joint/runs/step_000000/checkpoint.pt": {
+    "bytes": 15268154,
+    "actual": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+    "expected": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+    "match": true
+  },
+  "$V6/runs/v6_2d_deco_ft/best_armA_cd_scratch.pt": {
+    "bytes": 13662211,
+    "actual": "3b7ad8db00970ab4381d51c733001050f9649731416090a138c11aa7f2b6a837",
+    "expected": "3b7ad8db00970ab4381d51c733001050f9649731416090a138c11aa7f2b6a837",
+    "match": true
+  }
+}

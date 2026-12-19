@@ -1,0 +1,1 @@
+source paths 96 steps {'M2_OPEN_BASE': {'start': 0, 'terminal': 17, 'refresh': [0, 2, 4, 6, 8, 10, 12, 14, 16], 'updates': 17}, 'M2_OPEN_W1_SPARSE': {'start': 8, 'terminal': 17, 'refresh': [8, 10, 12, 14, 16], 'updates': 9}} scoring ['vina', 'mk_prepare_receptor.py', 'mk_prepare_ligand.py']

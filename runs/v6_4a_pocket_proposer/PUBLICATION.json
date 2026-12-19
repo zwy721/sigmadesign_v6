@@ -1,0 +1,58 @@
+{
+  "kind": "Interrupted experiment archive",
+  "status": "FAILED_INTEGRITY",
+  "stage": "0.5",
+  "base": "4aea3ee6fdf265de0b2bcc4307eb4011cd5fb2bc",
+  "source_manifest_sha256": "3adb98a425ca49535aeb7e636ea2eb6ef1aa06780678985d59df3f32ca212898",
+  "source_count": 70,
+  "changed": {
+    "DEVICE.json": {
+      "original_sha256": "3639d8d17083d55628e3ada8611f72e9640efd9707f2b89653a28484b17e5a06",
+      "published_sha256": "3b943c1dd5a5e2b37aac3cb20f6391877300ff98f9a9893a57321e09778426ba"
+    },
+    "ERROR.json": {
+      "original_sha256": "584cfd252e71d905a1c81ac2211b3af90238fc1560059dedb9949f66f6468131",
+      "published_sha256": "9bd97df9f47e22963358af67ddf844289c58edd23e778c128eae422769fdfc8b"
+    },
+    "INCIDENT.json": {
+      "original_sha256": "cd8bb507f0e4dd1c6c9d3d15dddd74714c2ae6bf2518ceac130407ffc8623eb4",
+      "published_sha256": "3a28a9f8c9f1f55ccdf69ae589b5e705e8efba8f6e9bf03a350606957bc46b5e"
+    },
+    "LIVE_PROGRESS.md": {
+      "original_sha256": "d85f3c81b6642d59ea98d2c6e194371b4ffef80be82ca211702c581d6c861108",
+      "published_sha256": "d09219b81b3ba0e3cfdcb159ea9b46d024fc3e0b45ca9cae1d2e387e8ebb29cc"
+    },
+    "REPORT_V6_4A_PROPOSER_ZH.md": {
+      "original_sha256": "8ea05f26809129bd202b3563c6b329134f54ca9f076166039bfb14d799a8bcaf",
+      "published_sha256": "b0f45646ce1cf0b86b6e723ff727f9bb2d5bb08cd846e6bad46e35479dabb8de"
+    },
+    "logs/backend_smoke.log": {
+      "original_sha256": "0c45bb4a0efe6e95454c26707dadea373ad864406c0961f888cdf21cf23c59dc",
+      "published_sha256": "53c28b680064512c268f7b0de3fdf64970cdb79dad658bd32f273c4de276be63"
+    },
+    "logs/cache_development.log": {
+      "original_sha256": "d41d007ffe2316ef0fa71f680e4766154029d2455c21a7c10e16c5ce3abf3379",
+      "published_sha256": "9011f9baa8935fa1ba439504f112aba26eaea1ebe57509e2c05eed5ec2aff532"
+    },
+    "logs/protein_gate.log": {
+      "original_sha256": "45b35f776604393f6d8be24f3246571bd65418b51c570d564e8e35a5b9110440",
+      "published_sha256": "38b4456648c386a0e4059095dca6bd3b8c080b732cde4633bed7d27a26a14eaf"
+    },
+    "logs/smoke4.log": {
+      "original_sha256": "5ec7254e5eac9e702e93f8477d57e61fd424a709d35ad5eb69cdb680244e402b",
+      "published_sha256": "20735bdbf3ced5356f5d27d36dd4522527b7282e3bf90ad11fe46b27cbea1597"
+    },
+    "logs/witness4.log": {
+      "original_sha256": "f216f44d2fda10b9939464637329181ff124ee9c63624fb14e8d8bf3391b9946",
+      "published_sha256": "66aa48afa43878ffd4dd5d66dccefeb64d49f61fa8b11fb8b5dc479740fe6c48"
+    }
+  },
+  "excluded": [],
+  "external": [
+    "tmp/",
+    "GPU feature shards",
+    "intermediate trajectories",
+    "input databases, weights and private machine identity"
+  ],
+  "note": "Original incident time precedes publication. The local snapshot remains untouched. ARTIFACTS.sha256 covers the published copy, except itself. Machine paths and identifiers are withheld. There were no training updates or final tests."
+}

@@ -1,0 +1,6 @@
+/tmp/
+*.pt
+*.sqlite*
+*.pkl*
+*.npy
+*.tmp

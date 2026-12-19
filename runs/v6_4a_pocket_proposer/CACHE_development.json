@@ -1,0 +1,58 @@
+{
+  "version": {
+    "weight": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "time": 1.0,
+    "normalize": "protein farthest frame v1",
+    "frame": "sha256(edge_frame,stable_sha)",
+    "torch": "2.11.0+cu128",
+    "fp32": true,
+    "tf32": false,
+    "amp": false,
+    "code": {
+      "$V6/runs/v6_4a_pocket_proposer/code/protein4.py": "6a61b5acb38ad7a16686db46ffebd44ab5a29bac667954ff331a81f5a2bf53e1",
+      "$V6/runs/v6_4a_pocket_proposer/code/cache4.py": "eea489678783cfdcf921fe19899d2b5043b257e62a6b0da0817aa0354a372702",
+      "$V6/runs/v6_4a_pocket_proposer/code/gpu4.py": "c070d62ab051e238f857587e3023efbe3c6348fd7fc2591983f10760d6113506",
+      "$V6/runs/v6_4a_pocket_proposer/code/base4.py": "f9784c1e92c5caaffb1758ccfb71143dd22181450555f9afdecd9267a4424e52",
+      "$V5/experiments/2026-12/16/v5_final_milestone_review/run_232038/patch/sigmadesign5/connection_input.py": "a8f3284c3bfd8d192105465b08a5ce3b1d9715969e81e4f264646cc00beae405",
+      "$V5/experiments/2026-12/16/v5_final_milestone_review/run_232038/patch/sigmadesign5/net/model.py": "979b227cc4b373a6669cacf539ecaf71ea9888f944e7d43390b44879c04d46c6",
+      "$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/diff/denoiser.py": "9678b0e8069bc0d5e460a4e2c4987bc0c1bfe6b5762b135281cf13ba4a8c9ea4",
+      "$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/chem/processing.py": "5f664ed28eb434b068c2f456f40a031408fb3921e4603453b300f6b7bf12dbb0"
+    }
+  },
+  "version_sha": "5c4309b5f18b91c96c8288f9afe84fd6ce9c83d37dc744992b771f0ebe38ee98",
+  "format": "fp32 h128 pos3 x10 entity residue distance density3 global5",
+  "splits": {
+    "train": {
+      "unique": 74438,
+      "rows": 30030823,
+      "percentiles": [
+        46.0,
+        401.0,
+        507.0,
+        545.0,
+        633.0,
+        838.0
+      ],
+      "index_sha": "a82078644589591411ed0d703f83521c08f01208863478ef1c81d42bf805cae5",
+      "protein_members_sha": "28088a1e80fd4ff039cd168c5da7b61d384d88229d7c158f6d795799b30204a6"
+    },
+    "val_select": {
+      "unique": 5103,
+      "rows": 2065004,
+      "percentiles": [
+        128.0,
+        406.0,
+        514.0,
+        558.0,
+        617.0,
+        671.0
+      ],
+      "index_sha": "21a822f2026fa2fdec80391c44b35d2863579635953b838ac473e3f019040ff5",
+      "protein_members_sha": "4488431ccfa26e94ac60c0f7d84c0c652e62397fefc810d90428dfb5c340b92b",
+      "donor_sha": "489517a7c60cc7adeb962647f8a001d75e06a3ac9d23d5cd5f1873c3432dd350"
+    }
+  },
+  "frozen_sha": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+  "elapsed_s": 2314.677990991622,
+  "peak_GiB": 2.6182360649108887
+}

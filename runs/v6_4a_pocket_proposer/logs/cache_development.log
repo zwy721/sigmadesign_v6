@@ -1,0 +1,48 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+$V5/experiments/2026-12/16/v5_final_milestone_review/run_232038/patch/sigmadesign5/net/model.py:163: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.average_degrees = torch.tensor(average_degrees)
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in $V6/runs/v6_4a_pocket_proposer/tmp/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:16:02+08:00', 'message': '开始缓存已允许的口袋', 'parts': ['train', 'val_select']}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:16:14+08:00', 'message': 'train 已完成 256 / 74438 个口袋', 'elapsed_s': 12.011644784361124}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:17:48+08:00', 'message': 'train 已完成 2816 / 74438 个口袋', 'elapsed_s': 106.51264683902264}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:19:19+08:00', 'message': 'train 已完成 5376 / 74438 个口袋', 'elapsed_s': 197.08795764297247}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:20:31+08:00', 'message': 'train 已完成 7936 / 74438 个口袋', 'elapsed_s': 269.6921238079667}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:21:46+08:00', 'message': 'train 已完成 10496 / 74438 个口袋', 'elapsed_s': 343.9486995227635}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:22:57+08:00', 'message': 'train 已完成 13056 / 74438 个口袋', 'elapsed_s': 415.57095861434937}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:24:08+08:00', 'message': 'train 已完成 15616 / 74438 个口袋', 'elapsed_s': 486.5335668809712}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:25:19+08:00', 'message': 'train 已完成 18176 / 74438 个口袋', 'elapsed_s': 557.7016810812056}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:26:33+08:00', 'message': 'train 已完成 20736 / 74438 个口袋', 'elapsed_s': 631.7995976991951}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:27:43+08:00', 'message': 'train 已完成 23296 / 74438 个口袋', 'elapsed_s': 701.5857556015253}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:28:54+08:00', 'message': 'train 已完成 25856 / 74438 个口袋', 'elapsed_s': 772.7914215773344}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:30:03+08:00', 'message': 'train 已完成 28416 / 74438 个口袋', 'elapsed_s': 841.7183054313064}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:31:15+08:00', 'message': 'train 已完成 30976 / 74438 个口袋', 'elapsed_s': 913.1619207151234}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:32:28+08:00', 'message': 'train 已完成 33536 / 74438 个口袋', 'elapsed_s': 986.0727547518909}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:33:41+08:00', 'message': 'train 已完成 36096 / 74438 个口袋', 'elapsed_s': 1059.5483053699136}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:34:57+08:00', 'message': 'train 已完成 38656 / 74438 个口袋', 'elapsed_s': 1135.5902752280235}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:36:08+08:00', 'message': 'train 已完成 41216 / 74438 个口袋', 'elapsed_s': 1206.5997802689672}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:37:19+08:00', 'message': 'train 已完成 43776 / 74438 个口袋', 'elapsed_s': 1277.6393254175782}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:38:30+08:00', 'message': 'train 已完成 46336 / 74438 个口袋', 'elapsed_s': 1348.1046958640218}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:39:42+08:00', 'message': 'train 已完成 48896 / 74438 个口袋', 'elapsed_s': 1420.3615468740463}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:40:55+08:00', 'message': 'train 已完成 51456 / 74438 个口袋', 'elapsed_s': 1493.6246730349958}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:42:07+08:00', 'message': 'train 已完成 54016 / 74438 个口袋', 'elapsed_s': 1565.826728336513}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:43:18+08:00', 'message': 'train 已完成 56576 / 74438 个口袋', 'elapsed_s': 1636.7920359671116}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:44:30+08:00', 'message': 'train 已完成 59136 / 74438 个口袋', 'elapsed_s': 1708.4371450133622}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:45:41+08:00', 'message': 'train 已完成 61696 / 74438 个口袋', 'elapsed_s': 1779.357474192977}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:46:53+08:00', 'message': 'train 已完成 64256 / 74438 个口袋', 'elapsed_s': 1851.7911686077714}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:48:09+08:00', 'message': 'train 已完成 66816 / 74438 个口袋', 'elapsed_s': 1926.9901653565466}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:49:24+08:00', 'message': 'train 已完成 69376 / 74438 个口袋', 'elapsed_s': 2002.8553634695709}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:50:48+08:00', 'message': 'train 已完成 71936 / 74438 个口袋', 'elapsed_s': 2086.7674171812832}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:52:05+08:00', 'message': 'train 已完成 74438 / 74438 个口袋', 'elapsed_s': 2163.5478501841426}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:52:13+08:00', 'message': 'val_select 已完成 256 / 5103 个口袋', 'elapsed_s': 2170.953620634973}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:53:26+08:00', 'message': 'val_select 已完成 2816 / 5103 个口袋', 'elapsed_s': 2244.4544286318123}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:54:34+08:00', 'message': 'val_select 已完成 5103 / 5103 个口袋', 'elapsed_s': 2312.874751288444}
+{'status': 'RUNNING', 'stage': 'cache', 'time': '2026-12-19T00:54:36+08:00', 'message': 'development 已完成缓存与回读'}

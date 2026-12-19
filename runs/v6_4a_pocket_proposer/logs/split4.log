@@ -1,0 +1,2 @@
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T00:09:48+08:00', 'message': '仅用元数据切分口袋并固定参考父体'}
+{'status': 'RUNNING', 'stage': '0', 'time': '2026-12-19T00:09:57+08:00', 'message': '口袋成员与 30 个参考父体已锁定，测试特征仍封存', 'counts': {'train': 74880, 'val_select': 5120, 'test_dev': 30}, 'bins': [10, 10, 10]}

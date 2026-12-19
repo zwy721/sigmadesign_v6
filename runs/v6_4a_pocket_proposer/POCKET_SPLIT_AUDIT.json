@@ -1,0 +1,378 @@
+{
+  "sources": {
+    "train": {
+      "rows": 77279,
+      "unique": {
+        "pocket": 76825,
+        "identity": 6959,
+        "inchi14": 6685,
+        "scaffold": 4212,
+        "target": 1473,
+        "pdb": 12736
+      },
+      "pocket_parent": 76882,
+      "duplicate_rows": 397,
+      "repeated_pairs": 377,
+      "N": {
+        "2": 8062,
+        "3": 12317,
+        "4": 14372,
+        "5": 14434,
+        "6": 13414,
+        "7": 6878,
+        "8": 3953,
+        "9": 2258,
+        "10": 922,
+        "11": 470,
+        "12": 199
+      }
+    },
+    "val": {
+      "rows": 5197,
+      "unique": {
+        "pocket": 5180,
+        "identity": 475,
+        "inchi14": 472,
+        "scaffold": 392,
+        "target": 315,
+        "pdb": 3167
+      },
+      "pocket_parent": 5180,
+      "duplicate_rows": 17,
+      "repeated_pairs": 17,
+      "N": {
+        "2": 657,
+        "3": 813,
+        "4": 855,
+        "5": 1125,
+        "6": 814,
+        "7": 517,
+        "8": 136,
+        "9": 197,
+        "10": 44,
+        "11": 27,
+        "12": 12
+      }
+    }
+  },
+  "clean": {
+    "train": {
+      "rows": 74880,
+      "unique": {
+        "pocket": 74438,
+        "identity": 6834,
+        "inchi14": 6575,
+        "scaffold": 4155,
+        "target": 1430,
+        "pdb": 12488
+      },
+      "pocket_parent": 74495,
+      "duplicate_rows": 385,
+      "repeated_pairs": 365,
+      "N": {
+        "2": 8062,
+        "3": 12317,
+        "4": 14368,
+        "5": 13348,
+        "6": 12943,
+        "7": 6709,
+        "8": 3953,
+        "9": 2258,
+        "10": 922
+      }
+    },
+    "val": {
+      "rows": 5158,
+      "unique": {
+        "pocket": 5141,
+        "identity": 466,
+        "inchi14": 463,
+        "scaffold": 385,
+        "target": 309,
+        "pdb": 3141
+      },
+      "pocket_parent": 5141,
+      "duplicate_rows": 17,
+      "repeated_pairs": 17,
+      "N": {
+        "2": 657,
+        "3": 813,
+        "4": 855,
+        "5": 1125,
+        "6": 814,
+        "7": 517,
+        "8": 136,
+        "9": 197,
+        "10": 44
+      }
+    }
+  },
+  "exclusions": {
+    "pocket": 100,
+    "identity": 96,
+    "inchi14": 96,
+    "scaffold": 73,
+    "target": 93,
+    "pdb": 100
+  },
+  "exclusion_digest": "c17f6a2f1d0695f166c7ca3efc0957c499d629584440dca022b67a2594b77411",
+  "official_overlap_before": {
+    "train": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 13,
+      "scaffold": 31,
+      "target": 0,
+      "pdb": 0
+    },
+    "val": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 1,
+      "scaffold": 21,
+      "target": 0,
+      "pdb": 0
+    }
+  },
+  "filtered": {
+    "train": {
+      "reasons_nonexclusive": {
+        "inchi14": 1730,
+        "N>10": 669
+      },
+      "removed": 2399,
+      "rate": 0.03104336236234939
+    },
+    "val": {
+      "reasons_nonexclusive": {
+        "N>10": 39,
+        "inchi14": 1
+      },
+      "removed": 39,
+      "rate": 0.007504329420819689
+    }
+  },
+  "eligibility": "CD linker cache already limited to full, non-quarantined legal single-bond trees with accepted fits. No target/pose read for test.",
+  "target": "PDB + CrossDocked target group only; hashes do not establish distinct biological targets. Sequence alignment unavailable.",
+  "initial_candidate": {
+    "rows": 5150,
+    "unique": {
+      "pocket": 5133,
+      "identity": 466,
+      "inchi14": 463,
+      "scaffold": 385,
+      "target": 309,
+      "pdb": 3138
+    },
+    "pocket_parent": 5133,
+    "duplicate_rows": 17,
+    "repeated_pairs": 17,
+    "N": {
+      "2": 655,
+      "3": 813,
+      "4": 854,
+      "5": 1123,
+      "6": 813,
+      "7": 515,
+      "8": 136,
+      "9": 197,
+      "10": 44
+    }
+  },
+  "moved": 0,
+  "candidate": {
+    "rows": 5150,
+    "unique": {
+      "pocket": 5133,
+      "identity": 466,
+      "inchi14": 463,
+      "scaffold": 385,
+      "target": 309,
+      "pdb": 3138
+    },
+    "pocket_parent": 5133,
+    "duplicate_rows": 17,
+    "repeated_pairs": 17,
+    "N": {
+      "2": 655,
+      "3": 813,
+      "4": 854,
+      "5": 1123,
+      "6": 813,
+      "7": 515,
+      "8": 136,
+      "9": 197,
+      "10": 44
+    }
+  },
+  "overlap": {
+    "train__val_select": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 32,
+      "scaffold": 166,
+      "target": 274,
+      "pdb": 2940
+    },
+    "test_dev__train": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 5,
+      "scaffold": 16,
+      "target": 25,
+      "pdb": 29
+    },
+    "test_dev__val_select": {
+      "pocket": 0,
+      "identity": 26,
+      "inchi14": 26,
+      "scaffold": 24,
+      "target": 25,
+      "pdb": 20
+    }
+  },
+  "official_overlap": {
+    "train": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0,
+      "scaffold": 31,
+      "target": 0,
+      "pdb": 0
+    },
+    "val_select": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0,
+      "scaffold": 20,
+      "target": 0,
+      "pdb": 0
+    },
+    "test_dev": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0,
+      "scaffold": 5,
+      "target": 0,
+      "pdb": 0
+    }
+  },
+  "final": {
+    "train": {
+      "rows": 74880,
+      "unique": {
+        "pocket": 74438,
+        "identity": 6834,
+        "inchi14": 6575,
+        "scaffold": 4155,
+        "target": 1430,
+        "pdb": 12488
+      },
+      "pocket_parent": 74495,
+      "duplicate_rows": 385,
+      "repeated_pairs": 365,
+      "N": {
+        "2": 8062,
+        "3": 12317,
+        "4": 14368,
+        "5": 13348,
+        "6": 12943,
+        "7": 6709,
+        "8": 3953,
+        "9": 2258,
+        "10": 922
+      }
+    },
+    "val_select": {
+      "rows": 5120,
+      "unique": {
+        "pocket": 5103,
+        "identity": 466,
+        "inchi14": 463,
+        "scaffold": 385,
+        "target": 309,
+        "pdb": 3128
+      },
+      "pocket_parent": 5103,
+      "duplicate_rows": 17,
+      "repeated_pairs": 17,
+      "N": {
+        "2": 648,
+        "3": 810,
+        "4": 848,
+        "5": 1120,
+        "6": 812,
+        "7": 507,
+        "8": 135,
+        "9": 196,
+        "10": 44
+      }
+    },
+    "test_dev": {
+      "rows": 30,
+      "unique": {
+        "pocket": 30,
+        "identity": 26,
+        "inchi14": 26,
+        "scaffold": 24,
+        "target": 25,
+        "pdb": 30
+      },
+      "pocket_parent": 30,
+      "duplicate_rows": 0,
+      "repeated_pairs": 0,
+      "N": {
+        "2": 7,
+        "3": 3,
+        "4": 6,
+        "5": 3,
+        "6": 1,
+        "7": 8,
+        "8": 1,
+        "9": 1
+      }
+    }
+  },
+  "test_reference": {
+    "rows": 30,
+    "unique": {
+      "pocket": 30,
+      "identity": 26,
+      "inchi14": 26,
+      "scaffold": 24,
+      "target": 25,
+      "pdb": 30
+    },
+    "pocket_parent": 30,
+    "duplicate_rows": 0,
+    "repeated_pairs": 0,
+    "N": {
+      "2": 7,
+      "3": 3,
+      "4": 6,
+      "5": 3,
+      "6": 1,
+      "7": 8,
+      "8": 1,
+      "9": 1
+    }
+  },
+  "candidate_bands": [
+    1458,
+    2786,
+    889
+  ],
+  "test_bands": [
+    10,
+    10,
+    10
+  ],
+  "unused_seen_val": 8,
+  "digests": {
+    "train.csv.gz": "90c01e5e82597dc2176d8d680ae09f3dedd71202c2169d4928ff58bf034baff6",
+    "val_select.csv.gz": "2ac4125914fc44e4399f775bcd71c747fcc34ba2072a547ee1f6e24cd9dcdae1",
+    "test_dev.csv.gz": "39baad7b487f5e08d6ffc8c97a3feee1b3e294f0cdecd9080e80c9d1ffec7a05",
+    "TEST_REFERENCES.json": "fa33400b10c2fd73251ad184e67ae7b86e81570b4be5a5fc71cd9ed26bdbb99b",
+    "val_references.csv.gz": "8f337d232c97075cce19869a04412b10f159c0389d1cc1859950f1f8d34b8fea"
+  }
+}

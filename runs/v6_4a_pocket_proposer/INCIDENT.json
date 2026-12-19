@@ -1,0 +1,70 @@
+{
+  "stopped": "2026-12-19T00:54:57+08:00",
+  "state": "FAILED_INTEGRITY",
+  "stage": "0.5",
+  "exit_code": 1,
+  "failure": {
+    "index_zero_based": 1,
+    "kind": "dev_reference",
+    "pocket": "d00e77337fc79c435f637a9502f210d8b0f5cda7183e04fc370e2aa6f9e3eef1",
+    "bag": [
+      922,
+      1144,
+      399,
+      1708,
+      1074,
+      1013
+    ],
+    "seed": 642014,
+    "file": "smoke_sdf/smoke_1_bare.sdf",
+    "source": "code/smoke4.py:63",
+    "field": "mapped stereochemical SMILES",
+    "before": "[P:15]",
+    "after": "[P@:15]",
+    "coordinates_checked": false
+  },
+  "smoke": {
+    "planned": 5,
+    "completed": 1,
+    "incomplete": 1,
+    "unattempted": 3,
+    "verified_sdf": 2,
+    "passed": false
+  },
+  "smoke_files": {
+    "smoke/case_0/M2_OPEN_BASE.json": "eaef7f167823c94f85dad4cedb1e9e954550b956eb7235debbecbda277cdae6f",
+    "smoke/case_0/M2_OPEN_BASE.pt": "64b57195294ce677b56de3049d5046a772a328db51dfe79e51ed8d512eb255f1",
+    "smoke/case_0/inputs/367424625405501213.pt": "30047dee0db0b1df2f2a5a88b3ad2d3a39d5472b9182c22d150bf6d1627f97d2",
+    "smoke/case_1/M2_OPEN_BASE.json": "e78a876f31f558c28a983feeac4cf6de853c5628b50154343cd34f2afeac2b59",
+    "smoke/case_1/M2_OPEN_BASE.pt": "e1fb0668649cae979dfbf444afbd370eff092651e3f1cbdbce5af651b13acab2",
+    "smoke/case_1/inputs/221047216075940743.pt": "ffc33f9351db979e1a4de0f4aca5456e2586396aefe1c99a94f13bd115e6d3f0",
+    "smoke/run/CONFIG_FROZEN.yaml": "5269b8f8cd67e06d53cdc8d068a0b773df0d0c50af97622638207b88f5efb257",
+    "smoke/run/GEOMETRY_GUARDS.json": "7b260df822fc196bd718ac86ab6b04c78160a91bbe9ca109aee285c28373077a",
+    "smoke/run/INPUT_MANIFEST.csv": "984a644ec3b56d32b0404777e1eb73390c4b0742a6a0e183f07861056b6746de",
+    "smoke/run/PROTOCOL.json": "d016f41ace28cd1c22793421e1b8627bcc447676d493e8df89bc84728fe5e0d6",
+    "smoke/run/checks/calibration.json": "d8b2625a25bc790372666f31447ff86b33d03d6c4bbf1b56e26a3547d7c23c1d"
+  },
+  "records": {
+    "ERROR.json": "9bd97df9f47e22963358af67ddf844289c58edd23e778c128eae422769fdfc8b",
+    "STATE.json": "e070f3eafefc8e650bda0f706dbbaa4baa44f855bbbcc229410509bb5daf9d83",
+    "BACKEND_SMOKE_TEST.json": "b9f98f81f0fb67a642d9001b7c9fe980d4cce76eef93742370b0e7d9532cd8e7",
+    "SMOKE_PLAN.json": "43132a2ceeceefb2c0ab019120b1481c1f8af4cfefbe6c305674babfb57431f6",
+    "SMOKE_CODE.sha256": "e120aa7e7fedec075b65e77f3095f235d1b5923c795898824d509dbf1f6433fd",
+    "PROTECTED_START.json": "e333742bc27d0b30e0237d7161b98fdb9d6b3b277c85de43c57fb40782c5b0fc",
+    "logs/backend_smoke.log": "53c28b680064512c268f7b0de3fdf64970cdb79dad658bd32f273c4de276be63"
+  },
+  "post_stop": {
+    "observed_gpu3_MiB": 1,
+    "observed_util_pct": 0,
+    "pids_after": [],
+    "protected_stat_snapshot_unchanged": true,
+    "input_sha_unchanged": true,
+    "split_sha_unchanged": true,
+    "post_smoke_in_memory_parameter_check": "not reached"
+  },
+  "training_updates": 0,
+  "test_unsealed": false,
+  "test_cache": false,
+  "tasks_run": 0,
+  "commit": null
+}

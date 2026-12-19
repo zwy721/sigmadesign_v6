@@ -1,0 +1,14 @@
+{
+  "status": "FAILED_INTEGRITY",
+  "stage": "0.5",
+  "time": "2026-12-19T00:54:57+08:00",
+  "kind": "AssertionError",
+  "detail": "('smoke_1_bare', '[O:1]=[c:2]1[cH:3][cH:4][n:5]([C@H:13]2[CH2:9][CH2:10][C@@H:11]([CH2:26][O:27][P@@:19]([NH:18][P@:23]([CH2:22][P:15](=[O:14])([OH:16])[OH:17])(=[O:24])[OH:25])(=[O:20])[OH:21])[O:12]2)[c:6](=[O:7])[nH:8]1', '[O:1]=[c:2]1[cH:3][cH:4][n:5]([C@H:13]2[CH2:9][CH2:10][C@@H:11]([CH2:26][O:27][P@@:19]([NH:18][P@:23]([CH2:22][P@:15](=[O:14])([OH:16])[OH:17])(=[O:24])[OH:25])(=[O:20])[OH:21])[O:12]2)[c:6](=[O:7])[nH:8]1')",
+  "trace": "Traceback (most recent call last):\n  File \"$V6/runs/v6_4a_pocket_proposer/code/base4.py\", line 46, in execute\n    fn()\n  File \"$V6/runs/v6_4a_pocket_proposer/code/smoke4.py\", line 107, in run\n    checks[key]=sdf_check(to_world(m,p['frame']),R/'smoke_sdf'/(tag+'.sdf'),tag)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$V6/runs/v6_4a_pocket_proposer/code/smoke4.py\", line 63, in sdf_check\n    assert stereo_key(m)==stereo_key(back),(tag,stereo_key(m),stereo_key(back))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('smoke_1_bare', '[O:1]=[c:2]1[cH:3][cH:4][n:5]([C@H:13]2[CH2:9][CH2:10][C@@H:11]([CH2:26][O:27][P@@:19]([NH:18][P@:23]([CH2:22][P:15](=[O:14])([OH:16])[OH:17])(=[O:24])[OH:25])(=[O:20])[OH:21])[O:12]2)[c:6](=[O:7])[nH:8]1', '[O:1]=[c:2]1[cH:3][cH:4][n:5]([C@H:13]2[CH2:9][CH2:10][C@@H:11]([CH2:26][O:27][P@@:19]([NH:18][P@:23]([CH2:22][P@:15](=[O:14])([OH:16])[OH:17])(=[O:24])[OH:25])(=[O:20])[OH:21])[O:12]2)[c:6](=[O:7])[nH:8]1')\n",
+  "previous": {
+    "status": "RUNNING",
+    "stage": "0.5",
+    "time": "2026-12-19T00:54:41+08:00",
+    "message": "冻结后端冒烟，5 个已锁定开发袋"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "active": 2183,
+  "quarantine": "920/C1CCCCCCCCC1",
+  "mapping": "ID=class except BOS 2183, EOS 2184 maps to class 2183, PAD 2185 ignored",
+  "sorted_by": "-heavy,-CD train count,id",
+  "vocabulary_sha": "c2a82046af88741addde1f0e63cc999dd9087476aa90a4bd31ac815ce3e974b4",
+  "static_sha": "a6772ac95667dfa4a4341c8d62b405d1b3cbe21d8a69d366493c748aee7ec499",
+  "features": "heavy MW rings aromatic_rings HBD HBA TPSA logP formal_charge span_A radius_A available_anchor_atoms max_deg decoratable_directions Morgan256_r2_achiral",
+  "compatible": {
+    "shape": [
+      2183,
+      2183
+    ],
+    "symmetric": true,
+    "ordered": 1063817,
+    "diagonal": 1017,
+    "max_degree": {
+      "0": 123,
+      "4": 109,
+      "2": 857,
+      "1": 650,
+      "3": 417,
+      "5": 15,
+      "6": 6,
+      "7": 4,
+      "8": 2
+    },
+    "length_tolerance_A": 0.25
+  },
+  "frequency": {
+    "train": {
+      "tokens": 363074,
+      "zero": 348,
+      "one_to_five": 589,
+      "six_to_50": 900,
+      "over_50": 346
+    },
+    "val_select": {
+      "tokens": 24423,
+      "zero": 1829,
+      "one_to_five": 106,
+      "six_to_50": 178,
+      "over_50": 70
+    },
+    "geom_train": {
+      "tokens": 731781,
+      "zero": 1545,
+      "one_to_five": 162,
+      "six_to_50": 191,
+      "over_50": 285
+    },
+    "geom_val": {
+      "tokens": 12827,
+      "zero": 1861,
+      "one_to_five": 177,
+      "six_to_50": 102,
+      "over_50": 43
+    }
+  },
+  "coverage": {
+    "val_select": {
+      "unknown_tokens": 540,
+      "token_total": 24423,
+      "type_coverage": 0.8389830508474576,
+      "labels": 354
+    },
+    "geom_val": {
+      "unknown_tokens": 5,
+      "token_total": 12827,
+      "type_coverage": 0.9875776397515528,
+      "labels": 322
+    }
+  },
+  "labels_sha": {
+    "train": "4691806c38c0fde5590a2cd180bd140fb242ad5f0d801e624e4efc9831b154d6",
+    "val_select": "c9cc64f5c05be2aafdfb7b4ba75639c4e526d61e47a7969feca47ae4c90e5ab0",
+    "geom_train": "b61ea144e30db42f63a063c934da0031568d899bde16d2ca08aff540b5892cb3",
+    "geom_val": "11c2c57191a7046f77f4eb98d79ad676cd03ea1d71f07aa767473d83e3481c69"
+  },
+  "corpora": {
+    "train": {
+      "rows": 74880,
+      "raw_N": {
+        "7": 6709,
+        "5": 13348,
+        "2": 8062,
+        "4": 14368,
+        "3": 12317,
+        "6": 12943,
+        "8": 3953,
+        "9": 2258,
+        "10": 922
+      },
+      "kept": 74880,
+      "removed": 0,
+      "drop_rate": 0.0,
+      "reasons_nonexclusive": {},
+      "unique_scaffolds": 4155,
+      "unique_inchi14": 6575,
+      "N": {
+        "7": 6709,
+        "5": 13348,
+        "2": 8062,
+        "4": 14368,
+        "3": 12317,
+        "6": 12943,
+        "8": 3953,
+        "9": 2258,
+        "10": 922
+      }
+    },
+    "val_select": {
+      "rows": 5120,
+      "raw_N": {
+        "2": 648,
+        "3": 810,
+        "6": 812,
+        "5": 1120,
+        "9": 196,
+        "4": 848,
+        "7": 507,
+        "10": 44,
+        "8": 135
+      },
+      "kept": 5120,
+      "removed": 0,
+      "drop_rate": 0.0,
+      "reasons_nonexclusive": {},
+      "unique_scaffolds": 385,
+      "unique_inchi14": 463,
+      "N": {
+        "2": 648,
+        "3": 810,
+        "6": 812,
+        "5": 1120,
+        "9": 196,
+        "4": 848,
+        "7": 507,
+        "10": 44,
+        "8": 135
+      }
+    },
+    "geom_train": {
+      "rows": 137260,
+      "raw_N": {
+        "8": 7922,
+        "7": 18452,
+        "6": 30328,
+        "5": 35538,
+        "4": 27668,
+        "3": 12166,
+        "2": 1854,
+        "9": 2495,
+        "11": 167,
+        "10": 625,
+        "12": 45
+      },
+      "kept": 137048,
+      "removed": 212,
+      "drop_rate": 0.0015445140609062769,
+      "reasons_nonexclusive": {
+        "N>10": 212
+      },
+      "unique_scaffolds": 46000,
+      "unique_inchi14": 136579,
+      "N": {
+        "8": 7922,
+        "7": 18452,
+        "6": 30328,
+        "5": 35538,
+        "4": 27668,
+        "3": 12166,
+        "2": 1854,
+        "9": 2495,
+        "10": 625
+      }
+    },
+    "geom_val": {
+      "rows": 2409,
+      "raw_N": {
+        "6": 538,
+        "3": 216,
+        "5": 609,
+        "4": 497,
+        "9": 42,
+        "7": 326,
+        "8": 130,
+        "10": 15,
+        "2": 34,
+        "12": 2
+      },
+      "kept": 2407,
+      "removed": 2,
+      "drop_rate": 0.0008302200083022404,
+      "reasons_nonexclusive": {
+        "N>10": 2
+      },
+      "unique_scaffolds": 2178,
+      "unique_inchi14": 2407,
+      "N": {
+        "6": 538,
+        "3": 216,
+        "5": 609,
+        "4": 497,
+        "9": 42,
+        "7": 326,
+        "8": 130,
+        "10": 15,
+        "2": 34
+      }
+    }
+  },
+  "geom_unseen_validation": 411,
+  "CD_exposure_against_combined_train": {
+    "val_select": {
+      "pocket_unseen": {
+        "pairs": 5120,
+        "pockets": 5103,
+        "canonical_parents": 466
+      },
+      "parent_unseen": {
+        "pairs": 4824,
+        "pockets": 4808,
+        "canonical_parents": 432
+      },
+      "canonical_parent_unseen": {
+        "pairs": 5120,
+        "pockets": 5103,
+        "canonical_parents": 466
+      },
+      "double_unseen": {
+        "pairs": 2369,
+        "pockets": 2361,
+        "canonical_parents": 219
+      }
+    },
+    "test_dev": {
+      "pocket_unseen": {
+        "pairs": 30,
+        "pockets": 30,
+        "canonical_parents": 26
+      },
+      "parent_unseen": {
+        "pairs": 23,
+        "pockets": 23,
+        "canonical_parents": 21
+      },
+      "canonical_parent_unseen": {
+        "pairs": 30,
+        "pockets": 30,
+        "canonical_parents": 26
+      },
+      "double_unseen": {
+        "pairs": 9,
+        "pockets": 9,
+        "canonical_parents": 8
+      }
+    }
+  },
+  "K": 5,
+  "weight_sha": "8258b58c1e03d21a29977ef1213e8821c57fa5012e07903a621f1c0d0e10a421",
+  "ge_exclusion": "official and held-out InChIKey14 and achiral Murcko union. Both GEOM splits.",
+  "test_labels": "sealed until FINAL_SELECTION"
+}

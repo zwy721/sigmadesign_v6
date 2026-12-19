@@ -1,0 +1,16 @@
+{'status': 'RUNNING', 'stage': '0-protein', 'time': '2026-12-19T00:14:28+08:00', 'message': '纯蛋白编码器门控，重新核验 GPU 3 与冻结权重'}
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+$V5/experiments/2026-12/16/v5_final_milestone_review/run_232038/patch/sigmadesign5/net/model.py:163: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.average_degrees = torch.tensor(average_degrees)
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in $V6/runs/v6_4a_pocket_proposer/tmp/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+{'status': 'RUNNING', 'stage': '0-protein', 'time': '2026-12-19T00:14:31+08:00', 'message': '开始纯蛋白编码与刚体、真实拼批验证'}
+{'status': 'RUNNING', 'stage': '0-protein', 'time': '2026-12-19T00:14:34+08:00', 'message': '纯蛋白门控通过，未提取测试口袋特征', 'max_delta': 1.341104507446289e-06}

@@ -1,0 +1,3 @@
+*.sdf whitespace=-blank-at-eol
+*.gz binary
+*.npz binary

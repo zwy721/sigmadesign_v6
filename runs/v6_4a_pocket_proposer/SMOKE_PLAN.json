@@ -1,0 +1,283 @@
+{
+  "items": [
+    {
+      "kind": "dev_reference",
+      "pocket": "7ebc89a588cb4290a4abdbd99a80e4d6240fdda0e285d664c154fe289b3e8a15",
+      "bag": [
+        166,
+        1,
+        1090
+      ],
+      "witness": {
+        "status": "feasible",
+        "reason": "checked",
+        "layout_total": 7332,
+        "nodes": 10,
+        "witness": {
+          "edges": [
+            [
+              1,
+              2,
+              21,
+              60,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              130,
+              0,
+              1
+            ]
+          ],
+          "patterns": [
+            1,
+            234,
+            74
+          ]
+        },
+        "seconds": 0.00861293449997902
+      },
+      "seed": 642013,
+      "known": true
+    },
+    {
+      "kind": "dev_reference",
+      "pocket": "d00e77337fc79c435f637a9502f210d8b0f5cda7183e04fc370e2aa6f9e3eef1",
+      "bag": [
+        922,
+        1144,
+        399,
+        1708,
+        1074,
+        1013
+      ],
+      "witness": {
+        "status": "feasible",
+        "reason": "checked",
+        "layout_total": 7156,
+        "nodes": 23213,
+        "witness": {
+          "edges": [
+            [
+              3,
+              4,
+              0,
+              9,
+              0,
+              1
+            ],
+            [
+              3,
+              5,
+              2,
+              229,
+              1,
+              1
+            ],
+            [
+              1,
+              5,
+              5,
+              44,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              33,
+              108,
+              4,
+              2
+            ],
+            [
+              2,
+              4,
+              3,
+              1,
+              1,
+              0
+            ]
+          ],
+          "patterns": [
+            0,
+            5,
+            8,
+            0,
+            1,
+            57
+          ]
+        },
+        "seconds": 0.03279903903603554
+      },
+      "seed": 642014,
+      "known": true
+    },
+    {
+      "kind": "recombined",
+      "pocket": "943ae8808950f227055bbb7a9ce746e2ebe3d0a9bc5a389af3d5d8a9051b31c2",
+      "bag": [
+        1173,
+        1173,
+        1144
+      ],
+      "witness": {
+        "status": "feasible",
+        "reason": "checked",
+        "layout_total": 353,
+        "nodes": 11819,
+        "witness": {
+          "edges": [
+            [
+              0,
+              2,
+              15,
+              106,
+              6,
+              2
+            ],
+            [
+              0,
+              1,
+              5,
+              5,
+              2,
+              2
+            ]
+          ],
+          "patterns": [
+            7,
+            2,
+            8
+          ]
+        },
+        "seconds": 0.012582607567310333
+      },
+      "seed": 642015,
+      "known": false
+    },
+    {
+      "kind": "recombined",
+      "pocket": "9c796b183d7311b71ce6823758e000a2704f95b399843a5824acb42f65ccd9a5",
+      "bag": [
+        955,
+        1,
+        1815,
+        994
+      ],
+      "witness": {
+        "status": "feasible",
+        "reason": "checked",
+        "layout_total": 728,
+        "nodes": 88,
+        "witness": {
+          "edges": [
+            [
+              1,
+              2,
+              39,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              1,
+              28,
+              0,
+              1
+            ],
+            [
+              1,
+              3,
+              130,
+              1,
+              1,
+              0
+            ]
+          ],
+          "patterns": [
+            3,
+            775,
+            50,
+            2
+          ]
+        },
+        "seconds": 0.012397333979606628
+      },
+      "seed": 642016,
+      "known": false
+    },
+    {
+      "kind": "recombined",
+      "pocket": "c63681891f4ad46782499defe3e44fd0d5e0ab8395d89aa447f64177289a19b3",
+      "bag": [
+        810,
+        1,
+        1072,
+        1787,
+        1209
+      ],
+      "witness": {
+        "status": "feasible",
+        "reason": "checked",
+        "layout_total": 7664,
+        "nodes": 1947,
+        "witness": {
+          "edges": [
+            [
+              0,
+              2,
+              8,
+              18,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              44,
+              282,
+              0,
+              2
+            ],
+            [
+              1,
+              3,
+              135,
+              8,
+              1,
+              0
+            ],
+            [
+              1,
+              4,
+              333,
+              26,
+              3,
+              0
+            ]
+          ],
+          "patterns": [
+            9,
+            4874,
+            113,
+            32,
+            29
+          ]
+        },
+        "seconds": 0.020017344504594803
+      },
+      "seed": 642017,
+      "known": false
+    }
+  ],
+  "scope": "Only final CD train + val_select, no official or test-dev bags",
+  "entries": 80000,
+  "bags": 6420,
+  "sha": "ba939149f6600e4e641263f18dc77d7cf542d840015a5474749f2b93d7c0142c"
+}
