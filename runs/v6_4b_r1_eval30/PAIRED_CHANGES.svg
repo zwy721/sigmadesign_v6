@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" width="1120" height="500" role="img">
+<title>R1 相对 4a-B 的组间比例差及 95% 口袋自举区间</title>
+<rect width="1120" height="500" fill="#f8fafc"/>
+<g font-family="system-ui, sans-serif" font-size="16" fill="#152e44">
+<text x="30" y="37" font-size="23" font-weight="600" text-anchor="start" fill="#152e44">Real 组变化 · R1 减 4a-B</text>
+<text x="1087" y="36" font-size="16" font-weight="400" text-anchor="end" fill="#152e44">比例差　百分点　｜　线段为 95% 区间</text>
+<text x="31" y="148" font-size="16" font-weight="600" text-anchor="start" fill="#152e44">完整通过率</text>
+<line x1="29.0" x2="1091.0" y1="169.0" y2="169.0" stroke="#e0e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="31" y="200" font-size="16" font-weight="600" text-anchor="start" fill="#152e44">Pass@3</text>
+<line x1="29.0" x2="1091.0" y1="221.0" y2="221.0" stroke="#e0e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="31" y="252" font-size="16" font-weight="600" text-anchor="start" fill="#152e44">新增修饰且通过</text>
+<line x1="29.0" x2="1091.0" y1="273.0" y2="273.0" stroke="#e0e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="31" y="304" font-size="16" font-weight="600" text-anchor="start" fill="#152e44">分子新颖度</text>
+<line x1="29.0" x2="1091.0" y1="325.0" y2="325.0" stroke="#e0e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="31" y="356" font-size="16" font-weight="600" text-anchor="start" fill="#152e44">骨架新颖度</text>
+<line x1="29.0" x2="1091.0" y1="377.0" y2="377.0" stroke="#e0e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="31" y="408" font-size="16" font-weight="600" text-anchor="start" fill="#152e44">优化后优于原生</text>
+<line x1="29.0" x2="1091.0" y1="429.0" y2="429.0" stroke="#e0e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="199" y="78" font-size="18" font-weight="600" text-anchor="start" fill="#007565">全体 30 口袋</text>
+<line x1="205.0" x2="205.0" y1="115.0" y2="429.0" stroke="#dde5ef" stroke-width="1" stroke-linecap="round"/>
+<text x="205.0" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#152e44">-60</text>
+<line x1="287.0" x2="287.0" y1="115.0" y2="429.0" stroke="#dde5ef" stroke-width="1" stroke-linecap="round"/>
+<text x="287.0" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#152e44">-30</text>
+<line x1="369.0" x2="369.0" y1="115.0" y2="429.0" stroke="#788e9e" stroke-width="2" stroke-linecap="round"/>
+<text x="369.0" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#152e44">0</text>
+<line x1="451.0" x2="451.0" y1="115.0" y2="429.0" stroke="#dde5ef" stroke-width="1" stroke-linecap="round"/>
+<text x="451.0" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#152e44">+30</text>
+<line x1="533.0" x2="533.0" y1="115.0" y2="429.0" stroke="#dde5ef" stroke-width="1" stroke-linecap="round"/>
+<text x="533.0" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#152e44">+60</text>
+<line x1="329.5" x2="387.2" y1="143.0" y2="143.0" stroke="#007565" stroke-width="3" stroke-linecap="round"/>
+<line x1="329.5" x2="329.5" y1="137.0" y2="149.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<line x1="387.2" x2="387.2" y1="137.0" y2="149.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<circle cx="359.9" cy="143" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#007565"/>
+<text x="606" y="148" font-size="16" font-weight="600" text-anchor="end" fill="#007565">-3.3</text>
+<line x1="341.7" x2="396.3" y1="195.0" y2="195.0" stroke="#007565" stroke-width="3" stroke-linecap="round"/>
+<line x1="341.7" x2="341.7" y1="189.0" y2="201.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<line x1="396.3" x2="396.3" y1="189.0" y2="201.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<circle cx="369.0" cy="195" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#007565"/>
+<text x="606" y="200" font-size="16" font-weight="600" text-anchor="end" fill="#007565">+0.0</text>
+<line x1="284.0" x2="390.3" y1="247.0" y2="247.0" stroke="#007565" stroke-width="3" stroke-linecap="round"/>
+<line x1="284.0" x2="284.0" y1="241.0" y2="253.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<line x1="390.3" x2="390.3" y1="241.0" y2="253.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<circle cx="335.6" cy="247" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#007565"/>
+<text x="606" y="252" font-size="16" font-weight="600" text-anchor="end" fill="#007565">-12.2</text>
+<line x1="389.6" x2="468.6" y1="299.0" y2="299.0" stroke="#007565" stroke-width="3" stroke-linecap="round"/>
+<line x1="389.6" x2="389.6" y1="293.0" y2="305.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<line x1="468.6" x2="468.6" y1="293.0" y2="305.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<circle cx="427.4" cy="299" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#007565"/>
+<text x="606" y="304" font-size="16" font-weight="600" text-anchor="end" fill="#007565">+21.4</text>
+<line x1="379.1" x2="457.1" y1="351.0" y2="351.0" stroke="#007565" stroke-width="3" stroke-linecap="round"/>
+<line x1="379.1" x2="379.1" y1="345.0" y2="357.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<line x1="457.1" x2="457.1" y1="345.0" y2="357.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<circle cx="417.3" cy="351" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#007565"/>
+<text x="606" y="356" font-size="16" font-weight="600" text-anchor="end" fill="#007565">+17.7</text>
+<line x1="307.6" x2="361.5" y1="403.0" y2="403.0" stroke="#007565" stroke-width="3" stroke-linecap="round"/>
+<line x1="307.6" x2="307.6" y1="397.0" y2="409.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<line x1="361.5" x2="361.5" y1="397.0" y2="409.0" stroke="#007565" stroke-width="2" stroke-linecap="round"/>
+<circle cx="336.6" cy="403" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#007565"/>
+<text x="606" y="408" font-size="16" font-weight="600" text-anchor="end" fill="#007565">-11.9</text>
+<text x="656" y="78" font-size="18" font-weight="600" text-anchor="start" fill="#5252b6">双未见 9 口袋</text>
+<line x1="662.0" x2="662.0" y1="115.0" y2="429.0" stroke="#dde5ef" stroke-width="1" stroke-linecap="round"/>
+<text x="662.0" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#152e44">-60</text>
+<line x1="744.0" x2="744.0" y1="115.0" y2="429.0" stroke="#dde5ef" stroke-width="1" stroke-linecap="round"/>
+<text x="744.0" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#152e44">-30</text>
+<line x1="826.0" x2="826.0" y1="115.0" y2="429.0" stroke="#788e9e" stroke-width="2" stroke-linecap="round"/>
+<text x="826.0" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#152e44">0</text>
+<line x1="908.0" x2="908.0" y1="115.0" y2="429.0" stroke="#dde5ef" stroke-width="1" stroke-linecap="round"/>
+<text x="908.0" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#152e44">+30</text>
+<line x1="990.0" x2="990.0" y1="115.0" y2="429.0" stroke="#dde5ef" stroke-width="1" stroke-linecap="round"/>
+<text x="990.0" y="107" font-size="14" font-weight="400" text-anchor="middle" fill="#152e44">+60</text>
+<line x1="724.8" x2="846.2" y1="143.0" y2="143.0" stroke="#5252b6" stroke-width="3" stroke-linecap="round"/>
+<line x1="724.8" x2="724.8" y1="137.0" y2="149.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<line x1="846.2" x2="846.2" y1="137.0" y2="149.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="795.6" cy="143" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#5252b6"/>
+<text x="1063" y="148" font-size="16" font-weight="600" text-anchor="end" fill="#5252b6">-11.1</text>
+<line x1="734.9" x2="826.0" y1="195.0" y2="195.0" stroke="#5252b6" stroke-width="3" stroke-linecap="round"/>
+<line x1="734.9" x2="734.9" y1="189.0" y2="201.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<line x1="826.0" x2="826.0" y1="189.0" y2="201.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="795.6" cy="195" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#5252b6"/>
+<text x="1063" y="200" font-size="16" font-weight="600" text-anchor="end" fill="#5252b6">-11.1</text>
+<line x1="664.0" x2="856.4" y1="247.0" y2="247.0" stroke="#5252b6" stroke-width="3" stroke-linecap="round"/>
+<line x1="664.0" x2="664.0" y1="241.0" y2="253.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<line x1="856.4" x2="856.4" y1="241.0" y2="253.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="755.1" cy="247" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#5252b6"/>
+<text x="1063" y="252" font-size="16" font-weight="600" text-anchor="end" fill="#5252b6">-25.9</text>
+<line x1="808.0" x2="949.1" y1="299.0" y2="299.0" stroke="#5252b6" stroke-width="3" stroke-linecap="round"/>
+<line x1="808.0" x2="808.0" y1="293.0" y2="305.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<line x1="949.1" x2="949.1" y1="293.0" y2="305.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="869.9" cy="299" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#5252b6"/>
+<text x="1063" y="304" font-size="16" font-weight="600" text-anchor="end" fill="#5252b6">+16.1</text>
+<line x1="778.7" x2="950.2" y1="351.0" y2="351.0" stroke="#5252b6" stroke-width="3" stroke-linecap="round"/>
+<line x1="778.7" x2="778.7" y1="345.0" y2="357.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<line x1="950.2" x2="950.2" y1="345.0" y2="357.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="861.8" cy="351" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#5252b6"/>
+<text x="1063" y="356" font-size="16" font-weight="600" text-anchor="end" fill="#5252b6">+13.1</text>
+<line x1="712.1" x2="851.5" y1="403.0" y2="403.0" stroke="#5252b6" stroke-width="3" stroke-linecap="round"/>
+<line x1="712.1" x2="712.1" y1="397.0" y2="409.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<line x1="851.5" x2="851.5" y1="397.0" y2="409.0" stroke="#5252b6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="790.2" cy="403" r="6.5" stroke="#ffffff" stroke-width="1.5" fill="#5252b6"/>
+<text x="1063" y="408" font-size="16" font-weight="600" text-anchor="end" fill="#5252b6">-13.1</text>
+<text x="30" y="467" font-size="15" font-weight="400" text-anchor="start" fill="#152e44">各组按实际分母计算，整口袋配对重采样 2,000 次。双未见子集只作诊断。</text>
+</g>
+</svg>

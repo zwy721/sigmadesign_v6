@@ -1,0 +1,37 @@
+{
+  "index": 3,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "total_MiB": 81920,
+  "used_MiB": 1,
+  "util_percent": 0,
+  "driver": "570.124.06",
+  "recorded": "2026-12-19T16:39:36+08:00",
+  "expected_from": "v6-4a and v6-4b",
+  "source": "nvidia-smi -i 3",
+  "visible_count": 1,
+  "torch_version": "2.11.0+cu128",
+  "cuda": "12.8",
+  "model_dtype": "FP32",
+  "device": "cuda:0",
+  "runtime_checked": true,
+  "matmul_tf32": false,
+  "cudnn_tf32": false,
+  "amp": false,
+  "deterministic": true,
+  "cudnn_benchmark": false,
+  "uuid_matched": true,
+  "pci_matched": true,
+  "checks": [
+    {
+      "stage": "4-generation",
+      "time": "2026-12-19T16:40:05+08:00",
+      "index": 3,
+      "model": "NVIDIA A100-SXM4-80GB",
+      "used_MiB": 4,
+      "util_percent": 0,
+      "uuid_matched": true,
+      "pci_matched": true,
+      "runtime_matched": true
+    }
+  ]
+}

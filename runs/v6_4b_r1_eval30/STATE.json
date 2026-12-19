@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETED",
+  "stage": "complete",
+  "time": "2026-12-19T17:13:11+08:00",
+  "message": "后验诊断 360 槽、配对分析、Vina 与世界坐标案例均已核验。历史 BLOCKED 保持原状。",
+  "training_steps": 0,
+  "slots": 360,
+  "case_files": 32,
+  "official_100_access": false
+}

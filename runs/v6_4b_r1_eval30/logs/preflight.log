@@ -1,0 +1,3 @@
+{'status': 'RUNNING', 'stage': 'preflight', 'time': '2026-12-19T16:39:36+08:00', 'message': '人工授权后验评测，核对物理 GPU 3 与两份历史归档'}
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+{'status': 'RUNNING', 'stage': 'preflight', 'time': '2026-12-19T16:39:46+08:00', 'message': 'R1、Witness、后端、Vina 版本与历史面板摘要一致，后验评测配置已固定'}

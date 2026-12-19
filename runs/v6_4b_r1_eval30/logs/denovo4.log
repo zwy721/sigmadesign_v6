@@ -1,0 +1,47 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+INFO:matplotlib.font_manager:generated new fontManager
+{'status': 'RUNNING', 'stage': '4-proposal', 'time': '2026-12-19T16:40:07+08:00', 'message': 'Proposer-Real 静态检查完成，90 / 90 个任务进入后端'}
+{'status': 'RUNNING', 'stage': '4-proposal', 'time': '2026-12-19T16:40:08+08:00', 'message': 'Proposer-Null 静态检查完成，90 / 90 个任务进入后端'}
+{'status': 'RUNNING', 'stage': '4-proposal', 'time': '2026-12-19T16:40:09+08:00', 'message': 'Proposer-Donor 静态检查完成，90 / 90 个任务进入后端'}
+{'status': 'RUNNING', 'stage': '4-proposal', 'time': '2026-12-19T16:40:09+08:00', 'message': 'Reference-Bag 静态检查完成，90 / 90 个任务进入后端'}
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in $V6/runs/v6_4b_r1_eval30/tmp/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:41:01+08:00', 'message': '已完成 12 / 360，调用冻结后端 12 次', 'seconds': 50.11033038422465, 'counts': Counter({'Proposer-Donor': 3, 'Reference-Bag': 3, 'Proposer-Real': 2, 'Proposer-Null': 2})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:41:50+08:00', 'message': '已完成 24 / 360，调用冻结后端 24 次', 'seconds': 99.13335406035185, 'counts': Counter({'Proposer-Donor': 6, 'Reference-Bag': 6, 'Proposer-Real': 5, 'Proposer-Null': 5})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:42:39+08:00', 'message': '已完成 36 / 360，调用冻结后端 36 次', 'seconds': 147.56762884557247, 'counts': Counter({'Proposer-Donor': 9, 'Reference-Bag': 9, 'Proposer-Real': 8, 'Proposer-Null': 7})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:43:31+08:00', 'message': '已完成 48 / 360，调用冻结后端 48 次', 'seconds': 200.027063280344, 'counts': Counter({'Proposer-Donor': 12, 'Reference-Bag': 12, 'Proposer-Real': 11, 'Proposer-Null': 10})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:44:27+08:00', 'message': '已完成 60 / 360，调用冻结后端 60 次', 'seconds': 256.05362809076905, 'counts': Counter({'Proposer-Donor': 15, 'Reference-Bag': 15, 'Proposer-Real': 14, 'Proposer-Null': 13})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:45:20+08:00', 'message': '已完成 72 / 360，调用冻结后端 72 次', 'seconds': 308.90521740168333, 'counts': Counter({'Reference-Bag': 18, 'Proposer-Donor': 17, 'Proposer-Real': 16, 'Proposer-Null': 16})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:46:07+08:00', 'message': '已完成 84 / 360，调用冻结后端 84 次', 'seconds': 356.0812450014055, 'counts': Counter({'Reference-Bag': 21, 'Proposer-Donor': 20, 'Proposer-Real': 19, 'Proposer-Null': 19})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:47:00+08:00', 'message': '已完成 96 / 360，调用冻结后端 96 次', 'seconds': 408.7783805653453, 'counts': Counter({'Reference-Bag': 24, 'Proposer-Donor': 23, 'Proposer-Real': 22, 'Proposer-Null': 20})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:47:52+08:00', 'message': '已完成 108 / 360，调用冻结后端 108 次', 'seconds': 460.97423120215535, 'counts': Counter({'Reference-Bag': 27, 'Proposer-Real': 25, 'Proposer-Donor': 25, 'Proposer-Null': 21})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:48:42+08:00', 'message': '已完成 120 / 360，调用冻结后端 120 次', 'seconds': 510.8074549920857, 'counts': Counter({'Reference-Bag': 30, 'Proposer-Real': 28, 'Proposer-Donor': 28, 'Proposer-Null': 24})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:49:40+08:00', 'message': '已完成 132 / 360，调用冻结后端 132 次', 'seconds': 569.3765712603927, 'counts': Counter({'Reference-Bag': 33, 'Proposer-Real': 31, 'Proposer-Donor': 31, 'Proposer-Null': 26})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:50:45+08:00', 'message': '已完成 144 / 360，调用冻结后端 144 次', 'seconds': 633.4238464683294, 'counts': Counter({'Reference-Bag': 36, 'Proposer-Real': 34, 'Proposer-Donor': 33, 'Proposer-Null': 28})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:51:39+08:00', 'message': '已完成 156 / 360，调用冻结后端 156 次', 'seconds': 687.8182575888932, 'counts': Counter({'Reference-Bag': 38, 'Proposer-Real': 37, 'Proposer-Donor': 36, 'Proposer-Null': 31})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:52:29+08:00', 'message': '已完成 168 / 360，调用冻结后端 168 次', 'seconds': 737.9504325687885, 'counts': Counter({'Reference-Bag': 41, 'Proposer-Real': 40, 'Proposer-Donor': 39, 'Proposer-Null': 33})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:53:31+08:00', 'message': '已完成 180 / 360，调用冻结后端 180 次', 'seconds': 799.6385386101902, 'counts': Counter({'Reference-Bag': 44, 'Proposer-Real': 43, 'Proposer-Donor': 42, 'Proposer-Null': 34})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:54:40+08:00', 'message': '已完成 192 / 360，调用冻结后端 192 次', 'seconds': 868.5292590409517, 'counts': Counter({'Reference-Bag': 46, 'Proposer-Donor': 45, 'Proposer-Real': 44, 'Proposer-Null': 37})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:55:50+08:00', 'message': '已完成 204 / 360，调用冻结后端 204 次', 'seconds': 938.8296551369131, 'counts': Counter({'Reference-Bag': 49, 'Proposer-Donor': 48, 'Proposer-Real': 47, 'Proposer-Null': 40})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:56:54+08:00', 'message': '已完成 216 / 360，调用冻结后端 216 次', 'seconds': 1002.4373189434409, 'counts': Counter({'Reference-Bag': 52, 'Proposer-Real': 50, 'Proposer-Donor': 49, 'Proposer-Null': 42})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:57:53+08:00', 'message': '已完成 228 / 360，调用冻结后端 228 次', 'seconds': 1061.634453713894, 'counts': Counter({'Reference-Bag': 55, 'Proposer-Real': 53, 'Proposer-Donor': 52, 'Proposer-Null': 44})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T16:58:58+08:00', 'message': '已完成 240 / 360，调用冻结后端 240 次', 'seconds': 1126.5571537315845, 'counts': Counter({'Reference-Bag': 58, 'Proposer-Real': 56, 'Proposer-Donor': 55, 'Proposer-Null': 47})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:00:10+08:00', 'message': '已完成 252 / 360，调用冻结后端 252 次', 'seconds': 1198.4364312924445, 'counts': Counter({'Reference-Bag': 61, 'Proposer-Real': 59, 'Proposer-Donor': 57, 'Proposer-Null': 50})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:01:08+08:00', 'message': '已完成 264 / 360，调用冻结后端 264 次', 'seconds': 1257.1075726635754, 'counts': Counter({'Reference-Bag': 63, 'Proposer-Real': 61, 'Proposer-Donor': 60, 'Proposer-Null': 52})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:02:16+08:00', 'message': '已完成 276 / 360，调用冻结后端 276 次', 'seconds': 1324.6795391626656, 'counts': Counter({'Reference-Bag': 65, 'Proposer-Real': 61, 'Proposer-Donor': 61, 'Proposer-Null': 55})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:03:17+08:00', 'message': '已完成 288 / 360，调用冻结后端 288 次', 'seconds': 1385.6907568499446, 'counts': Counter({'Reference-Bag': 68, 'Proposer-Real': 64, 'Proposer-Donor': 63, 'Proposer-Null': 58})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:04:22+08:00', 'message': '已完成 300 / 360，调用冻结后端 300 次', 'seconds': 1450.7549920119345, 'counts': Counter({'Reference-Bag': 69, 'Proposer-Real': 66, 'Proposer-Donor': 65, 'Proposer-Null': 60})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:05:27+08:00', 'message': '已完成 312 / 360，调用冻结后端 312 次', 'seconds': 1516.205339062959, 'counts': Counter({'Reference-Bag': 72, 'Proposer-Real': 69, 'Proposer-Donor': 68, 'Proposer-Null': 63})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:06:47+08:00', 'message': '已完成 324 / 360，调用冻结后端 324 次', 'seconds': 1595.960471417755, 'counts': Counter({'Reference-Bag': 74, 'Proposer-Real': 71, 'Proposer-Donor': 71, 'Proposer-Null': 66})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:07:51+08:00', 'message': '已完成 336 / 360，调用冻结后端 336 次', 'seconds': 1659.8931648880243, 'counts': Counter({'Reference-Bag': 77, 'Proposer-Donor': 74, 'Proposer-Real': 72, 'Proposer-Null': 68})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:08:51+08:00', 'message': '已完成 348 / 360，调用冻结后端 348 次', 'seconds': 1719.797181878239, 'counts': Counter({'Reference-Bag': 80, 'Proposer-Donor': 77, 'Proposer-Real': 74, 'Proposer-Null': 71})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:10:06+08:00', 'message': '已完成 360 / 360，调用冻结后端 360 次', 'seconds': 1795.0524401403964, 'counts': Counter({'Reference-Bag': 80, 'Proposer-Donor': 79, 'Proposer-Real': 76, 'Proposer-Null': 74})}
+{'status': 'RUNNING', 'stage': '4', 'time': '2026-12-19T17:10:09+08:00', 'message': '360 个任务均有终态，已复核冻结模型与源码'}

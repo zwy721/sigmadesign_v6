@@ -1,0 +1,159 @@
+{
+  "source": {
+    "id": 25855,
+    "parent": 1014,
+    "source_ligand_sha": "4120436f54e78f3bbe63f45b8a0f4fd117eff6d9a312f8f82e4c2aa18e62a265",
+    "source_pocket_sha": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+    "bare_to_ligand": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "ligand_to_source_atom": [
+      5,
+      4,
+      9,
+      0,
+      1,
+      2,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      8,
+      3
+    ],
+    "canonical_hash": "f3b8bf08f4a2fc9464570930425e2b6d4fdc6a76b9d54fec0a386a5a1c545773",
+    "frame_blob_sha": "47395dae216741653b5f44e0057ee479a266a16ea36f110814bf5775e410065f"
+  },
+  "task": 76,
+  "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+  "seed": 28109,
+  "method": "Proposer-Real",
+  "tokens": [
+    1712,
+    1630
+  ],
+  "source_hashes": {
+    "EVAL_PROTOCOL.json": "c16be98fe14537b1f60e1c2c3a5f1aca2f30d68b0226ab0ad4d3b26d0340ce2f",
+    "TASKS.jsonl": "2ccb5c2189b3e290d19e7042d9f2909830f2d0fcb0ad0b2e68b5071d64c15ccd",
+    "v6_4a/TEST_REFERENCES.json": "fa33400b10c2fd73251ad184e67ae7b86e81570b4be5a5fc71cd9ed26bdbb99b",
+    "v6_4a/BACKEND_LOCK.json": "9499459b16c8e17b4067e3cf43fc71bebb7ba95fdf921d0acace549bbf7523ed",
+    "v6_4a/code/smoke4.py": "3a14d69eea99dca7f062c58d6e3ecfc6a1d20c2e4b16324c690e543d073a0cce"
+  },
+  "inverse_protein_transform": {
+    "origin": [
+      -2.0430121421813965,
+      37.608638763427734,
+      16.670164108276367
+    ],
+    "axes": [
+      [
+        0.473301350159589,
+        0.5642169626570168,
+        -0.6764946792009532
+      ],
+      [
+        0.8072859087167834,
+        0.02951247716164535,
+        0.5894221537057295
+      ],
+      [
+        0.3525270110564967,
+        -0.8250989230037049,
+        -0.4415161081248325
+      ]
+    ],
+    "rule": "world row = local row @ axes.T + origin",
+    "anchors": [
+      811,
+      1325
+    ]
+  },
+  "atom_indices": "zero based in SDF order. SDF AtomMapNum = 0.",
+  "heavy_bare_to_decorated": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "fragment_by_bare_index": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "added_indices": [
+    11,
+    12
+  ],
+  "checks": {
+    "bare_assembled": {
+      "max_error_A": 6.129558577517518e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 11,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "c1cnc(-c2nnc[nH]2)cn1",
+      "sha256": "a95f92310e1680d31bd970e78df541c89bb541b0173e17edb06a9ba1643c3260"
+    },
+    "e2e_decorated": {
+      "max_error_A": 6.129558577517518e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 13,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Nc1ncc(-c2nnc[nH]2)nc1Cl",
+      "sha256": "693646ebba83b86b90d0d55805b88db200b94ad49a348a1b43ad111c74fb779b"
+    },
+    "reference_bare": {
+      "max_error_A": 2.5229612091562066e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 16,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C1N=CCc2oc(-c3ccncc3)cc21",
+      "sha256": "9260fe011d8c6418b70991683512142a28a8d1ceb2a77da3326b3267dc598a4b"
+    },
+    "reference_ligand": {
+      "max_error_A": 2.5229612091562066e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 16,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C1N=CCc2oc(-c3ccncc3)cc21",
+      "sha256": "8cf651b0e6738324080fb520ea183bd72eacfd6449c61e9c21a4065cfbf863ac"
+    }
+  }
+}

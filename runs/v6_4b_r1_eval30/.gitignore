@@ -1,0 +1,7 @@
+/tmp/
+*.pt
+!best_*.pt
+*.sqlite*
+*.pkl*
+*.npy
+*.tmp

@@ -1,0 +1,6190 @@
+{
+  "Proposer-Null": [
+    {
+      "slot": 1,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.488,
+        "full": -5.488,
+        "change": 0.0,
+        "native": -6.125,
+        "vs_native": 0.6369999999999996
+      },
+      "after": {
+        "bare": -6.042,
+        "full": -6.042,
+        "change": 0.0,
+        "native": -6.022,
+        "vs_native": -0.019999999999999574
+      }
+    },
+    {
+      "slot": 5,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": 13.04,
+        "full": 12.575,
+        "change": -0.46499999999999986,
+        "native": -6.125,
+        "vs_native": 18.7
+      },
+      "after": {
+        "bare": -6.23,
+        "full": -1.556,
+        "change": 4.674,
+        "native": -6.022,
+        "vs_native": 4.466
+      }
+    },
+    {
+      "slot": 13,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.894,
+        "full": -5.194,
+        "change": -0.2999999999999998,
+        "native": -5.998,
+        "vs_native": 0.8040000000000003
+      },
+      "after": {
+        "bare": -7.008,
+        "full": -6.164,
+        "change": 0.8440000000000003,
+        "native": -6.224,
+        "vs_native": 0.0600000000000005
+      }
+    },
+    {
+      "slot": 17,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -5.888,
+        "full": -6.213,
+        "change": -0.3250000000000002,
+        "native": -5.998,
+        "vs_native": -0.21499999999999986
+      },
+      "after": {
+        "bare": -6.686,
+        "full": -6.314,
+        "change": 0.3719999999999999,
+        "native": -6.224,
+        "vs_native": -0.08999999999999986
+      }
+    },
+    {
+      "slot": 21,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.623,
+        "full": -5.623,
+        "change": 0.0,
+        "native": -5.998,
+        "vs_native": 0.375
+      },
+      "after": {
+        "bare": -4.986,
+        "full": -4.986,
+        "change": 0.0,
+        "native": -6.224,
+        "vs_native": 1.2380000000000004
+      }
+    },
+    {
+      "slot": 29,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -0.923,
+        "full": -0.923,
+        "change": 0.0,
+        "native": -7.602,
+        "vs_native": 6.679
+      },
+      "after": {
+        "bare": -3.571,
+        "full": -3.571,
+        "change": 0.0,
+        "native": -7.517,
+        "vs_native": 3.946
+      }
+    },
+    {
+      "slot": 33,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 0.769,
+        "full": 0.769,
+        "change": 0.0,
+        "native": -7.602,
+        "vs_native": 8.371
+      },
+      "after": {
+        "bare": -0.729,
+        "full": -0.729,
+        "change": 0.0,
+        "native": -7.517,
+        "vs_native": 6.788
+      }
+    },
+    {
+      "slot": 37,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -3.566,
+        "full": -3.857,
+        "change": -0.29100000000000037,
+        "native": -6.651,
+        "vs_native": 2.7939999999999996
+      },
+      "after": {
+        "bare": -4.455,
+        "full": -4.796,
+        "change": -0.3410000000000002,
+        "native": -6.421,
+        "vs_native": 1.625
+      }
+    },
+    {
+      "slot": 41,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.094,
+        "full": -4.094,
+        "change": 0.0,
+        "native": -6.651,
+        "vs_native": 2.5569999999999995
+      },
+      "after": {
+        "bare": -7.471,
+        "full": -7.471,
+        "change": 0.0,
+        "native": -6.421,
+        "vs_native": -1.0499999999999998
+      }
+    },
+    {
+      "slot": 45,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.473,
+        "full": -4.688,
+        "change": -0.21499999999999986,
+        "native": -6.651,
+        "vs_native": 1.963
+      },
+      "after": {
+        "bare": -7.078,
+        "full": -6.911,
+        "change": 0.1670000000000007,
+        "native": -6.421,
+        "vs_native": -0.4899999999999993
+      }
+    },
+    {
+      "slot": 49,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 1.623,
+        "full": 1.623,
+        "change": 0.0,
+        "native": -4.629,
+        "vs_native": 6.252
+      },
+      "after": {
+        "bare": -3.389,
+        "full": -3.389,
+        "change": 0.0,
+        "native": -4.588,
+        "vs_native": 1.1990000000000003
+      }
+    },
+    {
+      "slot": 53,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 4.495,
+        "full": 4.495,
+        "change": 0.0,
+        "native": -4.629,
+        "vs_native": 9.123999999999999
+      },
+      "after": {
+        "bare": 3.586,
+        "full": 3.586,
+        "change": 0.0,
+        "native": -4.588,
+        "vs_native": 8.174
+      }
+    },
+    {
+      "slot": 57,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": 12.926,
+        "full": 12.091,
+        "change": -0.8350000000000009,
+        "native": -4.629,
+        "vs_native": 16.72
+      },
+      "after": {
+        "bare": 1.534,
+        "full": 5.314,
+        "change": 3.7800000000000002,
+        "native": -4.588,
+        "vs_native": 9.902000000000001
+      }
+    },
+    {
+      "slot": 61,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.443,
+        "full": -4.712,
+        "change": -0.26900000000000013,
+        "native": -6.396,
+        "vs_native": 1.6840000000000002
+      },
+      "after": {
+        "bare": -4.922,
+        "full": -4.979,
+        "change": -0.057000000000000384,
+        "native": -6.239,
+        "vs_native": 1.2599999999999998
+      }
+    },
+    {
+      "slot": 65,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.268,
+        "full": -4.045,
+        "change": 0.22299999999999986,
+        "native": -6.396,
+        "vs_native": 2.351
+      },
+      "after": {
+        "bare": -6.546,
+        "full": -6.644,
+        "change": -0.09799999999999986,
+        "native": -6.239,
+        "vs_native": -0.40500000000000025
+      }
+    },
+    {
+      "slot": 69,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 3.411,
+        "full": 3.411,
+        "change": 0.0,
+        "native": -6.396,
+        "vs_native": 9.807
+      },
+      "after": {
+        "bare": -7.558,
+        "full": -7.558,
+        "change": 0.0,
+        "native": -6.239,
+        "vs_native": -1.319
+      }
+    },
+    {
+      "slot": 73,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.917,
+        "full": -4.98,
+        "change": -0.06300000000000061,
+        "native": -6.332,
+        "vs_native": 1.3519999999999994
+      },
+      "after": {
+        "bare": -6.048,
+        "full": -6.142,
+        "change": -0.0940000000000003,
+        "native": -6.275,
+        "vs_native": 0.133
+      }
+    },
+    {
+      "slot": 77,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.269,
+        "full": -4.508,
+        "change": -0.23899999999999988,
+        "native": -6.332,
+        "vs_native": 1.8239999999999998
+      },
+      "after": {
+        "bare": -5.844,
+        "full": -6.2,
+        "change": -0.35599999999999987,
+        "native": -6.275,
+        "vs_native": 0.07500000000000018
+      }
+    },
+    {
+      "slot": 81,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -4.201,
+        "full": -4.495,
+        "change": -0.2940000000000005,
+        "native": -6.332,
+        "vs_native": 1.8369999999999997
+      },
+      "after": {
+        "bare": -6.166,
+        "full": -6.336,
+        "change": -0.16999999999999993,
+        "native": -6.275,
+        "vs_native": -0.06099999999999994
+      }
+    },
+    {
+      "slot": 85,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": -1.526,
+        "full": -1.526,
+        "change": 0.0,
+        "native": -3.489,
+        "vs_native": 1.9629999999999999
+      },
+      "after": {
+        "bare": -4.872,
+        "full": -4.872,
+        "change": 0.0,
+        "native": -3.622,
+        "vs_native": -1.25
+      }
+    },
+    {
+      "slot": 101,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -3.151,
+        "full": -3.321,
+        "change": -0.17000000000000037,
+        "native": -12.724,
+        "vs_native": 9.403
+      },
+      "after": {
+        "bare": -3.701,
+        "full": -4.06,
+        "change": -0.35899999999999954,
+        "native": -12.7,
+        "vs_native": 8.64
+      }
+    },
+    {
+      "slot": 109,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.651,
+        "full": -5.155,
+        "change": -0.5040000000000004,
+        "native": -6.368,
+        "vs_native": 1.213
+      },
+      "after": {
+        "bare": -7.142,
+        "full": -8.16,
+        "change": -1.0179999999999998,
+        "native": -6.444,
+        "vs_native": -1.7160000000000002
+      }
+    },
+    {
+      "slot": 113,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -5.042,
+        "full": -5.701,
+        "change": -0.6589999999999998,
+        "native": -6.368,
+        "vs_native": 0.6670000000000007
+      },
+      "after": {
+        "bare": -7.348,
+        "full": -7.755,
+        "change": -0.40700000000000003,
+        "native": -6.444,
+        "vs_native": -1.311
+      }
+    },
+    {
+      "slot": 117,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.323,
+        "full": -5.323,
+        "change": 0.0,
+        "native": -6.368,
+        "vs_native": 1.045
+      },
+      "after": {
+        "bare": -7.553,
+        "full": -7.553,
+        "change": 0.0,
+        "native": -6.444,
+        "vs_native": -1.109
+      }
+    },
+    {
+      "slot": 121,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.636,
+        "full": -5.951,
+        "change": -0.3149999999999995,
+        "native": -8.759,
+        "vs_native": 2.8080000000000007
+      },
+      "after": {
+        "bare": -5.446,
+        "full": -5.738,
+        "change": -0.2920000000000007,
+        "native": -8.645,
+        "vs_native": 2.906999999999999
+      }
+    },
+    {
+      "slot": 125,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.428,
+        "full": -2.428,
+        "change": 0.0,
+        "native": -8.759,
+        "vs_native": 6.331
+      },
+      "after": {
+        "bare": -4.163,
+        "full": -4.163,
+        "change": 0.0,
+        "native": -8.645,
+        "vs_native": 4.481999999999999
+      }
+    },
+    {
+      "slot": 137,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -7.69,
+        "full": -7.976,
+        "change": -0.2859999999999996,
+        "native": -11.455,
+        "vs_native": 3.479
+      },
+      "after": {
+        "bare": -9.062,
+        "full": -7.976,
+        "change": 1.0859999999999994,
+        "native": -11.398,
+        "vs_native": 3.4219999999999997
+      }
+    },
+    {
+      "slot": 141,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": 7.059,
+        "full": 6.512,
+        "change": -0.5470000000000006,
+        "native": -11.455,
+        "vs_native": 17.967
+      },
+      "after": {
+        "bare": 2.49,
+        "full": 2.11,
+        "change": -0.38000000000000034,
+        "native": -11.398,
+        "vs_native": 13.508
+      }
+    },
+    {
+      "slot": 145,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -0.533,
+        "full": -0.718,
+        "change": -0.18499999999999994,
+        "native": -6.475,
+        "vs_native": 5.757
+      },
+      "after": {
+        "bare": -5.345,
+        "full": -5.222,
+        "change": 0.12299999999999933,
+        "native": -6.566,
+        "vs_native": 1.3439999999999994
+      }
+    },
+    {
+      "slot": 149,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.732,
+        "full": -3.732,
+        "change": 0.0,
+        "native": -6.475,
+        "vs_native": 2.7429999999999994
+      },
+      "after": {
+        "bare": -5.787,
+        "full": -5.787,
+        "change": 0.0,
+        "native": -6.566,
+        "vs_native": 0.7789999999999999
+      }
+    },
+    {
+      "slot": 153,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.939,
+        "full": -4.939,
+        "change": 0.0,
+        "native": -6.475,
+        "vs_native": 1.5359999999999996
+      },
+      "after": {
+        "bare": -5.779,
+        "full": -5.779,
+        "change": 0.0,
+        "native": -6.566,
+        "vs_native": 0.7869999999999999
+      }
+    },
+    {
+      "slot": 161,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 1.651,
+        "full": 1.651,
+        "change": 0.0,
+        "native": -4.46,
+        "vs_native": 6.111
+      },
+      "after": {
+        "bare": -1.496,
+        "full": -1.496,
+        "change": 0.0,
+        "native": -4.476,
+        "vs_native": 2.98
+      }
+    },
+    {
+      "slot": 165,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -2.858,
+        "full": -3.306,
+        "change": -0.44799999999999995,
+        "native": -4.46,
+        "vs_native": 1.154
+      },
+      "after": {
+        "bare": -5.52,
+        "full": -5.591,
+        "change": -0.07100000000000062,
+        "native": -4.476,
+        "vs_native": -1.1150000000000002
+      }
+    },
+    {
+      "slot": 177,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -7.418,
+        "full": -7.982,
+        "change": -0.5640000000000001,
+        "native": -11.6,
+        "vs_native": 3.6179999999999994
+      },
+      "after": {
+        "bare": -7.866,
+        "full": -8.55,
+        "change": -0.684000000000001,
+        "native": -11.529,
+        "vs_native": 2.978999999999999
+      }
+    },
+    {
+      "slot": 181,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -6.485,
+        "full": -7.182,
+        "change": -0.6970000000000001,
+        "native": -10.122,
+        "vs_native": 2.9399999999999995
+      },
+      "after": {
+        "bare": -8.236,
+        "full": -8.213,
+        "change": 0.023000000000001464,
+        "native": -10.046,
+        "vs_native": 1.8330000000000002
+      }
+    },
+    {
+      "slot": 185,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -3.922,
+        "full": -4.339,
+        "change": -0.41700000000000026,
+        "native": -10.122,
+        "vs_native": 5.7829999999999995
+      },
+      "after": {
+        "bare": -4.601,
+        "full": -4.946,
+        "change": -0.34499999999999975,
+        "native": -10.046,
+        "vs_native": 5.1
+      }
+    },
+    {
+      "slot": 189,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -3.657,
+        "full": -4.379,
+        "change": -0.7219999999999995,
+        "native": -10.122,
+        "vs_native": 5.743
+      },
+      "after": {
+        "bare": -7.209,
+        "full": -7.623,
+        "change": -0.4140000000000006,
+        "native": -10.046,
+        "vs_native": 2.422999999999999
+      }
+    },
+    {
+      "slot": 193,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -6.329,
+        "full": -6.34,
+        "change": -0.01100000000000012,
+        "native": -11.077,
+        "vs_native": 4.737
+      },
+      "after": {
+        "bare": -8.159,
+        "full": -10.212,
+        "change": -2.052999999999999,
+        "native": -10.938,
+        "vs_native": 0.7260000000000009
+      }
+    },
+    {
+      "slot": 197,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -8.61,
+        "full": -9.277,
+        "change": -0.6669999999999998,
+        "native": -11.077,
+        "vs_native": 1.8000000000000007
+      },
+      "after": {
+        "bare": -9.221,
+        "full": -10.187,
+        "change": -0.9659999999999993,
+        "native": -10.938,
+        "vs_native": 0.7510000000000012
+      }
+    },
+    {
+      "slot": 201,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -1.789,
+        "full": -1.789,
+        "change": 0.0,
+        "native": -11.077,
+        "vs_native": 9.288
+      },
+      "after": {
+        "bare": -7.251,
+        "full": -7.251,
+        "change": 0.0,
+        "native": -10.938,
+        "vs_native": 3.6870000000000003
+      }
+    },
+    {
+      "slot": 205,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "added": 2,
+      "post_valid": false,
+      "before": {
+        "bare": -4.779,
+        "full": -5.605,
+        "change": -0.8260000000000005,
+        "native": -7.63,
+        "vs_native": 2.0249999999999995
+      },
+      "after": {
+        "bare": -6.682,
+        "full": -7.305,
+        "change": -0.6229999999999993,
+        "native": -8.879,
+        "vs_native": 1.5739999999999998
+      }
+    },
+    {
+      "slot": 209,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -1.102,
+        "full": -1.102,
+        "change": 0.0,
+        "native": -7.63,
+        "vs_native": 6.528
+      },
+      "after": {
+        "bare": -2.166,
+        "full": -2.166,
+        "change": 0.0,
+        "native": -8.879,
+        "vs_native": 6.712999999999999
+      }
+    },
+    {
+      "slot": 217,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 8.869,
+        "full": 8.869,
+        "change": 0.0,
+        "native": -7.447,
+        "vs_native": 16.316
+      },
+      "after": {
+        "bare": 0.243,
+        "full": 0.243,
+        "change": 0.0,
+        "native": -7.29,
+        "vs_native": 7.533
+      }
+    },
+    {
+      "slot": 221,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -1.484,
+        "full": -1.579,
+        "change": -0.09499999999999997,
+        "native": -7.447,
+        "vs_native": 5.868
+      },
+      "after": {
+        "bare": -3.321,
+        "full": -3.418,
+        "change": -0.09699999999999998,
+        "native": -7.29,
+        "vs_native": 3.872
+      }
+    },
+    {
+      "slot": 229,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -10.279,
+        "full": -10.107,
+        "change": 0.1720000000000006,
+        "native": -11.319,
+        "vs_native": 1.2120000000000015
+      },
+      "after": {
+        "bare": -10.695,
+        "full": -10.505,
+        "change": 0.1899999999999995,
+        "native": -11.237,
+        "vs_native": 0.7319999999999993
+      }
+    },
+    {
+      "slot": 233,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -9.307,
+        "full": -9.521,
+        "change": -0.2140000000000004,
+        "native": -11.319,
+        "vs_native": 1.798
+      },
+      "after": {
+        "bare": -9.746,
+        "full": -10.477,
+        "change": -0.7309999999999999,
+        "native": -11.237,
+        "vs_native": 0.7599999999999998
+      }
+    },
+    {
+      "slot": 237,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": 10.588,
+        "full": 9.369,
+        "change": -1.2189999999999994,
+        "native": -11.319,
+        "vs_native": 20.688000000000002
+      },
+      "after": {
+        "bare": 3.058,
+        "full": 3.246,
+        "change": 0.18800000000000017,
+        "native": -11.237,
+        "vs_native": 14.483
+      }
+    },
+    {
+      "slot": 241,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -7.649,
+        "full": -7.649,
+        "change": 0.0,
+        "native": -7.929,
+        "vs_native": 0.28000000000000025
+      },
+      "after": {
+        "bare": -8.83,
+        "full": -8.83,
+        "change": 0.0,
+        "native": -7.872,
+        "vs_native": -0.9580000000000002
+      }
+    },
+    {
+      "slot": 245,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.049,
+        "full": -5.049,
+        "change": 0.0,
+        "native": -7.929,
+        "vs_native": 2.88
+      },
+      "after": {
+        "bare": -5.264,
+        "full": -5.264,
+        "change": 0.0,
+        "native": -7.872,
+        "vs_native": 2.6079999999999997
+      }
+    },
+    {
+      "slot": 249,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.041,
+        "full": -6.041,
+        "change": 0.0,
+        "native": -7.929,
+        "vs_native": 1.888
+      },
+      "after": {
+        "bare": -6.568,
+        "full": -6.568,
+        "change": 0.0,
+        "native": -7.872,
+        "vs_native": 1.3040000000000003
+      }
+    },
+    {
+      "slot": 253,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -3.426,
+        "full": -2.815,
+        "change": 0.6110000000000002,
+        "native": -7.229,
+        "vs_native": 4.414
+      },
+      "after": {
+        "bare": -6.843,
+        "full": -6.267,
+        "change": 0.5759999999999996,
+        "native": -7.163,
+        "vs_native": 0.8959999999999999
+      }
+    },
+    {
+      "slot": 257,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": 3.188,
+        "full": 3.188,
+        "change": 0.0,
+        "native": -7.229,
+        "vs_native": 10.417
+      },
+      "after": {
+        "bare": -4.224,
+        "full": -4.224,
+        "change": 0.0,
+        "native": -7.163,
+        "vs_native": 2.939
+      }
+    },
+    {
+      "slot": 265,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "added": 4,
+      "post_valid": true,
+      "before": {
+        "bare": 6.134,
+        "full": 4.883,
+        "change": -1.2510000000000003,
+        "native": -7.276,
+        "vs_native": 12.158999999999999
+      },
+      "after": {
+        "bare": -4.797,
+        "full": -5.959,
+        "change": -1.162,
+        "native": -7.348,
+        "vs_native": 1.3890000000000002
+      }
+    },
+    {
+      "slot": 269,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "added": 4,
+      "post_valid": true,
+      "before": {
+        "bare": -3.875,
+        "full": -4.552,
+        "change": -0.6769999999999996,
+        "native": -7.276,
+        "vs_native": 2.724
+      },
+      "after": {
+        "bare": -7.601,
+        "full": -7.99,
+        "change": -0.38900000000000023,
+        "native": -7.348,
+        "vs_native": -0.6420000000000003
+      }
+    },
+    {
+      "slot": 273,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -6.401,
+        "full": -6.143,
+        "change": 0.258,
+        "native": -7.276,
+        "vs_native": 1.133
+      },
+      "after": {
+        "bare": -7.927,
+        "full": -8.112,
+        "change": -0.1850000000000005,
+        "native": -7.348,
+        "vs_native": -0.7640000000000002
+      }
+    },
+    {
+      "slot": 277,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 2,
+      "post_valid": false,
+      "before": {
+        "bare": 8.335,
+        "full": 8.821,
+        "change": 0.4859999999999989,
+        "native": -6.935,
+        "vs_native": 15.756
+      },
+      "after": {
+        "bare": -3.379,
+        "full": 0.0,
+        "change": 3.379,
+        "native": -7.108,
+        "vs_native": 7.108
+      }
+    },
+    {
+      "slot": 281,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -0.186,
+        "full": -0.186,
+        "change": 0.0,
+        "native": -6.935,
+        "vs_native": 6.749
+      },
+      "after": {
+        "bare": -5.674,
+        "full": -5.674,
+        "change": 0.0,
+        "native": -7.108,
+        "vs_native": 1.4339999999999993
+      }
+    },
+    {
+      "slot": 285,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": 2.881,
+        "full": 2.881,
+        "change": 0.0,
+        "native": -6.935,
+        "vs_native": 9.815999999999999
+      },
+      "after": {
+        "bare": -1.224,
+        "full": -1.224,
+        "change": 0.0,
+        "native": -7.108,
+        "vs_native": 5.8839999999999995
+      }
+    },
+    {
+      "slot": 289,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 5.124,
+        "full": 5.124,
+        "change": 0.0,
+        "native": -7.756,
+        "vs_native": 12.879999999999999
+      },
+      "after": {
+        "bare": -5.487,
+        "full": -5.487,
+        "change": 0.0,
+        "native": -7.67,
+        "vs_native": 2.183
+      }
+    },
+    {
+      "slot": 293,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": 15.85,
+        "full": 16.159,
+        "change": 0.3089999999999993,
+        "native": -7.756,
+        "vs_native": 23.915
+      },
+      "after": {
+        "bare": -2.852,
+        "full": -5.092,
+        "change": -2.2399999999999998,
+        "native": -7.67,
+        "vs_native": 2.5780000000000003
+      }
+    },
+    {
+      "slot": 301,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -4.799,
+        "full": -5.231,
+        "change": -0.4319999999999995,
+        "native": -8.143,
+        "vs_native": 2.912000000000001
+      },
+      "after": {
+        "bare": -8.473,
+        "full": -9.18,
+        "change": -0.706999999999999,
+        "native": -8.049,
+        "vs_native": -1.1310000000000002
+      }
+    },
+    {
+      "slot": 305,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.116,
+        "full": -3.116,
+        "change": 0.0,
+        "native": -8.143,
+        "vs_native": 5.027000000000001
+      },
+      "after": {
+        "bare": -3.573,
+        "full": -3.573,
+        "change": 0.0,
+        "native": -8.049,
+        "vs_native": 4.475999999999999
+      }
+    },
+    {
+      "slot": 309,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -1.829,
+        "full": -1.931,
+        "change": -0.10200000000000009,
+        "native": -8.143,
+        "vs_native": 6.212000000000001
+      },
+      "after": {
+        "bare": -5.514,
+        "full": -5.983,
+        "change": -0.4689999999999994,
+        "native": -8.049,
+        "vs_native": 2.066
+      }
+    },
+    {
+      "slot": 313,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "added": 3,
+      "post_valid": false,
+      "before": {
+        "bare": -4.41,
+        "full": -4.391,
+        "change": 0.019000000000000128,
+        "native": -10.313,
+        "vs_native": 5.922000000000001
+      },
+      "after": {
+        "bare": -4.418,
+        "full": -3.32,
+        "change": 1.0980000000000003,
+        "native": -10.308,
+        "vs_native": 6.9879999999999995
+      }
+    },
+    {
+      "slot": 317,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.035,
+        "full": -3.035,
+        "change": 0.0,
+        "native": -10.313,
+        "vs_native": 7.2780000000000005
+      },
+      "after": {
+        "bare": -5.787,
+        "full": -5.787,
+        "change": 0.0,
+        "native": -10.308,
+        "vs_native": 4.521
+      }
+    },
+    {
+      "slot": 321,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": 0.248,
+        "full": -0.093,
+        "change": -0.34099999999999997,
+        "native": -10.313,
+        "vs_native": 10.22
+      },
+      "after": {
+        "bare": -6.974,
+        "full": -6.481,
+        "change": 0.4930000000000003,
+        "native": -10.308,
+        "vs_native": 3.827
+      }
+    },
+    {
+      "slot": 325,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.112,
+        "full": -6.112,
+        "change": 0.0,
+        "native": -8.012,
+        "vs_native": 1.9000000000000004
+      },
+      "after": {
+        "bare": -7.345,
+        "full": -7.345,
+        "change": 0.0,
+        "native": -8.038,
+        "vs_native": 0.6930000000000005
+      }
+    },
+    {
+      "slot": 329,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -7.769,
+        "full": -7.908,
+        "change": -0.13900000000000023,
+        "native": -8.012,
+        "vs_native": 0.10400000000000009
+      },
+      "after": {
+        "bare": -7.992,
+        "full": -8.257,
+        "change": -0.2649999999999997,
+        "native": -8.038,
+        "vs_native": -0.21899999999999942
+      }
+    },
+    {
+      "slot": 337,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -6.911,
+        "full": -7.201,
+        "change": -0.29000000000000004,
+        "native": -8.42,
+        "vs_native": 1.2190000000000003
+      },
+      "after": {
+        "bare": -8.817,
+        "full": -9.013,
+        "change": -0.19599999999999973,
+        "native": -8.342,
+        "vs_native": -0.6709999999999994
+      }
+    },
+    {
+      "slot": 341,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.749,
+        "full": -5.971,
+        "change": -0.22200000000000042,
+        "native": -8.42,
+        "vs_native": 2.449
+      },
+      "after": {
+        "bare": -6.607,
+        "full": -6.841,
+        "change": -0.23399999999999999,
+        "native": -8.342,
+        "vs_native": 1.5010000000000003
+      }
+    },
+    {
+      "slot": 345,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.266,
+        "full": -6.266,
+        "change": 0.0,
+        "native": -8.42,
+        "vs_native": 2.154
+      },
+      "after": {
+        "bare": -7.863,
+        "full": -7.863,
+        "change": 0.0,
+        "native": -8.342,
+        "vs_native": 0.4790000000000001
+      }
+    },
+    {
+      "slot": 349,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -3.603,
+        "full": -4.361,
+        "change": -0.7579999999999996,
+        "native": -10.277,
+        "vs_native": 5.9159999999999995
+      },
+      "after": {
+        "bare": -7.333,
+        "full": -7.621,
+        "change": -0.28800000000000026,
+        "native": -10.155,
+        "vs_native": 2.533999999999999
+      }
+    },
+    {
+      "slot": 353,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -3.717,
+        "full": -4.125,
+        "change": -0.4079999999999999,
+        "native": -10.277,
+        "vs_native": 6.151999999999999
+      },
+      "after": {
+        "bare": -4.526,
+        "full": -4.996,
+        "change": -0.47000000000000064,
+        "native": -10.155,
+        "vs_native": 5.158999999999999
+      }
+    },
+    {
+      "slot": 357,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 2.339,
+        "full": 2.339,
+        "change": 0.0,
+        "native": -10.277,
+        "vs_native": 12.616
+      },
+      "after": {
+        "bare": -5.26,
+        "full": -5.26,
+        "change": 0.0,
+        "native": -10.155,
+        "vs_native": 4.895
+      }
+    }
+  ],
+  "Proposer-Donor": [
+    {
+      "slot": 2,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.816,
+        "full": -2.816,
+        "change": 0.0,
+        "native": -6.125,
+        "vs_native": 3.309
+      },
+      "after": {
+        "bare": -4.551,
+        "full": -4.551,
+        "change": 0.0,
+        "native": -6.022,
+        "vs_native": 1.471
+      }
+    },
+    {
+      "slot": 6,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -3.873,
+        "full": -3.147,
+        "change": 0.7260000000000004,
+        "native": -6.125,
+        "vs_native": 2.978
+      },
+      "after": {
+        "bare": -4.159,
+        "full": -4.749,
+        "change": -0.5899999999999999,
+        "native": -6.022,
+        "vs_native": 1.2730000000000006
+      }
+    },
+    {
+      "slot": 10,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": 1.127,
+        "full": 0.86,
+        "change": -0.267,
+        "native": -6.125,
+        "vs_native": 6.985
+      },
+      "after": {
+        "bare": -1.767,
+        "full": -1.5,
+        "change": 0.2669999999999999,
+        "native": -6.022,
+        "vs_native": 4.522
+      }
+    },
+    {
+      "slot": 14,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.057,
+        "full": -3.057,
+        "change": 0.0,
+        "native": -5.998,
+        "vs_native": 2.9410000000000003
+      },
+      "after": {
+        "bare": -3.532,
+        "full": -3.532,
+        "change": 0.0,
+        "native": -6.224,
+        "vs_native": 2.692
+      }
+    },
+    {
+      "slot": 18,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.869,
+        "full": -3.869,
+        "change": 0.0,
+        "native": -5.998,
+        "vs_native": 2.129
+      },
+      "after": {
+        "bare": -5.375,
+        "full": -5.375,
+        "change": 0.0,
+        "native": -6.224,
+        "vs_native": 0.8490000000000002
+      }
+    },
+    {
+      "slot": 22,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.584,
+        "full": -3.584,
+        "change": 0.0,
+        "native": -5.998,
+        "vs_native": 2.414
+      },
+      "after": {
+        "bare": -3.747,
+        "full": -3.747,
+        "change": 0.0,
+        "native": -6.224,
+        "vs_native": 2.4770000000000003
+      }
+    },
+    {
+      "slot": 26,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -2.365,
+        "full": -2.76,
+        "change": -0.3949999999999996,
+        "native": -7.602,
+        "vs_native": 4.8420000000000005
+      },
+      "after": {
+        "bare": -5.933,
+        "full": -5.067,
+        "change": 0.8659999999999997,
+        "native": -7.517,
+        "vs_native": 2.45
+      }
+    },
+    {
+      "slot": 30,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.166,
+        "full": -2.166,
+        "change": 0.0,
+        "native": -7.602,
+        "vs_native": 5.436
+      },
+      "after": {
+        "bare": -4.474,
+        "full": -4.474,
+        "change": 0.0,
+        "native": -7.517,
+        "vs_native": 3.043
+      }
+    },
+    {
+      "slot": 34,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.284,
+        "full": -2.284,
+        "change": 0.0,
+        "native": -7.602,
+        "vs_native": 5.3180000000000005
+      },
+      "after": {
+        "bare": -4.548,
+        "full": -4.548,
+        "change": 0.0,
+        "native": -7.517,
+        "vs_native": 2.9690000000000003
+      }
+    },
+    {
+      "slot": 38,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.5,
+        "full": -3.5,
+        "change": 0.0,
+        "native": -6.651,
+        "vs_native": 3.151
+      },
+      "after": {
+        "bare": -6.506,
+        "full": -6.506,
+        "change": 0.0,
+        "native": -6.421,
+        "vs_native": -0.08499999999999996
+      }
+    },
+    {
+      "slot": 42,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 3.715,
+        "full": 3.715,
+        "change": 0.0,
+        "native": -6.651,
+        "vs_native": 10.366
+      },
+      "after": {
+        "bare": -7.8,
+        "full": -7.8,
+        "change": 0.0,
+        "native": -6.421,
+        "vs_native": -1.3789999999999996
+      }
+    },
+    {
+      "slot": 46,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -2.361,
+        "full": -2.457,
+        "change": -0.09599999999999964,
+        "native": -6.651,
+        "vs_native": 4.194
+      },
+      "after": {
+        "bare": -5.2,
+        "full": -5.441,
+        "change": -0.24099999999999966,
+        "native": -6.421,
+        "vs_native": 0.9800000000000004
+      }
+    },
+    {
+      "slot": 50,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.347,
+        "full": -2.347,
+        "change": 0.0,
+        "native": -4.629,
+        "vs_native": 2.2819999999999996
+      },
+      "after": {
+        "bare": -4.581,
+        "full": -4.581,
+        "change": 0.0,
+        "native": -4.588,
+        "vs_native": 0.006999999999999673
+      }
+    },
+    {
+      "slot": 54,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -1.362,
+        "full": -1.362,
+        "change": 0.0,
+        "native": -4.629,
+        "vs_native": 3.2669999999999995
+      },
+      "after": {
+        "bare": -6.078,
+        "full": -6.078,
+        "change": 0.0,
+        "native": -4.588,
+        "vs_native": -1.4900000000000002
+      }
+    },
+    {
+      "slot": 58,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -1.912,
+        "full": -2.321,
+        "change": -0.40900000000000025,
+        "native": -4.629,
+        "vs_native": 2.3079999999999994
+      },
+      "after": {
+        "bare": -3.414,
+        "full": -4.197,
+        "change": -0.7829999999999999,
+        "native": -4.588,
+        "vs_native": 0.391
+      }
+    },
+    {
+      "slot": 66,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.348,
+        "full": -5.348,
+        "change": 0.0,
+        "native": -6.396,
+        "vs_native": 1.048
+      },
+      "after": {
+        "bare": -6.866,
+        "full": -6.866,
+        "change": 0.0,
+        "native": -6.239,
+        "vs_native": -0.6269999999999998
+      }
+    },
+    {
+      "slot": 70,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.189,
+        "full": -4.189,
+        "change": 0.0,
+        "native": -6.396,
+        "vs_native": 2.207
+      },
+      "after": {
+        "bare": -7.68,
+        "full": -7.68,
+        "change": 0.0,
+        "native": -6.239,
+        "vs_native": -1.4409999999999998
+      }
+    },
+    {
+      "slot": 74,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -2.763,
+        "full": -3.595,
+        "change": -0.8320000000000003,
+        "native": -6.332,
+        "vs_native": 2.7369999999999997
+      },
+      "after": {
+        "bare": -2.982,
+        "full": -3.405,
+        "change": -0.4229999999999996,
+        "native": -6.275,
+        "vs_native": 2.8700000000000006
+      }
+    },
+    {
+      "slot": 78,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -5.385,
+        "full": -6.251,
+        "change": -0.8660000000000005,
+        "native": -6.332,
+        "vs_native": 0.08099999999999952
+      },
+      "after": {
+        "bare": -6.172,
+        "full": -6.369,
+        "change": -0.19700000000000006,
+        "native": -6.275,
+        "vs_native": -0.09399999999999942
+      }
+    },
+    {
+      "slot": 82,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -3.652,
+        "full": -3.925,
+        "change": -0.2729999999999997,
+        "native": -6.332,
+        "vs_native": 2.407
+      },
+      "after": {
+        "bare": -3.738,
+        "full": -4.09,
+        "change": -0.35199999999999987,
+        "native": -6.275,
+        "vs_native": 2.1850000000000005
+      }
+    },
+    {
+      "slot": 86,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -4.137,
+        "full": -4.659,
+        "change": -0.5220000000000002,
+        "native": -3.489,
+        "vs_native": -1.17
+      },
+      "after": {
+        "bare": -4.942,
+        "full": -5.355,
+        "change": -0.41300000000000026,
+        "native": -3.622,
+        "vs_native": -1.7330000000000005
+      }
+    },
+    {
+      "slot": 90,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.043,
+        "full": -3.043,
+        "change": 0.0,
+        "native": -3.489,
+        "vs_native": 0.44599999999999973
+      },
+      "after": {
+        "bare": -4.488,
+        "full": -4.488,
+        "change": 0.0,
+        "native": -3.622,
+        "vs_native": -0.8660000000000005
+      }
+    },
+    {
+      "slot": 94,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -1.127,
+        "full": -1.127,
+        "change": 0.0,
+        "native": -3.489,
+        "vs_native": 2.362
+      },
+      "after": {
+        "bare": -3.355,
+        "full": -3.355,
+        "change": 0.0,
+        "native": -3.622,
+        "vs_native": 0.2669999999999999
+      }
+    },
+    {
+      "slot": 102,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.56,
+        "full": -4.56,
+        "change": 0.0,
+        "native": -12.724,
+        "vs_native": 8.164000000000001
+      },
+      "after": {
+        "bare": -7.073,
+        "full": -7.073,
+        "change": 0.0,
+        "native": -12.7,
+        "vs_native": 5.626999999999999
+      }
+    },
+    {
+      "slot": 106,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -6.513,
+        "full": -6.174,
+        "change": 0.3389999999999995,
+        "native": -12.724,
+        "vs_native": 6.55
+      },
+      "after": {
+        "bare": -7.552,
+        "full": -8.122,
+        "change": -0.5700000000000003,
+        "native": -12.7,
+        "vs_native": 4.577999999999999
+      }
+    },
+    {
+      "slot": 110,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -4.456,
+        "full": -5.561,
+        "change": -1.1049999999999995,
+        "native": -6.368,
+        "vs_native": 0.8070000000000004
+      },
+      "after": {
+        "bare": -5.622,
+        "full": -6.684,
+        "change": -1.0620000000000003,
+        "native": -6.444,
+        "vs_native": -0.2400000000000002
+      }
+    },
+    {
+      "slot": 114,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -3.405,
+        "full": -4.262,
+        "change": -0.8569999999999998,
+        "native": -6.368,
+        "vs_native": 2.1060000000000008
+      },
+      "after": {
+        "bare": -5.4,
+        "full": -5.919,
+        "change": -0.5189999999999992,
+        "native": -6.444,
+        "vs_native": 0.5250000000000004
+      }
+    },
+    {
+      "slot": 118,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -5.251,
+        "full": -4.331,
+        "change": 0.9199999999999999,
+        "native": -6.368,
+        "vs_native": 2.037
+      },
+      "after": {
+        "bare": -5.755,
+        "full": -6.058,
+        "change": -0.30299999999999994,
+        "native": -6.444,
+        "vs_native": 0.3860000000000001
+      }
+    },
+    {
+      "slot": 122,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.967,
+        "full": -2.967,
+        "change": 0.0,
+        "native": -8.759,
+        "vs_native": 5.792
+      },
+      "after": {
+        "bare": -7.11,
+        "full": -7.11,
+        "change": 0.0,
+        "native": -8.645,
+        "vs_native": 1.5349999999999993
+      }
+    },
+    {
+      "slot": 126,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -1.929,
+        "full": -1.458,
+        "change": 0.4710000000000001,
+        "native": -8.759,
+        "vs_native": 7.301
+      },
+      "after": {
+        "bare": -5.412,
+        "full": -8.552,
+        "change": -3.1399999999999997,
+        "native": -8.645,
+        "vs_native": 0.09299999999999997
+      }
+    },
+    {
+      "slot": 130,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -6.174,
+        "full": -6.537,
+        "change": -0.36299999999999955,
+        "native": -8.759,
+        "vs_native": 2.2220000000000004
+      },
+      "after": {
+        "bare": -7.549,
+        "full": -7.882,
+        "change": -0.3329999999999993,
+        "native": -8.645,
+        "vs_native": 0.7629999999999999
+      }
+    },
+    {
+      "slot": 134,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -0.988,
+        "full": -0.988,
+        "change": 0.0,
+        "native": -11.455,
+        "vs_native": 10.467
+      },
+      "after": {
+        "bare": -2.774,
+        "full": -2.774,
+        "change": 0.0,
+        "native": -11.398,
+        "vs_native": 8.623999999999999
+      }
+    },
+    {
+      "slot": 142,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": 7.732,
+        "full": 6.981,
+        "change": -0.7510000000000003,
+        "native": -11.455,
+        "vs_native": 18.436
+      },
+      "after": {
+        "bare": 1.668,
+        "full": 2.17,
+        "change": 0.502,
+        "native": -11.398,
+        "vs_native": 13.568
+      }
+    },
+    {
+      "slot": 146,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -1.052,
+        "full": -0.595,
+        "change": 0.4570000000000001,
+        "native": -6.475,
+        "vs_native": 5.88
+      },
+      "after": {
+        "bare": -3.742,
+        "full": -2.718,
+        "change": 1.024,
+        "native": -6.566,
+        "vs_native": 3.848
+      }
+    },
+    {
+      "slot": 150,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -2.94,
+        "full": -3.039,
+        "change": -0.0990000000000002,
+        "native": -6.475,
+        "vs_native": 3.4359999999999995
+      },
+      "after": {
+        "bare": -4.912,
+        "full": -5.25,
+        "change": -0.3380000000000001,
+        "native": -6.566,
+        "vs_native": 1.3159999999999998
+      }
+    },
+    {
+      "slot": 154,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.093,
+        "full": -4.46,
+        "change": -0.367,
+        "native": -6.475,
+        "vs_native": 2.0149999999999997
+      },
+      "after": {
+        "bare": -4.617,
+        "full": -4.969,
+        "change": -0.3520000000000003,
+        "native": -6.566,
+        "vs_native": 1.5969999999999995
+      }
+    },
+    {
+      "slot": 158,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.567,
+        "full": -3.567,
+        "change": 0.0,
+        "native": -4.46,
+        "vs_native": 0.8929999999999998
+      },
+      "after": {
+        "bare": -5.739,
+        "full": -5.739,
+        "change": 0.0,
+        "native": -4.476,
+        "vs_native": -1.263
+      }
+    },
+    {
+      "slot": 162,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 7.066,
+        "full": 7.066,
+        "change": 0.0,
+        "native": -4.46,
+        "vs_native": 11.526
+      },
+      "after": {
+        "bare": -5.197,
+        "full": -5.197,
+        "change": 0.0,
+        "native": -4.476,
+        "vs_native": -0.7210000000000001
+      }
+    },
+    {
+      "slot": 166,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": 8.547,
+        "full": 8.547,
+        "change": 0.0,
+        "native": -4.46,
+        "vs_native": 13.007000000000001
+      },
+      "after": {
+        "bare": -1.533,
+        "full": -1.533,
+        "change": 0.0,
+        "native": -4.476,
+        "vs_native": 2.943
+      }
+    },
+    {
+      "slot": 170,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -3.599,
+        "full": -3.385,
+        "change": 0.2140000000000004,
+        "native": -11.6,
+        "vs_native": 8.215
+      },
+      "after": {
+        "bare": -5.801,
+        "full": -5.878,
+        "change": -0.07699999999999996,
+        "native": -11.529,
+        "vs_native": 5.651
+      }
+    },
+    {
+      "slot": 174,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 2.65,
+        "full": 2.65,
+        "change": 0.0,
+        "native": -11.6,
+        "vs_native": 14.25
+      },
+      "after": {
+        "bare": -0.204,
+        "full": -0.204,
+        "change": 0.0,
+        "native": -11.529,
+        "vs_native": 11.325
+      }
+    },
+    {
+      "slot": 178,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.357,
+        "full": -3.357,
+        "change": 0.0,
+        "native": -11.6,
+        "vs_native": 8.242999999999999
+      },
+      "after": {
+        "bare": -4.13,
+        "full": -4.13,
+        "change": 0.0,
+        "native": -11.529,
+        "vs_native": 7.399
+      }
+    },
+    {
+      "slot": 182,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -0.409,
+        "full": -1.265,
+        "change": -0.8559999999999999,
+        "native": -10.122,
+        "vs_native": 8.857
+      },
+      "after": {
+        "bare": -0.409,
+        "full": -4.83,
+        "change": -4.421,
+        "native": -10.046,
+        "vs_native": 5.215999999999999
+      }
+    },
+    {
+      "slot": 186,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "added": 2,
+      "post_valid": false,
+      "before": {
+        "bare": -0.046,
+        "full": -0.724,
+        "change": -0.6779999999999999,
+        "native": -10.122,
+        "vs_native": 9.398
+      },
+      "after": {
+        "bare": -1.254,
+        "full": -8.472,
+        "change": -7.218,
+        "native": -10.046,
+        "vs_native": 1.5739999999999998
+      }
+    },
+    {
+      "slot": 190,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -2.984,
+        "full": -3.383,
+        "change": -0.399,
+        "native": -10.122,
+        "vs_native": 6.739
+      },
+      "after": {
+        "bare": -7.48,
+        "full": -7.889,
+        "change": -0.4089999999999998,
+        "native": -10.046,
+        "vs_native": 2.156999999999999
+      }
+    },
+    {
+      "slot": 194,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -10.405,
+        "full": -11.445,
+        "change": -1.040000000000001,
+        "native": -11.077,
+        "vs_native": -0.3680000000000003
+      },
+      "after": {
+        "bare": -10.909,
+        "full": -12.449,
+        "change": -1.5399999999999991,
+        "native": -10.938,
+        "vs_native": -1.5109999999999992
+      }
+    },
+    {
+      "slot": 198,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.246,
+        "full": -4.246,
+        "change": 0.0,
+        "native": -11.077,
+        "vs_native": 6.8309999999999995
+      },
+      "after": {
+        "bare": -4.852,
+        "full": -4.852,
+        "change": 0.0,
+        "native": -10.938,
+        "vs_native": 6.086
+      }
+    },
+    {
+      "slot": 202,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -3.818,
+        "full": -4.65,
+        "change": -0.8320000000000003,
+        "native": -11.077,
+        "vs_native": 6.427
+      },
+      "after": {
+        "bare": -4.445,
+        "full": -5.71,
+        "change": -1.2649999999999997,
+        "native": -10.938,
+        "vs_native": 5.228000000000001
+      }
+    },
+    {
+      "slot": 206,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "added": 4,
+      "post_valid": false,
+      "before": {
+        "bare": 1.731,
+        "full": 0.101,
+        "change": -1.6300000000000001,
+        "native": -7.63,
+        "vs_native": 7.731
+      },
+      "after": {
+        "bare": -5.591,
+        "full": -5.524,
+        "change": 0.06700000000000017,
+        "native": -8.879,
+        "vs_native": 3.3549999999999995
+      }
+    },
+    {
+      "slot": 218,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -0.953,
+        "full": -1.374,
+        "change": -0.42100000000000015,
+        "native": -7.447,
+        "vs_native": 6.073
+      },
+      "after": {
+        "bare": -4.27,
+        "full": -4.472,
+        "change": -0.20200000000000085,
+        "native": -7.29,
+        "vs_native": 2.8179999999999996
+      }
+    },
+    {
+      "slot": 222,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.73,
+        "full": -3.73,
+        "change": 0.0,
+        "native": -7.447,
+        "vs_native": 3.717
+      },
+      "after": {
+        "bare": -7.253,
+        "full": -7.253,
+        "change": 0.0,
+        "native": -7.29,
+        "vs_native": 0.03699999999999992
+      }
+    },
+    {
+      "slot": 226,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -0.241,
+        "full": -1.456,
+        "change": -1.2149999999999999,
+        "native": -7.447,
+        "vs_native": 5.991
+      },
+      "after": {
+        "bare": -6.181,
+        "full": -7.249,
+        "change": -1.0679999999999996,
+        "native": -7.29,
+        "vs_native": 0.04100000000000037
+      }
+    },
+    {
+      "slot": 230,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -7.1,
+        "full": -7.1,
+        "change": 0.0,
+        "native": -11.319,
+        "vs_native": 4.219000000000001
+      },
+      "after": {
+        "bare": -7.1,
+        "full": -7.1,
+        "change": 0.0,
+        "native": -11.237,
+        "vs_native": 4.1370000000000005
+      }
+    },
+    {
+      "slot": 234,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -2.327,
+        "full": -3.439,
+        "change": -1.112,
+        "native": -11.319,
+        "vs_native": 7.880000000000001
+      },
+      "after": {
+        "bare": -6.026,
+        "full": -6.866,
+        "change": -0.8399999999999999,
+        "native": -11.237,
+        "vs_native": 4.371
+      }
+    },
+    {
+      "slot": 238,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -6.212,
+        "full": -6.291,
+        "change": -0.07900000000000063,
+        "native": -11.319,
+        "vs_native": 5.0280000000000005
+      },
+      "after": {
+        "bare": -7.292,
+        "full": -7.313,
+        "change": -0.020999999999999908,
+        "native": -11.237,
+        "vs_native": 3.9240000000000004
+      }
+    },
+    {
+      "slot": 242,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.165,
+        "full": -6.165,
+        "change": 0.0,
+        "native": -7.929,
+        "vs_native": 1.7640000000000002
+      },
+      "after": {
+        "bare": -9.136,
+        "full": -9.136,
+        "change": 0.0,
+        "native": -7.872,
+        "vs_native": -1.2639999999999993
+      }
+    },
+    {
+      "slot": 250,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -8.58,
+        "full": -8.58,
+        "change": 0.0,
+        "native": -7.929,
+        "vs_native": -0.6509999999999998
+      },
+      "after": {
+        "bare": -8.912,
+        "full": -8.912,
+        "change": 0.0,
+        "native": -7.872,
+        "vs_native": -1.040000000000001
+      }
+    },
+    {
+      "slot": 254,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.088,
+        "full": -2.088,
+        "change": 0.0,
+        "native": -7.229,
+        "vs_native": 5.141
+      },
+      "after": {
+        "bare": -4.294,
+        "full": -4.294,
+        "change": 0.0,
+        "native": -7.163,
+        "vs_native": 2.8690000000000007
+      }
+    },
+    {
+      "slot": 258,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -1.993,
+        "full": -2.251,
+        "change": -0.2579999999999998,
+        "native": -7.229,
+        "vs_native": 4.978
+      },
+      "after": {
+        "bare": -3.599,
+        "full": -2.707,
+        "change": 0.8920000000000003,
+        "native": -7.163,
+        "vs_native": 4.456
+      }
+    },
+    {
+      "slot": 262,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.159,
+        "full": -2.159,
+        "change": 0.0,
+        "native": -7.229,
+        "vs_native": 5.07
+      },
+      "after": {
+        "bare": -4.093,
+        "full": -4.093,
+        "change": 0.0,
+        "native": -7.163,
+        "vs_native": 3.0700000000000003
+      }
+    },
+    {
+      "slot": 266,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -3.574,
+        "full": -3.889,
+        "change": -0.31499999999999995,
+        "native": -7.276,
+        "vs_native": 3.387
+      },
+      "after": {
+        "bare": -8.111,
+        "full": -7.039,
+        "change": 1.072000000000001,
+        "native": -7.348,
+        "vs_native": 0.30900000000000016
+      }
+    },
+    {
+      "slot": 278,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": 10.438,
+        "full": 10.438,
+        "change": 0.0,
+        "native": -6.935,
+        "vs_native": 17.373
+      },
+      "after": {
+        "bare": -3.156,
+        "full": -3.156,
+        "change": 0.0,
+        "native": -7.108,
+        "vs_native": 3.9519999999999995
+      }
+    },
+    {
+      "slot": 286,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -0.731,
+        "full": -0.731,
+        "change": 0.0,
+        "native": -6.935,
+        "vs_native": 6.204
+      },
+      "after": {
+        "bare": -6.097,
+        "full": -6.097,
+        "change": 0.0,
+        "native": -7.108,
+        "vs_native": 1.0109999999999992
+      }
+    },
+    {
+      "slot": 290,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.024,
+        "full": -3.024,
+        "change": 0.0,
+        "native": -7.756,
+        "vs_native": 4.732
+      },
+      "after": {
+        "bare": -6.967,
+        "full": -6.967,
+        "change": 0.0,
+        "native": -7.67,
+        "vs_native": 0.7030000000000003
+      }
+    },
+    {
+      "slot": 294,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -0.569,
+        "full": -0.569,
+        "change": 0.0,
+        "native": -7.756,
+        "vs_native": 7.187
+      },
+      "after": {
+        "bare": -6.705,
+        "full": -6.705,
+        "change": 0.0,
+        "native": -7.67,
+        "vs_native": 0.9649999999999999
+      }
+    },
+    {
+      "slot": 302,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.076,
+        "full": -5.277,
+        "change": -0.2010000000000005,
+        "native": -8.143,
+        "vs_native": 2.8660000000000005
+      },
+      "after": {
+        "bare": -5.22,
+        "full": -5.436,
+        "change": -0.2160000000000002,
+        "native": -8.049,
+        "vs_native": 2.6129999999999995
+      }
+    },
+    {
+      "slot": 306,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.685,
+        "full": -4.685,
+        "change": 0.0,
+        "native": -8.143,
+        "vs_native": 3.458000000000001
+      },
+      "after": {
+        "bare": -7.902,
+        "full": -7.902,
+        "change": 0.0,
+        "native": -8.049,
+        "vs_native": 0.14699999999999935
+      }
+    },
+    {
+      "slot": 310,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": 2.154,
+        "full": 2.154,
+        "change": 0.0,
+        "native": -8.143,
+        "vs_native": 10.297
+      },
+      "after": {
+        "bare": -3.01,
+        "full": -3.01,
+        "change": 0.0,
+        "native": -8.049,
+        "vs_native": 5.039
+      }
+    },
+    {
+      "slot": 314,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": 1.23,
+        "full": 0.896,
+        "change": -0.33399999999999996,
+        "native": -10.313,
+        "vs_native": 11.209000000000001
+      },
+      "after": {
+        "bare": -1.754,
+        "full": -1.203,
+        "change": 0.5509999999999999,
+        "native": -10.308,
+        "vs_native": 9.105
+      }
+    },
+    {
+      "slot": 318,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 3.723,
+        "full": 3.723,
+        "change": 0.0,
+        "native": -10.313,
+        "vs_native": 14.036000000000001
+      },
+      "after": {
+        "bare": -5.16,
+        "full": -5.16,
+        "change": 0.0,
+        "native": -10.308,
+        "vs_native": 5.148
+      }
+    },
+    {
+      "slot": 322,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.394,
+        "full": -4.641,
+        "change": -0.2469999999999999,
+        "native": -10.313,
+        "vs_native": 5.672000000000001
+      },
+      "after": {
+        "bare": -6.522,
+        "full": -6.187,
+        "change": 0.33499999999999996,
+        "native": -10.308,
+        "vs_native": 4.1209999999999996
+      }
+    },
+    {
+      "slot": 326,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": 1.239,
+        "full": 0.538,
+        "change": -0.7010000000000001,
+        "native": -8.012,
+        "vs_native": 8.55
+      },
+      "after": {
+        "bare": -6.298,
+        "full": -6.745,
+        "change": -0.44700000000000006,
+        "native": -8.038,
+        "vs_native": 1.2930000000000001
+      }
+    },
+    {
+      "slot": 330,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.353,
+        "full": -5.178,
+        "change": 0.17499999999999982,
+        "native": -8.012,
+        "vs_native": 2.8340000000000005
+      },
+      "after": {
+        "bare": -5.855,
+        "full": -5.668,
+        "change": 0.18700000000000028,
+        "native": -8.038,
+        "vs_native": 2.37
+      }
+    },
+    {
+      "slot": 334,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "added": 4,
+      "post_valid": true,
+      "before": {
+        "bare": -4.828,
+        "full": -5.826,
+        "change": -0.9979999999999993,
+        "native": -8.012,
+        "vs_native": 2.186000000000001
+      },
+      "after": {
+        "bare": -5.731,
+        "full": -6.366,
+        "change": -0.6349999999999998,
+        "native": -8.038,
+        "vs_native": 1.6720000000000006
+      }
+    },
+    {
+      "slot": 338,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.67,
+        "full": -5.104,
+        "change": -0.43400000000000016,
+        "native": -8.42,
+        "vs_native": 3.316
+      },
+      "after": {
+        "bare": -5.285,
+        "full": -5.273,
+        "change": 0.012000000000000455,
+        "native": -8.342,
+        "vs_native": 3.069000000000001
+      }
+    },
+    {
+      "slot": 342,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -6.325,
+        "full": -6.248,
+        "change": 0.07699999999999996,
+        "native": -8.42,
+        "vs_native": 2.1719999999999997
+      },
+      "after": {
+        "bare": -6.638,
+        "full": -6.785,
+        "change": -0.14700000000000024,
+        "native": -8.342,
+        "vs_native": 1.5570000000000004
+      }
+    },
+    {
+      "slot": 346,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -6.091,
+        "full": -6.575,
+        "change": -0.484,
+        "native": -8.42,
+        "vs_native": 1.8449999999999998
+      },
+      "after": {
+        "bare": -6.917,
+        "full": -7.291,
+        "change": -0.37400000000000055,
+        "native": -8.342,
+        "vs_native": 1.0510000000000002
+      }
+    },
+    {
+      "slot": 350,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.276,
+        "full": -5.276,
+        "change": 0.0,
+        "native": -10.277,
+        "vs_native": 5.0009999999999994
+      },
+      "after": {
+        "bare": -5.451,
+        "full": -5.451,
+        "change": 0.0,
+        "native": -10.155,
+        "vs_native": 4.704
+      }
+    },
+    {
+      "slot": 354,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.331,
+        "full": -5.331,
+        "change": 0.0,
+        "native": -10.277,
+        "vs_native": 4.945999999999999
+      },
+      "after": {
+        "bare": -4.868,
+        "full": -4.868,
+        "change": 0.0,
+        "native": -10.155,
+        "vs_native": 5.286999999999999
+      }
+    }
+  ],
+  "Reference-Bag": [
+    {
+      "slot": 3,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -5.187,
+        "full": -5.593,
+        "change": -0.4059999999999997,
+        "native": -6.125,
+        "vs_native": 0.532
+      },
+      "after": {
+        "bare": -5.406,
+        "full": -5.618,
+        "change": -0.21200000000000063,
+        "native": -6.022,
+        "vs_native": 0.4039999999999999
+      }
+    },
+    {
+      "slot": 7,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -5.355,
+        "full": -5.758,
+        "change": -0.4029999999999996,
+        "native": -6.125,
+        "vs_native": 0.367
+      },
+      "after": {
+        "bare": -5.51,
+        "full": -6.109,
+        "change": -0.5990000000000002,
+        "native": -6.022,
+        "vs_native": -0.08699999999999974
+      }
+    },
+    {
+      "slot": 11,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -3.696,
+        "full": -4.139,
+        "change": -0.44300000000000006,
+        "native": -6.125,
+        "vs_native": 1.9859999999999998
+      },
+      "after": {
+        "bare": -5.273,
+        "full": -5.195,
+        "change": 0.0779999999999994,
+        "native": -6.022,
+        "vs_native": 0.827
+      }
+    },
+    {
+      "slot": 15,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.951,
+        "full": -6.184,
+        "change": -0.23300000000000054,
+        "native": -5.998,
+        "vs_native": -0.18599999999999994
+      },
+      "after": {
+        "bare": -6.03,
+        "full": -6.192,
+        "change": -0.16199999999999992,
+        "native": -6.224,
+        "vs_native": 0.03200000000000003
+      }
+    },
+    {
+      "slot": 19,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.934,
+        "full": -6.146,
+        "change": -0.21199999999999974,
+        "native": -5.998,
+        "vs_native": -0.1479999999999997
+      },
+      "after": {
+        "bare": -5.806,
+        "full": -6.019,
+        "change": -0.21300000000000008,
+        "native": -6.224,
+        "vs_native": 0.20500000000000007
+      }
+    },
+    {
+      "slot": 23,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.932,
+        "full": -6.172,
+        "change": -0.23999999999999932,
+        "native": -5.998,
+        "vs_native": -0.1739999999999995
+      },
+      "after": {
+        "bare": -6.293,
+        "full": -6.551,
+        "change": -0.258,
+        "native": -6.224,
+        "vs_native": -0.32699999999999996
+      }
+    },
+    {
+      "slot": 27,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.028,
+        "full": -3.028,
+        "change": 0.0,
+        "native": -7.602,
+        "vs_native": 4.574
+      },
+      "after": {
+        "bare": -4.513,
+        "full": -4.513,
+        "change": 0.0,
+        "native": -7.517,
+        "vs_native": 3.0040000000000004
+      }
+    },
+    {
+      "slot": 31,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -5.47,
+        "full": -5.001,
+        "change": 0.4689999999999994,
+        "native": -7.602,
+        "vs_native": 2.601
+      },
+      "after": {
+        "bare": -5.951,
+        "full": -6.467,
+        "change": -0.516,
+        "native": -7.517,
+        "vs_native": 1.0500000000000007
+      }
+    },
+    {
+      "slot": 35,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -5.254,
+        "full": -5.557,
+        "change": -0.3030000000000008,
+        "native": -7.602,
+        "vs_native": 2.045
+      },
+      "after": {
+        "bare": -6.143,
+        "full": -6.457,
+        "change": -0.31400000000000006,
+        "native": -7.517,
+        "vs_native": 1.0600000000000005
+      }
+    },
+    {
+      "slot": 39,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -3.405,
+        "full": -3.637,
+        "change": -0.2320000000000002,
+        "native": -6.651,
+        "vs_native": 3.014
+      },
+      "after": {
+        "bare": -5.445,
+        "full": -5.683,
+        "change": -0.23799999999999955,
+        "native": -6.421,
+        "vs_native": 0.7380000000000004
+      }
+    },
+    {
+      "slot": 43,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.486,
+        "full": -4.486,
+        "change": 0.0,
+        "native": -6.651,
+        "vs_native": 2.165
+      },
+      "after": {
+        "bare": -5.693,
+        "full": -5.693,
+        "change": 0.0,
+        "native": -6.421,
+        "vs_native": 0.7280000000000006
+      }
+    },
+    {
+      "slot": 47,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.989,
+        "full": -4.989,
+        "change": 0.0,
+        "native": -6.651,
+        "vs_native": 1.662
+      },
+      "after": {
+        "bare": -5.626,
+        "full": -5.626,
+        "change": 0.0,
+        "native": -6.421,
+        "vs_native": 0.7949999999999999
+      }
+    },
+    {
+      "slot": 51,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -2.952,
+        "full": -3.294,
+        "change": -0.3420000000000001,
+        "native": -4.629,
+        "vs_native": 1.3349999999999995
+      },
+      "after": {
+        "bare": -3.782,
+        "full": -4.265,
+        "change": -0.48299999999999965,
+        "native": -4.588,
+        "vs_native": 0.3230000000000004
+      }
+    },
+    {
+      "slot": 55,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.21,
+        "full": -4.398,
+        "change": -0.18799999999999972,
+        "native": -4.629,
+        "vs_native": 0.23099999999999987
+      },
+      "after": {
+        "bare": -4.376,
+        "full": -4.501,
+        "change": -0.125,
+        "native": -4.588,
+        "vs_native": 0.08699999999999974
+      }
+    },
+    {
+      "slot": 59,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -2.896,
+        "full": -3.89,
+        "change": -0.9940000000000002,
+        "native": -4.629,
+        "vs_native": 0.7389999999999994
+      },
+      "after": {
+        "bare": -3.559,
+        "full": -4.647,
+        "change": -1.088,
+        "native": -4.588,
+        "vs_native": -0.05900000000000016
+      }
+    },
+    {
+      "slot": 63,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -4.159,
+        "full": -4.298,
+        "change": -0.13900000000000023,
+        "native": -6.396,
+        "vs_native": 2.098
+      },
+      "after": {
+        "bare": -2.166,
+        "full": -5.142,
+        "change": -2.9760000000000004,
+        "native": -6.239,
+        "vs_native": 1.0969999999999995
+      }
+    },
+    {
+      "slot": 67,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -4.724,
+        "full": -4.198,
+        "change": 0.5259999999999998,
+        "native": -6.396,
+        "vs_native": 2.1979999999999995
+      },
+      "after": {
+        "bare": -5.328,
+        "full": -6.315,
+        "change": -0.9870000000000001,
+        "native": -6.239,
+        "vs_native": -0.07600000000000051
+      }
+    },
+    {
+      "slot": 71,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -3.346,
+        "full": -4.344,
+        "change": -0.9980000000000002,
+        "native": -6.396,
+        "vs_native": 2.0519999999999996
+      },
+      "after": {
+        "bare": -4.749,
+        "full": -5.924,
+        "change": -1.1750000000000007,
+        "native": -6.239,
+        "vs_native": 0.3149999999999995
+      }
+    },
+    {
+      "slot": 75,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.644,
+        "full": -4.644,
+        "change": 0.0,
+        "native": -6.332,
+        "vs_native": 1.6879999999999997
+      },
+      "after": {
+        "bare": -5.824,
+        "full": -5.824,
+        "change": 0.0,
+        "native": -6.275,
+        "vs_native": 0.4510000000000005
+      }
+    },
+    {
+      "slot": 79,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.079,
+        "full": -5.079,
+        "change": 0.0,
+        "native": -6.332,
+        "vs_native": 1.2530000000000001
+      },
+      "after": {
+        "bare": -6.388,
+        "full": -6.388,
+        "change": 0.0,
+        "native": -6.275,
+        "vs_native": -0.11299999999999955
+      }
+    },
+    {
+      "slot": 83,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.397,
+        "full": -5.397,
+        "change": 0.0,
+        "native": -6.332,
+        "vs_native": 0.9349999999999996
+      },
+      "after": {
+        "bare": -6.267,
+        "full": -6.267,
+        "change": 0.0,
+        "native": -6.275,
+        "vs_native": 0.008000000000000007
+      }
+    },
+    {
+      "slot": 87,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -2.629,
+        "full": -3.214,
+        "change": -0.585,
+        "native": -3.489,
+        "vs_native": 0.2749999999999999
+      },
+      "after": {
+        "bare": -3.306,
+        "full": -3.847,
+        "change": -0.5409999999999999,
+        "native": -3.622,
+        "vs_native": -0.2250000000000001
+      }
+    },
+    {
+      "slot": 91,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "added": 5,
+      "post_valid": true,
+      "before": {
+        "bare": -2.502,
+        "full": -3.552,
+        "change": -1.0500000000000003,
+        "native": -3.489,
+        "vs_native": -0.06300000000000017
+      },
+      "after": {
+        "bare": -3.41,
+        "full": -3.959,
+        "change": -0.5489999999999999,
+        "native": -3.622,
+        "vs_native": -0.3370000000000002
+      }
+    },
+    {
+      "slot": 95,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "added": 4,
+      "post_valid": true,
+      "before": {
+        "bare": -2.466,
+        "full": -3.333,
+        "change": -0.867,
+        "native": -3.489,
+        "vs_native": 0.1559999999999997
+      },
+      "after": {
+        "bare": -3.495,
+        "full": -3.333,
+        "change": 0.16199999999999992,
+        "native": -3.622,
+        "vs_native": 0.2889999999999997
+      }
+    },
+    {
+      "slot": 99,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -8.406,
+        "full": -8.406,
+        "change": 0.0,
+        "native": -12.724,
+        "vs_native": 4.318
+      },
+      "after": {
+        "bare": -11.249,
+        "full": -11.249,
+        "change": 0.0,
+        "native": -12.7,
+        "vs_native": 1.4509999999999987
+      }
+    },
+    {
+      "slot": 103,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -3.995,
+        "full": -4.805,
+        "change": -0.8099999999999996,
+        "native": -12.724,
+        "vs_native": 7.9190000000000005
+      },
+      "after": {
+        "bare": -11.915,
+        "full": -11.317,
+        "change": 0.597999999999999,
+        "native": -12.7,
+        "vs_native": 1.3829999999999991
+      }
+    },
+    {
+      "slot": 107,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -9.235,
+        "full": -9.573,
+        "change": -0.33800000000000097,
+        "native": -12.724,
+        "vs_native": 3.151
+      },
+      "after": {
+        "bare": -12.133,
+        "full": -12.488,
+        "change": -0.3550000000000004,
+        "native": -12.7,
+        "vs_native": 0.21199999999999974
+      }
+    },
+    {
+      "slot": 111,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.105,
+        "full": -4.463,
+        "change": -0.35799999999999965,
+        "native": -6.368,
+        "vs_native": 1.9050000000000002
+      },
+      "after": {
+        "bare": -5.95,
+        "full": -6.334,
+        "change": -0.38399999999999945,
+        "native": -6.444,
+        "vs_native": 0.11000000000000032
+      }
+    },
+    {
+      "slot": 115,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.824,
+        "full": -5.123,
+        "change": -0.2990000000000004,
+        "native": -6.368,
+        "vs_native": 1.245
+      },
+      "after": {
+        "bare": -6.455,
+        "full": -6.854,
+        "change": -0.399,
+        "native": -6.444,
+        "vs_native": -0.41000000000000014
+      }
+    },
+    {
+      "slot": 119,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -6.296,
+        "full": -6.567,
+        "change": -0.2709999999999999,
+        "native": -6.368,
+        "vs_native": -0.19899999999999984
+      },
+      "after": {
+        "bare": -6.596,
+        "full": -6.881,
+        "change": -0.28500000000000014,
+        "native": -6.444,
+        "vs_native": -0.4370000000000003
+      }
+    },
+    {
+      "slot": 123,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 4,
+      "post_valid": true,
+      "before": {
+        "bare": -4.386,
+        "full": -6.395,
+        "change": -2.0089999999999995,
+        "native": -8.759,
+        "vs_native": 2.3640000000000008
+      },
+      "after": {
+        "bare": -6.634,
+        "full": -8.249,
+        "change": -1.6150000000000002,
+        "native": -8.645,
+        "vs_native": 0.395999999999999
+      }
+    },
+    {
+      "slot": 127,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.511,
+        "full": -6.271,
+        "change": -0.7599999999999998,
+        "native": -8.759,
+        "vs_native": 2.4880000000000004
+      },
+      "after": {
+        "bare": -6.856,
+        "full": -7.574,
+        "change": -0.718,
+        "native": -8.645,
+        "vs_native": 1.0709999999999997
+      }
+    },
+    {
+      "slot": 131,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.112,
+        "full": -4.057,
+        "change": 1.0549999999999997,
+        "native": -8.759,
+        "vs_native": 4.702
+      },
+      "after": {
+        "bare": -5.312,
+        "full": -6.119,
+        "change": -0.8069999999999995,
+        "native": -8.645,
+        "vs_native": 2.526
+      }
+    },
+    {
+      "slot": 135,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -1.927,
+        "full": -2.261,
+        "change": -0.3340000000000001,
+        "native": -11.455,
+        "vs_native": 9.193999999999999
+      },
+      "after": {
+        "bare": -3.314,
+        "full": -3.476,
+        "change": -0.16199999999999992,
+        "native": -11.398,
+        "vs_native": 7.922
+      }
+    },
+    {
+      "slot": 139,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -0.768,
+        "full": 3.706,
+        "change": 4.474,
+        "native": -11.455,
+        "vs_native": 15.161
+      },
+      "after": {
+        "bare": -6.307,
+        "full": -3.196,
+        "change": 3.111,
+        "native": -11.398,
+        "vs_native": 8.202
+      }
+    },
+    {
+      "slot": 143,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -3.047,
+        "full": -0.521,
+        "change": 2.5260000000000002,
+        "native": -11.455,
+        "vs_native": 10.934
+      },
+      "after": {
+        "bare": -8.08,
+        "full": -6.872,
+        "change": 1.2080000000000002,
+        "native": -11.398,
+        "vs_native": 4.526
+      }
+    },
+    {
+      "slot": 151,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": -3.486,
+        "full": -3.486,
+        "change": 0.0,
+        "native": -6.475,
+        "vs_native": 2.9889999999999994
+      },
+      "after": {
+        "bare": -5.274,
+        "full": -5.274,
+        "change": 0.0,
+        "native": -6.566,
+        "vs_native": 1.2919999999999998
+      }
+    },
+    {
+      "slot": 155,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -3.097,
+        "full": -3.19,
+        "change": -0.09299999999999997,
+        "native": -6.475,
+        "vs_native": 3.2849999999999997
+      },
+      "after": {
+        "bare": -6.257,
+        "full": -5.643,
+        "change": 0.6139999999999999,
+        "native": -6.566,
+        "vs_native": 0.923
+      }
+    },
+    {
+      "slot": 159,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": 1.202,
+        "full": 1.149,
+        "change": -0.052999999999999936,
+        "native": -4.46,
+        "vs_native": 5.609
+      },
+      "after": {
+        "bare": -6.517,
+        "full": -7.085,
+        "change": -0.5679999999999996,
+        "native": -4.476,
+        "vs_native": -2.609
+      }
+    },
+    {
+      "slot": 163,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": 5.132,
+        "full": 4.767,
+        "change": -0.3649999999999993,
+        "native": -4.46,
+        "vs_native": 9.227
+      },
+      "after": {
+        "bare": -4.077,
+        "full": -4.642,
+        "change": -0.5650000000000004,
+        "native": -4.476,
+        "vs_native": -0.16600000000000037
+      }
+    },
+    {
+      "slot": 167,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 0.415,
+        "full": 0.415,
+        "change": 0.0,
+        "native": -4.46,
+        "vs_native": 4.875
+      },
+      "after": {
+        "bare": -6.108,
+        "full": -6.108,
+        "change": 0.0,
+        "native": -4.476,
+        "vs_native": -1.6319999999999997
+      }
+    },
+    {
+      "slot": 171,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -1.22,
+        "full": 0.219,
+        "change": 1.439,
+        "native": -11.6,
+        "vs_native": 11.818999999999999
+      },
+      "after": {
+        "bare": -9.01,
+        "full": -2.434,
+        "change": 6.576,
+        "native": -11.529,
+        "vs_native": 9.094999999999999
+      }
+    },
+    {
+      "slot": 175,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.928,
+        "full": -5.605,
+        "change": 0.3229999999999995,
+        "native": -11.6,
+        "vs_native": 5.994999999999999
+      },
+      "after": {
+        "bare": -10.784,
+        "full": -11.404,
+        "change": -0.6199999999999992,
+        "native": -11.529,
+        "vs_native": 0.125
+      }
+    },
+    {
+      "slot": 179,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.427,
+        "full": -5.427,
+        "change": 0.0,
+        "native": -11.6,
+        "vs_native": 6.173
+      },
+      "after": {
+        "bare": -7.561,
+        "full": -7.561,
+        "change": 0.0,
+        "native": -11.529,
+        "vs_native": 3.968
+      }
+    },
+    {
+      "slot": 187,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -1.088,
+        "full": -1.523,
+        "change": -0.43499999999999983,
+        "native": -10.122,
+        "vs_native": 8.599
+      },
+      "after": {
+        "bare": -5.955,
+        "full": -5.84,
+        "change": 0.11500000000000021,
+        "native": -10.046,
+        "vs_native": 4.2059999999999995
+      }
+    },
+    {
+      "slot": 191,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -1.151,
+        "full": -1.369,
+        "change": -0.21799999999999997,
+        "native": -10.122,
+        "vs_native": 8.753
+      },
+      "after": {
+        "bare": -5.378,
+        "full": -1.749,
+        "change": 3.629,
+        "native": -10.046,
+        "vs_native": 8.296999999999999
+      }
+    },
+    {
+      "slot": 195,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -7.351,
+        "full": -7.659,
+        "change": -0.30799999999999983,
+        "native": -11.077,
+        "vs_native": 3.418
+      },
+      "after": {
+        "bare": -9.043,
+        "full": -7.897,
+        "change": 1.145999999999999,
+        "native": -10.938,
+        "vs_native": 3.0410000000000004
+      }
+    },
+    {
+      "slot": 199,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -8.881,
+        "full": -9.116,
+        "change": -0.23499999999999943,
+        "native": -11.077,
+        "vs_native": 1.9610000000000003
+      },
+      "after": {
+        "bare": -10.29,
+        "full": -10.521,
+        "change": -0.23100000000000165,
+        "native": -10.938,
+        "vs_native": 0.4169999999999998
+      }
+    },
+    {
+      "slot": 203,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -10.525,
+        "full": -10.769,
+        "change": -0.24399999999999977,
+        "native": -11.077,
+        "vs_native": 0.30799999999999983
+      },
+      "after": {
+        "bare": -10.689,
+        "full": -10.902,
+        "change": -0.2129999999999992,
+        "native": -10.938,
+        "vs_native": 0.036000000000001364
+      }
+    },
+    {
+      "slot": 207,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -6.314,
+        "full": -7.233,
+        "change": -0.9189999999999996,
+        "native": -7.63,
+        "vs_native": 0.39700000000000024
+      },
+      "after": {
+        "bare": -7.475,
+        "full": -8.007,
+        "change": -0.532,
+        "native": -8.879,
+        "vs_native": 0.8719999999999999
+      }
+    },
+    {
+      "slot": 211,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -3.992,
+        "full": -4.948,
+        "change": -0.9560000000000004,
+        "native": -7.63,
+        "vs_native": 2.6819999999999995
+      },
+      "after": {
+        "bare": -7.457,
+        "full": -9.085,
+        "change": -1.628000000000001,
+        "native": -8.879,
+        "vs_native": -0.2060000000000013
+      }
+    },
+    {
+      "slot": 215,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "added": 4,
+      "post_valid": true,
+      "before": {
+        "bare": -5.523,
+        "full": -5.9,
+        "change": -0.37700000000000067,
+        "native": -7.63,
+        "vs_native": 1.7299999999999995
+      },
+      "after": {
+        "bare": -7.647,
+        "full": -7.909,
+        "change": -0.26199999999999957,
+        "native": -8.879,
+        "vs_native": 0.9699999999999998
+      }
+    },
+    {
+      "slot": 219,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": 0.655,
+        "full": 0.772,
+        "change": 0.11699999999999999,
+        "native": -7.447,
+        "vs_native": 8.219
+      },
+      "after": {
+        "bare": -2.875,
+        "full": -2.721,
+        "change": 0.15399999999999991,
+        "native": -7.29,
+        "vs_native": 4.569
+      }
+    },
+    {
+      "slot": 223,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 7.813,
+        "full": 7.813,
+        "change": 0.0,
+        "native": -7.447,
+        "vs_native": 15.26
+      },
+      "after": {
+        "bare": 0.236,
+        "full": 0.236,
+        "change": 0.0,
+        "native": -7.29,
+        "vs_native": 7.526
+      }
+    },
+    {
+      "slot": 227,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -0.262,
+        "full": 0.107,
+        "change": 0.369,
+        "native": -7.447,
+        "vs_native": 7.554
+      },
+      "after": {
+        "bare": -2.665,
+        "full": -1.059,
+        "change": 1.606,
+        "native": -7.29,
+        "vs_native": 6.231
+      }
+    },
+    {
+      "slot": 231,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -9.336,
+        "full": -9.342,
+        "change": -0.006000000000000227,
+        "native": -11.319,
+        "vs_native": 1.9770000000000003
+      },
+      "after": {
+        "bare": -9.842,
+        "full": -9.74,
+        "change": 0.10200000000000031,
+        "native": -11.237,
+        "vs_native": 1.4969999999999999
+      }
+    },
+    {
+      "slot": 235,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 4,
+      "post_valid": true,
+      "before": {
+        "bare": -8.687,
+        "full": -9.849,
+        "change": -1.1620000000000008,
+        "native": -11.319,
+        "vs_native": 1.4700000000000006
+      },
+      "after": {
+        "bare": -9.488,
+        "full": -9.183,
+        "change": 0.3049999999999997,
+        "native": -11.237,
+        "vs_native": 2.0540000000000003
+      }
+    },
+    {
+      "slot": 239,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -9.722,
+        "full": -10.329,
+        "change": -0.6070000000000011,
+        "native": -11.319,
+        "vs_native": 0.9900000000000002
+      },
+      "after": {
+        "bare": -10.139,
+        "full": -10.738,
+        "change": -0.5990000000000002,
+        "native": -11.237,
+        "vs_native": 0.49900000000000055
+      }
+    },
+    {
+      "slot": 243,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 3.285,
+        "full": 3.285,
+        "change": 0.0,
+        "native": -7.929,
+        "vs_native": 11.214
+      },
+      "after": {
+        "bare": -1.585,
+        "full": -1.585,
+        "change": 0.0,
+        "native": -7.872,
+        "vs_native": 6.287
+      }
+    },
+    {
+      "slot": 247,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": 2.443,
+        "full": 2.443,
+        "change": 0.0,
+        "native": -7.929,
+        "vs_native": 10.372
+      },
+      "after": {
+        "bare": -1.939,
+        "full": -1.939,
+        "change": 0.0,
+        "native": -7.872,
+        "vs_native": 5.933
+      }
+    },
+    {
+      "slot": 251,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": 4.558,
+        "full": 4.558,
+        "change": 0.0,
+        "native": -7.929,
+        "vs_native": 12.487
+      },
+      "after": {
+        "bare": -6.022,
+        "full": -6.022,
+        "change": 0.0,
+        "native": -7.872,
+        "vs_native": 1.8499999999999996
+      }
+    },
+    {
+      "slot": 255,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -0.242,
+        "full": -0.333,
+        "change": -0.09100000000000003,
+        "native": -7.229,
+        "vs_native": 6.896
+      },
+      "after": {
+        "bare": -5.179,
+        "full": -6.577,
+        "change": -1.3979999999999997,
+        "native": -7.163,
+        "vs_native": 0.5860000000000003
+      }
+    },
+    {
+      "slot": 263,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.635,
+        "full": -4.653,
+        "change": -0.017999999999999794,
+        "native": -7.229,
+        "vs_native": 2.5760000000000005
+      },
+      "after": {
+        "bare": -6.809,
+        "full": -6.817,
+        "change": -0.008000000000000007,
+        "native": -7.163,
+        "vs_native": 0.3460000000000001
+      }
+    },
+    {
+      "slot": 267,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -0.359,
+        "full": -0.359,
+        "change": 0.0,
+        "native": -7.276,
+        "vs_native": 6.917
+      },
+      "after": {
+        "bare": -6.727,
+        "full": -6.727,
+        "change": 0.0,
+        "native": -7.348,
+        "vs_native": 0.6209999999999996
+      }
+    },
+    {
+      "slot": 271,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.879,
+        "full": -5.879,
+        "change": 0.0,
+        "native": -7.276,
+        "vs_native": 1.3970000000000002
+      },
+      "after": {
+        "bare": -7.366,
+        "full": -7.366,
+        "change": 0.0,
+        "native": -7.348,
+        "vs_native": -0.017999999999999794
+      }
+    },
+    {
+      "slot": 279,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.242,
+        "full": -4.478,
+        "change": -0.23599999999999977,
+        "native": -6.935,
+        "vs_native": 2.457
+      },
+      "after": {
+        "bare": -5.877,
+        "full": -5.938,
+        "change": -0.06099999999999994,
+        "native": -7.108,
+        "vs_native": 1.17
+      }
+    },
+    {
+      "slot": 283,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.198,
+        "full": -2.198,
+        "change": 0.0,
+        "native": -6.935,
+        "vs_native": 4.737
+      },
+      "after": {
+        "bare": -5.567,
+        "full": -5.567,
+        "change": 0.0,
+        "native": -7.108,
+        "vs_native": 1.5409999999999995
+      }
+    },
+    {
+      "slot": 287,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -2.357,
+        "full": -2.492,
+        "change": -0.1349999999999998,
+        "native": -6.935,
+        "vs_native": 4.443
+      },
+      "after": {
+        "bare": -5.605,
+        "full": -5.704,
+        "change": -0.09899999999999931,
+        "native": -7.108,
+        "vs_native": 1.404
+      }
+    },
+    {
+      "slot": 299,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.409,
+        "full": -6.409,
+        "change": 0.0,
+        "native": -7.756,
+        "vs_native": 1.3470000000000004
+      },
+      "after": {
+        "bare": -6.767,
+        "full": -6.767,
+        "change": 0.0,
+        "native": -7.67,
+        "vs_native": 0.9029999999999996
+      }
+    },
+    {
+      "slot": 303,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.407,
+        "full": -5.524,
+        "change": -0.11699999999999999,
+        "native": -8.143,
+        "vs_native": 2.6190000000000007
+      },
+      "after": {
+        "bare": -6.947,
+        "full": -6.266,
+        "change": 0.681,
+        "native": -8.049,
+        "vs_native": 1.7829999999999995
+      }
+    },
+    {
+      "slot": 307,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -1.868,
+        "full": -1.868,
+        "change": 0.0,
+        "native": -8.143,
+        "vs_native": 6.275
+      },
+      "after": {
+        "bare": -7.228,
+        "full": -7.228,
+        "change": 0.0,
+        "native": -8.049,
+        "vs_native": 0.8209999999999997
+      }
+    },
+    {
+      "slot": 311,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.526,
+        "full": -4.619,
+        "change": -0.09299999999999997,
+        "native": -8.143,
+        "vs_native": 3.524000000000001
+      },
+      "after": {
+        "bare": -7.536,
+        "full": -7.578,
+        "change": -0.0420000000000007,
+        "native": -8.049,
+        "vs_native": 0.4709999999999992
+      }
+    },
+    {
+      "slot": 315,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": -5.126,
+        "full": -5.126,
+        "change": 0.0,
+        "native": -10.313,
+        "vs_native": 5.187
+      },
+      "after": {
+        "bare": -7.402,
+        "full": -7.402,
+        "change": 0.0,
+        "native": -10.308,
+        "vs_native": 2.9059999999999997
+      }
+    },
+    {
+      "slot": 319,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "added": 2,
+      "post_valid": false,
+      "before": {
+        "bare": -7.15,
+        "full": -7.521,
+        "change": -0.37099999999999955,
+        "native": -10.313,
+        "vs_native": 2.7920000000000007
+      },
+      "after": {
+        "bare": -8.398,
+        "full": -8.613,
+        "change": -0.21499999999999986,
+        "native": -10.308,
+        "vs_native": 1.6950000000000003
+      }
+    },
+    {
+      "slot": 327,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": -5.308,
+        "full": -5.308,
+        "change": 0.0,
+        "native": -8.012,
+        "vs_native": 2.7040000000000006
+      },
+      "after": {
+        "bare": -7.156,
+        "full": -7.156,
+        "change": 0.0,
+        "native": -8.038,
+        "vs_native": 0.8820000000000006
+      }
+    },
+    {
+      "slot": 331,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": -5.191,
+        "full": -5.191,
+        "change": 0.0,
+        "native": -8.012,
+        "vs_native": 2.8210000000000006
+      },
+      "after": {
+        "bare": -6.561,
+        "full": -6.561,
+        "change": 0.0,
+        "native": -8.038,
+        "vs_native": 1.4770000000000003
+      }
+    },
+    {
+      "slot": 335,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": -5.208,
+        "full": -5.208,
+        "change": 0.0,
+        "native": -8.012,
+        "vs_native": 2.8040000000000003
+      },
+      "after": {
+        "bare": -6.187,
+        "full": -6.187,
+        "change": 0.0,
+        "native": -8.038,
+        "vs_native": 1.851
+      }
+    },
+    {
+      "slot": 339,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.902,
+        "full": -4.902,
+        "change": 0.0,
+        "native": -8.42,
+        "vs_native": 3.518
+      },
+      "after": {
+        "bare": -6.433,
+        "full": -6.433,
+        "change": 0.0,
+        "native": -8.342,
+        "vs_native": 1.9090000000000007
+      }
+    },
+    {
+      "slot": 343,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.9,
+        "full": -4.429,
+        "change": 0.4710000000000001,
+        "native": -8.42,
+        "vs_native": 3.9909999999999997
+      },
+      "after": {
+        "bare": -7.516,
+        "full": -6.261,
+        "change": 1.255,
+        "native": -8.342,
+        "vs_native": 2.0810000000000004
+      }
+    },
+    {
+      "slot": 347,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -6.668,
+        "full": -7.238,
+        "change": -0.5700000000000003,
+        "native": -8.42,
+        "vs_native": 1.1819999999999995
+      },
+      "after": {
+        "bare": -7.49,
+        "full": -8.325,
+        "change": -0.8349999999999991,
+        "native": -8.342,
+        "vs_native": 0.017000000000001236
+      }
+    }
+  ],
+  "Proposer-Real": [
+    {
+      "slot": 4,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.025,
+        "full": -4.289,
+        "change": -0.26399999999999935,
+        "native": -6.125,
+        "vs_native": 1.8360000000000003
+      },
+      "after": {
+        "bare": -4.525,
+        "full": -4.924,
+        "change": -0.399,
+        "native": -6.022,
+        "vs_native": 1.0979999999999999
+      }
+    },
+    {
+      "slot": 8,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.512,
+        "full": -5.512,
+        "change": 0.0,
+        "native": -6.125,
+        "vs_native": 0.6130000000000004
+      },
+      "after": {
+        "bare": -5.616,
+        "full": -5.616,
+        "change": 0.0,
+        "native": -6.022,
+        "vs_native": 0.4060000000000006
+      }
+    },
+    {
+      "slot": 12,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.925,
+        "full": -5.545,
+        "change": -0.6200000000000001,
+        "native": -5.998,
+        "vs_native": 0.4530000000000003
+      },
+      "after": {
+        "bare": -5.211,
+        "full": -5.795,
+        "change": -0.5839999999999996,
+        "native": -6.224,
+        "vs_native": 0.42900000000000027
+      }
+    },
+    {
+      "slot": 16,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -1.998,
+        "full": -2.219,
+        "change": -0.22099999999999986,
+        "native": -5.998,
+        "vs_native": 3.7790000000000004
+      },
+      "after": {
+        "bare": -4.419,
+        "full": -4.355,
+        "change": 0.06399999999999917,
+        "native": -6.224,
+        "vs_native": 1.8689999999999998
+      }
+    },
+    {
+      "slot": 20,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -6.141,
+        "full": -6.236,
+        "change": -0.09499999999999975,
+        "native": -5.998,
+        "vs_native": -0.23799999999999955
+      },
+      "after": {
+        "bare": -5.891,
+        "full": -6.063,
+        "change": -0.1719999999999997,
+        "native": -6.224,
+        "vs_native": 0.16100000000000048
+      }
+    },
+    {
+      "slot": 24,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.181,
+        "full": -2.181,
+        "change": 0.0,
+        "native": -7.602,
+        "vs_native": 5.421
+      },
+      "after": {
+        "bare": -5.232,
+        "full": -5.232,
+        "change": 0.0,
+        "native": -7.517,
+        "vs_native": 2.285
+      }
+    },
+    {
+      "slot": 28,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.112,
+        "full": -3.354,
+        "change": 0.758,
+        "native": -7.602,
+        "vs_native": 4.248
+      },
+      "after": {
+        "bare": -5.712,
+        "full": -4.451,
+        "change": 1.2610000000000001,
+        "native": -7.517,
+        "vs_native": 3.0660000000000007
+      }
+    },
+    {
+      "slot": 32,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.975,
+        "full": -4.975,
+        "change": 0.0,
+        "native": -7.602,
+        "vs_native": 2.6270000000000007
+      },
+      "after": {
+        "bare": -5.613,
+        "full": -5.613,
+        "change": 0.0,
+        "native": -7.517,
+        "vs_native": 1.904
+      }
+    },
+    {
+      "slot": 36,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.553,
+        "full": -4.553,
+        "change": 0.0,
+        "native": -6.651,
+        "vs_native": 2.098
+      },
+      "after": {
+        "bare": -5.647,
+        "full": -5.647,
+        "change": 0.0,
+        "native": -6.421,
+        "vs_native": 0.774
+      }
+    },
+    {
+      "slot": 40,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -3.885,
+        "full": -4.199,
+        "change": -0.31400000000000006,
+        "native": -6.651,
+        "vs_native": 2.452
+      },
+      "after": {
+        "bare": -3.987,
+        "full": -5.04,
+        "change": -1.053,
+        "native": -6.421,
+        "vs_native": 1.3810000000000002
+      }
+    },
+    {
+      "slot": 44,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -3.555,
+        "full": -3.992,
+        "change": -0.43699999999999983,
+        "native": -6.651,
+        "vs_native": 2.659
+      },
+      "after": {
+        "bare": -3.943,
+        "full": -4.511,
+        "change": -0.5680000000000001,
+        "native": -6.421,
+        "vs_native": 1.9100000000000001
+      }
+    },
+    {
+      "slot": 48,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.627,
+        "full": -5.109,
+        "change": -0.4820000000000002,
+        "native": -4.629,
+        "vs_native": -0.4800000000000004
+      },
+      "after": {
+        "bare": -4.691,
+        "full": -5.186,
+        "change": -0.4950000000000001,
+        "native": -4.588,
+        "vs_native": -0.5979999999999999
+      }
+    },
+    {
+      "slot": 52,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -0.807,
+        "full": -0.807,
+        "change": 0.0,
+        "native": -4.629,
+        "vs_native": 3.8219999999999996
+      },
+      "after": {
+        "bare": -3.67,
+        "full": -3.67,
+        "change": 0.0,
+        "native": -4.588,
+        "vs_native": 0.9180000000000001
+      }
+    },
+    {
+      "slot": 56,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 2.755,
+        "full": 2.755,
+        "change": 0.0,
+        "native": -4.629,
+        "vs_native": 7.3839999999999995
+      },
+      "after": {
+        "bare": -4.612,
+        "full": -4.612,
+        "change": 0.0,
+        "native": -4.588,
+        "vs_native": -0.02400000000000002
+      }
+    },
+    {
+      "slot": 64,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.541,
+        "full": -4.541,
+        "change": 0.0,
+        "native": -6.396,
+        "vs_native": 1.8549999999999995
+      },
+      "after": {
+        "bare": -5.25,
+        "full": -5.25,
+        "change": 0.0,
+        "native": -6.239,
+        "vs_native": 0.9889999999999999
+      }
+    },
+    {
+      "slot": 68,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -3.999,
+        "full": -3.999,
+        "change": 0.0,
+        "native": -6.396,
+        "vs_native": 2.397
+      },
+      "after": {
+        "bare": -3.999,
+        "full": -3.999,
+        "change": 0.0,
+        "native": -6.239,
+        "vs_native": 2.2399999999999998
+      }
+    },
+    {
+      "slot": 72,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.412,
+        "full": -5.412,
+        "change": 0.0,
+        "native": -6.332,
+        "vs_native": 0.9199999999999999
+      },
+      "after": {
+        "bare": -6.288,
+        "full": -6.288,
+        "change": 0.0,
+        "native": -6.275,
+        "vs_native": -0.0129999999999999
+      }
+    },
+    {
+      "slot": 76,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -3.898,
+        "full": -3.977,
+        "change": -0.07899999999999974,
+        "native": -6.332,
+        "vs_native": 2.355
+      },
+      "after": {
+        "bare": -4.357,
+        "full": -4.75,
+        "change": -0.3929999999999998,
+        "native": -6.275,
+        "vs_native": 1.5250000000000004
+      }
+    },
+    {
+      "slot": 80,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -0.323,
+        "full": -0.555,
+        "change": -0.23200000000000004,
+        "native": -6.332,
+        "vs_native": 5.777
+      },
+      "after": {
+        "bare": -6.697,
+        "full": -6.768,
+        "change": -0.07099999999999973,
+        "native": -6.275,
+        "vs_native": -0.49299999999999944
+      }
+    },
+    {
+      "slot": 84,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -0.055,
+        "full": -0.055,
+        "change": 0.0,
+        "native": -3.489,
+        "vs_native": 3.4339999999999997
+      },
+      "after": {
+        "bare": -3.94,
+        "full": -3.94,
+        "change": 0.0,
+        "native": -3.622,
+        "vs_native": -0.31800000000000006
+      }
+    },
+    {
+      "slot": 88,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -0.85,
+        "full": -1.758,
+        "change": -0.908,
+        "native": -3.489,
+        "vs_native": 1.7309999999999999
+      },
+      "after": {
+        "bare": -2.834,
+        "full": -3.403,
+        "change": -0.569,
+        "native": -3.622,
+        "vs_native": 0.21899999999999986
+      }
+    },
+    {
+      "slot": 92,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.275,
+        "full": -2.275,
+        "change": 0.0,
+        "native": -3.489,
+        "vs_native": 1.214
+      },
+      "after": {
+        "bare": -4.398,
+        "full": -4.398,
+        "change": 0.0,
+        "native": -3.622,
+        "vs_native": -0.7759999999999998
+      }
+    },
+    {
+      "slot": 96,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -7.273,
+        "full": -7.818,
+        "change": -0.5449999999999999,
+        "native": -12.724,
+        "vs_native": 4.906000000000001
+      },
+      "after": {
+        "bare": -7.468,
+        "full": -8.479,
+        "change": -1.0109999999999992,
+        "native": -12.7,
+        "vs_native": 4.221
+      }
+    },
+    {
+      "slot": 100,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -7.128,
+        "full": -7.128,
+        "change": 0.0,
+        "native": -12.724,
+        "vs_native": 5.596
+      },
+      "after": {
+        "bare": -7.376,
+        "full": -7.376,
+        "change": 0.0,
+        "native": -12.7,
+        "vs_native": 5.323999999999999
+      }
+    },
+    {
+      "slot": 104,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": -7.409,
+        "full": -7.409,
+        "change": 0.0,
+        "native": -12.724,
+        "vs_native": 5.315
+      },
+      "after": {
+        "bare": -11.154,
+        "full": -11.154,
+        "change": 0.0,
+        "native": -12.7,
+        "vs_native": 1.5459999999999994
+      }
+    },
+    {
+      "slot": 108,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.562,
+        "full": -6.562,
+        "change": 0.0,
+        "native": -6.368,
+        "vs_native": -0.19399999999999995
+      },
+      "after": {
+        "bare": -6.752,
+        "full": -6.752,
+        "change": 0.0,
+        "native": -6.444,
+        "vs_native": -0.30799999999999983
+      }
+    },
+    {
+      "slot": 112,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.057,
+        "full": -4.057,
+        "change": 0.0,
+        "native": -6.368,
+        "vs_native": 2.311
+      },
+      "after": {
+        "bare": -6.456,
+        "full": -6.456,
+        "change": 0.0,
+        "native": -6.444,
+        "vs_native": -0.012000000000000455
+      }
+    },
+    {
+      "slot": 116,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.771,
+        "full": -6.771,
+        "change": 0.0,
+        "native": -6.368,
+        "vs_native": -0.4029999999999996
+      },
+      "after": {
+        "bare": -7.61,
+        "full": -7.61,
+        "change": 0.0,
+        "native": -6.444,
+        "vs_native": -1.1660000000000004
+      }
+    },
+    {
+      "slot": 120,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -5.399,
+        "full": -5.504,
+        "change": -0.10499999999999954,
+        "native": -8.759,
+        "vs_native": 3.255000000000001
+      },
+      "after": {
+        "bare": -8.937,
+        "full": -9.451,
+        "change": -0.5140000000000011,
+        "native": -8.645,
+        "vs_native": -0.8060000000000009
+      }
+    },
+    {
+      "slot": 124,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.51,
+        "full": -6.51,
+        "change": 0.0,
+        "native": -8.759,
+        "vs_native": 2.2490000000000006
+      },
+      "after": {
+        "bare": -7.287,
+        "full": -7.287,
+        "change": 0.0,
+        "native": -8.645,
+        "vs_native": 1.3579999999999997
+      }
+    },
+    {
+      "slot": 128,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -4.146,
+        "full": -4.146,
+        "change": 0.0,
+        "native": -8.759,
+        "vs_native": 4.613
+      },
+      "after": {
+        "bare": -7.063,
+        "full": -7.063,
+        "change": 0.0,
+        "native": -8.645,
+        "vs_native": 1.5819999999999999
+      }
+    },
+    {
+      "slot": 132,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -3.686,
+        "full": -4.106,
+        "change": -0.41999999999999993,
+        "native": -11.455,
+        "vs_native": 7.349
+      },
+      "after": {
+        "bare": -6.706,
+        "full": -7.041,
+        "change": -0.33499999999999996,
+        "native": -11.398,
+        "vs_native": 4.356999999999999
+      }
+    },
+    {
+      "slot": 136,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -3.167,
+        "full": -3.46,
+        "change": -0.29300000000000015,
+        "native": -11.455,
+        "vs_native": 7.995
+      },
+      "after": {
+        "bare": -4.997,
+        "full": -5.702,
+        "change": -0.7050000000000001,
+        "native": -11.398,
+        "vs_native": 5.696
+      }
+    },
+    {
+      "slot": 140,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": 4.064,
+        "full": 3.724,
+        "change": -0.33999999999999986,
+        "native": -11.455,
+        "vs_native": 15.179
+      },
+      "after": {
+        "bare": -0.494,
+        "full": -0.407,
+        "change": 0.08700000000000002,
+        "native": -11.398,
+        "vs_native": 10.991
+      }
+    },
+    {
+      "slot": 144,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": -0.692,
+        "full": -0.692,
+        "change": 0.0,
+        "native": -6.475,
+        "vs_native": 5.7829999999999995
+      },
+      "after": {
+        "bare": -4.008,
+        "full": -4.008,
+        "change": 0.0,
+        "native": -6.566,
+        "vs_native": 2.558
+      }
+    },
+    {
+      "slot": 148,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": -3.948,
+        "full": -4.324,
+        "change": -0.3759999999999999,
+        "native": -6.475,
+        "vs_native": 2.151
+      },
+      "after": {
+        "bare": -4.572,
+        "full": -4.937,
+        "change": -0.3650000000000002,
+        "native": -6.566,
+        "vs_native": 1.6289999999999996
+      }
+    },
+    {
+      "slot": 152,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.468,
+        "full": -4.732,
+        "change": -0.26400000000000023,
+        "native": -6.475,
+        "vs_native": 1.7429999999999994
+      },
+      "after": {
+        "bare": -4.904,
+        "full": -5.223,
+        "change": -0.31899999999999995,
+        "native": -6.566,
+        "vs_native": 1.343
+      }
+    },
+    {
+      "slot": 156,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -2.95,
+        "full": -2.111,
+        "change": 0.839,
+        "native": -4.46,
+        "vs_native": 2.3489999999999998
+      },
+      "after": {
+        "bare": -3.615,
+        "full": -3.649,
+        "change": -0.03399999999999981,
+        "native": -4.476,
+        "vs_native": 0.827
+      }
+    },
+    {
+      "slot": 160,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -1.741,
+        "full": -1.741,
+        "change": 0.0,
+        "native": -4.46,
+        "vs_native": 2.719
+      },
+      "after": {
+        "bare": -5.999,
+        "full": -5.999,
+        "change": 0.0,
+        "native": -4.476,
+        "vs_native": -1.5229999999999997
+      }
+    },
+    {
+      "slot": 164,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -4.088,
+        "full": -4.296,
+        "change": -0.20800000000000018,
+        "native": -4.46,
+        "vs_native": 0.1639999999999997
+      },
+      "after": {
+        "bare": -6.274,
+        "full": -6.826,
+        "change": -0.5519999999999996,
+        "native": -4.476,
+        "vs_native": -2.3499999999999996
+      }
+    },
+    {
+      "slot": 168,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -6.41,
+        "full": -6.933,
+        "change": -0.5229999999999997,
+        "native": -11.6,
+        "vs_native": 4.667
+      },
+      "after": {
+        "bare": -7.426,
+        "full": -7.829,
+        "change": -0.4029999999999996,
+        "native": -11.529,
+        "vs_native": 3.7
+      }
+    },
+    {
+      "slot": 172,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -6.379,
+        "full": -7.295,
+        "change": -0.9160000000000004,
+        "native": -11.6,
+        "vs_native": 4.305
+      },
+      "after": {
+        "bare": -7.741,
+        "full": -8.758,
+        "change": -1.0169999999999995,
+        "native": -11.529,
+        "vs_native": 2.771000000000001
+      }
+    },
+    {
+      "slot": 176,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": -7.604,
+        "full": -7.393,
+        "change": 0.2110000000000003,
+        "native": -11.6,
+        "vs_native": 4.207
+      },
+      "after": {
+        "bare": -8.431,
+        "full": -8.986,
+        "change": -0.5550000000000015,
+        "native": -11.529,
+        "vs_native": 2.5429999999999993
+      }
+    },
+    {
+      "slot": 188,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.712,
+        "full": -6.712,
+        "change": 0.0,
+        "native": -10.122,
+        "vs_native": 3.41
+      },
+      "after": {
+        "bare": -7.86,
+        "full": -7.86,
+        "change": 0.0,
+        "native": -10.046,
+        "vs_native": 2.185999999999999
+      }
+    },
+    {
+      "slot": 192,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -8.136,
+        "full": -8.428,
+        "change": -0.2920000000000016,
+        "native": -11.077,
+        "vs_native": 2.648999999999999
+      },
+      "after": {
+        "bare": -10.005,
+        "full": -10.31,
+        "change": -0.3049999999999997,
+        "native": -10.938,
+        "vs_native": 0.6280000000000001
+      }
+    },
+    {
+      "slot": 196,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -5.603,
+        "full": -4.069,
+        "change": 1.5339999999999998,
+        "native": -11.077,
+        "vs_native": 7.008
+      },
+      "after": {
+        "bare": -8.655,
+        "full": -6.514,
+        "change": 2.140999999999999,
+        "native": -10.938,
+        "vs_native": 4.424
+      }
+    },
+    {
+      "slot": 200,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.59,
+        "full": -5.978,
+        "change": -0.3879999999999999,
+        "native": -11.077,
+        "vs_native": 5.099
+      },
+      "after": {
+        "bare": -6.863,
+        "full": -7.802,
+        "change": -0.9389999999999992,
+        "native": -10.938,
+        "vs_native": 3.136000000000001
+      }
+    },
+    {
+      "slot": 204,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -3.825,
+        "full": -4.218,
+        "change": -0.3929999999999998,
+        "native": -7.63,
+        "vs_native": 3.412
+      },
+      "after": {
+        "bare": -6.08,
+        "full": -6.691,
+        "change": -0.6109999999999998,
+        "native": -8.879,
+        "vs_native": 2.1879999999999997
+      }
+    },
+    {
+      "slot": 208,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -2.264,
+        "full": -1.758,
+        "change": 0.5059999999999998,
+        "native": -7.63,
+        "vs_native": 5.872
+      },
+      "after": {
+        "bare": -5.363,
+        "full": -5.807,
+        "change": -0.44399999999999995,
+        "native": -8.879,
+        "vs_native": 3.071999999999999
+      }
+    },
+    {
+      "slot": 212,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -2.515,
+        "full": -2.356,
+        "change": 0.15900000000000025,
+        "native": -7.63,
+        "vs_native": 5.274
+      },
+      "after": {
+        "bare": -7.695,
+        "full": -7.315,
+        "change": 0.3799999999999999,
+        "native": -8.879,
+        "vs_native": 1.5639999999999992
+      }
+    },
+    {
+      "slot": 216,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 0.429,
+        "full": 0.429,
+        "change": 0.0,
+        "native": -7.447,
+        "vs_native": 7.876
+      },
+      "after": {
+        "bare": -1.619,
+        "full": -1.619,
+        "change": 0.0,
+        "native": -7.29,
+        "vs_native": 5.671
+      }
+    },
+    {
+      "slot": 220,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 3,
+      "post_valid": true,
+      "before": {
+        "bare": 0.915,
+        "full": 4.088,
+        "change": 3.173,
+        "native": -7.447,
+        "vs_native": 11.535
+      },
+      "after": {
+        "bare": -2.18,
+        "full": 0.785,
+        "change": 2.9650000000000003,
+        "native": -7.29,
+        "vs_native": 8.075
+      }
+    },
+    {
+      "slot": 224,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "added": 2,
+      "post_valid": false,
+      "before": {
+        "bare": -0.73,
+        "full": 0.583,
+        "change": 1.313,
+        "native": -7.447,
+        "vs_native": 8.03
+      },
+      "after": {
+        "bare": -4.517,
+        "full": -2.579,
+        "change": 1.9380000000000002,
+        "native": -7.29,
+        "vs_native": 4.711
+      }
+    },
+    {
+      "slot": 228,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 4,
+      "post_valid": true,
+      "before": {
+        "bare": -9.578,
+        "full": -4.51,
+        "change": 5.068,
+        "native": -11.319,
+        "vs_native": 6.809000000000001
+      },
+      "after": {
+        "bare": -11.192,
+        "full": -6.049,
+        "change": 5.143,
+        "native": -11.237,
+        "vs_native": 5.188
+      }
+    },
+    {
+      "slot": 232,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.084,
+        "full": -6.084,
+        "change": 0.0,
+        "native": -11.319,
+        "vs_native": 5.235000000000001
+      },
+      "after": {
+        "bare": -8.395,
+        "full": -8.395,
+        "change": 0.0,
+        "native": -11.237,
+        "vs_native": 2.8420000000000005
+      }
+    },
+    {
+      "slot": 236,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -6.657,
+        "full": -7.056,
+        "change": -0.399,
+        "native": -11.319,
+        "vs_native": 4.263000000000001
+      },
+      "after": {
+        "bare": -10.3,
+        "full": -10.935,
+        "change": -0.6349999999999998,
+        "native": -11.237,
+        "vs_native": 0.3019999999999996
+      }
+    },
+    {
+      "slot": 240,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -5.802,
+        "full": -5.802,
+        "change": 0.0,
+        "native": -7.929,
+        "vs_native": 2.1270000000000007
+      },
+      "after": {
+        "bare": -7.253,
+        "full": -7.253,
+        "change": 0.0,
+        "native": -7.872,
+        "vs_native": 0.6189999999999998
+      }
+    },
+    {
+      "slot": 244,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -8.541,
+        "full": -8.778,
+        "change": -0.2370000000000001,
+        "native": -7.929,
+        "vs_native": -0.8490000000000002
+      },
+      "after": {
+        "bare": -8.953,
+        "full": -9.15,
+        "change": -0.19700000000000095,
+        "native": -7.872,
+        "vs_native": -1.2780000000000005
+      }
+    },
+    {
+      "slot": 248,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -6.152,
+        "full": -6.326,
+        "change": -0.1739999999999995,
+        "native": -7.929,
+        "vs_native": 1.6030000000000006
+      },
+      "after": {
+        "bare": -6.569,
+        "full": -7.157,
+        "change": -0.5880000000000001,
+        "native": -7.872,
+        "vs_native": 0.7149999999999999
+      }
+    },
+    {
+      "slot": 252,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": 1.868,
+        "full": 1.868,
+        "change": 0.0,
+        "native": -7.229,
+        "vs_native": 9.097
+      },
+      "after": {
+        "bare": -6.113,
+        "full": -6.113,
+        "change": 0.0,
+        "native": -7.163,
+        "vs_native": 1.0499999999999998
+      }
+    },
+    {
+      "slot": 260,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "added": 0,
+      "post_valid": false,
+      "before": {
+        "bare": 1.754,
+        "full": 1.754,
+        "change": 0.0,
+        "native": -7.229,
+        "vs_native": 8.983
+      },
+      "after": {
+        "bare": -1.857,
+        "full": -1.857,
+        "change": 0.0,
+        "native": -7.163,
+        "vs_native": 5.306
+      }
+    },
+    {
+      "slot": 276,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": 0.193,
+        "full": 3.218,
+        "change": 3.025,
+        "native": -6.935,
+        "vs_native": 10.152999999999999
+      },
+      "after": {
+        "bare": -6.345,
+        "full": -4.746,
+        "change": 1.5989999999999993,
+        "native": -7.108,
+        "vs_native": 2.361999999999999
+      }
+    },
+    {
+      "slot": 280,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": 1.864,
+        "full": 1.745,
+        "change": -0.119,
+        "native": -6.935,
+        "vs_native": 8.68
+      },
+      "after": {
+        "bare": -6.066,
+        "full": -2.282,
+        "change": 3.784,
+        "native": -7.108,
+        "vs_native": 4.826
+      }
+    },
+    {
+      "slot": 284,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": 1.118,
+        "full": 1.129,
+        "change": 0.010999999999999899,
+        "native": -6.935,
+        "vs_native": 8.064
+      },
+      "after": {
+        "bare": -5.967,
+        "full": -1.063,
+        "change": 4.904,
+        "native": -7.108,
+        "vs_native": 6.045
+      }
+    },
+    {
+      "slot": 288,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": 3.397,
+        "full": 3.159,
+        "change": -0.238,
+        "native": -7.756,
+        "vs_native": 10.915
+      },
+      "after": {
+        "bare": -5.496,
+        "full": -5.786,
+        "change": -0.28999999999999915,
+        "native": -7.67,
+        "vs_native": 1.8840000000000003
+      }
+    },
+    {
+      "slot": 292,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "added": 1,
+      "post_valid": false,
+      "before": {
+        "bare": 2.195,
+        "full": 2.027,
+        "change": -0.1679999999999997,
+        "native": -7.756,
+        "vs_native": 9.783000000000001
+      },
+      "after": {
+        "bare": -6.567,
+        "full": -2.127,
+        "change": 4.44,
+        "native": -7.67,
+        "vs_native": 5.543
+      }
+    },
+    {
+      "slot": 300,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -9.212,
+        "full": -9.761,
+        "change": -0.5489999999999995,
+        "native": -8.143,
+        "vs_native": -1.6179999999999986
+      },
+      "after": {
+        "bare": -10.793,
+        "full": -11.318,
+        "change": -0.5250000000000004,
+        "native": -8.049,
+        "vs_native": -3.269
+      }
+    },
+    {
+      "slot": 304,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -4.428,
+        "full": -5.003,
+        "change": -0.5750000000000002,
+        "native": -8.143,
+        "vs_native": 3.1400000000000006
+      },
+      "after": {
+        "bare": -11.377,
+        "full": -10.406,
+        "change": 0.9710000000000001,
+        "native": -8.049,
+        "vs_native": -2.357000000000001
+      }
+    },
+    {
+      "slot": 308,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -5.895,
+        "full": -6.538,
+        "change": -0.6430000000000007,
+        "native": -8.143,
+        "vs_native": 1.6050000000000004
+      },
+      "after": {
+        "bare": -9.764,
+        "full": -10.039,
+        "change": -0.27500000000000036,
+        "native": -8.049,
+        "vs_native": -1.9900000000000002
+      }
+    },
+    {
+      "slot": 312,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -2.416,
+        "full": -2.416,
+        "change": 0.0,
+        "native": -10.313,
+        "vs_native": 7.897
+      },
+      "after": {
+        "bare": -7.325,
+        "full": -7.325,
+        "change": 0.0,
+        "native": -10.308,
+        "vs_native": 2.9829999999999997
+      }
+    },
+    {
+      "slot": 320,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "added": 3,
+      "post_valid": false,
+      "before": {
+        "bare": -2.793,
+        "full": -3.583,
+        "change": -0.79,
+        "native": -10.313,
+        "vs_native": 6.73
+      },
+      "after": {
+        "bare": -3.814,
+        "full": -5.248,
+        "change": -1.4340000000000002,
+        "native": -10.308,
+        "vs_native": 5.06
+      }
+    },
+    {
+      "slot": 324,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": 1.87,
+        "full": 1.414,
+        "change": -0.4560000000000002,
+        "native": -8.012,
+        "vs_native": 9.426
+      },
+      "after": {
+        "bare": -6.442,
+        "full": -6.484,
+        "change": -0.041999999999999815,
+        "native": -8.038,
+        "vs_native": 1.5540000000000003
+      }
+    },
+    {
+      "slot": 336,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 0,
+      "post_valid": true,
+      "before": {
+        "bare": -6.027,
+        "full": -6.027,
+        "change": 0.0,
+        "native": -8.42,
+        "vs_native": 2.393
+      },
+      "after": {
+        "bare": -7.769,
+        "full": -7.769,
+        "change": 0.0,
+        "native": -8.342,
+        "vs_native": 0.5730000000000004
+      }
+    },
+    {
+      "slot": 344,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": -1.315,
+        "full": -1.742,
+        "change": -0.42700000000000005,
+        "native": -8.42,
+        "vs_native": 6.678
+      },
+      "after": {
+        "bare": -4.652,
+        "full": -5.795,
+        "change": -1.1429999999999998,
+        "native": -8.342,
+        "vs_native": 2.5470000000000006
+      }
+    },
+    {
+      "slot": 348,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "added": 2,
+      "post_valid": true,
+      "before": {
+        "bare": -5.053,
+        "full": -1.047,
+        "change": 4.006,
+        "native": -10.277,
+        "vs_native": 9.229999999999999
+      },
+      "after": {
+        "bare": -8.983,
+        "full": -8.121,
+        "change": 0.8620000000000001,
+        "native": -10.155,
+        "vs_native": 2.033999999999999
+      }
+    },
+    {
+      "slot": 356,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "added": 1,
+      "post_valid": true,
+      "before": {
+        "bare": 1.868,
+        "full": 1.668,
+        "change": -0.20000000000000018,
+        "native": -10.277,
+        "vs_native": 11.944999999999999
+      },
+      "after": {
+        "bare": -5.351,
+        "full": -5.263,
+        "change": 0.08800000000000008,
+        "native": -10.155,
+        "vs_native": 4.8919999999999995
+      }
+    }
+  ]
+}

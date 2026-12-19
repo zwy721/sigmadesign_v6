@@ -1,0 +1,147 @@
+{
+  "source": {
+    "id": 73284,
+    "parent": 453,
+    "source_ligand_sha": "3759f3ef9412bb2d2591cbcf300f83c76cde823c3d119bb3d29c580eb6b7b3ce",
+    "source_pocket_sha": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+    "bare_to_ligand": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9
+    ],
+    "ligand_to_source_atom": [
+      8,
+      9,
+      10,
+      0,
+      1,
+      2,
+      6,
+      5,
+      7,
+      3,
+      4
+    ],
+    "canonical_hash": "aab34ef8f65a7aedddde6077a620c19d94e57195181f23c957e5ec47859a04d6",
+    "frame_blob_sha": "3c6e0b2f39b610def221840af13e9665ed82f84cb2ea1fcf3b808f272657e328"
+  },
+  "task": 88,
+  "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+  "seed": 28109,
+  "method": "Proposer-Real",
+  "tokens": [
+    1964,
+    1209
+  ],
+  "source_hashes": {
+    "EVAL_PROTOCOL.json": "c16be98fe14537b1f60e1c2c3a5f1aca2f30d68b0226ab0ad4d3b26d0340ce2f",
+    "TASKS.jsonl": "2ccb5c2189b3e290d19e7042d9f2909830f2d0fcb0ad0b2e68b5071d64c15ccd",
+    "v6_4a/TEST_REFERENCES.json": "fa33400b10c2fd73251ad184e67ae7b86e81570b4be5a5fc71cd9ed26bdbb99b",
+    "v6_4a/BACKEND_LOCK.json": "9499459b16c8e17b4067e3cf43fc71bebb7ba95fdf921d0acace549bbf7523ed",
+    "v6_4a/code/smoke4.py": "3a14d69eea99dca7f062c58d6e3ecfc6a1d20c2e4b16324c690e543d073a0cce"
+  },
+  "inverse_protein_transform": {
+    "origin": [
+      9.20766830444336,
+      19.700193405151367,
+      -7.484288215637207
+    ],
+    "axes": [
+      [
+        -0.04438055381615913,
+        -0.027365297816318974,
+        0.998639828425842
+      ],
+      [
+        0.10531786500792063,
+        0.9939262951087766,
+        0.0319165662550741
+      ],
+      [
+        -0.9934477911562059,
+        0.10659108952799617,
+        -0.04122894468805009
+      ]
+    ],
+    "rule": "world row = local row @ axes.T + origin",
+    "anchors": [
+      193,
+      900
+    ]
+  },
+  "atom_indices": "zero based in SDF order. SDF AtomMapNum = 0.",
+  "heavy_bare_to_decorated": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "fragment_by_bare_index": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "added_indices": [
+    11,
+    12
+  ],
+  "checks": {
+    "bare_assembled": {
+      "max_error_A": 7.29904511831702e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 11,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C1O[C@]2(C(=O)O)CC[C@H]1C2",
+      "sha256": "a727b28e4c3cfc2891ceb01d1b29355ef540290f1d758b069bb97f46a81422ab"
+    },
+    "e2e_decorated": {
+      "max_error_A": 7.29904511831702e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 13,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C1O[C@@]2(C(=O)O)C[C@@H]1[C@@H](O)[C@@H]2O",
+      "sha256": "45887e5716f5ee6d7775ee5e2b5008fe6f936c764798905d1eea52b8413ce644"
+    },
+    "reference_bare": {
+      "max_error_A": 1.9035923679843515e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 9,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(O)c1ccccc1",
+      "sha256": "aa19e7c6fbf71dda99c58f783d59e9af3ba978cb326f6554e031ce0d049655cf"
+    },
+    "reference_ligand": {
+      "max_error_A": 1.9035923679843515e-07,
+      "atom_order": "input index, 0 based",
+      "atoms": 11,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(O)c1cccc(O)c1O",
+      "sha256": "b9048cf99307be32b12a826741ad4167b6607bc00cc7f362af26d9f0f5b5f161"
+    }
+  }
+}

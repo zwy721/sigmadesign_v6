@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETED",
+  "base": "15ed6d5ee5a0bc626952816212ab23426d6fe3c1",
+  "source_count": 98,
+  "source_manifest_sha256": "8c5b97212258d6da2c1d2c9804883ef6b362287c7fb77816626feee92e64aacd",
+  "changed": {
+    "DEVICE.json": {
+      "local_sha256": "6229c976fdfbfebad930ef94c159098ba3c25652a6a8c0d1770320a67eb0db81",
+      "published_sha256": "5ae0c671bff1dc63656816b7dd5e069a5ec5dedbdec95d74a94a7d15ddd85a74"
+    },
+    "logs/denovo4.log": {
+      "local_sha256": "a47b50b6eb2b9d4e8dbd149262755b0335521ddf19790f2250968fcbacc48018",
+      "published_sha256": "be085107ec6c2c7cc7b5e795900730ab41e3a1c58e78f05e7bff25fa2fe68a66"
+    },
+    "logs/quality4.log": {
+      "local_sha256": "2af6e5f5a9af7f86d587eddedcfab11fd24f987a4ec8767c67922bd6018a77c3",
+      "published_sha256": "2e7edbaf10697792ebba61ce681c5ba83cb7cde9567b2151e9e52db945e4b4d5"
+    },
+    "logs/release.log": {
+      "local_sha256": "110dbcb69870299ae5703f83a4ad73734fe0473e2d61df6554b96ed9e7f85e66",
+      "published_sha256": "db2458eb35e60318981b7ca77af5173839853c81af52306cf50c1618ecc92b56"
+    },
+    "logs/score4.log": {
+      "local_sha256": "2151504f4ddd2408bf43235569754edb83b794718913136893eebe1af1330f53",
+      "published_sha256": "b6d203527301cea0dd7f0067d06f8d849d3287266b01d5998b2a58a1ec0da197"
+    }
+  },
+  "excluded": [
+    "tmp/",
+    "External feature shards, frozen assets, intermediate trajectories, scratch directories and credentials"
+  ],
+  "note": "The publication manifest covers all published files except itself. Hardware IDs, PIDs and home paths were redacted. Source, report, protocol, metrics and all SDF files are identical to the local records. All pretrained assets remain external."
+}

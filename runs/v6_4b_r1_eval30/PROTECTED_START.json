@@ -1,0 +1,92 @@
+{
+  "$V5": {
+    "files": 116086,
+    "metadata_sha": "94345e55d04ff182776db5f105ba6aff1dd2cf923496d8a9f4088fa1353e2e7b",
+    "mtime_max": 1797438186952330744
+  },
+  "$V6/sigmadesign6": {
+    "files": 17,
+    "metadata_sha": "27a33b6f294402f0841602de55e4623da65e9cc46564d46af7dedfe07cd1a68a",
+    "mtime_max": 1797493470509750134
+  },
+  "$V6/runs/stopped_005743": {
+    "files": 38,
+    "metadata_sha": "207b477f9d62dc4985aa500508ee4d6a35a3ef9a69413de05f6f4ec23440bb31",
+    "mtime_max": 1797440323358682155
+  },
+  "$V6/runs/v6_0_audit": {
+    "files": 18,
+    "metadata_sha": "bd65ae25b09f727838a479a93ee2a7dd29465182e0c9e94546132d2dd5b6f747",
+    "mtime_max": 1797439344452290449
+  },
+  "$V6/runs/v6_1_decoration": {
+    "files": 59,
+    "metadata_sha": "230fc0abc5a8a24df2949ea7fbcf8dbd13d2ab6fafaf5457188c2b8576ae27bc",
+    "mtime_max": 1797477599396655771
+  },
+  "$V6/runs/v6_1a_geom_and_e2e": {
+    "files": 502,
+    "metadata_sha": "d2dd3024fec59f86bf8bf2326fb19657619e6cf72dfc59531d9173df2291b825",
+    "mtime_max": 1797489666574256417
+  },
+  "$V6/runs/v6_2a_bare_port_union": {
+    "files": 973,
+    "metadata_sha": "14ef00d3cdf63f15e122c38df4af4451c790ab2023c9242f7061d05b27502eb8",
+    "mtime_max": 1797495211181594476
+  },
+  "$V6/runs/v6_2b_geom_cache": {
+    "files": 54,
+    "metadata_sha": "bfb51725d37e4681ed8a105579546065368ec83e9faf19969e63664bb8770f54",
+    "mtime_max": 1797516514239429269
+  },
+  "$V6/runs/v6_2b_geom_probe": {
+    "files": 34,
+    "metadata_sha": "b3cce6cd922cc505a6161adde4a26a02d282d6b2444437d7f953e8475447adad",
+    "mtime_max": 1797514647578870043
+  },
+  "$V6/runs/v6_2c_deco_v15": {
+    "files": 954,
+    "metadata_sha": "d376307b936af8db8c96edb7b9e890d6014f6d897377dfc09992e0f5209cedee",
+    "mtime_max": 1797562040155044448
+  },
+  "$V6/runs/v6_2c_linker_c1": {
+    "files": 78,
+    "metadata_sha": "a3103df50297366de5824548c192de8e63c0b4e52314b6e87de1fb96e3f21012",
+    "mtime_max": 1797561547114974464
+  },
+  "$V6/runs/v6_2d_deco_ft": {
+    "files": 266,
+    "metadata_sha": "ecc1af917688ac7f6527c277644a5028f695f43f3b2b3f3f68fd51f818fc44dd",
+    "mtime_max": 1797587228206073751
+  },
+  "$V6/runs/v6_2d_linker_c1b": {
+    "files": 86,
+    "metadata_sha": "c851eeccb5b01ac4aa5c8cc8538fbfdeca246a5055407bcbc941130ca313cf1a",
+    "mtime_max": 1797597074800165069
+  },
+  "$V6/runs/v6_2e_official_pk": {
+    "files": 270,
+    "metadata_sha": "0317f66f2bb71ba0fb1e90225f47eb9c1987b076ed40ae45225071eb4daac3b8",
+    "mtime_max": 1797604231101466705
+  },
+  "$V6/runs/v6_4a_pocket_proposer": {
+    "files": 940,
+    "metadata_sha": "df2da622d03ffa8457099c648c5826ae694eb04d782e90c83ab907d1d678bb31",
+    "mtime_max": 1797661055267806435
+  },
+  "$V6/runs/v6_4b_proposer_upgrade": {
+    "files": 616,
+    "metadata_sha": "f687e70ece08a4a962cb506bb2a5317e825e41eee79beddb708e2e4caa4aa629",
+    "mtime_max": 1797668172118487237
+  },
+  "root_files": {
+    "ARTIFACTS.sha256": "11bb1902cdfe37992214a6bcf22c58eb6ba800c52c7f6023c71da378b8e3239d",
+    "AGENTS.md": "471d54275e36319dd21fb2887ab2a4874505119733d2c257e4314ee8ac900be1",
+    "check_clash.py": "68046e1954791fa23351f4d0028e88354758edd385565f49eea54294bf15e585",
+    "MORNING_REPORT_ZH.md": "a083f071dec14080e52c270a57f50016228eea51b67ffe3bf1497e7397994a3d",
+    "env.sh": "ba298c480b38114641ea3062a22e36bc319248fefa8e7e42089eb9a2098bedac",
+    "verify_decoration.py": "58de54b69eb26ffd6f52bf9c956886dd6ddb93dfea481ca201d106bdd1346fc5",
+    "launch.sh": "ff82a7c4a5edf25c557a40109316989f8411de8e97d8b6ddd775d932fe8bc92a",
+    "MEMORY_V5_TO_V6.md": "4c4227e153e7a8a6d5e7c181394a96455c9f4c741938820784c5d0e8c126bf80"
+  }
+}

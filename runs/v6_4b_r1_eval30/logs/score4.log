@@ -1,0 +1,40 @@
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+$SIGMADESIGN_ROOT/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:27+08:00', 'message': '用已安装的 Vina 固定盒子评估通过门控的分子、组装裸核和锁定参考'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:37+08:00', 'message': '受体打分记录已返回 1 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:38+08:00', 'message': '受体打分记录已返回 2 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:38+08:00', 'message': '受体打分记录已返回 3 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:38+08:00', 'message': '受体打分记录已返回 4 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:39+08:00', 'message': '受体打分记录已返回 5 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:43+08:00', 'message': '受体打分记录已返回 6 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:43+08:00', 'message': '受体打分记录已返回 7 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:44+08:00', 'message': '受体打分记录已返回 8 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:45+08:00', 'message': '受体打分记录已返回 9 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:46+08:00', 'message': '受体打分记录已返回 10 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:50+08:00', 'message': '受体打分记录已返回 11 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:50+08:00', 'message': '受体打分记录已返回 12 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:50+08:00', 'message': '受体打分记录已返回 13 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:51+08:00', 'message': '受体打分记录已返回 14 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:53+08:00', 'message': '受体打分记录已返回 15 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:57+08:00', 'message': '受体打分记录已返回 16 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:58+08:00', 'message': '受体打分记录已返回 17 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:58+08:00', 'message': '受体打分记录已返回 18 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:10:58+08:00', 'message': '受体打分记录已返回 19 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:01+08:00', 'message': '受体打分记录已返回 20 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:06+08:00', 'message': '受体打分记录已返回 21 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:07+08:00', 'message': '受体打分记录已返回 22 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:08+08:00', 'message': '受体打分记录已返回 23 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:08+08:00', 'message': '受体打分记录已返回 24 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:09+08:00', 'message': '受体打分记录已返回 25 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:14+08:00', 'message': '受体打分记录已返回 26 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:15+08:00', 'message': '受体打分记录已返回 27 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:16+08:00', 'message': '受体打分记录已返回 28 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:17+08:00', 'message': '受体打分记录已返回 29 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:17+08:00', 'message': '受体打分记录已返回 30 / 30 个口袋'}
+{'status': 'RUNNING', 'stage': '4-score', 'time': '2026-12-19T17:11:22+08:00', 'message': 'Vina 成功返回 648 / 648 份成对优化前后读数，原始成功统计保持不变'}

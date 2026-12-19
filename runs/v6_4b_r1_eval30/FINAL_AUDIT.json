@@ -1,0 +1,100 @@
+{
+  "time": "2026-12-19T17:13:11+08:00",
+  "status": "COMPLETED",
+  "post_hoc": true,
+  "training_updates": 0,
+  "feature_reextractions": 0,
+  "held_out_use": 2,
+  "frozen_matches": true,
+  "historical_archive_status": "BLOCKED",
+  "protected_changes": [],
+  "official_100_access": false,
+  "GPU3_released": true,
+  "selection_sha": "c16be98fe14537b1f60e1c2c3a5f1aca2f30d68b0226ab0ad4d3b26d0340ce2f",
+  "cases": {
+    "exported": 8,
+    "files": 32,
+    "max_error_A": 7.29904511831702e-05
+  },
+  "results": {
+    "summary": {
+      "all": {
+        "Proposer-Real": {
+          "slots": 90,
+          "success": 76,
+          "strict": 48,
+          "pass3": 29,
+          "backend": 90
+        },
+        "Proposer-Null": {
+          "slots": 90,
+          "success": 74,
+          "strict": 45,
+          "pass3": 30,
+          "backend": 90
+        },
+        "Proposer-Donor": {
+          "slots": 90,
+          "success": 79,
+          "strict": 41,
+          "pass3": 30,
+          "backend": 90
+        },
+        "Reference-Bag": {
+          "slots": 90,
+          "success": 80,
+          "strict": 56,
+          "pass3": 29,
+          "backend": 90
+        }
+      },
+      "proposer_double_unseen": {
+        "Proposer-Real": {
+          "slots": 27,
+          "success": 21,
+          "strict": 13,
+          "pass3": 8,
+          "backend": 27
+        },
+        "Proposer-Null": {
+          "slots": 27,
+          "success": 24,
+          "strict": 16,
+          "pass3": 9,
+          "backend": 27
+        },
+        "Proposer-Donor": {
+          "slots": 27,
+          "success": 23,
+          "strict": 16,
+          "pass3": 9,
+          "backend": 27
+        },
+        "Reference-Bag": {
+          "slots": 27,
+          "success": 26,
+          "strict": 13,
+          "pass3": 9,
+          "backend": 27
+        }
+      }
+    },
+    "proposals": 366,
+    "backend_calls": 360,
+    "witnesses_checked": 360,
+    "zero_new_clashes": true,
+    "proposer_parameter_digest": "d62aa799402b6d5f4d4ef33e80466615f45fef4b377da81521beb322c804c486"
+  },
+  "score": {
+    "status": "COMPLETED",
+    "attempted": 648,
+    "returned": 648,
+    "native_references": 30,
+    "sdf": {
+      "original": 648,
+      "optimized": 648
+    }
+  },
+  "report_sha": "5694be26f78c541e4a87d011315737ce7fe565bb043c3ff18e7e983fa24b6cba",
+  "recommendation": "建议 v6-5 一次开封时并列评测 4a-B（T=0.75）和 R1_CD_Reg（T=0.85），预先固定 4a-B 为主对照。"
+}

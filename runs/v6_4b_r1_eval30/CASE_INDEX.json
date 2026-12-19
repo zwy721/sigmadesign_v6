@@ -1,0 +1,80 @@
+{
+  "available": 25,
+  "exported": 8,
+  "sdf_files": 32,
+  "items": [
+    {
+      "path": "cases/01_slot_004",
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "slot": 4,
+      "seed": 28109,
+      "added": 1,
+      "max_error_A": 6.070362655835245e-05,
+      "meta_sha": "08756835f02c9b2f00ac69af3bb963dc1111a53e6f7e74c6a6db0c70bc81534f"
+    },
+    {
+      "path": "cases/02_slot_012",
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "slot": 12,
+      "seed": 14317,
+      "added": 1,
+      "max_error_A": 6.936461383237761e-05,
+      "meta_sha": "0ffce06dba6c50e49e1afda8750c161573b78a7b36b8f57bc2a4057c29de776a"
+    },
+    {
+      "path": "cases/03_slot_028",
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "slot": 28,
+      "seed": 28109,
+      "added": 1,
+      "max_error_A": 6.437876841519085e-05,
+      "meta_sha": "05e0c70f211e2f8fc0d4e5e5807fb5ff42a07720308217f7da47cc2fbc03e1a0"
+    },
+    {
+      "path": "cases/04_slot_040",
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "slot": 40,
+      "seed": 28109,
+      "added": 2,
+      "max_error_A": 6.491076726400205e-05,
+      "meta_sha": "6fc44281daa531ff7616b432f887e871caae33c6b257d3276a453e76e9977a9f"
+    },
+    {
+      "path": "cases/05_slot_048",
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "slot": 48,
+      "seed": 14317,
+      "added": 1,
+      "max_error_A": 6.785887099850852e-05,
+      "meta_sha": "52efdef1f0be1ebbfd66f5d9410e95b0e79336c18992d2a58e2e775c45d1533b"
+    },
+    {
+      "path": "cases/06_slot_076",
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "slot": 76,
+      "seed": 28109,
+      "added": 2,
+      "max_error_A": 6.129558577517518e-05,
+      "meta_sha": "551229b06e012831eeeb04010ed0900c45663af91289317c8dad58de69b20495"
+    },
+    {
+      "path": "cases/07_slot_088",
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "slot": 88,
+      "seed": 28109,
+      "added": 2,
+      "max_error_A": 7.29904511831702e-05,
+      "meta_sha": "6514113b47ad2b74387aced921bd3a257a6cc9ae434157594f16bcc55cd9e7b4"
+    },
+    {
+      "path": "cases/08_slot_096",
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "slot": 96,
+      "seed": 14317,
+      "added": 3,
+      "max_error_A": 6.574050600163063e-05,
+      "meta_sha": "92565073d57be5943749862d8cb837daedef692e8c13dc67d3dd2da4b5520cc7"
+    }
+  ],
+  "note": "SDF round-trip error only. Sealed order, first strict Real success per pocket, capped at 8. No resampling."
+}
