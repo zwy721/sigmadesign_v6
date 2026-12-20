@@ -1,0 +1,145 @@
+{
+  "training_union": {
+    "records": 211928,
+    "inchi14": 142890,
+    "murcko": 49507
+  },
+  "local_structures": 2425,
+  "bare_sources": {
+    "Base.bare": 818,
+    "Base.ID24": 9,
+    "A3.bare": 826,
+    "A3.ID24": 9,
+    "Active.exact_full": 66,
+    "Active.bare": 695,
+    "Active.not_archived": 101,
+    "Active.ID24": 9
+  },
+  "counts": {
+    "Base": {
+      "slots": 1000,
+      "v6-6b/Base": 662,
+      "score": 818,
+      "min": 818,
+      "dock": 818,
+      "v6-6b/A3_D2": 156,
+      "ID24_NA": 9
+    },
+    "A3/ArmA_D0": {
+      "slots": 1000,
+      "v6-6b/A3_D2": 804,
+      "score": 826,
+      "min": 826,
+      "dock": 826,
+      "v6-6b/A3_D0": 22,
+      "ID24_NA": 9
+    },
+    "A3/ArmA_D2": {
+      "slots": 1000,
+      "v6-6b/A3_D2": 826,
+      "score": 826,
+      "min": 826,
+      "dock": 826,
+      "ID24_NA": 9
+    },
+    "A3/DecoV2_D2": {
+      "slots": 1000,
+      "v6-6b/A3_D2": 234,
+      "score": 826,
+      "min": 826,
+      "dock": 826,
+      "new": 489,
+      "bare_local+new_dock": 103,
+      "ID24_NA": 9
+    },
+    "Active/ArmA_D0": {
+      "slots": 1000,
+      "v7-2b": 167,
+      "score": 862,
+      "min": 862,
+      "dock": 862,
+      "v6-6b/A3_D2": 682,
+      "v6-6b/A3_D0": 13,
+      "ID24_NA": 9
+    },
+    "Active/ArmA_D2": {
+      "slots": 1000,
+      "v7-2b": 165,
+      "score": 862,
+      "min": 862,
+      "dock": 862,
+      "v6-6b/A3_D2": 695,
+      "new": 2,
+      "ID24_NA": 9
+    },
+    "Active/DecoV2_D0": {
+      "slots": 1000,
+      "new": 539,
+      "score": 862,
+      "min": 862,
+      "dock": 862,
+      "v6-6b/A3_D2": 186,
+      "bare_local+new_dock": 89,
+      "v7-2b": 48,
+      "ID24_NA": 9
+    },
+    "Active/DecoV2_D2": {
+      "slots": 1000,
+      "v7-2b": 50,
+      "score": 862,
+      "min": 862,
+      "dock": 862,
+      "v6-6b/A3_D2": 189,
+      "new": 534,
+      "bare_local+new_dock": 89,
+      "ID24_NA": 9
+    }
+  },
+  "postlock_bare_matches": 35,
+  "protocol": {
+    "version": "1.2.5",
+    "meeko": "0.7.1",
+    "seed": 642014,
+    "steps": 200,
+    "exhaustiveness": 8,
+    "cpu": 1,
+    "NA": 24,
+    "controls": "first eligible shared full per distinct ID in slot order, 10 IDs, independent rerun"
+  },
+  "control_sha": "fae8f78a9d0f22e6ddaffbeff45d11e35ff00c75a060188d94fdd9385a1f21b4",
+  "exact": "ID, stereo, graph and unrounded world XYZ, independent of order",
+  "new_local": 621,
+  "new_dock": 724,
+  "local_reused_bare": 103,
+  "unique_historical_full": 1024,
+  "raw_worker_sha": "d0efcfec8719bac0c43f536769df01c90a4b306e71a9e1d800abc1ba21724e1d",
+  "done": {
+    "done": {
+      "workers": 60,
+      "resources": {
+        "logical": 152,
+        "physical": 76,
+        "load1": 14.40283203125,
+        "mem_GiB": 203.56624221801758,
+        "quota_limited": 76,
+        "workers": 61
+      },
+      "versions": {
+        "vina": "1.2.5",
+        "rdkit": "2025.09.1",
+        "meeko": "0.7.1"
+      },
+      "plan_sha": "d5b24b7d08404012ca7f323381b09e72e5ef28adaadf9f6e9e93eb5730f97b30"
+    },
+    "plan": "1f3de2707353a6814188b2c6dc797f370d5807cc84bf67191f9dadeea0bde1ed"
+  },
+  "decisions": "3ac7d4ce159088f320db0019135b3d267844b35ed4588433d53fbab3c904597e",
+  "file": "ee587d185653ba8b438c3b93d1da0139b3ff5d28a2922ce6d7d19a8c36de868a",
+  "valid_receptors": 99,
+  "boxes": "b7b527d95c5b68bdb36ddd0d10b1659f7023870223e8bede99b626f66248e03f",
+  "archives": {
+    "VINA_DETAILS.jsonl.gz": "d2034328ed4dcbed2b0caf9f614b1c7d22fba8a1d71fc216b0a3197b4c12d19c",
+    "NEW_DETAILS.jsonl.gz": "8d371be88ff725d16ecee3ac252eb9b9cbf466316f5cd36cc44cb8c1509db6af",
+    "SCORED.jsonl.gz": "8645a48e0abdb98cbf4320efcc8a36fe617abdba99a736a9154f96871605ffd8"
+  }
+}

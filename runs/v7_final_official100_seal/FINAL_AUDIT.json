@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "slots": 8000,
+  "contrasts": 7275,
+  "independent_bootstrap_checks": 264,
+  "cases": 3,
+  "decision": "3ac7d4ce159088f320db0019135b3d267844b35ed4588433d53fbab3c904597e",
+  "local_A3_sha": 835,
+  "local_edited_exact": 167,
+  "terminals_sha": "e201ef27ce2e5aa6052eb90b4aaed4c16b24f2041839532bebc91c91121e14d5",
+  "predictions": 1000,
+  "distinct_structure_decisions": 3877,
+  "all_core_xyz_preserved": true,
+  "original_dock_inputs": 724,
+  "source_hashes_match": true,
+  "inference_log": "daf10155189a11bb4ef015389994936443d03f774f4a24398191a55910b08500",
+  "controls_log": "97f0152f36a341b386df667548da76c8c00051a54104d74ae7c8c4e6f99a84c8",
+  "dock_log": "9ca7f885dece44f0f8b42dfa521b3f483eb5313cca45008c17acf8655c140dbe"
+}

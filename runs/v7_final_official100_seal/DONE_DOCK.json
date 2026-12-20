@@ -1,0 +1,20 @@
+{
+  "done": {
+    "workers": 60,
+    "resources": {
+      "logical": 152,
+      "physical": 76,
+      "load1": 14.40283203125,
+      "mem_GiB": 203.56624221801758,
+      "quota_limited": 76,
+      "workers": 61
+    },
+    "versions": {
+      "vina": "1.2.5",
+      "rdkit": "2025.09.1",
+      "meeko": "0.7.1"
+    },
+    "plan_sha": "d5b24b7d08404012ca7f323381b09e72e5ef28adaadf9f6e9e93eb5730f97b30"
+  },
+  "plan": "1f3de2707353a6814188b2c6dc797f370d5807cc84bf67191f9dadeea0bde1ed"
+}

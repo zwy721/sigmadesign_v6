@@ -1,0 +1,117 @@
+{
+  "id": 83,
+  "slot": 837,
+  "pdb": "4bel",
+  "seed": 97127,
+  "dir": "cases/ID083_slot0837",
+  "panels": [
+    "all",
+    "missing23",
+    "strict"
+  ],
+  "simultaneous": true,
+  "file_map": {
+    "base": "Active/ArmA_D0",
+    "v7_final": "Active/DecoV2_D2"
+  },
+  "delta_final_minus_base": {
+    "pairs75": -1.0,
+    "score": -2.2,
+    "min": -0.13900000000000112,
+    "dock": -0.37899999999999956
+  },
+  "sdf": {
+    "bare": {
+      "max_error_A": 7.586768632947495e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 37,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "CC(C)CNC(=O)c1cc(-c2ccc(OC[C@@H]3CCCN3)cc2)cn(-c2cccc(S(C)(=O)=O)c2)c1=O",
+      "sha256": "187c9da5fac2c5ccd34785b2a20c6c967fffb5d8a9c9761792d22f0357379506"
+    },
+    "base": {
+      "max_error_A": 7.586768632947495e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 38,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "CC(C)CNC(=O)c1cc(-c2ccc(OC[C@@H]3CCCN3C)cc2)cn(-c2cccc(S(C)(=O)=O)c2)c1=O",
+      "sha256": "3c593facd37252ac5d0359a34e3c04f88b6cc85bc55630e00c2774a8f574f9be"
+    },
+    "v7_final": {
+      "max_error_A": 7.586768632947495e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 38,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Cc1ccc(S(C)(=O)=O)cc1-n1cc(-c2ccc(OC[C@@H]3CCCN3)cc2)cc(C(=O)NCC(C)C)c1=O",
+      "sha256": "748da630c9a967729a56e50f00fdbcedf04156967185cbcece72510d56641a54"
+    },
+    "native_ligand": {
+      "max_error_A": 0.0,
+      "atom_order": "input index, 0 based",
+      "atoms": 38,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Cc1cccc(CNC[C@@H](O)[C@H](Cc2ccccc2)NC(=O)C2=Cc3ccccc3Oc3ccccc32)c1",
+      "sha256": "f12aa73eccea03b490f071f3bc7a6cdf9f575ee0ffe17ad8f05cf01676ceb8a0"
+    }
+  },
+  "values": {
+    "Active/ArmA_D0": {
+      "smiles": "CC(C)CNC(=O)c1cc(-c2ccc(OC[C@@H]3CCCN3C)cc2)cn(-c2cccc(S(C)(=O)=O)c2)c1=O",
+      "heavy": 38.0,
+      "added": 1.0,
+      "pairs75": 1.0,
+      "extra_pairs": 1.0,
+      "min_protein_A": 2.1249563694000244,
+      "E85": 0.5852919220924377,
+      "E90": 0.8916351199150085,
+      "score": -5.546,
+      "min": -9.148,
+      "dock": -9.035,
+      "QED": 0.4464156715696556,
+      "SA": 3.084853406456401,
+      "MW": 537.6820000000004,
+      "LogP": 3.7668000000000017,
+      "optimized_valid": 1.0
+    },
+    "Active/DecoV2_D2": {
+      "smiles": "Cc1ccc(S(C)(=O)=O)cc1-n1cc(-c2ccc(OC[C@@H]3CCCN3)cc2)cc(C(=O)NCC(C)C)c1=O",
+      "heavy": 38.0,
+      "added": 1.0,
+      "pairs75": 0.0,
+      "extra_pairs": 0.0,
+      "min_protein_A": 2.7294411659240723,
+      "E85": 0.0,
+      "E90": 0.00915790256112814,
+      "score": -7.746,
+      "min": -9.287,
+      "dock": -9.414,
+      "QED": 0.4308859026959722,
+      "SA": 3.1589381669788965,
+      "MW": 537.6820000000004,
+      "LogP": 3.7330200000000024,
+      "optimized_valid": 1.0
+    }
+  },
+  "actions": {
+    "ArmA_D0": [
+      [
+        21,
+        22,
+        3,
+        3
+      ]
+    ],
+    "DecoV2_D2": [
+      [
+        13,
+        12,
+        3,
+        3
+      ]
+    ]
+  }
+}

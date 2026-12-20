@@ -1,0 +1,49 @@
+{
+  "before": {
+    "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+    "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f",
+    "DecoV2": "1b55a4bb8faa3082e92535f1f6a1729a890690373397b820a298882e523b150c"
+  },
+  "after": {
+    "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+    "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f",
+    "DecoV2": "1b55a4bb8faa3082e92535f1f6a1729a890690373397b820a298882e523b150c"
+  },
+  "assets": {
+    "$SIGMADOCK_CHECKPOINT": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "$V6/runs/v6_2d_deco_ft/best_armA_cd_scratch.pt": "3b7ad8db00970ab4381d51c733001050f9649731416090a138c11aa7f2b6a837",
+    "$V6/runs/v7_1b_deco_v2_probe/best_deco_v2.pt": "551264206fbca55b163d7eaf3415e4e09bae0e1e6eec17d32efa13418af98f7c",
+    "$V6/runs/v6_6b_official100_prot_repulsion/TASKS.jsonl": "c3723fc4ced7cfc4f156a153909a5768aae5d558c03803d78097bb256bf4644a",
+    "$V6/runs/v7_2b_official100_frag_editor/TASKS.jsonl": "da9c83b824c8b9a7a744b27947d2b3c6329dc1a32a14e3ae8cf8e31375f56161",
+    "$V6/runs/v7_1b_deco_v2_probe/SPLIT_AUDIT.json": "cfdcdde3b9de32c067aacd82264ce471abe7acc970dc6be377931d2798798cac",
+    "$V6/runs/v7_1b_deco_v2_probe/FROZEN_AFTER.json": "dce089261932b09ea490bb32518b30b58369641dc8c93a0f3c7dfc48922c1b32",
+    "$V6/runs/v7_1b_deco_v2_probe/code/deco71.py": "982e26dd761d37dc50ee3f8a44be5ed68039c28e863f3bc2ecf779c669bfab5b",
+    "$V6/runs/v7_1b_deco_v2_probe/code/replay71.py": "77f174fa0475a401eadbcff4fbb9687e687a409628e4749857e3141684a2450b",
+    "$V6/runs/v7_1b_deco_v2_probe/code/learn71.py": "8c961c813859dc4680618c67adc759a3951f9f26b33835ae156c813351b6d4f3",
+    "$V6/runs/v7_2b_official100_frag_editor/DECISION_LOCK.json": "852884c35120aff40f0f968ba72641bd3ada4b04b0c84c46b22f83ab886b32b8",
+    "$V6/runs/v6_6b_official100_prot_repulsion/CONFIG.json": "3315f05183d1a3e85be2b6bad3b1db58abd29e7ac7c8d7b0a739086b14b04447",
+    "$V6/runs/v6_6a_prot_soft_repulsion/code/force6.py": "7ab52eb0bad3e57419d297078f7b68c90a2591c62c9acc8e213ef1ffea16898f",
+    "$V6/runs/v6_6a_prot_soft_repulsion/FROZEN_AFTER.json": "665711d1563f38f3526df5d98eb5b5ed437bc485fe15817d23654a70ad45ab70",
+    "$V6/runs/v6_4a_pocket_proposer/code/backend4.py": "774af15f121bc19183433b2885d988812d9fe20e60639b45c026e641f9902324",
+    "$V6/runs/v6_4a_pocket_proposer/code/gpu4.py": "c070d62ab051e238f857587e3023efbe3c6348fd7fc2591983f10760d6113506",
+    "$V6/runs/v6_5_official100_denovo/OFFICIAL100_POCKETS_AUDIT.json": "da3f3cf1fd320db0e47f4bd1b4151a45579c0486ccad2b4524032dba1065aea4",
+    "$CACHE_ROOT/v6_5_official100_denovo/proteins.pt": "a1e1855ac9fb9fe1e442d0bb6816e9b6a819dbf440b4b93c10986b6a0e08224d"
+  },
+  "training_steps": 0,
+  "gradients": false,
+  "device": {
+    "time": "2026-12-21T00:24:26+08:00",
+    "pid": 103451,
+    "physical": 3,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "uuid": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+    "used_MiB": 4,
+    "free_MiB": 81151,
+    "runtime": "82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+    "torch": "2.11.0+cu128",
+    "deterministic": true,
+    "tf32": false,
+    "amp": false,
+    "benchmark": false
+  }
+}

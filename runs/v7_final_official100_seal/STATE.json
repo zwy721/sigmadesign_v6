@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "stage": "5",
+  "time": "2026-12-21T00:41:09+08:00",
+  "message": "已核验 8,000 条逐槽记录、3,877 份挂接决策、724 个 Dock 输入与 264 个独立区间",
+  "decision": "3ac7d4ce159088f320db0019135b3d267844b35ed4588433d53fbab3c904597e",
+  "report": "4f18c752c9cfc12337218ea6c91d0fd61330e4cf35bdd139efa241ebd9f3b6af"
+}

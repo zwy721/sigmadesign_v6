@@ -1,0 +1,140 @@
+{
+  "id": 53,
+  "slot": 536,
+  "pdb": "3tym",
+  "seed": 85819,
+  "dir": "cases/ID053_slot0536",
+  "panels": [
+    "all",
+    "strict"
+  ],
+  "simultaneous": true,
+  "file_map": {
+    "base": "Active/ArmA_D0",
+    "v7_final": "Active/DecoV2_D2"
+  },
+  "delta_final_minus_base": {
+    "pairs75": -2.0,
+    "score": -3.7249999999999996,
+    "min": -0.5839999999999996,
+    "dock": -0.2159999999999993
+  },
+  "sdf": {
+    "bare": {
+      "max_error_A": 7.158579587542504e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 38,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=c1ncccn1-c1ncc2ncn([C@H]3CC[C@@H]([C@H](O)[C@@H]4CC[C@H](CO[P@](=O)(O)OP(=O)(O)O)O4)O3)c2n1",
+      "sha256": "f42c88e96ed6e45a5bdd1741f27e4adffa94d51bef345037dbe86eb71142e0fb"
+    },
+    "base": {
+      "max_error_A": 7.158579587542504e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 43,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Nc1ccn(-c2nc(N)c3ncn([C@H]4C[C@H](O)[C@@H]([C@H](O)[C@H]5O[C@@H](CO[P@](=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]5O)O4)c3n2)c(=O)n1",
+      "sha256": "c2aa5caee6f8d9288593bb3a974fe714b9c1760c13ee69f5d1c72943159a5e3a"
+    },
+    "v7_final": {
+      "max_error_A": 7.158579587542504e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 39,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=c1ncccn1-c1ncc2ncn([C@@H]3O[C@H]([C@H](O)[C@@H]4CC[C@H](CO[P@](=O)(O)OP(=O)(O)O)O4)C[C@@H]3O)c2n1",
+      "sha256": "e30b6b8ba91b8dbf33846c8b0a743bfaf5bba0668e39f97535f9650dd9a0f055"
+    },
+    "native_ligand": {
+      "max_error_A": 0.0,
+      "atom_order": "input index, 0 based",
+      "atoms": 26,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Cc1cc(N)nc(CCc2cccc(CCc3cc(C)nc(N)c3)c2)c1",
+      "sha256": "9799b31e5dc7ac78aa723ab639e5ffc773926461ce15a5cb2a63a48b72bb3166"
+    }
+  },
+  "values": {
+    "Active/ArmA_D0": {
+      "smiles": "Nc1ccn(-c2nc(N)c3ncn([C@H]4C[C@H](O)[C@@H]([C@H](O)[C@H]5O[C@@H](CO[P@](=O)(O)OP(=O)(O)O)[C@@H](O)[C@H]5O)O4)c3n2)c(=O)n1",
+      "heavy": 43.0,
+      "added": 5.0,
+      "pairs75": 2.0,
+      "extra_pairs": 2.0,
+      "min_protein_A": 2.2731873989105225,
+      "E85": 0.578147828578949,
+      "E90": 1.1566555500030518,
+      "score": -0.825,
+      "min": -5.295,
+      "dock": -7.836,
+      "QED": 0.10023447348803227,
+      "SA": 5.263257255446321,
+      "MW": 652.4070000000003,
+      "LogP": -3.738599999999998,
+      "optimized_valid": 1.0
+    },
+    "Active/DecoV2_D2": {
+      "smiles": "O=c1ncccn1-c1ncc2ncn([C@@H]3O[C@H]([C@H](O)[C@@H]4CC[C@H](CO[P@](=O)(O)OP(=O)(O)O)O4)C[C@@H]3O)c2n1",
+      "heavy": 39.0,
+      "added": 1.0,
+      "pairs75": 0.0,
+      "extra_pairs": 0.0,
+      "min_protein_A": 2.7018754482269287,
+      "E85": 0.0,
+      "E90": 0.0059356046840548515,
+      "score": -4.55,
+      "min": -5.879,
+      "dock": -8.052,
+      "QED": 0.1904065512049182,
+      "SA": 5.128868493350595,
+      "MW": 590.3790000000002,
+      "LogP": -0.8446000000000007,
+      "optimized_valid": 1.0
+    }
+  },
+  "actions": {
+    "ArmA_D0": [
+      [
+        17,
+        18,
+        4,
+        4
+      ],
+      [
+        12,
+        11,
+        5,
+        5
+      ],
+      [
+        2,
+        2,
+        5,
+        5
+      ],
+      [
+        22,
+        25,
+        4,
+        4
+      ],
+      [
+        16,
+        15,
+        4,
+        4
+      ]
+    ],
+    "DecoV2_D2": [
+      [
+        21,
+        23,
+        4,
+        4
+      ]
+    ]
+  }
+}
