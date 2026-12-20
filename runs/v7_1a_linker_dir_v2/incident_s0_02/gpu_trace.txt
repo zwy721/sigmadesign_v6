@@ -1,0 +1,27 @@
+{'status': 'RUNNING', 'stage': 0, 'time': '2026-12-20T00:08:31+08:00', 'message': 'GPU 3 UUID 与张量自检通过，加载冻结模型', 'pid': 1270539}
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+INFO:matplotlib.font_manager:generated new fontManager
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in /data2/zhouwanyao/cache/sigmadesign_v6/v7_1a_linker_dir_v2/tmp/igso_cache/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+{'status': 'RUNNING', 'stage': 0, 'time': '2026-12-20T00:08:37+08:00', 'message': '执行 C0 一致性、刚体变换、梯度、符号与 A3 零回归门控'}
+{'status': 'STOPPED', 'stage': 0, 'time': '2026-12-20T00:08:38+08:00', 'message': '硬停，见 STOP.json'}
+Traceback (most recent call last):
+  File "/home/zhouwanyao/dock/sigmadesign_v6/runs/v7_1a_linker_dir_v2/code/run7.py", line 43, in <module>
+    try:run()
+        ^^^^^
+  File "/home/zhouwanyao/dock/sigmadesign_v6/runs/v7_1a_linker_dir_v2/code/run7.py", line 29, in run
+    tr.gate(data)
+  File "/home/zhouwanyao/dock/sigmadesign_v6/runs/v7_1a_linker_dir_v2/code/train7.py", line 127, in gate
+    require(tests['c0_max_diff']==0. and torch.equal(scores(a),scores(b)),'C0 parity')
+  File "/home/zhouwanyao/dock/sigmadesign_v6/runs/v7_1a_linker_dir_v2/code/base7.py", line 24, in require
+    if not cond:raise RedLine(reason)
+                ^^^^^^^^^^^^^^^^^^^^^
+base7.RedLine: C0 parity

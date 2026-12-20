@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "active": 2183,
+  "quarantine_920": true,
+  "zero": [
+    {
+      "slot": 0,
+      "max_diff_A": {
+        "bare": 0.0,
+        "full": 0.0
+      },
+      "input_sha": "60a31cf24b0f0689c7a7ec7fa2da6f7a60fefab3eadcec8e9747fb77435ab0c8",
+      "prior_sha": "103350da4ee941330571633cc087630b0026c4bfe8f172f7e26e2a3fee144bb4"
+    },
+    {
+      "slot": 4,
+      "max_diff_A": {
+        "bare": 0.0,
+        "full": 0.0
+      },
+      "input_sha": "293acee6a2cd6bbde424521f4040354958f971d1f180319680da5d56b76cb1fc",
+      "prior_sha": "50e0801e91765ed6a2415371b2f020737315c8ddaa72a51f4b70c479e5f0aef3"
+    },
+    {
+      "slot": 8,
+      "max_diff_A": {
+        "bare": 0.0,
+        "full": 0.0
+      },
+      "input_sha": "15fb8bc91059f632442da7fd28ab2d77ec3fa49b0ba915902751678d5047f9d4",
+      "prior_sha": "82ea0d36c16d12575382cd4c594fc34dd927df6777d589ccb48122ad86f4552f"
+    },
+    {
+      "slot": 12,
+      "max_diff_A": {
+        "bare": 0.0,
+        "full": 0.0
+      },
+      "input_sha": "5f74bae88a4368399fe0f4dfc076124a112b332d01d5599e32410dc48768829d",
+      "prior_sha": "be993c283059b5ece27c8f0fa592465b2216d09c43b70434a4f01c23b2c19414"
+    }
+  ],
+  "se3": [
+    {
+      "id": 0,
+      "decoder_fp64": 3.907985046680551e-14,
+      "end_to_end_fp32": 0.0
+    },
+    {
+      "id": 0,
+      "decoder_fp64": 3.552713678800501e-14,
+      "end_to_end_fp32": 0.0
+    },
+    {
+      "id": 0,
+      "decoder_fp64": 4.085620730620576e-14,
+      "end_to_end_fp32": 0.0
+    },
+    {
+      "id": 1,
+      "decoder_fp64": 3.552713678800501e-14,
+      "end_to_end_fp32": 0.0
+    },
+    {
+      "id": 1,
+      "decoder_fp64": 4.263256414560601e-14,
+      "end_to_end_fp32": 0.0
+    },
+    {
+      "id": 1,
+      "decoder_fp64": 3.552713678800501e-14,
+      "end_to_end_fp32": 0.0
+    },
+    {
+      "id": 2,
+      "decoder_fp64": 2.1316282072803006e-14,
+      "end_to_end_fp32": 0.0
+    },
+    {
+      "id": 2,
+      "decoder_fp64": 7.105427357601002e-14,
+      "end_to_end_fp32": 0.0
+    },
+    {
+      "id": 2,
+      "decoder_fp64": 4.263256414560601e-14,
+      "end_to_end_fp32": 0.0
+    }
+  ],
+  "c0_max_diff": 0.0,
+  "slot_count": 102683,
+  "c0_trainable_pair_max_diff": 0.0,
+  "unmatched_grad_flags_diagnostic": 1.9073486328125e-05,
+  "frozen_grad_count": 0,
+  "grad_norms": {
+    "template_head": 0.5412367754784116,
+    "candidate_proj": 0.09043304937922886,
+    "layers": 0.4599090504174281,
+    "site_proj": 0.3281596037833222,
+    "bond_head": 1.5508706131723449
+  },
+  "force_sign": [
+    [
+      0.5191394686698914,
+      0.0,
+      0.0
+    ]
+  ],
+  "fp64_scope": "decoder, fixed invariant scalar features",
+  "fp32_scope": "protein frame + frozen encoder + decoder"
+}

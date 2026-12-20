@@ -1,0 +1,114 @@
+{
+  "version": "v7-1a",
+  "seed": 710001,
+  "device": {
+    "index": 3,
+    "uuid": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+    "used_mib_lt": 500,
+    "retry_s": 30,
+    "fallback": false
+  },
+  "dtype": "FP32 deterministic",
+  "tf32": false,
+  "amp": false,
+  "benchmark": false,
+  "train_only": "cd_linker_bare.train",
+  "pocket_dropout": 0.0,
+  "frozen": [
+    "SigmaDock",
+    "C1b",
+    "Deco_ArmA",
+    "C0"
+  ],
+  "decoder": "ConnectionDecoder(128) from C0",
+  "tau_A": 0.26766180051651006,
+  "objective": {
+    "soft_target": 1.0,
+    "geom_bad_mass": 0.5,
+    "edge_balanced_bce": 0.1,
+    "cos_min": 0.35,
+    "abs_error_max_A": 0.35
+  },
+  "noise": [
+    [
+      0.5,
+      0.002,
+      0.25
+    ],
+    [
+      0.3,
+      0.25,
+      0.6
+    ],
+    [
+      0.2,
+      0.6,
+      0.9
+    ]
+  ],
+  "optimizer": "AdamW",
+  "batch": 16,
+  "initial_microbatch": 4,
+  "clip": 1.0,
+  "weight_decay": 0.01,
+  "stage1": {
+    "steps": 16000,
+    "lr": 0.0001,
+    "warmup": 500,
+    "decay": "cosine to zero",
+    "validation": 2000,
+    "static": 512,
+    "selection": "min mean per-complex soft NLL"
+  },
+  "stage2": {
+    "steps": 8000,
+    "lr": 3e-05,
+    "warmup": 0,
+    "decay": "cosine to zero",
+    "validation": 1000,
+    "proxy": 128,
+    "parents": 1000,
+    "ks": [
+      6,
+      10,
+      14,
+      16
+    ],
+    "label": "clean ground-truth reference slots; compute violation on observed pose",
+    "mixture": "70:30 loss per update; five steps use 5,5,5,5,4 trajectory states out of 16",
+    "selection": "min 0.5 static NLL + 0.5 fixed trajectory NLL; include stage1 and retain it on ties"
+  },
+  "stage3": {
+    "arms": [
+      "Base_A3",
+      "DirV2_S1_A3",
+      "DirV2_Final_A3"
+    ],
+    "proposer": "R1_CD_Reg",
+    "temperature": 0.85,
+    "seeds": [
+      14317,
+      28109,
+      46703
+    ],
+    "backend": "A3_Ref_B90_M",
+    "decoration": "D0",
+    "zero_slots": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "bootstrap": {
+      "unit": "pocket",
+      "n": 2000,
+      "seed": 642011
+    },
+    "vina": {
+      "version": "1.2.5",
+      "seed": 642014,
+      "steps": 200
+    }
+  },
+  "data_access": "train/validation only; locked development exclusion metadata; never open Official 100 data"
+}

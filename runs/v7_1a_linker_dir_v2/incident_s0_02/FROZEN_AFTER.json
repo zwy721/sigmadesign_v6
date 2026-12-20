@@ -1,0 +1,33 @@
+{
+  "before": {
+    "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+    "C1b": "2d3486bdcc66041ad404f1c7d0b5dfa54eb94a48186a6072c4c7cc459c6dff0c",
+    "C0": "46d83389272e2246c67a55c2e9117fb045f02fd7e1c64894b148e7c841da0213",
+    "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f"
+  },
+  "after_cpu_reload": {
+    "SigmaDock": "5db6f0f88e0e5bac6c0ae9058456124b6b561121b4779ce931de1b68cd65498d",
+    "C1b": "2d3486bdcc66041ad404f1c7d0b5dfa54eb94a48186a6072c4c7cc459c6dff0c",
+    "C0": "46d83389272e2246c67a55c2e9117fb045f02fd7e1c64894b148e7c841da0213",
+    "Deco_ArmA": "489e57e2692455bcbd70099634191edc4774b841c1fd4d9ac5cfa7e35ca7d19f"
+  },
+  "original_GPU_load_matched": true,
+  "post_stop_live_gpu_hash_available": false,
+  "checkpoint_before": {
+    "$V5/experiments/2026-12/13/shared_connector_joint/runs/step_000000/checkpoint.pt": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+    "$SIGMADOCK_CHECKPOINT": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "$V6/runs/v6_2d_linker_c1b/best_linker_c1b.pt": "a76ee789530e4f3cfa327572efb805fba3bbf8cbbad9972be0332d51a20c5d9a",
+    "$V6/runs/v6_2d_deco_ft/best_armA_cd_scratch.pt": "3b7ad8db00970ab4381d51c733001050f9649731416090a138c11aa7f2b6a837"
+  },
+  "checkpoint_after": {
+    "$V5/experiments/2026-12/13/shared_connector_joint/runs/step_000000/checkpoint.pt": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+    "$SIGMADOCK_CHECKPOINT": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+    "$V6/runs/v6_2d_linker_c1b/best_linker_c1b.pt": "a76ee789530e4f3cfa327572efb805fba3bbf8cbbad9972be0332d51a20c5d9a",
+    "$V6/runs/v6_2d_deco_ft/best_armA_cd_scratch.pt": "3b7ad8db00970ab4381d51c733001050f9649731416090a138c11aa7f2b6a837"
+  },
+  "files_match": true,
+  "parameters_match": true,
+  "training_steps": 0,
+  "backward_executed": false,
+  "scope": "Original process exited during no_grad. CPU reload only."
+}

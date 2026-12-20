@@ -1,0 +1,12 @@
+{
+  "$CACHE_ROOT/v6_2b_geom_cache/bodies_bare_geom_union.pt": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05",
+  "$CACHE_ROOT/v6_2b_geom_cache/cd_linker_bare.sqlite": "39e14d50dde38dc4e5f0b88389ea5892556ddff095e54489d8de9af7cc0d77df",
+  "$SIGMADOCK_CHECKPOINT": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+  "$V6/runs/v6_2d_linker_c1b/best_linker_c1b.pt": "a76ee789530e4f3cfa327572efb805fba3bbf8cbbad9972be0332d51a20c5d9a",
+  "$V5/experiments/2026-12/13/shared_connector_joint/runs/step_000000/checkpoint.pt": "1d41845891fe6456185a12d528e6c171a49586b2f9addf03dc6643a1a2dbf8dd",
+  "$V6/runs/v6_2d_deco_ft/best_armA_cd_scratch.pt": "3b7ad8db00970ab4381d51c733001050f9649731416090a138c11aa7f2b6a837",
+  "$V6/runs/v6_1_decoration/SPLIT_AUDIT.json": "609f7870b96e4885ae6202dd25682897b2efdbee50b921d4c8a59924fa4457e1",
+  "$V6/runs/v6_1_decoration/parents.csv": "c4eab83cfaa6385448939f840d3cc279ab4989b19aef1cdccb8a4aa4bb77d300",
+  "$V6/runs/v6_1_decoration/pairs.csv": "d30cd82b2d9576c344964a0a301ccd8ff116ab06f445e6c87a8f71fd1877f090",
+  "$V6/runs/v6_2d_linker_c1b/CONFIG.json": "e861b31ab09e233fb145e9f1ecebeb6538c7582ba225de2e522f4f667daa5c0e"
+}

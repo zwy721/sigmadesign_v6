@@ -1,0 +1,70 @@
+{
+  "sha": "6f0ce1b672f5fa6ba3c684051ae3272e9907ed4c8aea65e2142a516c2f153008",
+  "static_best_replayed": true,
+  "trajectories": {
+    "Base_A3": {
+      "main_success": 63,
+      "rescued": 13,
+      "lost_after_main": 0,
+      "success": 76,
+      "strict": 45,
+      "connected": 86,
+      "physical": 80,
+      "bare_scored": 86,
+      "full_scored": 86
+    },
+    "DirV2_S1_A3": {
+      "main_success": 57,
+      "rescued": 21,
+      "lost_after_main": 0,
+      "success": 78,
+      "strict": 51,
+      "connected": 89,
+      "physical": 83,
+      "bare_scored": 89,
+      "full_scored": 89
+    },
+    "DirV2_Final_A3": {
+      "main_success": 41,
+      "rescued": 18,
+      "lost_after_main": 0,
+      "success": 59,
+      "strict": 37,
+      "connected": 87,
+      "physical": 69,
+      "bare_scored": 87,
+      "full_scored": 87
+    }
+  },
+  "comparison": {
+    "DirV2_S1_A3 vs Base_A3": {
+      "k0_different_edges": 0,
+      "k0_same_edges_different_directions": 76,
+      "first_pose_different": 76,
+      "terminal_edges_different": 51,
+      "lost": 6,
+      "gained": 8
+    },
+    "DirV2_Final_A3 vs Base_A3": {
+      "k0_different_edges": 0,
+      "k0_same_edges_different_directions": 70,
+      "first_pose_different": 70,
+      "terminal_edges_different": 53,
+      "lost": 18,
+      "gained": 1
+    },
+    "DirV2_Final_A3 vs DirV2_S1_A3": {
+      "k0_different_edges": 0,
+      "k0_same_edges_different_directions": 66,
+      "first_pose_different": 66,
+      "terminal_edges_different": 53,
+      "lost": 22,
+      "gained": 3
+    }
+  },
+  "validation_proxy_original": true,
+  "base_max_A": 0.0,
+  "base_molecules_compared": 172,
+  "baseline_vina_matches": true,
+  "independent_pass_bootstrap": true
+}

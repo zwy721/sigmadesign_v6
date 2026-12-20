@@ -1,0 +1,39 @@
+{
+  "index": 3,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "uuid": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+  "bus": "00000000:57:00.0",
+  "used_MiB": 1,
+  "free_MiB": 81154,
+  "time": "2026-12-20T00:08:28+08:00",
+  "checks": [
+    {
+      "index": 3,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+      "bus": "00000000:57:00.0",
+      "used_MiB": 1,
+      "free_MiB": 81154,
+      "time": "2026-12-20T00:08:28+08:00"
+    }
+  ],
+  "pid": 1270539,
+  "runtime_checked": true,
+  "torch_uuid": "82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "probe": true,
+  "pre_cuda": {
+    "index": 3,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "uuid": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+    "bus": "00000000:57:00.0",
+    "used_MiB": 1,
+    "free_MiB": 81154,
+    "time": "2026-12-20T00:08:30+08:00"
+  },
+  "tf32": false,
+  "amp": false,
+  "benchmark": false,
+  "deterministic": true
+}

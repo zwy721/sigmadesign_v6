@@ -1,0 +1,129 @@
+{
+  "passed": true,
+  "raw": {
+    "train": {
+      "rows": 77279,
+      "identity": 6959,
+      "pocket": 76825,
+      "ids_sha": "8113f9c62641f174d48ee512ec0e03ae78b7d21db29869b137839cd8c5059454"
+    },
+    "val": {
+      "rows": 5197,
+      "identity": 475,
+      "pocket": 5180,
+      "ids_sha": "a1d066f193b3c13b695764be43efb23b54299cbc9cde61110c343297a4d0793a"
+    }
+  },
+  "counts": {
+    "train": {
+      "sample": 77279,
+      "graph": 6959,
+      "identity": 6959,
+      "pocket": 76825
+    },
+    "val_select": {
+      "sample": 4400,
+      "graph": 449,
+      "identity": 449,
+      "pocket": 4390
+    },
+    "test_dev": {
+      "sample": 30,
+      "graph": 26,
+      "identity": 26,
+      "pocket": 30
+    }
+  },
+  "definition": "graph ID and SHA256 of release canonical isomeric SMILES; pocket SHA256",
+  "paired_slots": 90,
+  "removed_val": {
+    "total": 797,
+    "test_parent": 793,
+    "test_pocket": 30,
+    "train_pocket": 8
+  },
+  "intersections": {
+    "train__val_select": {
+      "sample": 0,
+      "graph": 0,
+      "identity": 0,
+      "pocket": 0
+    },
+    "train__test_dev": {
+      "sample": 0,
+      "graph": 0,
+      "identity": 0,
+      "pocket": 0
+    },
+    "val_select__test_dev": {
+      "sample": 0,
+      "graph": 0,
+      "identity": 0,
+      "pocket": 0
+    }
+  },
+  "official_upper_bounds": {
+    "train": {
+      "graph": 0,
+      "pocket": 0,
+      "identity": 0
+    },
+    "val_select": {
+      "graph": 0,
+      "pocket": 0,
+      "identity": 0
+    },
+    "test_dev": {
+      "graph": 0,
+      "pocket": 0,
+      "identity": 0
+    }
+  },
+  "official_data_opened": false,
+  "exclusion_proof": {
+    "graph_ids": [
+      34,
+      56,
+      77,
+      87,
+      139,
+      165,
+      505,
+      569,
+      1024,
+      1316,
+      1422,
+      1807,
+      1906,
+      2005,
+      2073,
+      2268,
+      2321,
+      2383,
+      2457,
+      2626,
+      4673,
+      4807,
+      5025,
+      5074,
+      5361,
+      5442,
+      5689,
+      5837,
+      6032,
+      6510,
+      6888,
+      8681
+    ],
+    "digest": "c17f6a2f1d0695f166c7ca3efc0957c499d629584440dca022b67a2594b77411",
+    "evidence": "v6-1 excluded graph IDs plus v6-4a locked full split SHA/identity zero-intersection certificate, inherited by subsets. No direct read of the 100 pocket files or manifest.",
+    "audit_sha": "993dfad2dceedd32d0f96903b5f4ec91a8937ede66c3c5ca468ac286915107ea",
+    "prior_inchi14_overlap": {
+      "train": 13,
+      "val": 1
+    }
+  },
+  "fixed_ids_sha": "d93887537bef81a39c9f6f31dee8d6dba616396559c6a52498d8cbb9871e4cff",
+  "selection_sha": "c073033553aa57833e5b9a9551ba2445a6bb3fe5862eca699ead0f4686ca0d6e",
+  "static_proxy_overlap": 0
+}

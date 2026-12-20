@@ -1,0 +1,159 @@
+{
+  "c0_type": "<class 'sigmadesign5.net.connection_decoder.ConnectionDecoder'>",
+  "v2_type": "<class 'sigmadesign5.net.connection_decoder.ConnectionDecoder'>",
+  "inference_vs_grad_enabled_weights": {
+    "first_unequal_module": "layers.0.self_attention",
+    "context": {
+      "max": 1.52587890625e-05,
+      "count": 10862
+    },
+    "scores": {
+      "max": 1.9073486328125e-05,
+      "count": 89151
+    },
+    "attention_a": [
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default"
+    ],
+    "attention_b": [
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default"
+    ],
+    "only_a": {
+      "aten.view.default": 18,
+      "aten.expand.default": 18,
+      "aten.bmm.default": 9
+    },
+    "only_b": {
+      "aten.clone.default": 9,
+      "aten._unsafe_view.default": 9,
+      "aten.mm.default": 9
+    }
+  },
+  "c0_repeat": {
+    "first_unequal_module": null,
+    "context": {
+      "max": 0.0,
+      "count": 0
+    },
+    "scores": {
+      "max": 0.0,
+      "count": 0
+    },
+    "attention_a": [
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default"
+    ],
+    "attention_b": [
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default"
+    ],
+    "only_a": {},
+    "only_b": {}
+  },
+  "v2_repeat": {
+    "first_unequal_module": null,
+    "context": {
+      "max": 0.0,
+      "count": 0
+    },
+    "scores": {
+      "max": 0.0,
+      "count": 0
+    },
+    "attention_a": [
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default"
+    ],
+    "attention_b": [
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default"
+    ],
+    "only_a": {},
+    "only_b": {}
+  },
+  "both_frozen": {
+    "first_unequal_module": null,
+    "context": {
+      "max": 0.0,
+      "count": 0
+    },
+    "scores": {
+      "max": 0.0,
+      "count": 0
+    },
+    "attention_a": [
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default"
+    ],
+    "attention_b": [
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default"
+    ],
+    "only_a": {},
+    "only_b": {}
+  },
+  "both_trainable_weights": {
+    "first_unequal_module": null,
+    "context": {
+      "max": 0.0,
+      "count": 0
+    },
+    "scores": {
+      "max": 0.0,
+      "count": 0
+    },
+    "attention_a": [
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default"
+    ],
+    "attention_b": [
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default",
+      "aten._scaled_dot_product_flash_attention_for_cpu.default"
+    ],
+    "only_a": {},
+    "only_b": {}
+  },
+  "grad_enabled": false,
+  "device": "cpu"
+}

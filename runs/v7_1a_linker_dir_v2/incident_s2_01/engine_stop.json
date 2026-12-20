@@ -1,0 +1,13 @@
+{
+ "when": 1797716730.4244323,
+ "step": 6,
+ "path": "/data2/zhouwanyao/cache/sigmadesign_v6/v7_1a_linker_dir_v2/engine/incidents/1797716730422549608_1277566",
+ "reason": "Traceback (most recent call last):\n  File \"/home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/v5_final_milestone_review/run_232038/code/probe.py\", line 175, in simulate\n    motion_log(t,k,U,V,G)\n  File \"/home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/16/v5_final_milestone_review/run_232038/code/pathway.py\", line 154, in motion_log\n    if alarm:raise FloatingPointError(('guard',t.i,t.seed,k,alarm))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFloatingPointError: ('guard', 223478767668092814, 1583758455, 6, ['persistent_outward'])\n",
+ "model": "C0",
+ "jobs": [
+  [
+   223478767668092814,
+   1583758455
+  ]
+ ]
+}

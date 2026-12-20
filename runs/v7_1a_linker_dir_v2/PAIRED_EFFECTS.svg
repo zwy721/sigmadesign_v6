@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="416" viewBox="0 0 1120 416" role="img"><title>相对 Base_A3 的配对变化</title>
+<rect width="100%" height="100%" fill="#f7fafb" rx="12"/><g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<text x="30.00" y="40.00" font-size="23" text-anchor="start" font-weight="700" fill="#15364b">相对 Base_A3 的配对变化</text>
+<text x="30.00" y="70.00" font-size="14" text-anchor="start" font-weight="400" fill="#516979">点为组间差，横线为按 30 个口袋整组重采样的 95% 区间。通过率和失败率以 90 槽为分母，Min 仅用双方通过且可评分的槽。</text>
+<text x="28.00" y="192.00" font-size="16" text-anchor="start" font-weight="700" fill="#2963a3">Stage 1</text>
+<text x="28.00" y="296.00" font-size="16" text-anchor="start" font-weight="700" fill="#007d70">Final</text>
+<text x="235.00" y="108.00" font-size="16" text-anchor="middle" font-weight="700" fill="#15364b">完整通过率</text>
+<text x="235.00" y="131.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">百分点 ↑</text>
+<path d="M235.00 145.00 L235.00 334.00" stroke="#78919e" stroke-width="1.5"/>
+<path d="M140.00 334.00 L330.00 334.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="140.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">-30.33</text>
+<text x="235.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">0.00</text>
+<text x="330.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">30.33</text>
+<path d="M214.12 188.00 L269.80 188.00" stroke="#2963a3" stroke-width="3"/>
+<path d="M214.12 182.00 L214.12 194.00" stroke="#2963a3" stroke-width="2"/>
+<path d="M269.80 182.00 L269.80 194.00" stroke="#2963a3" stroke-width="2"/>
+<circle cx="241.96" cy="188.00" r="4" fill="#2963a3"/>
+<text x="235.00" y="170.00" font-size="14" text-anchor="middle" font-weight="700" fill="#2963a3">+2.222</text>
+<path d="M144.52 292.00 L200.20 292.00" stroke="#007d70" stroke-width="3"/>
+<path d="M144.52 286.00 L144.52 298.00" stroke="#007d70" stroke-width="2"/>
+<path d="M200.20 286.00 L200.20 298.00" stroke="#007d70" stroke-width="2"/>
+<circle cx="175.84" cy="292.00" r="4" fill="#007d70"/>
+<text x="235.00" y="274.00" font-size="14" text-anchor="middle" font-weight="700" fill="#007d70">-18.889</text>
+<text x="481.00" y="108.00" font-size="16" text-anchor="middle" font-weight="700" fill="#15364b">方向失败率</text>
+<text x="481.00" y="131.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">百分点 ↓</text>
+<path d="M481.00 145.00 L481.00 334.00" stroke="#78919e" stroke-width="1.5"/>
+<path d="M386.00 334.00 L576.00 334.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="386.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">-28.00</text>
+<text x="481.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">0.00</text>
+<text x="576.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">28.00</text>
+<path d="M462.15 188.00 L511.16 188.00" stroke="#2963a3" stroke-width="3"/>
+<path d="M462.15 182.00 L462.15 194.00" stroke="#2963a3" stroke-width="2"/>
+<path d="M511.16 182.00 L511.16 194.00" stroke="#2963a3" stroke-width="2"/>
+<circle cx="484.77" cy="188.00" r="4" fill="#2963a3"/>
+<text x="481.00" y="170.00" font-size="14" text-anchor="middle" font-weight="700" fill="#2963a3">+1.111</text>
+<path d="M499.85 292.00 L571.48 292.00" stroke="#007d70" stroke-width="3"/>
+<path d="M499.85 286.00 L499.85 298.00" stroke="#007d70" stroke-width="2"/>
+<path d="M571.48 286.00 L571.48 298.00" stroke="#007d70" stroke-width="2"/>
+<circle cx="533.78" cy="292.00" r="4" fill="#007d70"/>
+<text x="481.00" y="274.00" font-size="14" text-anchor="middle" font-weight="700" fill="#007d70">+15.556</text>
+<text x="727.00" y="108.00" font-size="16" text-anchor="middle" font-weight="700" fill="#15364b">目标键长失败率</text>
+<text x="727.00" y="131.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">百分点 ↓</text>
+<path d="M727.00 145.00 L727.00 334.00" stroke="#78919e" stroke-width="1.5"/>
+<path d="M632.00 334.00 L822.00 334.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="632.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">-21.00</text>
+<text x="727.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">0.00</text>
+<text x="822.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">21.00</text>
+<path d="M691.81 188.00 L742.08 188.00" stroke="#2963a3" stroke-width="3"/>
+<path d="M691.81 182.00 L691.81 194.00" stroke="#2963a3" stroke-width="2"/>
+<path d="M742.08 182.00 L742.08 194.00" stroke="#2963a3" stroke-width="2"/>
+<circle cx="716.95" cy="188.00" r="4" fill="#2963a3"/>
+<text x="727.00" y="170.00" font-size="14" text-anchor="middle" font-weight="700" fill="#2963a3">-2.222</text>
+<path d="M742.08 292.00 L817.48 292.00" stroke="#007d70" stroke-width="3"/>
+<path d="M742.08 286.00 L742.08 298.00" stroke="#007d70" stroke-width="2"/>
+<path d="M817.48 286.00 L817.48 298.00" stroke="#007d70" stroke-width="2"/>
+<circle cx="777.26" cy="292.00" r="4" fill="#007d70"/>
+<text x="727.00" y="274.00" font-size="14" text-anchor="middle" font-weight="700" fill="#007d70">+11.111</text>
+<text x="973.00" y="108.00" font-size="16" text-anchor="middle" font-weight="700" fill="#15364b">Vina Min</text>
+<text x="973.00" y="131.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">kcal/mol ↓</text>
+<path d="M973.00 145.00 L973.00 334.00" stroke="#78919e" stroke-width="1.5"/>
+<path d="M878.00 334.00 L1068.00 334.00" stroke="#d9e3e7" stroke-width="1"/>
+<text x="878.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">-0.34</text>
+<text x="973.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">0.00</text>
+<text x="1068.00" y="356.00" font-size="13" text-anchor="middle" font-weight="400" fill="#516979">0.34</text>
+<path d="M882.52 188.00 L1041.87 188.00" stroke="#2963a3" stroke-width="3"/>
+<path d="M882.52 182.00 L882.52 194.00" stroke="#2963a3" stroke-width="2"/>
+<path d="M1041.87 182.00 L1041.87 194.00" stroke="#2963a3" stroke-width="2"/>
+<circle cx="956.86" cy="188.00" r="4" fill="#2963a3"/>
+<text x="973.00" y="170.00" font-size="14" text-anchor="middle" font-weight="700" fill="#2963a3">-0.058</text>
+<path d="M934.04 292.00 L1021.37 292.00" stroke="#007d70" stroke-width="3"/>
+<path d="M934.04 286.00 L934.04 298.00" stroke="#007d70" stroke-width="2"/>
+<path d="M1021.37 286.00 L1021.37 298.00" stroke="#007d70" stroke-width="2"/>
+<circle cx="977.04" cy="292.00" r="4" fill="#007d70"/>
+<text x="973.00" y="274.00" font-size="14" text-anchor="middle" font-weight="700" fill="#007d70">+0.015</text>
+<text x="30.00" y="391.00" font-size="14" text-anchor="start" font-weight="400" fill="#516979">差值为新模型减基线。竖线对应零差，箭头表示改善方向。两个失败标签允许重叠。</text>
+</g></svg>

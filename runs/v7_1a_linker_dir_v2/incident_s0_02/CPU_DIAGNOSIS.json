@@ -1,0 +1,25 @@
+{
+  "scope": "CPU-only, independent feature evaluation on three training examples. Does not replace GPU test.",
+  "state_entries": 97,
+  "differing_state_entries": [],
+  "parameters": 3801156,
+  "training": [
+    false,
+    false
+  ],
+  "trainable_parameters": [
+    0,
+    3801156
+  ],
+  "GPU_observed": 1.9073486328125e-05,
+  "GPU_reason_unresolved": true,
+  "train_ids": [
+    0,
+    1,
+    2
+  ],
+  "CPU_slot_count": 102683,
+  "CPU_max_diff": 1.9073486328125e-05,
+  "CPU_mismatches": 89151,
+  "cuda_initialized": false
+}

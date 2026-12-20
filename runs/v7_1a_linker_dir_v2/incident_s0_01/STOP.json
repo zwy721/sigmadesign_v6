@@ -1,0 +1,7 @@
+{
+  "stage": 0,
+  "time": "2026-12-20T00:03:09+08:00",
+  "kind": "RedLine",
+  "reason": "asset mismatch CONFIG.json",
+  "trace": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/v7_1a_linker_dir_v2/code/split7.py\", line 11, in audit\n    for p,h in pins.items():require(sha(p)==h,'asset mismatch '+p.name)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/v7_1a_linker_dir_v2/code/base7.py\", line 24, in require\n    if not cond:raise RedLine(reason)\n                ^^^^^^^^^^^^^^^^^^^^^\nbase7.RedLine: asset mismatch CONFIG.json\n"
+}
