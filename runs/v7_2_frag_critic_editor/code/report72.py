@@ -1,0 +1,82 @@
+from stats72 import fmt,percent,ENERGY,read,write,R,sha
+from collections import Counter
+
+def report(rows,hist,cal,arms,pairs,cases):
+    unit=read('UNIT_TESTS.json');pool=read('POOLS.json')
+    mining=read('MINING.json');split=read('SPLIT_AUDIT.json')
+    scoring=read('SCORING.json');tests=read('PANEL_TESTS.json')
+    best=next(x for x in hist if x['step']==cal['step'])
+    c=arms['V7_Edit_Cons'];a=arms['V7_Edit_Active']
+    n=sum(x['accepted'] for x in rows)
+    lines=[]
+    def p(s=''):lines.append(s)
+    def table(head,values):
+        p();p('| '+' | '.join(head)+' |');p('|'+'---|'*len(head))
+        for v in values:p('| '+' | '.join(map(str,v))+' |')
+        p()
+    def ci(x):return 'NA' if x['delta'] is None else f"{x['delta']:+.3f} [{x['lo']:+.3f}, {x['hi']:+.3f}]"
+    def find(name,sub,f):
+        return next(r for r in pairs if r['arm']==name and r['subset']==sub and r['metric']==f)
+    p('# SigmaDesign v7-2 ｜ 扩散终态的片段排雷与单次换核')
+    p()
+    p(f"在 30 个开发口袋的 90 个配对槽中，原始 A3 + D0 通过 76 槽。保守档触发 {c['triggered']} 槽，采纳 {c['adopted']} 槽，从 14 个失败槽中救回 {c['rescued']} 槽。积极档触发 {a['triggered']} 槽，采纳 {a['adopted']} 槽，救回 {a['rescued']} 槽。两档均保留全部 76 个原通过槽。合并两档去重后有 {n} 个实际换核槽。")
+    p()
+    if not n:p('本轮没有实际采纳的换核，无法估计换核对亲和力的影响。空子集标为 NA。')
+    else:
+        for k,name in [('V7_Edit_Cons','保守档'),('V7_Edit_Active','积极档')]:
+            x=find(k,'adopted','Dock')
+            if x['n_pairs']:
+                label='区间跨过或包含零' if x['lo']<=0<=x['hi'] else '区间在零以下' if x['hi']<0 else '区间在零以上'
+                p(f"{name}实际采纳子集有 {x['n_pairs']} 对可比较的 Dock 结果，来自 {x['pockets']} 个口袋。均值变化及 95% CI 为 {ci(x)} kcal/mol，{label}。")
+                p()
+            else:p(f'{name}没有可做前后 Dock 比较的实际采纳槽。')
+    p('同一分子在同一口袋的全局重对接只提供计算代理指标。采纳子集由几何条件筛出，少量口袋的区间可能退化，不能据此断言实验亲和力提升。')
+    p()
+    p('## 端到端配对结果')
+    p('RescueOnly 只在原失败槽执行策略。其余编辑组允许在已通过槽精修。保护数只计通过槽触发后被回滚的情况。')
+    table(['组别','触发','采纳','救回 / 14','保护','退化','通过 / 90','通过率','Pass@3'],[[k,v['triggered'],v['adopted'],v['rescued'],v['protected'],v['degraded'],v['passed'],percent(v['rate']),percent(v['Pass3'])] for k,v in arms.items()])
+    p('以下为各组完整通过分子的描述统计。软碰撞表示至少有一对配体与蛋白重原子距离小于 0.75 倍 Bondi 半径和。分子和骨架新颖度分别对照本轮训练集的 InChIKey 前 14 位与去手性 Murcko 骨架，空骨架作为一个类别。')
+    table(['组别','软碰撞率','均值 E85','QED','SA','分子新颖','骨架新颖','Score','Min','Dock'],[[k,percent(v['soft75']),fmt(v['E85']),fmt(v['QED']),fmt(v['SA']),percent(v['novel_mol']),percent(v['novel_scaffold']),*[fmt(v[e]) for e in ENERGY]] for k,v in arms.items()])
+    p('### 配对变化与不确定性')
+    p('差值为编辑组减基线。通过率和 Pass@3 用比例差。能量单位为 kcal/mol，数值越低越好。按口袋有放回抽样 2,000 次，种子 642011，每次把同一口袋的三个种子及所有策略一起移动，报告百分位数区间。仅在两侧有值时配对。抽样后无可配对槽的轮次不参与分位数计算。')
+    table(['组别','通过率变化','Pass@3 变化','共同通过槽软碰撞率变化'],[[k,ci(find(k,'all','passed')),ci(find(k,'all','Pass3')),ci(find(k,'both_pass','soft75'))] for k in list(arms)[1:]])
+    p('![按槽配对变化及聚类区间](PAIRED_EFFECTS.svg)')
+    for sub,label in [('scorable','所有可评分配对，包括有完整分子的失败槽'),('both_pass','两侧都完整通过'),('adopted','实际采纳且双侧可评分')]:
+        p('### '+label)
+        table(['策略','指标','对数 / 口袋','原值','编辑后','差值及 95% CI','有效抽样'],[[r['arm'],r['metric'],str(r['n_pairs'])+' / '+str(r['pockets']),fmt(r['base']),fmt(r['after']),ci(r),r['usable_draws']] for r in pairs if r['subset']==sub and r['metric'] in ENERGY and r['arm'] in list(arms)[1:3]])
+    p(f"所有决策在评分前封存。对 {scoring['inputs']} 份去重的受体与配体输入使用 Vina 1.2.5、Meeko 0.7.1、种子 642014、单进程单核及相同受体盒。Min 最多 200 步，Dock 从未最小化的配体出发，exhaustiveness 为 8。无有效原分子时不构造原分。完整配对表含两组救援账本，见 [PAIRED_CI.csv](PAIRED_CI.csv) 和 [逐槽记录](LEDGERS.jsonl)。")
+    p()
+    p('## 排雷和还原能力')
+    p(f"模型共 {unit['parameters']:,} 个可训练参数。当前核的 ID 与 270 维化学特征、冻结 EqV2 原子特征的均值和最大值、12 维几何量一起输入三层距离偏置自注意力和蛋白交叉注意力。模型维度 256，8 头，dropout 0.15。")
+    p()
+    p(f"验证用固定 512 个复合物，三类依次为 171、171、170 个。每 2,000 步验证一次，以 Macro-F1 与破坏片段 Top-5 的均值最高选模，同分取早。选中第 {cal['step']:,} 步。未去除口袋的 Top-5 为 {percent(best['top']['5'])}，屏蔽蛋白记忆、交互特征和显式口袋几何量后为 {percent(best['without_pocket']['5'])}，均匀度数合法基线为 {percent(best['random_degree']['5'])}。屏蔽实验在推理时进行，无法把差异单独归因于口袋。")
+    p()
+    p('![验证曲线，金色竖线为选中步数，两个对照均显示 Top-5](VALIDATION.svg)')
+    table(['步数','Macro-F1','AUROC','碰撞召回','化学召回','干净误报','Top-1','Top-5','Top-10','屏蔽 Top-5'],[[r['step'],fmt(r['macro_f1']),fmt(r['auroc']),percent(r['recall_clash']),percent(r['recall_chem']),percent(r['fpr']),*[percent(r['top'][k]) for k in ('1','5','10')],percent(r['without_pocket']['5'])] for r in hist])
+    p('表内误报率按三分类 argmax 计算。下表用 1 − P(OK) 在同一验证集干净片段上校准，边界同分时取向上的下一个 FP32 数。')
+    table(['策略','触发阈值','实测误报','坏片段召回','概率优势'],[[k,f"{cal[t]['tau']:.7f}",percent(cal[t]['fpr']),percent(cal[t]['recall']),g] for k,t,g in [('保守','high','≥ 0.15'),('积极','mid','> 0')]])
+    p('每槽只考虑风险最高的片段。保守档另允许硬失败或 E75 大于零触发。编辑分布按所需度数归一化，按概率从高到低调用 witness_b 并复核树证据，找出第一个优于旧核的合法候选。树约束只负责筛选，概率差不做二次归一化。两档触发同一候选时共享一条轨迹。')
+    p()
+    p('用端口方向与端点位置做 Kabsch 对齐，质心保持在原位。其余片段初始位姿逐位不变。从 k=6、t≈0.271357 开始，进行 11 步开放主程和 9 步 A3 软排斥精修。沿用 A3 的主程与后缀几何选择及 D0 装饰。未能完成两段、未通过硬门控的提案不采纳。原失败槽按是否救回决定，原通过槽要求全分子 E85 严格下降，或最大风险至少下降 0.10 且 0.75 倍软碰撞对数与能量均不增加。')
+    table(['决策原因（双档共享候选）','槽数'],sorted(Counter(x['decision'] for x in rows).items()))
+    p('## 数据边界与训练')
+    table(['划分','原清单','保留复合物','独立口袋'],[[k,split['before'][k],v,split['pockets'][k]] for k,v in split['kept'].items()])
+    p('沿用签名固定的 v6-4a 名单及其排除审计，只取 2–10 片段且全部活跃的复合物。另按 test_dev、val_select、train 的优先顺序排除跨集相同配体连接性。四组口袋哈希、分子身份与连接性均无交集。Official 100 排除结论由已核验的父清单对子集继承，全程不打开该基准文件或口袋。')
+    p()
+    p('**外推限制**　v6-4a 的历史暴露审计记录，C0 训练以及 C1b 和 Deco_ArmA 历史选模已覆盖这 30 个开发口袋。本轮编辑头训练、挖掘和阈值校准避开全部开发测试口袋。没有全链路独立盲测，也没有按蛋白序列或分子骨架做独立留出。')
+    p()
+    p(f"候选池构建耗时 {pool['seconds']:.3f} 秒。SA 恶化至少 1 或 LogP 升高至少 1.5 计为明显劣化。按 35% / 35% / 30% 采样正常、碰撞、化学错配，原生刚体扰动时间在 [0.005, 0.06] 内。跨片段排斥统计排除拟连接的原子对。单测碰撞样本中有 {unit['clash_actual']}/70 达到实测碰撞条件。三轮刚体变换的两头最大误差为 {max(max(x) for x in unit['se3']):.3g}，对齐与随机方向平均余弦为 {unit['align']['mean_cos']:.3f} 和 {unit['align']['random_cos']:.3f}，树证据通过 {len(unit['witness'])}/{len(unit['witness'])}。")
+    p()
+    p(f"前 10,000 步用合成样本。500 个训练口袋中 {mining['accepted']} 个提议通过，{mining['complete']} 个有终态，{mining['hard_examples']} 条轨迹定位到 {mining['bad_fragments']} 个坏片段。后 6,000 步固定混入 14,400 个真实样本，占 15%，仅监督已定位的 Critic 碰撞类。AdamW 峰值学习率 0.0003，预热 500 步后余弦衰减，权重衰减 0.01，梯度裁剪 1，有效批量 16。Critic 干净与坏片段权重 0.15 和 1，Editor 分别为 0.25 和 1，只在度数合法类别上做 0.05 平滑。")
+    p()
+    p(f"物理 GPU 4 运行确定性 FP32，禁用 TF32、AMP 和 cuDNN benchmark。冻结底座的参数哈希前后一致，{tests['baseline_terminal_checks']} 个原终态通过核验。历史目录保护采用写入拦截和复用资产校验，未扫描并行目录。")
+    p()
+    p('## 世界坐标案例')
+    p('按救援优先、E85 降幅优先选取，优先不同口袋。理由取两个非 OK 类中概率较高者。结构文件保留世界坐标，距离单位为 Å。')
+    if len(cases)<3:p(f"实际采纳且可成对导出的槽只有 {len(cases)} 个，缺少 {3-len(cases)} 个案例。")
+    for item in cases:
+        p();p(f"### 槽 {item['slot']} · {item['reason']}")
+        p(f"位置 {item['fragment_zero_based']}（从零计数），由 `{item['old']}` 换为 `{item['new']}`。")
+        table(['状态','世界坐标','SMILES','碰撞对数 75','E85','Score','Min','Dock','回读最大误差'],[[label,'[SDF]('+a['file']+')','`'+a['smiles']+'`',a['geometry']['pairs75'],fmt(a['geometry']['E85']),*[fmt(a[k]) for k in ENERGY],f"{a['max_error_A']:.7f}"] for label,a in [('原分子',item['base']),('采纳后',item['edit'])]])
+    p();p('复核可从 [配置](CONFIG.json)、[划分](SPLIT_AUDIT.json)、[单元测试](UNIT_TESTS.json)、[校准记录](CALIBRATED_THRESHOLDS.json)、[逐槽决策](TASKS.jsonl)、[评分](SCORING.json) 与 [哈希清单](ARTIFACTS.sha256) 开始。')
+    write('REPORT_V7_2_FRAG_EDITOR_ZH.md','\n'.join(lines)+'\n')

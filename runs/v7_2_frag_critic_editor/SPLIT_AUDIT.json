@@ -1,0 +1,60 @@
+{
+  "before": {
+    "train": 74880,
+    "val_select": 5120,
+    "test_dev": 30
+  },
+  "kept": {
+    "train": 74198,
+    "val_select": 4361,
+    "test_dev": 30
+  },
+  "pockets": {
+    "train": 73758,
+    "val_select": 4351,
+    "test_dev": 30
+  },
+  "overlap": {
+    "train__val_select": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0
+    },
+    "train__test_dev": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0
+    },
+    "val_select__test_dev": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0
+    },
+    "train__Official100": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0
+    },
+    "val_select__Official100": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0
+    },
+    "test_dev__Official100": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0
+    }
+  },
+  "policy": "test_dev > val_select > train by InChIKey14. Pocket identity by SHA256. No scaffold or protein sequence holdout.",
+  "official": "v6-4a sealed exclusion audit, subset inheritance. No Official files opened.",
+  "exclusion_digest": "c17f6a2f1d0695f166c7ca3efc0957c499d629584440dca022b67a2594b77411",
+  "rosters": {
+    "train.csv.gz": "90c01e5e82597dc2176d8d680ae09f3dedd71202c2169d4928ff58bf034baff6",
+    "val_select.csv.gz": "2ac4125914fc44e4399f775bcd71c747fcc34ba2072a547ee1f6e24cd9dcdae1",
+    "test_dev.csv.gz": "39baad7b487f5e08d6ffc8c97a3feee1b3e294f0cdecd9080e80c9d1ffec7a05",
+    "TEST_REFERENCES.json": "fa33400b10c2fd73251ad184e67ae7b86e81570b4be5a5fc71cd9ed26bdbb99b",
+    "val_references.csv.gz": "8f337d232c97075cce19869a04412b10f159c0389d1cc1859950f1f8d34b8fea"
+  },
+  "audit_sha": "993dfad2dceedd32d0f96903b5f4ec91a8937ede66c3c5ca468ac286915107ea"
+}

@@ -1,0 +1,172 @@
+{
+  "coordinates": "world, angstrom",
+  "order": "rescues first, then E85 decrease. Prefer distinct pockets. No energy ranking.",
+  "requested": 3,
+  "available": 13,
+  "exported": 3,
+  "shortfall": 0,
+  "cases": [
+    {
+      "slot": 280,
+      "seed": 28109,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "fragment_zero_based": 0,
+      "old": "28/S=c1nc[nH]c2[nH]cnc12",
+      "new": "28/c1ncc2nc[nH]c2n1",
+      "reason": "BAD_CLASH",
+      "trigger": {
+        "Cons": false,
+        "Active": true
+      },
+      "decision": "lower_E85",
+      "p_bad": 0.9704514145851135,
+      "p_bad_new": 0.09497624635696411,
+      "base": {
+        "file": "cases/slot_280/base.sdf",
+        "max_error_A": 7.486936800369692e-05,
+        "sha256": "56d6a0d670ccb732df80a35f48b33471b50645050eba392ffd35035fcecf925c",
+        "geometry": {
+          "min_protein_A": 1.8854387998580933,
+          "pairs75": 5,
+          "E75": 0.39872434735298157,
+          "pairs85": 9,
+          "E85": 1.7932558059692383,
+          "pairs90": 18,
+          "E90": 3.148977518081665
+        },
+        "passed": true,
+        "smiles": "Nc1nc(=S)c2ncn([C@@H]3CC[C@@H](CO[P@](=O)(O)O[P@](=O)(O)OP(=O)(O)O)O3)c2[nH]1",
+        "Score": 3.156,
+        "Min": -5.987,
+        "Dock": -7.184
+      },
+      "edit": {
+        "file": "cases/slot_280/edit.sdf",
+        "max_error_A": 8.040669461734326e-05,
+        "sha256": "67b97e0be053c27641478f31db5c0ac7c1386a89dd7411b30d82cab5fb726275",
+        "geometry": {
+          "min_protein_A": 2.585714817047119,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 2,
+          "E85": 0.0042986259795725346,
+          "pairs90": 10,
+          "E90": 0.16447032988071442
+        },
+        "passed": true,
+        "smiles": "Nc1ncnc2c1ncn2[C@H]1CC[C@@H](CO[P@](=O)(O)O[P@](=O)(O)OP(=O)(O)O)O1",
+        "Score": -3.595,
+        "Min": -6.18,
+        "Dock": -7.408
+      }
+    },
+    {
+      "slot": 156,
+      "seed": 14317,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "fragment_zero_based": 0,
+      "old": "65/C1=CN=NC1",
+      "new": "0/c1ccccc1",
+      "reason": "BAD_CHEM",
+      "trigger": {
+        "Cons": false,
+        "Active": true
+      },
+      "decision": "lower_E85",
+      "p_bad": 0.8909944891929626,
+      "p_bad_new": 0.036057114601135254,
+      "base": {
+        "file": "cases/slot_156/base.sdf",
+        "max_error_A": 7.372741932436907e-05,
+        "sha256": "d8ee230db9521950bc44ec7f618060688f48772575ecb4c4b2a8b09ada6a8cd2",
+        "geometry": {
+          "min_protein_A": 2.172670841217041,
+          "pairs75": 1,
+          "E75": 0.11548373103141785,
+          "pairs85": 1,
+          "E85": 0.4553945064544678,
+          "pairs90": 2,
+          "E90": 0.7097222805023193
+        },
+        "passed": true,
+        "smiles": "NC1=C(C(=O)O)[C@H](N)N=N1",
+        "Score": -1.909,
+        "Min": -3.572,
+        "Dock": -5.971
+      },
+      "edit": {
+        "file": "cases/slot_156/edit.sdf",
+        "max_error_A": 8.093575907013941e-05,
+        "sha256": "31b2b816be8150f10af036bf846118b1224ffab893f0218a45db44575ec5d0a4",
+        "geometry": {
+          "min_protein_A": 2.9906294345855713,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 0,
+          "E90": 0.0
+        },
+        "passed": true,
+        "smiles": "O=C(O)c1ccccc1",
+        "Score": -4.397,
+        "Min": -5.224,
+        "Dock": -5.631
+      }
+    },
+    {
+      "slot": 356,
+      "seed": 46703,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "fragment_zero_based": 1,
+      "old": "17/O=c1nccc[nH]1",
+      "new": "68/N=C(N)N",
+      "reason": "BAD_CLASH",
+      "trigger": {
+        "Cons": false,
+        "Active": true
+      },
+      "decision": "lower_E85",
+      "p_bad": 0.9998220205307007,
+      "p_bad_new": 0.9276307821273804,
+      "base": {
+        "file": "cases/slot_356/base.sdf",
+        "max_error_A": 7.695497790530522e-05,
+        "sha256": "b36d5b5ffa2a5d16d8fd0f400517dd9060c546219bc0bffb875ad74cb6b85f81",
+        "geometry": {
+          "min_protein_A": 2.3516225814819336,
+          "pairs75": 1,
+          "E75": 0.0040166922844946384,
+          "pairs85": 11,
+          "E85": 0.40067973732948303,
+          "pairs90": 17,
+          "E90": 1.2570209503173828
+        },
+        "passed": true,
+        "smiles": "CCN[P@](=O)(O)OC[C@H]1C[C@H](O)[C@@H](n2cnc3cnc(-n4cccnc4=O)nc32)O1",
+        "Score": 0.909,
+        "Min": -5.467,
+        "Dock": -6.191
+      },
+      "edit": {
+        "file": "cases/slot_356/edit.sdf",
+        "max_error_A": 7.334466341437291e-05,
+        "sha256": "53056114b06fb4f3cf06151320c0c2bef997d1cabe6d5ac45e7ad72b6b17c47c",
+        "geometry": {
+          "min_protein_A": 2.464970827102661,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 3,
+          "E85": 0.02739022672176361,
+          "pairs90": 8,
+          "E90": 0.22777889668941498
+        },
+        "passed": true,
+        "smiles": "CCN[P@](=O)(O)OC[C@@H]1CC[C@H](n2cnc3c(N=C(N)N)ncnc32)O1",
+        "Score": -4.742,
+        "Min": -6.147,
+        "Dock": -9.422
+      }
+    }
+  ]
+}

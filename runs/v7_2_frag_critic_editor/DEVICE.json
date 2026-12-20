@@ -1,0 +1,15 @@
+{
+  "time": "2026-12-20T03:12:41+08:00",
+  "pid": 1620460,
+  "physical": 4,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "uuid": "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+  "used_MiB": 4,
+  "free_MiB": 81151,
+  "runtime": "3a00b74a-9865-9d79-6e45-554eee70f6bb",
+  "torch": "2.11.0+cu128",
+  "deterministic": true,
+  "tf32": false,
+  "amp": false,
+  "benchmark": false
+}

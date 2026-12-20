@@ -1,0 +1,2916 @@
+{
+  "vina": "1.2.5",
+  "meeko": "0.7.1",
+  "cpu": 1,
+  "seed": 642014,
+  "min_steps": 200,
+  "dock_exhaustiveness": 8,
+  "spacing": 0.375,
+  "scope": "all available full molecules, including valid failures. Score, Min and Dock from identical unoptimized ligand. Byte-identical receptor/ligand inputs shared.",
+  "inputs": 102,
+  "decision_sha": "9e62c54990cf3a85182c049858246cbc7897731a7f63c8d54518c7d10fce47ad",
+  "boxes": {
+    "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283": {
+      "index": 0,
+      "center": [
+        52.26599884033203,
+        41.56650161743164,
+        44.25250244140625
+      ],
+      "size": [
+        39.14799499511719,
+        32.78099822998047,
+        32.62099838256836
+      ],
+      "sha": "6761a8b2792a1eca236f8d9c7eff7e2c9df6c30308e1e5ff852f6dcced1ca5fc"
+    },
+    "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be": {
+      "index": 1,
+      "center": [
+        2.998499870300293,
+        45.54249954223633,
+        6.82550048828125
+      ],
+      "size": [
+        36.44499969482422,
+        35.12699890136719,
+        35.4370002746582
+      ],
+      "sha": "048de676e8532aa9daf2bef07cddfd7675d4b612c7b7833b78b03241d19384d5"
+    },
+    "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b": {
+      "index": 2,
+      "center": [
+        -26.351999282836914,
+        -11.819499969482422,
+        -21.578500747680664
+      ],
+      "size": [
+        36.077999114990234,
+        41.361000061035156,
+        35.68899917602539
+      ],
+      "sha": "2f6cd343fff84fd4b7ac814f1490ab5e2d1a5530ee1094c7736977c2c8347a32"
+    },
+    "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb": {
+      "index": 3,
+      "center": [
+        9.416500091552734,
+        17.585498809814453,
+        92.15499877929688
+      ],
+      "size": [
+        39.43299865722656,
+        33.404998779296875,
+        35.77000427246094
+      ],
+      "sha": "f1ec3950be8f03d525e036cfeda412292376fdda80d4547d7ee1258dd7ea0324"
+    },
+    "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e": {
+      "index": 4,
+      "center": [
+        49.704002380371094,
+        -49.57699966430664,
+        20.78999900817871
+      ],
+      "size": [
+        38.27000045776367,
+        34.53199768066406,
+        35.10599899291992
+      ],
+      "sha": "d301250ce264d9284a4e198d05399e3c829d4fd5d5fead8f9a18567d727e7810"
+    },
+    "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff": {
+      "index": 5,
+      "center": [
+        -26.006500244140625,
+        -13.4375,
+        -22.361499786376953
+      ],
+      "size": [
+        36.509002685546875,
+        41.30099868774414,
+        34.855003356933594
+      ],
+      "sha": "0ee5de519fab65045af68874a4e01e88a238c7f1a38c6b83dcef7b5a3ad1336f"
+    },
+    "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680": {
+      "index": 6,
+      "center": [
+        -2.611499786376953,
+        37.74800109863281,
+        15.920000076293945
+      ],
+      "size": [
+        37.63100051879883,
+        37.711997985839844,
+        37.54399871826172
+      ],
+      "sha": "79675126f9a448b1aa1e9994664a74d35f4daedaf60de540315aaafb4649de29"
+    },
+    "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355": {
+      "index": 7,
+      "center": [
+        8.444499969482422,
+        21.021499633789062,
+        -10.123499870300293
+      ],
+      "size": [
+        32.94300079345703,
+        35.23899841308594,
+        39.29900360107422
+      ],
+      "sha": "81191cb6a06041f3fda70507bc706a5edac779f9c17c721cb8401f74e5906c5b"
+    },
+    "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd": {
+      "index": 8,
+      "center": [
+        5.964500427246094,
+        6.439000129699707,
+        4.783499717712402
+      ],
+      "size": [
+        37.547000885009766,
+        36.10600280761719,
+        38.775001525878906
+      ],
+      "sha": "7c0c7c264ba8880cebc08a0665565b74594de23186928503113c606d211e7184"
+    },
+    "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869": {
+      "index": 9,
+      "center": [
+        4.201000213623047,
+        44.927001953125,
+        6.051499366760254
+      ],
+      "size": [
+        34.15599822998047,
+        36.9579963684082,
+        36.24700164794922
+      ],
+      "sha": "e889c383cdea2eadb89081bcd35b891fc4059d8ee000c8f65160636643ab7927"
+    },
+    "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685": {
+      "index": 10,
+      "center": [
+        -1.4080004692077637,
+        15.937000274658203,
+        7.140000343322754
+      ],
+      "size": [
+        43.56399917602539,
+        38.257999420166016,
+        36.01000213623047
+      ],
+      "sha": "bb2949149c7e9764e392f2c3fe0fa41ccad1793a6cbd5434f9246c6711618537"
+    },
+    "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad": {
+      "index": 11,
+      "center": [
+        68.38499450683594,
+        33.61349868774414,
+        9.627500534057617
+      ],
+      "size": [
+        40.23999786376953,
+        41.73699951171875,
+        36.117000579833984
+      ],
+      "sha": "8a3c5a47e0afe7ddcd96e853f4c9d1acf0376f2523e2c400f2b3d6182f5e9fdf"
+    },
+    "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d": {
+      "index": 12,
+      "center": [
+        34.212501525878906,
+        179.4010009765625,
+        -3.992499828338623
+      ],
+      "size": [
+        36.106998443603516,
+        41.029998779296875,
+        34.42499923706055
+      ],
+      "sha": "79f3c13513bd09f7e0ecaa8385b9d196edb12d21b7afbdc48f6a59a041f2e97b"
+    },
+    "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0": {
+      "index": 13,
+      "center": [
+        -8.208999633789062,
+        0.2969999313354492,
+        13.956999778747559
+      ],
+      "size": [
+        39.57600021362305,
+        34.19200134277344,
+        34.512001037597656
+      ],
+      "sha": "4e536703fb667e9356278b8f5ef3d9bed34268fed3d8318862b18f1b68ee0aba"
+    },
+    "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784": {
+      "index": 14,
+      "center": [
+        68.2040023803711,
+        33.592002868652344,
+        9.647000312805176
+      ],
+      "size": [
+        39.89799880981445,
+        41.672000885009766,
+        36.22599792480469
+      ],
+      "sha": "c866740b72f000fe9a218ca5582244ac46e12c67134c45175171e4b425b2c4e4"
+    },
+    "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054": {
+      "index": 15,
+      "center": [
+        5.704000473022461,
+        -15.64900016784668,
+        -59.37699890136719
+      ],
+      "size": [
+        41.34000015258789,
+        41.26599884033203,
+        40.12600326538086
+      ],
+      "sha": "9dc5c5b9a5166bb131a26dd3b3ef698fa98aa0b2b267c47fc71770ced69c5b7e"
+    },
+    "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1": {
+      "index": 16,
+      "center": [
+        9.193000793457031,
+        12.300000190734863,
+        16.464500427246094
+      ],
+      "size": [
+        40.236000061035156,
+        37.55799865722656,
+        38.50299835205078
+      ],
+      "sha": "06077aade90c2af069e304f97af68522dd26de09aca72d74852eb93bdbdb179e"
+    },
+    "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894": {
+      "index": 17,
+      "center": [
+        16.719999313354492,
+        39.23149871826172,
+        35.097999572753906
+      ],
+      "size": [
+        38.72800064086914,
+        37.20500183105469,
+        35.96600341796875
+      ],
+      "sha": "1ef0558c7c911a3516fcd35a7b771e811cd135e98664483836e5e04c59d098ff"
+    },
+    "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709": {
+      "index": 18,
+      "center": [
+        -3.3410000801086426,
+        20.519500732421875,
+        10.805000305175781
+      ],
+      "size": [
+        35.65399932861328,
+        39.941001892089844,
+        34.492000579833984
+      ],
+      "sha": "74250d2cc4f59f4e17918a52c6c96ef909f1c990535ca1b8e4d5ca9958d87d07"
+    },
+    "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d": {
+      "index": 19,
+      "center": [
+        -6.696499824523926,
+        103.18699645996094,
+        23.714000701904297
+      ],
+      "size": [
+        41.44300079345703,
+        36.176002502441406,
+        42.04199981689453
+      ],
+      "sha": "1ed2b86826fb9eb792d3f7857f847f181b57a8acdc54b2ef6b5e8d00bef812ab"
+    },
+    "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8": {
+      "index": 20,
+      "center": [
+        22.102998733520508,
+        62.11650085449219,
+        21.555500030517578
+      ],
+      "size": [
+        44.52199935913086,
+        41.554996490478516,
+        38.72699737548828
+      ],
+      "sha": "44edbacbcc8b6a55736dff50f26cbb190c78005c0143c1bee4e7d970207b7d00"
+    },
+    "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274": {
+      "index": 21,
+      "center": [
+        18.09600067138672,
+        5.079500675201416,
+        112.64299774169922
+      ],
+      "size": [
+        43.349998474121094,
+        35.78300094604492,
+        39.02400207519531
+      ],
+      "sha": "b180a10b225a2f050caeecb0374e93742a16e00e984da47b095d027aa0df8d9d"
+    },
+    "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5": {
+      "index": 22,
+      "center": [
+        -24.73900032043457,
+        -20.44649887084961,
+        8.281999588012695
+      ],
+      "size": [
+        40.82400131225586,
+        40.553001403808594,
+        44.65999984741211
+      ],
+      "sha": "92bf4a81341f9e596eca636206058a7d156b4e60b1bdcedb13e2c63c763d9480"
+    },
+    "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b": {
+      "index": 23,
+      "center": [
+        18.10099983215332,
+        5.045000076293945,
+        112.72700500488281
+      ],
+      "size": [
+        43.4739990234375,
+        35.65399932861328,
+        39.12200164794922
+      ],
+      "sha": "800190fa6c867c2b82aa155a73346be8b712a9afdc711c4e832f8e37910cc8a2"
+    },
+    "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f": {
+      "index": 24,
+      "center": [
+        377.0744934082031,
+        153.66448974609375,
+        63.670501708984375
+      ],
+      "size": [
+        40.02099609375,
+        39.80699157714844,
+        37.8329963684082
+      ],
+      "sha": "a4993e95ceef95cc973f0ab8fd08f30e96ac5b76e8f46e80b80df54af2355a1a"
+    },
+    "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d": {
+      "index": 25,
+      "center": [
+        -25.153499603271484,
+        21.898000717163086,
+        -19.555500030517578
+      ],
+      "size": [
+        41.98699951171875,
+        37.189998626708984,
+        43.26100158691406
+      ],
+      "sha": "fb41c21bd3ccf4a6e45b474f23a52cee0f0052fe26d211ce26f90f8e4503f6dd"
+    },
+    "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863": {
+      "index": 26,
+      "center": [
+        36.374000549316406,
+        -76.68799591064453,
+        7.772500038146973
+      ],
+      "size": [
+        40.512001037597656,
+        38.46999740600586,
+        40.689002990722656
+      ],
+      "sha": "1b2533a753c145985f35c3b8174f98b028e7b3263c44d23c13902247ff22601e"
+    },
+    "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7": {
+      "index": 27,
+      "center": [
+        20.48200035095215,
+        27.743000030517578,
+        11.967000007629395
+      ],
+      "size": [
+        38.400001525878906,
+        36.04399871826172,
+        36.71800231933594
+      ],
+      "sha": "b3fca6a615a9659b5dd06cfa7a280226eedfabd1f6bd6ffab9636aa18f90fae4"
+    },
+    "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39": {
+      "index": 28,
+      "center": [
+        23.995500564575195,
+        63.615997314453125,
+        22.355998992919922
+      ],
+      "size": [
+        42.505001068115234,
+        38.753997802734375,
+        36.06800079345703
+      ],
+      "sha": "ed2b610ed01626711c4aab1824cd6ae4ee315a784fca28d9896815fb7c64026c"
+    },
+    "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be": {
+      "index": 29,
+      "center": [
+        -2.836000442504883,
+        12.573500633239746,
+        15.916500091552734
+      ],
+      "size": [
+        44.492000579833984,
+        39.88500213623047,
+        43.31100082397461
+      ],
+      "sha": "56ea80ac1d85fde44d19d9b217fe1a52304ae88f5bc580c9f22ac69680d403af"
+    }
+  },
+  "items": {
+    "60_base": {
+      "score_status": "NA",
+      "score_reason": "no valid full molecule",
+      "dock_status": "NA",
+      "Score": null,
+      "Min": null,
+      "Dock": null
+    },
+    "264_base": {
+      "score_status": "NA",
+      "score_reason": "no valid full molecule",
+      "dock_status": "NA",
+      "Score": null,
+      "Min": null,
+      "Dock": null
+    },
+    "268_base": {
+      "score_status": "NA",
+      "score_reason": "no valid full molecule",
+      "dock_status": "NA",
+      "Score": null,
+      "Min": null,
+      "Dock": null
+    },
+    "272_base": {
+      "score_status": "NA",
+      "score_reason": "no valid full molecule",
+      "dock_status": "NA",
+      "Score": null,
+      "Min": null,
+      "Dock": null
+    },
+    "0_base": {
+      "smiles": "COc1ccccc1NC(=O)c1ccc2ncsc2c1",
+      "QED": 0.7997742654807742,
+      "SA": 1.8421282622349384,
+      "inchi14": "KBOJQDAYWDLTRQ",
+      "scaffold": "O=C(Nc1ccccc1)c1ccc2ncsc2c1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": 6.002,
+      "Min": -3.511,
+      "Dock": -6.934,
+      "hashes": {
+        "mol.sdf": "6fb5a836df58a9d3b3037bffde0656d9bc270376c340e29f5cfd8139c9824567",
+        "receptor.pdbqt": "6761a8b2792a1eca236f8d9c7eff7e2c9df6c30308e1e5ff852f6dcced1ca5fc",
+        "score_plan.json": "d5b21bc6f92aef55146d3ba5630f52b6f7759961c132d085a6049e823aeeebea",
+        "score.json": "15794366ae154f90e4acd3d32b3f30fbf01ff6ed15c21dd4f75520721bc2cfbc",
+        "dock/mol/result.json": "0e46483caa6ce223ffea4add7afbea22de16f405512420749a0fe4b189271eb1"
+      },
+      "token": "ff29c1364fd5e4267490bb449c3b2ae94b274c6493ca7ffd06c61047abeb8954"
+    },
+    "4_base": {
+      "smiles": "O=C(O)c1scc(O)c1C(=O)O",
+      "QED": 0.6390394563147496,
+      "SA": 2.6569624050802947,
+      "inchi14": "KTZXAZRQDQDYCT",
+      "scaffold": "c1ccsc1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.101,
+      "Min": -4.955,
+      "Dock": -5.291,
+      "hashes": {
+        "mol.sdf": "0347bb53b31710f25583bec595cdde115911f149feb9fadf999f8adcffd57573",
+        "receptor.pdbqt": "6761a8b2792a1eca236f8d9c7eff7e2c9df6c30308e1e5ff852f6dcced1ca5fc",
+        "score_plan.json": "3da53bbd563595e203f23e02c2f885055e0691377620b9b8231e837dab860dcb",
+        "score.json": "8d7b12fe3c97bb157f3c0662bdb2456689ad0166d37ed893531f135b301b6142",
+        "dock/mol/result.json": "ead5dd82b1dfae69f314b52a49edc0f251188f20f140df92bd501b76cb35b0ef"
+      },
+      "token": "5fc2ba0ced05e13a2f85e6d8867b11b60fc812025503c4ec9ae100f48cd18c34"
+    },
+    "8_base": {
+      "smiles": "O=C(O)c1cc2cn[nH]c2s1",
+      "QED": 0.674458924396726,
+      "SA": 2.9216946291012,
+      "inchi14": "WKVRMDRTLFQISW",
+      "scaffold": "c1cc2cn[nH]c2s1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.512,
+      "Min": -5.616,
+      "Dock": -5.699,
+      "hashes": {
+        "mol.sdf": "5ccbcbc8d0a5ee5df95b86df47c43e5f573125b38f585f42759cf8a24bcb2f8b",
+        "receptor.pdbqt": "6761a8b2792a1eca236f8d9c7eff7e2c9df6c30308e1e5ff852f6dcced1ca5fc",
+        "score_plan.json": "533079b3da6f8d2ec17bc6053dda43983a591997d7aeba2cb7faa250797b5ea5",
+        "score.json": "6d3e02168a963be0ef0303bcc313f55b9b0467f848c1d47c3ab46af779f495e5",
+        "dock/mol/result.json": "2b625cbf23343e9cb3150ffc3a078806e6c537ebbacd43fe15c63aeae0a35234"
+      },
+      "token": "ebd1b3a255428ec94146b09508293062e7e41b110b3cd2d235723ef8eb9b6acb"
+    },
+    "12_base": {
+      "smiles": "Cc1c[nH]nc1NC(=O)Nc1ccccc1",
+      "QED": 0.7207869316059458,
+      "SA": 2.3650230572881306,
+      "inchi14": "DPXHIXVQHZDLEW",
+      "scaffold": "O=C(Nc1ccccc1)Nc1cc[nH]n1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.545,
+      "Min": -5.795,
+      "Dock": -7.501,
+      "hashes": {
+        "mol.sdf": "83c758b468492439be806373e911bdbbb7fba041b08d9f8db346655e62c32e96",
+        "receptor.pdbqt": "048de676e8532aa9daf2bef07cddfd7675d4b612c7b7833b78b03241d19384d5",
+        "score_plan.json": "d98435ffd5c6b699f4b84e4d8ac74fd84423437a6c7ac1c88951735134c753ba",
+        "score.json": "1ee163be412f15345c6a0191ec4097012d830e74f1bb5302298baa131f53e5bf",
+        "dock/mol/result.json": "b6fc12eff91d2af8a4f3670c4355d7bda53541e39df78c01f89c7c5f752aaa7d"
+      },
+      "token": "801c9f1693f3b018225faeda2cb674cfb35f59e193e21cbbb7bd8f4a1fa61bd6"
+    },
+    "16_base": {
+      "smiles": "O=C(NC1=NC=CC2N=C(c3ccccc3)N=C12)C1CC1",
+      "QED": 0.878911223685353,
+      "SA": 3.499980487064013,
+      "inchi14": "FVVXXFLMYQYIGH",
+      "scaffold": "O=C(NC1=NC=CC2N=C(c3ccccc3)N=C12)C1CC1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.751,
+      "Min": -8.017,
+      "Dock": -8.037,
+      "hashes": {
+        "mol.sdf": "8617535499e34ab5c50c3601164d8482aaab036ae79d8e89ca3f82681bad774e",
+        "receptor.pdbqt": "048de676e8532aa9daf2bef07cddfd7675d4b612c7b7833b78b03241d19384d5",
+        "score_plan.json": "b96f34917dc68a16cdac3cfe85934700eaca7468eb9964df04bcea496c2725fb",
+        "score.json": "78ee23fa8ec3d5a280f16d933124f0c7f7f3e2b425af7069bbd9680d6381fbcc",
+        "dock/mol/result.json": "7295dff9af4ffef494d29eb86117fdb9e6cf0489c0ba29e45f91b33b465328a5"
+      },
+      "token": "f65fa727e97095ed0cacb545b4bafabbfe739b7d0ace78829a3a6f94331ccfde"
+    },
+    "20_base": {
+      "smiles": "O=C(Nc1ccccc1-c1cc(Cl)cs1)C1CC1",
+      "QED": 0.8841314244177344,
+      "SA": 2.1573801318742696,
+      "inchi14": "BEIUZTRQESGKFR",
+      "scaffold": "O=C(Nc1ccccc1-c1cccs1)C1CC1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.236,
+      "Min": -6.063,
+      "Dock": -7.007,
+      "hashes": {
+        "mol.sdf": "a9e9210547caaff8c27bc1ab73ef2642c42684508c3027863f8bc6f29ccd39c8",
+        "receptor.pdbqt": "048de676e8532aa9daf2bef07cddfd7675d4b612c7b7833b78b03241d19384d5",
+        "score_plan.json": "10f57c6ebb103ceeb50f76653998ff6b6996760bb0407247b9a09af0e4f7de44",
+        "score.json": "f67754bc517a379bc2971b912d356c6200fa05eb37b55c694ffe5fe8aad1db4a",
+        "dock/mol/result.json": "9d9ad7ea5d47d15b4d4701f6586d45d15b758aebff380b8d90e2c52a0f0267d0"
+      },
+      "token": "25f8bdcfa3518a3d688cbd1ef1ccf23f6523970b16cc8e54c2d10302cd7a577b"
+    },
+    "24_base": {
+      "smiles": "O=C(O)c1ccccc1N1CCCC1",
+      "QED": 0.7766735534261697,
+      "SA": 1.5608321241536753,
+      "inchi14": "SSALRORMOVCZTK",
+      "scaffold": "c1ccc(N2CCCC2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.518,
+      "Min": -5.109,
+      "Dock": -6.398,
+      "hashes": {
+        "mol.sdf": "99f618a6b445be6746e3209ed1d0295b72456e070704476bd491ee2ebe7c6e66",
+        "receptor.pdbqt": "2f6cd343fff84fd4b7ac814f1490ab5e2d1a5530ee1094c7736977c2c8347a32",
+        "score_plan.json": "4998b8bb32d41b8c65f431ff7a34fbc874f9bcfee05d76b35c878294229604cc",
+        "score.json": "7359585ad4e0746f62a225b074c8281f06647501a69d7644e25ee7610321042c",
+        "dock/mol/result.json": "b56bebb37c77d48d053053b97e9987292f37d6222c45969e3bac291fe7e3ab51"
+      },
+      "token": "59a0f67fd3888022644b0a12ad739fb09448480694111a05bfbaf0fd78761179"
+    },
+    "24_edit": {
+      "smiles": "O=C(O)c1cc(O)cc(-c2ccccc2)c1",
+      "QED": 0.8076343198263986,
+      "SA": 1.6363515522714067,
+      "inchi14": "YALBISYENZHRMZ",
+      "scaffold": "c1ccc(-c2ccccc2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.179,
+      "Min": -5.55,
+      "Dock": -7.626,
+      "hashes": {
+        "mol.sdf": "4517e3c0a4f86033a5ec247a19cb5c007a9c32417c9ccbfd7eea5059b56edf99",
+        "receptor.pdbqt": "2f6cd343fff84fd4b7ac814f1490ab5e2d1a5530ee1094c7736977c2c8347a32",
+        "score_plan.json": "b197590cba553046e8f798096169385e015518571200691ec8c86b8be1142a3c",
+        "score.json": "a0fa1aff76f033946d06ef9b36f231c5a28e93438f37d27a125526ed53241517",
+        "dock/mol/result.json": "0ce13692b3ec0ed9d795d7e48c25e30bcded304a1aab2fe2db567c7c49486acf"
+      },
+      "token": "39eea9a98852435ae1de8f70efa75539c47367778bd508d5e35f851db5f72073"
+    },
+    "28_base": {
+      "smiles": "C[C@]12CN[C@H](C(=O)O)[C@H]1C(C(=O)O)NO2",
+      "QED": 0.44021334822763175,
+      "SA": 4.905691586346096,
+      "inchi14": "CWHKRNXUIUDFGZ",
+      "scaffold": "C1NCC2ONCC12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.83,
+      "Min": -4.478,
+      "Dock": -7.251,
+      "hashes": {
+        "mol.sdf": "3aad3f502873d8674d2c4cbbb9864989a087aea240599612e2d0187dc43b1669",
+        "receptor.pdbqt": "2f6cd343fff84fd4b7ac814f1490ab5e2d1a5530ee1094c7736977c2c8347a32",
+        "score_plan.json": "e315e1a1b0f398531ce592b742fe359f750e2c45842b4d64205074ceb7eaaf8a",
+        "score.json": "26c146dd3c8719aa6d0bb9f40f698ad708e45a014af99c35337793c74caec8c2",
+        "dock/mol/result.json": "47e298e42460dcc8312f1b8a463ab6183359d8b1c760d54be2b1ae5a7291d463"
+      },
+      "token": "b72ee5c298292cd3599469aa81a77d3f8933705aff65f061ac39b6f5ebb1885a"
+    },
+    "28_edit": {
+      "smiles": "O=C(O)C1=NO[C@H]2CN[C@H](C(=O)O)[C@@H]12",
+      "QED": 0.5001705181885375,
+      "SA": 4.350238549393204,
+      "inchi14": "JMTZNIDIUDLCMK",
+      "scaffold": "C1=NOC2CNCC12",
+      "novel_mol": 0,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.755,
+      "Min": -5.052,
+      "Dock": -6.433,
+      "hashes": {
+        "mol.sdf": "aa1c3c53eb5af48643a130aecd55093f9328d923eb58e60eb40b37ad34129644",
+        "receptor.pdbqt": "2f6cd343fff84fd4b7ac814f1490ab5e2d1a5530ee1094c7736977c2c8347a32",
+        "score_plan.json": "4998b8bb32d41b8c65f431ff7a34fbc874f9bcfee05d76b35c878294229604cc",
+        "score.json": "053b567ff34f5155e6690abc140b6a4c163853d266cfb3a2f13a4856f8fdbc2d",
+        "dock/mol/result.json": "3aac97415320404af812cb2d139ee6c5d2efddb750dc3d444e119554f39963ef"
+      },
+      "token": "3ab1b0677450313f077a5ae50186854405e9ec40a9c224fdeb8d81277f7f1718"
+    },
+    "32_base": {
+      "smiles": "O=C(O)C1C=CC=NC1=O",
+      "QED": 0.5136734170775255,
+      "SA": 3.7739878222102563,
+      "inchi14": "KHWGRLRCZSYJNT",
+      "scaffold": "O=C1CC=CC=N1",
+      "novel_mol": 0,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.975,
+      "Min": -5.613,
+      "Dock": -5.833,
+      "hashes": {
+        "mol.sdf": "9398aeb338835e86b2fc10b1398b850598622e6eb0a6fd923507d7ec8bbca0dd",
+        "receptor.pdbqt": "2f6cd343fff84fd4b7ac814f1490ab5e2d1a5530ee1094c7736977c2c8347a32",
+        "score_plan.json": "c07b2910f6497fbc20052c2c35d6760c87e46f21c1beed66440dff5061e219c9",
+        "score.json": "447d18b9df7cc91f748e67aabdc0cf5f0cf9c9fd9fe8c996f22458478a28e430",
+        "dock/mol/result.json": "2ac8b1f29bb946c79598a0e6dbf37cd78f46ff3e63c258434c9b13aa8f7998ce"
+      },
+      "token": "98033e38531899628b1537107a0aa0567c9e18e6451210b8aea567994d976ee6"
+    },
+    "36_base": {
+      "smiles": "O=C(Nc1ccccc1)NC1CC1",
+      "QED": 0.7102655784773414,
+      "SA": 1.3907328893019653,
+      "inchi14": "GAVZUXBKQVMADB",
+      "scaffold": "O=C(Nc1ccccc1)NC1CC1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.56,
+      "Min": -5.65,
+      "Dock": -5.3,
+      "hashes": {
+        "mol.sdf": "41d8bce12fc283076e2a1642680111415e86b50d22113e3efb5ae72940884a02",
+        "receptor.pdbqt": "f1ec3950be8f03d525e036cfeda412292376fdda80d4547d7ee1258dd7ea0324",
+        "score_plan.json": "9714e6774ec1bdc76662c0ff159c9616491bb1c3c288d0bc1231e6d4ab6a0221",
+        "score.json": "b721f9058009541e40370af67d188580b4c6cf8374bb0e0c4e169da8f0a18390",
+        "dock/mol/result.json": "a7eebd33abc65058e8f7ac9cb0b0387cbf0b32d32b9632707d5686bced4706a9"
+      },
+      "token": "933ea73659802de6901b7965ed79b662717e8dea5dcaf44cb36f221bded27fca"
+    },
+    "40_base": {
+      "smiles": "Cc1nc(N)sc1-c1ncc[nH]1",
+      "QED": 0.6970735777553654,
+      "SA": 2.9068144120865718,
+      "inchi14": "HJWSHKPJTHCRHY",
+      "scaffold": "c1c[nH]c(-c2cncs2)n1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.199,
+      "Min": -5.04,
+      "Dock": -5.191,
+      "hashes": {
+        "mol.sdf": "d7c02f4b4c21e55cf3a7d81b757a9b216668424f9fd93a9da014b854f7f63c7e",
+        "receptor.pdbqt": "f1ec3950be8f03d525e036cfeda412292376fdda80d4547d7ee1258dd7ea0324",
+        "score_plan.json": "d593a680520b3d33ec3630282fb266069734c2831281cb72cf4cad7a8e7fc193",
+        "score.json": "7e927b299bea9ca865d252b4fe7569e3fb94333d2d806c21e83835c234a2a6e2",
+        "dock/mol/result.json": "2175ea608ac13dda84b8e084d744c0490565cace4a7ec3bee58e5dd0e4d6b4b9"
+      },
+      "token": "6d2d2a920bca82cb81da8d7904331388abaf4b4b9240a852adea1ddc51be4165"
+    },
+    "44_base": {
+      "smiles": "Cc1c[nH]c(-c2cncs2)n1",
+      "QED": 0.7001368257656957,
+      "SA": 3.622011874758769,
+      "inchi14": "QXZRSLIDXBLALS",
+      "scaffold": "c1c[nH]c(-c2cncs2)n1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.992,
+      "Min": -4.511,
+      "Dock": -4.993,
+      "hashes": {
+        "mol.sdf": "cbd1007dc3471a022dbb078a70039a14365959e9dd37650410d8290ab5cad4a4",
+        "receptor.pdbqt": "f1ec3950be8f03d525e036cfeda412292376fdda80d4547d7ee1258dd7ea0324",
+        "score_plan.json": "4078dca06909fb74d0dc8ece79c1f30c597c72c3de7a81f7f531e5ee0f257fef",
+        "score.json": "434b9a5621a0d6afbcf120db6f92d51f13321f3fe5c14653876cbcc95644532e",
+        "dock/mol/result.json": "428106419b5c5864e53e58cb42eaf1dc151e94669cb353247b966e34ccb5fc9f"
+      },
+      "token": "9714a4cde4e30d144c6f094449fb0096bb9f368f47dec52befecc324317b2010"
+    },
+    "48_base": {
+      "smiles": "OC[C@H]1NCCC[C@@H]1O",
+      "QED": 0.4316816171122879,
+      "SA": 3.506485744529705,
+      "inchi14": "WRLZCUCTSFUOQY",
+      "scaffold": "C1CCNCC1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.109,
+      "Min": -5.186,
+      "Dock": -5.436,
+      "hashes": {
+        "mol.sdf": "6b9edf6079edd16f1d7b93dff020ba38b601210cf9b384d35dc9a85e582999a2",
+        "receptor.pdbqt": "d301250ce264d9284a4e198d05399e3c829d4fd5d5fead8f9a18567d727e7810",
+        "score_plan.json": "6cbcb1d30bc48d3662ab4d810c4fec95809fea97ac6b850e71dd5a09c0e5b277",
+        "score.json": "9df19444cf35d13798cf9f24afdc0c5dcacf51e39fe2ab0b830cbf133e7c06a3",
+        "dock/mol/result.json": "821c8c15d1b84924b1f41721d6a6281312da535c40fc5bf5a21c08661fa88450"
+      },
+      "token": "1e2d8d9f28863994ecf5932e5b33396ab5928ceda3f7c81a8ad047ec8a3aa5a3"
+    },
+    "52_base": {
+      "smiles": "O=C(O)[C@H]1CC[C@@H](C2CCCCC2)CC1",
+      "QED": 0.7575042858222041,
+      "SA": 1.9905316876769046,
+      "inchi14": "CPKFMLAOYBETEI",
+      "scaffold": "C1CCC(C2CCCCC2)CC1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.388,
+      "Min": -5.855,
+      "Dock": -4.368,
+      "hashes": {
+        "mol.sdf": "63aceb2aa2cfd13bd5b582a69bc83657c12aeb106a6c6aa8a0212b05cc5fa203",
+        "receptor.pdbqt": "d301250ce264d9284a4e198d05399e3c829d4fd5d5fead8f9a18567d727e7810",
+        "score_plan.json": "c4cecb7ad1d3d6657f4f43e59147ac736c5e385d412b9903ec3d892290a5b0c6",
+        "score.json": "b6ffdc86a34ecf629b71dbfe3123d5b97f3d3a0dabe1544a973c07c26abe30ae",
+        "dock/mol/result.json": "49e70a49b42927ced15843d09789097d9af1d35be1e72917947466a10875df81"
+      },
+      "token": "f4e6ffb9b09a4e941d64dab1cf72b49509df0e8d9f00109ed4dc3329c4eb370e"
+    },
+    "56_base": {
+      "smiles": "CC(C)CN1C(=O)NC(=O)C2=NC=NC21",
+      "QED": 0.6933717826550473,
+      "SA": 4.001711987096633,
+      "inchi14": "BNQFEYABDKSOOB",
+      "scaffold": "O=C1NC(=O)C2=NC=NC2N1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -2.643,
+      "Min": -4.92,
+      "Dock": -6.891,
+      "hashes": {
+        "mol.sdf": "8f27604a3489df67a54ec2350ff31fd15965b36e8ce0b4a7d0bffb5b3185f5f1",
+        "receptor.pdbqt": "d301250ce264d9284a4e198d05399e3c829d4fd5d5fead8f9a18567d727e7810",
+        "score_plan.json": "c4cecb7ad1d3d6657f4f43e59147ac736c5e385d412b9903ec3d892290a5b0c6",
+        "score.json": "b8751c5e78259e33c7fde8d5fe0770127bd1e73f9d6dd32fdecfdd7dcf1ab305",
+        "dock/mol/result.json": "4d6c011c2da14cc0772bcd3b196ce6ce8e4d7d716ecaa08ea17eb1e3ca014c0f"
+      },
+      "token": "2da98a5378cc6afa58d77b095654e85baebc4b07a03c827e1e711541ab196aeb"
+    },
+    "60_edit": {
+      "smiles": "CO[C@@H]1O[C@H]([C@H](O)CO)[C@@H](O)[C@@H](O)[C@H]1O",
+      "QED": 0.3421060971854293,
+      "SA": 3.9850534819005796,
+      "inchi14": "GJUAFBSAJCBGRU",
+      "scaffold": "C1CCOCC1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.157,
+      "Min": -4.06,
+      "Dock": -5.326,
+      "hashes": {
+        "mol.sdf": "6c9e9c1a89657c25d662c6c69efc63787dfc799a410cfc903f2bd5671bcacabf",
+        "receptor.pdbqt": "0ee5de519fab65045af68874a4e01e88a238c7f1a38c6b83dcef7b5a3ad1336f",
+        "score_plan.json": "e51101cb14a942473b8c7570f5441dcfb6e22efb5cb287a2a8057e33b1afb864",
+        "score.json": "80cb455c9547b31e89e77c923d3a46a50cbcbce8b175dd8a25347d9ae806337f",
+        "dock/mol/result.json": "e63a511ea44ad23c77f3025edd1ef06739331ef1d376cb9fe1e52a3f34610a98"
+      },
+      "token": "8e83b7ed245696d9523a05b728753f7c908e1b8ce9471af9f042415bc785ebf8"
+    },
+    "64_base": {
+      "smiles": "N[C@@H](Cc1c(-c2nn[nH]n2)o[nH]c1=O)C(=O)O",
+      "QED": 0.48084811557025325,
+      "SA": 3.6438845463769365,
+      "inchi14": "VETYVISPRTYAAW",
+      "scaffold": "O=c1cc(-c2nn[nH]n2)o[nH]1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.659,
+      "Min": -5.228,
+      "Dock": -6.722,
+      "hashes": {
+        "mol.sdf": "d065d995d48174878a5dfdc7fa8b2df50a3d952d34cff46e4bbee4effb2b0bea",
+        "receptor.pdbqt": "0ee5de519fab65045af68874a4e01e88a238c7f1a38c6b83dcef7b5a3ad1336f",
+        "score_plan.json": "2cb3d00e2bc91157d70a2faabf7a2017914e41b70f0e6797b3fd32489e403f57",
+        "score.json": "d658f9f4ebc81adfa9ca2a440a88fc8be5f201718f4d24019e219abf11fc8b14",
+        "dock/mol/result.json": "3d4688d87b49dfb114b7cae5a40d6d4be40b98a4e714e46f2a82788fa0d2a135"
+      },
+      "token": "a787799c67a979d467aae9f0d276dcf500a02ed55660cc8b8d457c0b28aa79e4"
+    },
+    "64_edit": {
+      "smiles": "O=C(O)[C@H](Cc1ccc(Cl)cc1)Nc1nn[nH]n1",
+      "QED": 0.7454051009638224,
+      "SA": 2.6751266417076547,
+      "inchi14": "NXNBFQJBKDNJJN",
+      "scaffold": "c1ccc(CCNc2nn[nH]n2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.302,
+      "Min": -5.264,
+      "Dock": -6.986,
+      "hashes": {
+        "mol.sdf": "047b3195f1f383781f499959691f9c0ef15066f117b06ac50e4dfab70854dbd8",
+        "receptor.pdbqt": "0ee5de519fab65045af68874a4e01e88a238c7f1a38c6b83dcef7b5a3ad1336f",
+        "score_plan.json": "c494f78235b7a1272519993ee6c0261066e408a65430798518d8762bdb860fa7",
+        "score.json": "fcd185482f26b0c2efc310248c871f445d16e8d176262e62aa027b1598b22c5e",
+        "dock/mol/result.json": "a93d697b42509b922adced2e4b9d9f1b6ece14e8ca95ccdcd75fd9680fc918aa"
+      },
+      "token": "bb82b0ce92c5216b0bff583bf7e7cbf5e912e72112005250bf7e27f8c42e674d"
+    },
+    "68_base": {
+      "smiles": "COc1cc(COCO)[nH]c(=O)n1",
+      "QED": 0.6038996427628686,
+      "SA": 3.1664205192395958,
+      "inchi14": "YUSFKHOUHMIULE",
+      "scaffold": "O=c1nccc[nH]1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.999,
+      "Min": -3.999,
+      "Dock": -4.976,
+      "hashes": {
+        "mol.sdf": "aaef98755642fc3efe2cf9d7fea39b12ad3bc3a98174eae4fb3bcb0f1c8f991f",
+        "receptor.pdbqt": "0ee5de519fab65045af68874a4e01e88a238c7f1a38c6b83dcef7b5a3ad1336f",
+        "score_plan.json": "5651c1c25d4a165abb723a39b2baab661554811f4b63aea8ee8fc19c8a597b9f",
+        "score.json": "d87264716563f540e6ce54f57a31e1b0adcd4d5570b971d1faee618ae20718f2",
+        "dock/mol/result.json": "27c7dbe62927d77dd0e93ef2293e46f685395ce64fc69283129bc0c574449aa3"
+      },
+      "token": "8f42b25147175e0bbc19ff3ff018e989c3a641da7c0e6f4fc156ac6c4f17f1ee"
+    },
+    "68_edit": {
+      "smiles": "CO[C@@H]1O[C@@H]([C@H](O)CO)[C@H](O)[C@H](O)[C@@H]1O",
+      "QED": 0.3421060971854293,
+      "SA": 3.9850534819005796,
+      "inchi14": "GJUAFBSAJCBGRU",
+      "scaffold": "C1CCOCC1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.278,
+      "Min": -5.067,
+      "Dock": -5.935,
+      "hashes": {
+        "mol.sdf": "9c9362765d910bcb61de5a160a36a94b04e2e4604086c453e5d24c7953fe0630",
+        "receptor.pdbqt": "0ee5de519fab65045af68874a4e01e88a238c7f1a38c6b83dcef7b5a3ad1336f",
+        "score_plan.json": "e51101cb14a942473b8c7570f5441dcfb6e22efb5cb287a2a8057e33b1afb864",
+        "score.json": "6cf6bef686246896e7149274aa2ccd82b187ac4cdbfbea7bee8b1578d86049a1",
+        "dock/mol/result.json": "7024432f5247daed394f9f4be0e930ad7ea54162c1fe3dee0d75fe6715942518"
+      },
+      "token": "d982894a065004308c7b672c7c9abb0efac061e5abee24eec70b3a7bfb025c54"
+    },
+    "72_base": {
+      "smiles": "C1=CC2C(=NCc3ncn(C4CCNCC4)c32)N1",
+      "QED": 0.7709343414437726,
+      "SA": 4.281300548193325,
+      "inchi14": "VIBZZHZAEGWVMQ",
+      "scaffold": "C1=CC2C(=NCc3ncn(C4CCNCC4)c32)N1",
+      "novel_mol": 0,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.394,
+      "Min": -6.323,
+      "Dock": -7.021,
+      "hashes": {
+        "mol.sdf": "198c83c8ca3c2ace00e6f5af44b8b24120f0a4c7714ef9f898cb6fca49a3f4b0",
+        "receptor.pdbqt": "79675126f9a448b1aa1e9994664a74d35f4daedaf60de540315aaafb4649de29",
+        "score_plan.json": "cb40a907ad37d82347a2754df5d7b32cad043dfc0ba504c275d9fa15750f73c1",
+        "score.json": "634ac827464a68c53aea0c892af0aa676e5be36cbb6d0572e6df5f020c9f6fda",
+        "dock/mol/result.json": "2d342cfbf7a17de4042a1a82f66e388bf05398c41aad936e264d82080efd5cb1"
+      },
+      "token": "66b6277859d3d09c88858d9f89ea187a86a304b85e81bb790bdbfaa9b95f9f64"
+    },
+    "76_base": {
+      "smiles": "Nc1ncc(-c2nnc[nH]2)nc1Cl",
+      "QED": 0.6927783017889528,
+      "SA": 3.513198585767661,
+      "inchi14": "SLKDPMOLWUAGHV",
+      "scaffold": "c1cnc(-c2nnc[nH]2)cn1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.977,
+      "Min": -4.75,
+      "Dock": -5.098,
+      "hashes": {
+        "mol.sdf": "885c0daf5a074b9b57f79fa82980f164f6390f123ccb58525df95b6a1c69e592",
+        "receptor.pdbqt": "79675126f9a448b1aa1e9994664a74d35f4daedaf60de540315aaafb4649de29",
+        "score_plan.json": "c79bfb74de42270c0a515d8ffeb20bc4cd506c73dca21b0dec6cd6c73016231a",
+        "score.json": "760bf092a02d4231c9882da52ec5a889e31e9da772c3cb2f99698a9b73f6f083",
+        "dock/mol/result.json": "248bef31071a525979be1d6eccdc2028041613264b67fbfcca21c268fb46d7d8"
+      },
+      "token": "c5ae2e60007df6b9af00a29abddb30a5d1b501f354cd361e2269bb738643b4ce"
+    },
+    "76_edit": {
+      "smiles": "Clc1ccc(-c2cnccn2)c(Cl)c1Cl",
+      "QED": 0.7205229752931777,
+      "SA": 2.2459594924302895,
+      "inchi14": "NAKXQHXQISHFHY",
+      "scaffold": "c1ccc(-c2cnccn2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.06,
+      "Min": -5.128,
+      "Dock": -6.057,
+      "hashes": {
+        "mol.sdf": "9e00f84c0acc07a2a76db48d474703f88c265100deb6a21df26c32f759129d58",
+        "receptor.pdbqt": "79675126f9a448b1aa1e9994664a74d35f4daedaf60de540315aaafb4649de29",
+        "score_plan.json": "de27a8a0868b92df8edaad6f0f47ced5f9de5d4704ae82033e59e45f36ab48a4",
+        "score.json": "d146815daa4fc4298df3533e4f535b90b0f84eb98db99f6313b432ce1910f04f",
+        "dock/mol/result.json": "b430a38ae7e25542e03df878f3b590ae98c377d68b7124e25c0af8941f64000f"
+      },
+      "token": "61256d39be25f3a19dc26878a7f392b6c77ae54b70d553d59970e19e11f399c8"
+    },
+    "80_base": {
+      "smiles": "CC1=C2CC(C(=O)N[C@@H]3[C@@H]4C[C@H]5C[C@@H](C4)C[C@]3(C)C5)=CC=C2N=N1",
+      "QED": 0.8103237028908685,
+      "SA": 5.937596012866073,
+      "inchi14": "XDBJJLUJIWWYQZ",
+      "scaffold": "O=C(NC1C2CC3CC(C2)CC1C3)C1=CC=C2N=NC=C2C1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -2.355,
+      "Min": -6.859,
+      "Dock": -8.202,
+      "hashes": {
+        "mol.sdf": "ae8d530afa30b0aa0503cfecbc7e5de67f00300845a590e73e588fece3a423aa",
+        "receptor.pdbqt": "79675126f9a448b1aa1e9994664a74d35f4daedaf60de540315aaafb4649de29",
+        "score_plan.json": "6fe168e0e4011808d4ea50d36e6a17c9d8860340d1d4cdc1858ca691d3f76f1b",
+        "score.json": "3281bdc83e7220414b016a19669304a547066dbc3d165012aae3651c05793cb0",
+        "dock/mol/result.json": "84e0b8ee9891c4ce9972b1dcbcea12812e4a97251511ef2633e1eca6e1c4c4bc"
+      },
+      "token": "dfcce55dd7a20fec60dae29f1dbd8469c55807afb307f59765e4398ea98beb37"
+    },
+    "84_base": {
+      "smiles": "COc1c(CC(=O)O)cccc1-c1nc2ccccc2[nH]1",
+      "QED": 0.7712071229649673,
+      "SA": 2.0645213127398616,
+      "inchi14": "GEPZZUYDMAUCSN",
+      "scaffold": "c1ccc(-c2nc3ccccc3[nH]2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.722,
+      "Min": -5.364,
+      "Dock": -6.104,
+      "hashes": {
+        "mol.sdf": "6e9d0d10606e97a26a9b504ecff2eaf8e16b7a127f09d2cdb36321b204ae3af4",
+        "receptor.pdbqt": "81191cb6a06041f3fda70507bc706a5edac779f9c17c721cb8401f74e5906c5b",
+        "score_plan.json": "931a3675d16aa141e8759eefcf08625cb71db2b67217b658b126f3f8cece06e1",
+        "score.json": "0b296323ffd75e8c8af1685368e67021e46e2d28362d33b52773ce3533dd99e1",
+        "dock/mol/result.json": "2579bbc66ac98b2bdc74a4cd6beaa9333f7d35f8cc2e35153b1915d3230fdf79"
+      },
+      "token": "1cea776364d51c567f3573d9331642b29d90cc8e524f254453a7a763b014c8bd"
+    },
+    "88_base": {
+      "smiles": "O=C1O[C@@]2(C(=O)O)C[C@@H]1C(O)(O)C2",
+      "QED": 0.339955643819207,
+      "SA": 5.320242048146534,
+      "inchi14": "DFVPVRLVKKVYRG",
+      "scaffold": "O=C1OC2CCC1C2",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -2.688,
+      "Min": -3.55,
+      "Dock": -4.547,
+      "hashes": {
+        "mol.sdf": "bc5f6c97accb47d5df3f7aa0ab174eefd9c412d37cc5062622c93308fb5966b5",
+        "receptor.pdbqt": "81191cb6a06041f3fda70507bc706a5edac779f9c17c721cb8401f74e5906c5b",
+        "score_plan.json": "6d13455e44d088cd4076293569c5b12795a2315ee20531cdf118ed6d6e140240",
+        "score.json": "4bbf85b7b12c554aae276d193ce76f0e36cfe60242e2dfb80786a84e1457b9cc",
+        "dock/mol/result.json": "c4fd16229fe3262c1238feb9e3dbde275fc6c23174b81de9d1b27feb06737064"
+      },
+      "token": "39e9e6c8c68f1a686854b8819a052bc8f4ee2c3286b5863edb0522a128729d01"
+    },
+    "92_base": {
+      "smiles": "Nc1ccccc1-c1nc(C(=O)O)c[nH]1",
+      "QED": 0.6422757373297682,
+      "SA": 2.637973778144577,
+      "inchi14": "XEGYFYZNLBDHNM",
+      "scaffold": "c1ccc(-c2ncc[nH]2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.436,
+      "Min": -4.839,
+      "Dock": -5.46,
+      "hashes": {
+        "mol.sdf": "6f718923329b6500c857d06e21feba1ac197e83bf40626d707757568229278be",
+        "receptor.pdbqt": "81191cb6a06041f3fda70507bc706a5edac779f9c17c721cb8401f74e5906c5b",
+        "score_plan.json": "2fe86a285152ba7fa9ab5a8304602e4dff2cfebcc29868d229c558ba5ccbeafc",
+        "score.json": "16fd67b8a6040f8e4f65d62a905d8ff36c923cfb7f261a9166d94928f72e0e73",
+        "dock/mol/result.json": "eced4fa4301cb77ec14f3404ca2f2785c30aadca5b0455895db047ebbd8fe8fc"
+      },
+      "token": "0ec9de77d841368379070ab14e720e5b24fe77d4538e1fcea28914cb557ad5e0"
+    },
+    "96_base": {
+      "smiles": "Cc1cn(-c2ccc(O)cc2)c2ncnc(N)c2c1=O",
+      "QED": 0.6949195101795845,
+      "SA": 2.4461693668200084,
+      "inchi14": "UFWXVRPWNVALQT",
+      "scaffold": "O=c1ccn(-c2ccccc2)c2ncncc12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -7.817,
+      "Min": -8.471,
+      "Dock": -8.524,
+      "hashes": {
+        "mol.sdf": "00f734f840a14518a9dd5c58f38203ca344aec0cc957f4cf7bebedf0a86ae949",
+        "receptor.pdbqt": "7c0c7c264ba8880cebc08a0665565b74594de23186928503113c606d211e7184",
+        "score_plan.json": "c8d3d28e3bd98335bf19ad333247e905108c6b9e6c92b2dca26463e4d6be99dc",
+        "score.json": "e5216594023dfb233e118404ebe08ae2f78a78ea11b3800b85d0263822a96950",
+        "dock/mol/result.json": "b84dbe79cf0df653a0194ad4a0190b399b3e394e9113f9269d5abdaea8b9cd3b"
+      },
+      "token": "78fd07678f12da114fd6a7bf493fd3efc100cf12e227b3e71d4d60dddfc1293e"
+    },
+    "96_edit": {
+      "smiles": "Nc1ccc(Cl)c(NC2=NC=NC3=NC=CC(=O)C32)c1",
+      "QED": 0.7725251225985154,
+      "SA": 3.9694553035577593,
+      "inchi14": "BECIQLNRZMSGKJ",
+      "scaffold": "O=C1C=CN=C2N=CN=C(Nc3ccccc3)C12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -8.411,
+      "Min": -8.873,
+      "Dock": -8.878,
+      "hashes": {
+        "mol.sdf": "3e31c9d95c5d58026c9fa60f0f006e5032738fdad87b750eab4e41cf476e9b39",
+        "receptor.pdbqt": "7c0c7c264ba8880cebc08a0665565b74594de23186928503113c606d211e7184",
+        "score_plan.json": "c8d3d28e3bd98335bf19ad333247e905108c6b9e6c92b2dca26463e4d6be99dc",
+        "score.json": "e156f983ea6ac1d969e19a113864db0dfcd07bca86358b1ddc5f4f3c3e1f8ea7",
+        "dock/mol/result.json": "0e1a66ba0bc1a97b9ac3a53add8f824c30b5d5a1cc1b6637e9603d2031a40657"
+      },
+      "token": "c1350421c9cb3ae16bf529703d6bf87e18bee5fd57c6f5258d2e3a53ae7bd0e7"
+    },
+    "100_base": {
+      "smiles": "c1cc(C2=C(c3ccncc3)CN=N2)c2cccnc2c1",
+      "QED": 0.7085091379918,
+      "SA": 2.6982018621904107,
+      "inchi14": "GUHPMFCVGKQCSP",
+      "scaffold": "c1cc(C2=C(c3ccncc3)CN=N2)c2cccnc2c1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -7.128,
+      "Min": -7.376,
+      "Dock": -9.32,
+      "hashes": {
+        "mol.sdf": "132fd4eb37f5ecc1389c850044c370659bbd72d449cc4dee38dd8d6e7409513c",
+        "receptor.pdbqt": "7c0c7c264ba8880cebc08a0665565b74594de23186928503113c606d211e7184",
+        "score_plan.json": "b21d3d3f5036a4bbbce0bafc0cfa466131ae76791c1e5c96bd66678d0cfb91c1",
+        "score.json": "c8aab7483d64b8c836d82743e7a5b3d1aa55f4e0d9ac5eb1ee41b51c5b5a06e1",
+        "dock/mol/result.json": "e97633ebfb9760ef705546f733b30bd37b446fd8144e041ddec73eca18675632"
+      },
+      "token": "e4bd691de2e4abdc2ff8e1d72313826b63214a1d44ddff4515055788b87179fe"
+    },
+    "104_base": {
+      "smiles": "COC(=O)[C@@]1(O)C[C@H]2O[C@@H]1n1c3cc(F)ccc3c3c4c(c5c6ccccc6n2c5c31)C(=O)N=C4",
+      "QED": 0.3753552977062193,
+      "SA": 5.058183788086039,
+      "inchi14": "YCJQTLTZPDESJJ",
+      "scaffold": "O=C1N=Cc2c1c1c3ccccc3n3c1c1c2c2ccccc2n1C1CCC3O1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -8.525,
+      "Min": -11.443,
+      "Dock": -11.677,
+      "hashes": {
+        "mol.sdf": "f9ad321c3bf3fdba7672c0cf6ce2887b297ca848b5b9d673f79db44aa8756709",
+        "receptor.pdbqt": "7c0c7c264ba8880cebc08a0665565b74594de23186928503113c606d211e7184",
+        "score_plan.json": "2f14e9b0cac605bc1d48ac57c6675375e9e70370035e067d72ebdad13ccf5dc3",
+        "score.json": "e0a65f4f3af5680732ec1229d56d5b1c2a69c022c8545e95d4cce859d5fc2163",
+        "dock/mol/result.json": "c696d7d49753682fb45fafd9f0f7a237573eceb6e77cfc5ccb6ad0bd246ab12c"
+      },
+      "token": "3d1d56ef7599f0d7bdab560409f2ec487e06afe593c94687e1dd970cd90d6cdc"
+    },
+    "108_base": {
+      "smiles": "CCN1C(=O)C2=CN=NC2c2ccccc21",
+      "QED": 0.7062244565495388,
+      "SA": 3.5570890044616714,
+      "inchi14": "ZZECKEAYLPKVLZ",
+      "scaffold": "O=C1Nc2ccccc2C2N=NC=C12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.562,
+      "Min": -6.752,
+      "Dock": -7.507,
+      "hashes": {
+        "mol.sdf": "ba9e27ed8133e2a175897223fc534766a00f308eb1190de8f505aaa9fce8c1d5",
+        "receptor.pdbqt": "e889c383cdea2eadb89081bcd35b891fc4059d8ee000c8f65160636643ab7927",
+        "score_plan.json": "4858875c78b38f6928e843625b40d89922e0d5e3d86316d0d0c60038d12378e8",
+        "score.json": "ba8a8c59a57f1c3b39beda25d82eb8def250749c5ac4e1ae8a35fd42e5f3899d",
+        "dock/mol/result.json": "a054128de471555c7078c304a54be7356d44099c33332976cb3cbcedc37c6456"
+      },
+      "token": "3306d43934bb6875f6c7ba744617e0937155971a786ebd89d764535f414bc7cc"
+    },
+    "112_base": {
+      "smiles": "CCN1C(=O)C2=CN=NC2c2ccccc21",
+      "QED": 0.7062244565495388,
+      "SA": 3.5570890044616714,
+      "inchi14": "ZZECKEAYLPKVLZ",
+      "scaffold": "O=C1Nc2ccccc2C2N=NC=C12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.173,
+      "Min": -6.583,
+      "Dock": -7.524,
+      "hashes": {
+        "mol.sdf": "16cc5669ba36f03b1c8af057ab856ae8a30c976b421abbfa100cdb57f3b338af",
+        "receptor.pdbqt": "e889c383cdea2eadb89081bcd35b891fc4059d8ee000c8f65160636643ab7927",
+        "score_plan.json": "4858875c78b38f6928e843625b40d89922e0d5e3d86316d0d0c60038d12378e8",
+        "score.json": "4a76d1481357d3ff9c4196302ddf2296aec4366621e7f011695a7f675ac12997",
+        "dock/mol/result.json": "f97cd27927bab357406b8c8ed67daa11389227fe6530e551bb4b131ece534611"
+      },
+      "token": "d993248b8c5cb67c6f2450552cbe2e625331d0c40b22e71fa0a1299544ef0d2d"
+    },
+    "116_base": {
+      "smiles": "O=c1[nH]c2ccccc2n1-c1nc2ccccc2[nH]1",
+      "QED": 0.543525256451031,
+      "SA": 2.238561580887154,
+      "inchi14": "ZSWQYSJNHWGDPD",
+      "scaffold": "O=c1[nH]c2ccccc2n1-c1nc2ccccc2[nH]1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.63,
+      "Min": -7.533,
+      "Dock": -8.215,
+      "hashes": {
+        "mol.sdf": "c80b262cbbd172d49989806654916a8f09971c0b5a7ee140eb7b3bc4ecc53fcc",
+        "receptor.pdbqt": "e889c383cdea2eadb89081bcd35b891fc4059d8ee000c8f65160636643ab7927",
+        "score_plan.json": "5d445a4f3307b801c5b3b6fd5badd159e56d7e1de1a00532b5c4fee4a85778c5",
+        "score.json": "4be937a68e3b49703141987265c8e57d2cb184596588677705f21d74f277c605",
+        "dock/mol/result.json": "96001e20530b78a3c84808df4a4b8d8a528b376a9e44e451d589dc64e1f5ca70"
+      },
+      "token": "449408004de399e5ed0c79e939cc3f0c25ca69c669365e3c3f386ba72df380d6"
+    },
+    "120_base": {
+      "smiles": "CC(C)Cc1ccccc1CCCOc1ccccc1-c1ccccc1",
+      "QED": 0.4202282137561304,
+      "SA": 1.845147505657991,
+      "inchi14": "HQSXYCYGNBSKFS",
+      "scaffold": "c1ccc(CCCOc2ccccc2-c2ccccc2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.672,
+      "Min": -7.86,
+      "Dock": -9.283,
+      "hashes": {
+        "mol.sdf": "78ada677f69cdf2fd2e795111fed1239c79036b000184841c2cbc2cf59ad50e3",
+        "receptor.pdbqt": "bb2949149c7e9764e392f2c3fe0fa41ccad1793a6cbd5434f9246c6711618537",
+        "score_plan.json": "c40bb74742246cd91af8bd8a98e12a82af1bffc52dd7180611a33a94460dfe5d",
+        "score.json": "9e17de65c7719df797f781721d29bc708fbeb7a05c5fdf25c701d6c5d16f3e78",
+        "dock/mol/result.json": "9c4b7998120dab1afb38b16ee357fd378c6d1accb721e3d50dd0f0b8ebde8ebd"
+      },
+      "token": "352164c94e9c303f7e62309701940f790f62d327c8dd77d5558bf1853008f24d"
+    },
+    "124_base": {
+      "smiles": "CC[C@H](C)n1cc2c(cnc3ccccc32)n1",
+      "QED": 0.6673252571727585,
+      "SA": 2.9278189463234945,
+      "inchi14": "YSAOFFUKHZLIAN",
+      "scaffold": "c1ccc2c(c1)ncc1n[nH]cc12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.555,
+      "Min": -7.313,
+      "Dock": -8.487,
+      "hashes": {
+        "mol.sdf": "1e163a3820f4032695edbc394db8433e755a9cb7444615bdc0e42a66ca0ea390",
+        "receptor.pdbqt": "bb2949149c7e9764e392f2c3fe0fa41ccad1793a6cbd5434f9246c6711618537",
+        "score_plan.json": "28b0db3f8f3adcea67ea1a89a8d49ea51ac435dd8d045d69f91b74f3ef0cc9c9",
+        "score.json": "8560082c06a87769900a78d1028243095d59a6416044fbf96ea74e87cbe184bd",
+        "dock/mol/result.json": "f4b86ca1198a10833e905c3576ae7fd3ebea0b7c06dfe8c2329fecfc86ff1571"
+      },
+      "token": "b54457ae20f6174c171542ff34ea164828d5fc6bc2f3834661299a294bff5dea"
+    },
+    "124_edit": {
+      "smiles": "CC[C@]1(O)CC[C@H]2[C@@H]3CCc4ccccc4[C@@H]3C=C[C@@]21CC",
+      "QED": 0.7734844432502465,
+      "SA": 4.232280033542132,
+      "inchi14": "NDGHKTCFLVHVDR",
+      "scaffold": "C1=CC2c3ccccc3CCC2C2CCCC12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.428,
+      "Min": -6.344,
+      "Dock": -9.462,
+      "hashes": {
+        "mol.sdf": "77568da00ba3a423576cd8b30b509a12f581a0dca78a6ed827104846958a14eb",
+        "receptor.pdbqt": "bb2949149c7e9764e392f2c3fe0fa41ccad1793a6cbd5434f9246c6711618537",
+        "score_plan.json": "f7a1eba04bb6dcfd010f69bfbcbdee066695bd70ebab66c8b39c92d1e687979e",
+        "score.json": "d345d1567c8091390dff57fc093b51e5d862b19648a2cf4022d30309c136763d",
+        "dock/mol/result.json": "b390632480d9dd1419b2c04ccdf76ded428347098ebec47726f8c463bd5752a1"
+      },
+      "token": "195e863334f317e5e26ccb7df6c815d0a2f55f2cca49d5910f48b4427074f014"
+    },
+    "128_base": {
+      "smiles": "COc1ccccc1-c1cccc([C@@H](C)C#Cc2ccncn2)c1",
+      "QED": 0.6758242244900498,
+      "SA": 2.949064446337948,
+      "inchi14": "XVHDCLGVCYTXKR",
+      "scaffold": "C(#Cc1ccncn1)Cc1cccc(-c2ccccc2)c1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.491,
+      "Min": -7.337,
+      "Dock": -10.471,
+      "hashes": {
+        "mol.sdf": "2a3061fb83a27ff578ea50ae24153791ec34f41c5ff31471da698f2d8050f3fc",
+        "receptor.pdbqt": "bb2949149c7e9764e392f2c3fe0fa41ccad1793a6cbd5434f9246c6711618537",
+        "score_plan.json": "a06ffcab7ba04884d55e530917686876f715dc0624f82300d0d856bb69e0e2ed",
+        "score.json": "3184ebc490964273d2a34bbf40c2b832f289c273f4d71fec91dfdd9ba84102cb",
+        "dock/mol/result.json": "ea2162c89334caea25d510e621ebb82cd6ba3f7c3bf50c012232070e826da06e"
+      },
+      "token": "7a39de4340c05ed31b87cc2ffcef1d6c542b9b1d40d74ee1fb45039be1e3b43d"
+    },
+    "132_base": {
+      "smiles": "CC[C@H](C)SC[C@H]1CN(CC2=CN=C3C=NC=NC23)[C@@H](O)C1(O)O",
+      "QED": 0.5958151383113062,
+      "SA": 5.51003375144035,
+      "inchi14": "MAACDANQTFULIH",
+      "scaffold": "C1=NC=NC2C(CN3CCCC3)=CN=C12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.713,
+      "Min": -7.006,
+      "Dock": -5.291,
+      "hashes": {
+        "mol.sdf": "73aa0f20209605574b6ca2773f10f0a99fa069aa827bf4e3425474036f7d0045",
+        "receptor.pdbqt": "8a3c5a47e0afe7ddcd96e853f4c9d1acf0376f2523e2c400f2b3d6182f5e9fdf",
+        "score_plan.json": "21d94733af53b9c3aa0fdec23eb7bc7fb8cb0c952efc973336e366aba708c0ad",
+        "score.json": "1337224cc3791af12834fc0a518990d2250815b46af969ecee248ba86cec2ef1",
+        "dock/mol/result.json": "fc50ede8313c4bfa539a6534e320244fa98d76ea4f886a8f5e584f0dd39d359e"
+      },
+      "token": "36301f87ed6b2a92f2ad615b0beca1c209c57dd6c7df94c33acb517115ffc044"
+    },
+    "132_edit": {
+      "smiles": "C[C@H](CCC(N)=O)[C@@H]1CN(CC2=CN=C3C=NC=NC23)C(O)(O)C1(O)O",
+      "QED": 0.34025197033871807,
+      "SA": 5.181785143761751,
+      "inchi14": "ILSALBTZHNLLRB",
+      "scaffold": "C1=NC=NC2C(CN3CCCC3)=CN=C12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.019,
+      "Min": -6.89,
+      "Dock": -5.597,
+      "hashes": {
+        "mol.sdf": "7995634c908ef04c210203abf968dbe8bf803c67de2fc1d1e4c534f1a2311124",
+        "receptor.pdbqt": "8a3c5a47e0afe7ddcd96e853f4c9d1acf0376f2523e2c400f2b3d6182f5e9fdf",
+        "score_plan.json": "c3f5927687e6e7a798cee1a9bc654c16b4843edef391f8495d896f4c0821afd0",
+        "score.json": "0b7f0243e5f1867a2b3e7354a059d8bd82dbee4f1686fad0d926106b04dbb87f",
+        "dock/mol/result.json": "11aa542687d8652ab57e4f160cc6cbd6fa0a88a9c2be6722abf99b47323edf60"
+      },
+      "token": "3daef320243e9706b6dfc43053a64591d350d5db31a700769a1e3be1ad2a6c0a"
+    },
+    "136_base": {
+      "smiles": "CSCCC[C@H]1CN(CC2=CN=C3C=NC=NC23)C[C@@H]1O",
+      "QED": 0.751213592688516,
+      "SA": 4.836305247768996,
+      "inchi14": "GOHPACJSBZBABB",
+      "scaffold": "C1=NC=NC2C(CN3CCCC3)=CN=C12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.464,
+      "Min": -6.358,
+      "Dock": -4.199,
+      "hashes": {
+        "mol.sdf": "415020567060143ae28947c68a3941c8f75c4f82b8ebaad27508215a06ca04b3",
+        "receptor.pdbqt": "8a3c5a47e0afe7ddcd96e853f4c9d1acf0376f2523e2c400f2b3d6182f5e9fdf",
+        "score_plan.json": "2ee70060bef901de4c03926d9b9bb68f23437d1d9c86036d7b299d27b0d2bf7d",
+        "score.json": "ab701f8c130633462e47a18f380caaf4e32f4d4b1419f37f05ea80760ccc6a43",
+        "dock/mol/result.json": "8d01d97dd7170fcaae64cf57c39a19c54c195e696de5dec3f25d9c00b8d6f282"
+      },
+      "token": "534e16d9e8fe2ad0fdbc54135a2e2ddba6a137a3e2e6ed8cb4a8e67cdc96a1a3"
+    },
+    "140_base": {
+      "smiles": "CC[C@@H](C)SC[C@@H]1CCN(CC2=CN=C3C=NC=NC23)C1",
+      "QED": 0.7566984948090715,
+      "SA": 4.737080531501656,
+      "inchi14": "OLSZYLMHXMZUCY",
+      "scaffold": "C1=NC=NC2C(CN3CCCC3)=CN=C12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -0.794,
+      "Min": -1.13,
+      "Dock": -5.183,
+      "hashes": {
+        "mol.sdf": "d5e257f5fef27ec67015b1a84825a81a8fd1d3a1dc524c25c0c36ea1747d8a9d",
+        "receptor.pdbqt": "8a3c5a47e0afe7ddcd96e853f4c9d1acf0376f2523e2c400f2b3d6182f5e9fdf",
+        "score_plan.json": "2ee70060bef901de4c03926d9b9bb68f23437d1d9c86036d7b299d27b0d2bf7d",
+        "score.json": "d27dc1266a32d0991dd090ddcba4f241143de0e04e33d451afad24ea1db8edc6",
+        "dock/mol/result.json": "a850777102abc4406a6be837c689791b8a6ea9ef5ab4bbad15179430cd5ed0d1"
+      },
+      "token": "830a12434dc9421014769079db18aa05008118650a55d2e84f94ffcdb6c5e30c"
+    },
+    "144_base": {
+      "smiles": "O=CN(c1cc2c(s1)CSCC2)[C@@H](CC(=O)O)C(=O)O",
+      "QED": 0.7711540039159799,
+      "SA": 3.977220544632475,
+      "inchi14": "IKSYNGIUGAXLMV",
+      "scaffold": "c1cc2c(s1)CSCC2",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -2.426,
+      "Min": -4.372,
+      "Dock": -6.129,
+      "hashes": {
+        "mol.sdf": "4c9110eecfe03de3ae7558eb77b453b331eda56b3d76f895c81ddd2fb94374d4",
+        "receptor.pdbqt": "79f3c13513bd09f7e0ecaa8385b9d196edb12d21b7afbdc48f6a59a041f2e97b",
+        "score_plan.json": "10f42ab1227ad7097b3411f55db3321ca0ae81cc5063a426fde3384d271eae7f",
+        "score.json": "f0c418b7b1583d8629a722a999165c14804332e43ad51661c3f9d318a277d28d",
+        "dock/mol/result.json": "a19e954bb948250100f15f1f858752808d5311a478c24dcf65561cab5d55a686"
+      },
+      "token": "b9892ac2acd2afedd86a7ad17b8475dd25d172947e9af874a6171e97ec9b6ee4"
+    },
+    "148_base": {
+      "smiles": "CC(C)C[C@H]1C[C@H](C)CN1C(=O)c1ccc(C(=O)O)o1",
+      "QED": 0.9195685648914808,
+      "SA": 3.268375994234046,
+      "inchi14": "HEXQOAOYOHLTJC",
+      "scaffold": "O=C(c1ccco1)N1CCCC1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.324,
+      "Min": -4.937,
+      "Dock": -6.257,
+      "hashes": {
+        "mol.sdf": "e5b35424e294f555f1ffb21653ac2892861584e1927bcabb66859889cae4b1aa",
+        "receptor.pdbqt": "79f3c13513bd09f7e0ecaa8385b9d196edb12d21b7afbdc48f6a59a041f2e97b",
+        "score_plan.json": "10f42ab1227ad7097b3411f55db3321ca0ae81cc5063a426fde3384d271eae7f",
+        "score.json": "74d2a6bf8844974f9d30a9f571fa77f8562626e674fc1921a940be5f79227313",
+        "dock/mol/result.json": "1ae8c851dd74cf5b67e2aca9b4322d7a1f02b57e7a3881ddc253b8cf0930ecaa"
+      },
+      "token": "1eb381bbcf7cf6ecb8f71e78b35550816e3d86fdaecb573539f251aa3ec9c215"
+    },
+    "152_base": {
+      "smiles": "O=C(O)c1ccnn1-c1ccc(F)cc1",
+      "QED": 0.8132328704737617,
+      "SA": 2.0180023495731483,
+      "inchi14": "KANHODUOUDSEDQ",
+      "scaffold": "c1ccc(-n2cccn2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.92,
+      "Min": -5.277,
+      "Dock": -5.33,
+      "hashes": {
+        "mol.sdf": "a309369c7728875a87842f98b473993dcd41c490a798d5496d6a2f06dcf53be7",
+        "receptor.pdbqt": "79f3c13513bd09f7e0ecaa8385b9d196edb12d21b7afbdc48f6a59a041f2e97b",
+        "score_plan.json": "7e3b23830bcf989f6888c764a7e62b76d6c7eab91d9668402fd38bbc10099e81",
+        "score.json": "bd28d0a25ce3d035dad97cc9669ca6624349d233db35fafde4dc7b008374fbcd",
+        "dock/mol/result.json": "9c2823d4a057c8986c611f826268cd9cd9dbe1263a0caaa961afd9ff70d55117"
+      },
+      "token": "a28149d2db1c2cbba3cdec034d87a1b62b522d5d84843029e5c6213ab737d417"
+    },
+    "156_base": {
+      "smiles": "NC1=C(C(=O)O)[C@H](N)N=N1",
+      "QED": 0.43480914503296986,
+      "SA": 4.1037227334528605,
+      "inchi14": "WVEWTBXHCSAFDM",
+      "scaffold": "C1=CN=NC1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -1.909,
+      "Min": -3.572,
+      "Dock": -5.971,
+      "hashes": {
+        "mol.sdf": "ed582317b87fe693d919ed82e7d262f1b17bd066c5b1297b5221241a8cc5d163",
+        "receptor.pdbqt": "4e536703fb667e9356278b8f5ef3d9bed34268fed3d8318862b18f1b68ee0aba",
+        "score_plan.json": "88803feec9bfdb2769966afd12980504c4f9dd7bad3bb02a734c892a12103ebb",
+        "score.json": "d94129ae70963bacd18d424c05c5b3f9f92d4fa22220b31939d4fbd41e2b11fc",
+        "dock/mol/result.json": "5f47a757b5eccd6a2f27a2eabf2ac21a7d5ca00ac9d47308a94a9ef766b74623"
+      },
+      "token": "84c54d0186d24567fa6a04b1a61daf430a47ac05a0148b001739b4b9c3e87db7"
+    },
+    "156_edit": {
+      "smiles": "O=C(O)c1ccccc1",
+      "QED": 0.6106035394285076,
+      "SA": 1.0549172379947862,
+      "inchi14": "WPYMKLBDIGXBTP",
+      "scaffold": "c1ccccc1",
+      "novel_mol": 0,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.397,
+      "Min": -5.224,
+      "Dock": -5.631,
+      "hashes": {
+        "mol.sdf": "ad7fd7476ad30ea3ded2d72f579bc021811ddbfa4abab8e1580bfdaf02e6d0a1",
+        "receptor.pdbqt": "4e536703fb667e9356278b8f5ef3d9bed34268fed3d8318862b18f1b68ee0aba",
+        "score_plan.json": "dd03ab87de2c73219adb0e24a8d46e525098fad5c5c0340e4f5f729ad5d3092c",
+        "score.json": "43042734f66417c4df8fb4560a7980ae44439ec48cdb1939da0c0d33e42cd6ea",
+        "dock/mol/result.json": "0718279256ec314aa73958735c1584f8a2933c72abddee8bcdb3c3d65c3afd19"
+      },
+      "token": "9716850716d50f349614917aaf929f20352a3707f205c383330c4af0cd02ca97"
+    },
+    "160_base": {
+      "smiles": "c1ccc2[nH]c(-c3nccs3)nc2c1",
+      "QED": 0.6572828314318542,
+      "SA": 2.236388277999829,
+      "inchi14": "JBAITADHMBPOQQ",
+      "scaffold": "c1ccc2[nH]c(-c3nccs3)nc2c1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -2.849,
+      "Min": -5.705,
+      "Dock": -6.231,
+      "hashes": {
+        "mol.sdf": "9ee76ed403e87433255db8ea1c508be6e8ea8bdf5e4e7abd449829c67da5779a",
+        "receptor.pdbqt": "4e536703fb667e9356278b8f5ef3d9bed34268fed3d8318862b18f1b68ee0aba",
+        "score_plan.json": "df487483d3b214bd223b6a50130a83667468b8e2b6f57923963b72779ee8211b",
+        "score.json": "913dd9fd19939fcdf08e28ca86444007e043a36d62eda16863a0ef407ab13d4d",
+        "dock/mol/result.json": "17f694d401491b6bf99ab4658870bdac528906fe8986f19cd18181acb5bbbcce"
+      },
+      "token": "831f3692b031ec73e6933973ed6ced0ae2e54eac24294972f12f8081fd70d946"
+    },
+    "164_base": {
+      "smiles": "Nc1ncc(-c2ccccc2)o1",
+      "QED": 0.6929233944292374,
+      "SA": 2.064750792177069,
+      "inchi14": "IUHYFLKPKSFRCT",
+      "scaffold": "c1ccc(-c2cnco2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.296,
+      "Min": -6.826,
+      "Dock": -7.259,
+      "hashes": {
+        "mol.sdf": "d702d6960e58c951a429c053617a0fb5e8f12f961674b170f8c8b504cdf17542",
+        "receptor.pdbqt": "4e536703fb667e9356278b8f5ef3d9bed34268fed3d8318862b18f1b68ee0aba",
+        "score_plan.json": "38dbd221e0b14bd740197810634308723cbda5c29331a870c6e7f4404f63625f",
+        "score.json": "f84c96208285d4e6f92e455eb920c6add482db2ade612bd2b91bb2ef019dedbd",
+        "dock/mol/result.json": "7272a6ff9e03a3c1c9741097b3adf8ee7edadc3d310900b39b8c3c6a7f3309df"
+      },
+      "token": "0d57388e99188335fd906e2da6bae0f4ad3d5aa6ca31e43e7ddb0f532ed51e68"
+    },
+    "168_base": {
+      "smiles": "CCSC[C@@H]1CN(CC2=CN=C3C(N)=NC=NC23)C[C@H]1O",
+      "QED": 0.7561789444662101,
+      "SA": 4.873262069963195,
+      "inchi14": "VPBSLXUZDCOYDB",
+      "scaffold": "C1=NC=NC2C(CN3CCCC3)=CN=C12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -7.684,
+      "Min": -8.713,
+      "Dock": -5.175,
+      "hashes": {
+        "mol.sdf": "0b26ad0a24f8d04078098c95d6ed4b29bdca92a389b9a0991cf29f59ca5a3509",
+        "receptor.pdbqt": "c866740b72f000fe9a218ca5582244ac46e12c67134c45175171e4b425b2c4e4",
+        "score_plan.json": "9ce95522823b261cbc44ed536cc26ff93753c669df5cb6b524c6f24eff247687",
+        "score.json": "7f7469aa9b0aa48406555b74c3c822ddedbeabbe22999119ebbedec6207f08c2",
+        "dock/mol/result.json": "9fbfb038ef84a9474d55d1cc8786f6a294a5ed1f91b19fe8bc5a4fa6980ebcf1"
+      },
+      "token": "72a546670581fe1561b05e7e8fa954929ef713d67b0964060e037f7ba135933e"
+    },
+    "172_base": {
+      "smiles": "CCSC[C@H]1CN(CC2=CN=C3C(N)=NC=NC23)C[C@@H]1O",
+      "QED": 0.7561789444662101,
+      "SA": 4.873262069963195,
+      "inchi14": "VPBSLXUZDCOYDB",
+      "scaffold": "C1=NC=NC2C(CN3CCCC3)=CN=C12",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -8.345,
+      "Min": -8.796,
+      "Dock": -4.098,
+      "hashes": {
+        "mol.sdf": "c12eec1331924b9d2950d5af592951fdd81c788ef0896cfbdda26aa69f51e31f",
+        "receptor.pdbqt": "c866740b72f000fe9a218ca5582244ac46e12c67134c45175171e4b425b2c4e4",
+        "score_plan.json": "9ce95522823b261cbc44ed536cc26ff93753c669df5cb6b524c6f24eff247687",
+        "score.json": "8b3f4a9faf38b35466d5cc1dc4525ebbd48a8fd244d1d573a3674b5be5af6e44",
+        "dock/mol/result.json": "c491650936c9eb4fb43d502bd1ac3c5fa448e7b189a54e5e11641770a95c9357"
+      },
+      "token": "fb88e2d5f2109e41d8f7221e0eb3c9389f24d90f6fe44b0d64263135c920a58a"
+    },
+    "176_base": {
+      "smiles": "CNCCCC[C@H]1C[C@@H](C2=CN=C3C(N)=NC=NC23)[C@@H](O)C1(O)O",
+      "QED": 0.3184483478907162,
+      "SA": 5.076892993690636,
+      "inchi14": "VHMQJAOTKYOBRT",
+      "scaffold": "C1=NC=NC2C(C3CCCC3)=CN=C12",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.952,
+      "Min": -8.227,
+      "Dock": -8.219,
+      "hashes": {
+        "mol.sdf": "8f2d44670cfd364033fd885e1918c385d07554dca892fb80f958280f2f54a64d",
+        "receptor.pdbqt": "c866740b72f000fe9a218ca5582244ac46e12c67134c45175171e4b425b2c4e4",
+        "score_plan.json": "f338d5af2f500b2b3506841f35cdedd74a407704e0d3e51049661d9523c62de3",
+        "score.json": "d6ce9412b28f389d3c08c9410f6556141aa98161de17058908171e087d942daf",
+        "dock/mol/result.json": "f9b35ba133cc7e148da36114ba13dac9f0d5908ca9b2e4b8e25904f71619ab73"
+      },
+      "token": "ac1a598c072a5730b29bd64cc40f67a38685169b1821c999d1648c424a2cdffb"
+    },
+    "180_base": {
+      "smiles": "O=C(N[C@@H](c1ccc(F)cc1)c1cccnc1)[C@@H](Cc1ccccc1)N[SH](=O)=O",
+      "QED": 0.49403119302176446,
+      "SA": 3.3071277153592007,
+      "inchi14": "ZTGSSAKAUDOPTE",
+      "scaffold": "O=C(CCc1ccccc1)NC(c1ccccc1)c1cccnc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.188,
+      "Min": -8.775,
+      "Dock": -9.816,
+      "hashes": {
+        "mol.sdf": "dd6bc5cd071835e834ca34f981426ddbfa0d453c2d8145938667f517a6dc0052",
+        "receptor.pdbqt": "9dc5c5b9a5166bb131a26dd3b3ef698fa98aa0b2b267c47fc71770ced69c5b7e",
+        "score_plan.json": "c1c8462df2f50ea30b4b62aa0c59601c3efc3e5f2190b26ae501832c0973a64a",
+        "score.json": "f93dc9488d31a55f2af8413b787008c819ae09eacd9d62aa32aec451ad4fc7c4",
+        "dock/mol/result.json": "721fb69331530fa2bd2f74a9209dc768cfb16b5aabee1b7d76dcceb42196b3e0"
+      },
+      "token": "fbbc35581d0d66f8757a946746af220bbc66c06b580810f80df47e9afc8d830a"
+    },
+    "184_base": {
+      "smiles": "O=C(O)[C@H](c1ccccc1)c1c(S(=O)(=O)n2cc(C(F)(F)F)cn2)cc(-c2ccccc2Cl)c(F)c1Cl",
+      "QED": 0.2674133970888626,
+      "SA": 3.4881967405961767,
+      "inchi14": "JTBSEVAFYXDTSZ",
+      "scaffold": "O=S(=O)(c1cc(-c2ccccc2)ccc1Cc1ccccc1)n1cccn1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -7.083,
+      "Min": -5.649,
+      "Dock": -7.221,
+      "hashes": {
+        "mol.sdf": "36abcb6bd6c37991c67533a5a4e3fb7ff5bfb681fc89af37583d1e845e964244",
+        "receptor.pdbqt": "9dc5c5b9a5166bb131a26dd3b3ef698fa98aa0b2b267c47fc71770ced69c5b7e",
+        "score_plan.json": "184b64780c91a6abc0249ac0ff0057dbb74d0a28bf1e240480945e457059541b",
+        "score.json": "fed5ead66e2db0d131e6b56ce764e7677e1fe7f0605279df39ad11f311b96753",
+        "dock/mol/result.json": "ec710ee8ab71b4eaa26a4d0deb24992ce72dbcf92c037f952291b98dd3a3e13b"
+      },
+      "token": "be52ff5082a7be41a8423eba88dc49900d724592c3774cb2ac7f22cd5bffc35c"
+    },
+    "188_base": {
+      "smiles": "O=C(Nc1ccsc1)Nc1ccc(OCCNS(=O)(=O)c2ccccc2)c(C(F)(F)F)c1",
+      "QED": 0.4007254707916058,
+      "SA": 2.374641742395937,
+      "inchi14": "XHDYRLRNKPFTRQ",
+      "scaffold": "O=C(Nc1ccc(OCCNS(=O)(=O)c2ccccc2)cc1)Nc1ccsc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -7.003,
+      "Min": -7.788,
+      "Dock": -9.626,
+      "hashes": {
+        "mol.sdf": "b787466c8285144b4510d375e5bef450d8d86f436154582e0e5393eed79c913c",
+        "receptor.pdbqt": "9dc5c5b9a5166bb131a26dd3b3ef698fa98aa0b2b267c47fc71770ced69c5b7e",
+        "score_plan.json": "8c6a556432bf1dcf25adb8af5652607a7570c95b2bd9de234433fc1ae319533a",
+        "score.json": "0520f15532a05618a820793193e5aa72da8c8b5d56c79129e56dc746342e0252",
+        "dock/mol/result.json": "8d5c866e1f5c6bc85f1ca29aceafe538e474ff451a75dbc3df977ea73831b194"
+      },
+      "token": "da0e1cb0a2fe219e92740b5d657d69dc8ce19266c767c3bd3e2ba9b7d36582d4"
+    },
+    "192_base": {
+      "smiles": "COc1ccc(C#N)cc1Cc1c(C(C)C)c(=O)[nH]c(=O)n1CO",
+      "QED": 0.8531520124434808,
+      "SA": 2.727042744818421,
+      "inchi14": "NBUHUJWMIZKDOO",
+      "scaffold": "O=c1cc(Cc2ccccc2)[nH]c(=O)[nH]1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -9.791,
+      "Min": -10.209,
+      "Dock": -4.668,
+      "hashes": {
+        "mol.sdf": "c6f62a36029f08ea225501f72167080bbbb9ea9bfb74c79ce3afa537b543b6ce",
+        "receptor.pdbqt": "06077aade90c2af069e304f97af68522dd26de09aca72d74852eb93bdbdb179e",
+        "score_plan.json": "b66268f2197df0b5b40cb33a7b9e45149b76985d643b450e06e98ec91f1a71fd",
+        "score.json": "55d427e77d8b91535cc75000d8b0d1240c6bd16a341e3d96c177cd3a80db3ab0",
+        "dock/mol/result.json": "860ba468d9b000ec1a239fc62572aba7f00dd22b81a2ee636eaa45b555112caf"
+      },
+      "token": "4f8e52b2b3a294c7a822963e8a48c86658a6222a86eb7c06b9b64d44dbc51474"
+    },
+    "196_base": {
+      "smiles": "Cn1nnc2ccc([C@@H](C3=NN=C4N=CCC=C43)c3cncc([C@H]4C=NC5=NN=C(N)C5=C4)c3)cc21",
+      "QED": 0.6204090883360054,
+      "SA": 5.098512083342196,
+      "inchi14": "SCMFDJUIFXOMEW",
+      "scaffold": "C1=NN=C2N=CC(c3cncc(C(C4=NN=C5N=CCC=C54)c4ccc5nn[nH]c5c4)c3)C=C12",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.857,
+      "Min": -6.768,
+      "Dock": -9.519,
+      "hashes": {
+        "mol.sdf": "fb5e42819203d2149e8c4888b0c8c8e693aec7d10a4bc5c649c936c98b7a4f24",
+        "receptor.pdbqt": "06077aade90c2af069e304f97af68522dd26de09aca72d74852eb93bdbdb179e",
+        "score_plan.json": "cac169f679c25fbe5c74b681e1731367be3463299ebda731f233af70dcc05dd6",
+        "score.json": "1136a16c9d0e1840c23b2bf54d660f81a54a6eacb246503f5c1f2e13746ad7f5",
+        "dock/mol/result.json": "c578b3b8705a7f72dcedab7aba21fff0ae8a383de95709c88bf22f81810d925a"
+      },
+      "token": "6d2799f1f947e3deb46739bf513fc42b982fb0594899fe3ed9e25a4c0592ad3f"
+    },
+    "200_base": {
+      "smiles": "CCCc1c(SC2CCCCC2)c2ccccc2n(O)c1=O",
+      "QED": 0.836930194916865,
+      "SA": 2.6984794011428015,
+      "inchi14": "GOPZTQKMMPFNJD",
+      "scaffold": "O=c1cc(SC2CCCCC2)c2ccccc2[nH]1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -7.219,
+      "Min": -7.219,
+      "Dock": -8.422,
+      "hashes": {
+        "mol.sdf": "6398513e586034a82f908cb7a6b698e1b1e8c70c3899a38bd2ad85996cecac38",
+        "receptor.pdbqt": "06077aade90c2af069e304f97af68522dd26de09aca72d74852eb93bdbdb179e",
+        "score_plan.json": "82ebed340d1974a902eb4969281666f69616faddeb21f7cf63b10df5652fd67d",
+        "score.json": "94b6a8885c0eabe3376863194a6785267375742a613ec69509c008eab90efc4d",
+        "dock/mol/result.json": "7048d0ccd5473bf84a952db593c8dd952fb60b37ea6fb019329d07819cda6078"
+      },
+      "token": "69a71971e0c559b8b69f46052e5ab442787b91ff4478ce46e7441b52bf77e12f"
+    },
+    "204_base": {
+      "smiles": "Cc1ncccc1CN(C1CC1)[P@](=O)(O)OP(=O)(O)O",
+      "QED": 0.6749320119199675,
+      "SA": 3.7252040622469362,
+      "inchi14": "VGTOSMNYAXWMQP",
+      "scaffold": "c1cncc(CNC2CC2)c1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.24,
+      "Min": -6.767,
+      "Dock": -7.657,
+      "hashes": {
+        "mol.sdf": "34860d7278f2f090c30ffab7f3c1846c14a0e08ae5dd8affdf49b22d73dd183a",
+        "receptor.pdbqt": "1ef0558c7c911a3516fcd35a7b771e811cd135e98664483836e5e04c59d098ff",
+        "score_plan.json": "42a4081820086ef0d45a2bf3139e063ebf38037fc774225efba4aff6f9dc92a8",
+        "score.json": "fab71206fdd499b2db7c1eaded38dd74f341c32303f6b59fd89a46b11f16048e",
+        "dock/mol/result.json": "4273501bf5cdd5d433ed074f95db2aa81a2375cde04c2865d97164f2456fc74a"
+      },
+      "token": "b6f0a3e1a2f5feb3cbfaa4bdb39749a8e9a59ea2e1b0dedea8fe6bc3faf27e20"
+    },
+    "208_base": {
+      "smiles": "Cc1ncc(COP(=O)(O)O)c(C(=O)Nc2cccnc2)c1O",
+      "QED": 0.5980672442469931,
+      "SA": 2.7334562564903173,
+      "inchi14": "VIMHNMZGSJOCHP",
+      "scaffold": "O=C(Nc1cccnc1)c1ccncc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.39,
+      "Min": -6.02,
+      "Dock": -6.344,
+      "hashes": {
+        "mol.sdf": "53549ab882b5858cce3e0e1c26ab583c5729f884a4fc96e0174750a13ece4ff4",
+        "receptor.pdbqt": "1ef0558c7c911a3516fcd35a7b771e811cd135e98664483836e5e04c59d098ff",
+        "score_plan.json": "9dae8479d520e092df05235521e099c65f59bcd089d9566783f44583bf9f1ae3",
+        "score.json": "1229e7a44ecf263a3195855a31c27359db526225bd6e302ec4ff409c18f2c8d1",
+        "dock/mol/result.json": "50bf119ebd515a84fd185e42d8a0f06ac154520be6bf3ea59578ef4e84e980dc"
+      },
+      "token": "937564708781c418148fbdf9f1fbc26db75305a9150e678ff5512655d706150f"
+    },
+    "212_base": {
+      "smiles": "Cc1cc(C(=N)c2ccccc2C(=O)O)c(COP(=O)(O)O)cn1",
+      "QED": 0.46169157962333707,
+      "SA": 2.825030910498894,
+      "inchi14": "UXOPTRNMITVMKO",
+      "scaffold": "N=C(c1ccccc1)c1ccncc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.511,
+      "Min": -6.659,
+      "Dock": -9.211,
+      "hashes": {
+        "mol.sdf": "895538e86f3e313218af1dd77afebd0fb15c7c72307d941ab32ec2346f528086",
+        "receptor.pdbqt": "1ef0558c7c911a3516fcd35a7b771e811cd135e98664483836e5e04c59d098ff",
+        "score_plan.json": "93cc8da70c20df2fc52c12d57f4799bc74d7a8d6f87a6af6fe4158a610a9e0fa",
+        "score.json": "5854584126aa4739968816953a853c0f16bf81a708d33498fa9e249981210183",
+        "dock/mol/result.json": "67145c0b2b1ee7c785bd2968d07487a1fc014a6fa4a9f75cbf7ba4a9efb4ad63"
+      },
+      "token": "c361e520b3bd04917601b244ed8723b5ef24f8b08895b17fef45f0fb5f0ef2a7"
+    },
+    "216_base": {
+      "smiles": "c1cc(-c2cc(-c3cncs3)[nH]n2)ccn1",
+      "QED": 0.7330911360839039,
+      "SA": 2.6646407830406407,
+      "inchi14": "UMHHRNPHOQTKEL",
+      "scaffold": "c1cc(-c2cc(-c3cncs3)[nH]n2)ccn1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": 0.324,
+      "Min": -6.021,
+      "Dock": -6.755,
+      "hashes": {
+        "mol.sdf": "52b36142dde431c91be312cbf7dfcfec4f15871d3cdd7871f2bd83bc828d83d4",
+        "receptor.pdbqt": "74250d2cc4f59f4e17918a52c6c96ef909f1c990535ca1b8e4d5ca9958d87d07",
+        "score_plan.json": "b41be6d562d6349f7b8e4ebe6c424f2c4251c1f200768e6446ae72b596ef42bc",
+        "score.json": "58265e97d605aeb25d0097031f0126862caae90b5bd94d9604c3f5afd7fb32bd",
+        "dock/mol/result.json": "48afffcb72bd7ece774c34315218ae7fec8dd294ebaa72983540eec44d938a4d"
+      },
+      "token": "9a1174e608a6a4c7f71067ffae8197f84dc64d118c9d11b0a433655de6194ded"
+    },
+    "220_base": {
+      "smiles": "Cc1cc(-c2cc(-c3sc(C)nc3C)[nH]n2)ccn1",
+      "QED": 0.7748060180476148,
+      "SA": 2.612961764037337,
+      "inchi14": "BTRUZOHVVVWYLC",
+      "scaffold": "c1cc(-c2cc(-c3cncs3)[nH]n2)ccn1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": 2.949,
+      "Min": -3.392,
+      "Dock": -7.06,
+      "hashes": {
+        "mol.sdf": "3f757fc1072eaec7378c939ccb810f923e2d800ca43aae3e9e362c474b022717",
+        "receptor.pdbqt": "74250d2cc4f59f4e17918a52c6c96ef909f1c990535ca1b8e4d5ca9958d87d07",
+        "score_plan.json": "74ac212bb018fa4a6793589c8f454e296c878138fc801c54522a89bf5d8125b7",
+        "score.json": "5fd0d6eefe0d0c3d199dbc3b415927eaeae945b3e88e1fa35c6771d1052aebbb",
+        "dock/mol/result.json": "53ad0e5fd30aff93a0110b03a7af1948bd40b5df058f0803845d00453885b468"
+      },
+      "token": "5097db03fdc25d7e74418c0a0ab5f7c3acfac4f8b7a671baae5d35cefb738e35"
+    },
+    "224_base": {
+      "smiles": "Cc1cc(-c2cncs2)[nH]n1",
+      "QED": 0.7001368257656958,
+      "SA": 3.2152291824510772,
+      "inchi14": "JTZKCURXHYMDDX",
+      "scaffold": "c1cc(-c2cncs2)[nH]n1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -2.458,
+      "Min": -4.768,
+      "Dock": -4.623,
+      "hashes": {
+        "mol.sdf": "ff3c13a6ddde77c650d09ff91d08485c1e5f4a88f165ed5ec5010a6cc0ebb717",
+        "receptor.pdbqt": "74250d2cc4f59f4e17918a52c6c96ef909f1c990535ca1b8e4d5ca9958d87d07",
+        "score_plan.json": "8dee872998b892c49a32a05fb6fd9037a687e6a521aa8290d12907c192a5aee7",
+        "score.json": "e10c02d239ec107db6a86ed225e682c2702c88137793d5c65d47ddb60d1f84fc",
+        "dock/mol/result.json": "065567daea2d01443277d49fe24df8347b42ebaf81768dfa4a8fb8c113087165"
+      },
+      "token": "c05441c9d8bcef23f2413a2dee3323ea8d4760197579cb23fad2b01f4d1b2586"
+    },
+    "228_base": {
+      "smiles": "C[C@@H]1CCCc2cc3c(cc21)[C@@]1(c2cccc(C(=O)O)c2)CCC[C@H]1O3",
+      "QED": 0.8253873452412698,
+      "SA": 3.782575938994685,
+      "inchi14": "WHGBOWBEJZOKBO",
+      "scaffold": "c1ccc(C23CCCC2Oc2cc4c(cc23)CCCC4)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -8.687,
+      "Min": -9.475,
+      "Dock": -10.778,
+      "hashes": {
+        "mol.sdf": "d42775b8c73ae117eea2fd349749c2adaaaa33aead046bc528a6c48f58f21e66",
+        "receptor.pdbqt": "1ed2b86826fb9eb792d3f7857f847f181b57a8acdc54b2ef6b5e8d00bef812ab",
+        "score_plan.json": "58cd9ba21fc89df99ca1275f18254fa01f4bf4a267eca3844418d15fb090a1b7",
+        "score.json": "c66dc54683756f4e81a78ea1e2782d6e99d08bb45b09d649d1b7709ecb5100ea",
+        "dock/mol/result.json": "4e7fc3900af1fb4f4ce8be8b5aeb8c3f3733b6a428270654bc4a6b7f33e2ac5c"
+      },
+      "token": "c4e338e8b3265ab2681dcab8c732f74cdb29329da342da47862ff7cbf828966c"
+    },
+    "232_base": {
+      "smiles": "O=C(O)c1cccc(/C=C\\C[C@H]2CCCc3ccccc32)c1",
+      "QED": 0.8691286747093553,
+      "SA": 2.6735891684907322,
+      "inchi14": "QTFMFAJUKFSKSA",
+      "scaffold": "C(=Cc1ccccc1)CC1CCCc2ccccc21",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -8.167,
+      "Min": -9.07,
+      "Dock": -10.603,
+      "hashes": {
+        "mol.sdf": "8bfa846607a32dd2491453d9df1c5cb477ef4b4b41e959f411ccee6683dd1630",
+        "receptor.pdbqt": "1ed2b86826fb9eb792d3f7857f847f181b57a8acdc54b2ef6b5e8d00bef812ab",
+        "score_plan.json": "21939d880932e6ad265fe05004e011ac9ca1f63733cdea40158fd71a86c60ca6",
+        "score.json": "3aa7bd3cc482b83bb0bd0be94f1f16f43e7bfea37e2f9f1e0885eef2523dbd57",
+        "dock/mol/result.json": "151dd73f432461c909df348ab529f0e1cf42a2c7066945ec1eff1eace8dd2c30"
+      },
+      "token": "55bd3a26a428a339476a9ce18ad7807a89211a09ee517a96d3b12be8e0e602d7"
+    },
+    "236_base": {
+      "smiles": "CC[C@@H]1Cc2c(C)cccc2C2=C1c1ccccc1C[C@H]2CC",
+      "QED": 0.6312460849040391,
+      "SA": 3.393563608180079,
+      "inchi14": "ORAZVJJOMXPCRT",
+      "scaffold": "c1ccc2c(c1)CCC1=C2CCc2ccccc21",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -8.4,
+      "Min": -7.982,
+      "Dock": -10.979,
+      "hashes": {
+        "mol.sdf": "1677e22b49cc0360ff89407ce97a8494b7980e4916c77510df74b4a8a39fa012",
+        "receptor.pdbqt": "1ed2b86826fb9eb792d3f7857f847f181b57a8acdc54b2ef6b5e8d00bef812ab",
+        "score_plan.json": "b68ec53525c24a7e7ea019cf03e657769a8f1e06c679753fc470e2df7a4fcbe5",
+        "score.json": "539a8c797e284ca02059a89c9eeab046fefd99755255dcdf7f004c4883e992d3",
+        "dock/mol/result.json": "256841d0ed9e94a44c49e1efc481608441e410b32c1baf096e28b4e7e7586fe9"
+      },
+      "token": "a768e2262657a074fd256fb5151efcfc925a54f53765b864fa4861ff86218204"
+    },
+    "240_base": {
+      "smiles": "CS(=O)(=O)n1ccc2c1NC(N1CCOCC1)=N[C@H]2c1cncnc1",
+      "QED": 0.8190558271338734,
+      "SA": 3.751213922480617,
+      "inchi14": "SFMIRXSNZWVASR",
+      "scaffold": "c1ncc(C2N=C(N3CCOCC3)Nc3[nH]ccc32)cn1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.802,
+      "Min": -7.253,
+      "Dock": -8.066,
+      "hashes": {
+        "mol.sdf": "893c15bb6f0d47c2f322292473c716496521dc221c005373e4c0a438789de202",
+        "receptor.pdbqt": "44edbacbcc8b6a55736dff50f26cbb190c78005c0143c1bee4e7d970207b7d00",
+        "score_plan.json": "40f3dad1a10b0b3d0ac2730f13a1b79db7aa503e8a4ea06a77faeb915f3c3c62",
+        "score.json": "9c9ad01588218d74c94a5268816f761d692c940dc7b5901fcc9098248238ec31",
+        "dock/mol/result.json": "d3c9a3c0847dac8025da2c57ec446a9eb2ae151ca928e9b87f2f6eb0be50dc1c"
+      },
+      "token": "7ff6d0bc18decb4c406bd9ca5acd528e78ee698f58f8d1548319c7094444b2f5"
+    },
+    "244_base": {
+      "smiles": "CCN1C2=CC=CCC2=c2ccccc2=C1c1ccc(Cl)cc1",
+      "QED": 0.812983976472243,
+      "SA": 2.9704821380714233,
+      "inchi14": "HMPPVVLGKIKUSD",
+      "scaffold": "C1=CCC2=c3ccccc3=C(c3ccccc3)NC2=C1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -8.778,
+      "Min": -9.15,
+      "Dock": -9.05,
+      "hashes": {
+        "mol.sdf": "a5656c40cc411a071a891da407b35f10cdb029f612e8e428e8d87e69d702c387",
+        "receptor.pdbqt": "44edbacbcc8b6a55736dff50f26cbb190c78005c0143c1bee4e7d970207b7d00",
+        "score_plan.json": "af902f64a50d7191c9362da80fe828d129624ab7e73f3a4ba2ab0adff31916eb",
+        "score.json": "afa43e5dab659058e9e404f507625bd5f2e1c1dbae153d8d148048944fa3402a",
+        "dock/mol/result.json": "f85ccdd7b5351309e8bdfd29c41284af2d068160abfdb5758fa19da7c1fae0ed"
+      },
+      "token": "1060be80207d9530328d43c9f5e3c7c5371f479a4c5bd33216a927a08263a9c0"
+    },
+    "248_base": {
+      "smiles": "Nc1ncnc2c1cnn2-c1ccccc1OCCn1cnc2ccccc2c1=O",
+      "QED": 0.4817400160415772,
+      "SA": 2.4101549767941357,
+      "inchi14": "USBUJWPOEPVYDU",
+      "scaffold": "O=c1c2ccccc2ncn1CCOc1ccccc1-n1ncc2cncnc21",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.547,
+      "Min": -7.163,
+      "Dock": -8.03,
+      "hashes": {
+        "mol.sdf": "524a19f9b4ea4b80eccfe9c855bbabd432d255915ab475734feca84bfe55ec4d",
+        "receptor.pdbqt": "44edbacbcc8b6a55736dff50f26cbb190c78005c0143c1bee4e7d970207b7d00",
+        "score_plan.json": "acf8434c81d57e66d3b2bf3d3e5e7f8a7ac75ffbb99ba159d05536d25846067b",
+        "score.json": "7ae17ba2a8bf1c53b64fcace3294a340e4ff9c94e0e51da39d49aefd064d4a5d",
+        "dock/mol/result.json": "39d9519f9ca066c5997930a3de0693e57019c6d235c003f6c77b20c56af7275b"
+      },
+      "token": "691987d04a80fa5d7f8cf6c96d904c9ef0cb96e4f46a01004a0b7cee14e50fa0"
+    },
+    "252_base": {
+      "smiles": "O=C1N=CN=C2C1=NC(=O)N2[C@H]1CC[C@@H](CO[P@@](=O)(O)O[P@](=O)(O)OP(=O)(O)O)O1",
+      "QED": 0.3191185119227969,
+      "SA": 4.9394598507077205,
+      "inchi14": "ABRNRCCVRNYFBC",
+      "scaffold": "O=C1N=CN=C2C1=NC(=O)N2C1CCCO1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.437,
+      "Min": -6.676,
+      "Dock": -7.794,
+      "hashes": {
+        "mol.sdf": "666f831287fdc6ef36fbe2a29e63752c4aa22e6400eb06d4c8a096751bad62b3",
+        "receptor.pdbqt": "b180a10b225a2f050caeecb0374e93742a16e00e984da47b095d027aa0df8d9d",
+        "score_plan.json": "de54d9f99bd6884a53f0342f2a95136b81a3e405d5b4b4cc056fb2a5e829f778",
+        "score.json": "38b81997511d4f28b59da92ea9c34d8a2fe418bf26fbba3d589cfe3d1e67a892",
+        "dock/mol/result.json": "563d42d8ffd922eeeb694bad1fc3fb89d8ba3bec3e4565a9bfd9d1085b0434d9"
+      },
+      "token": "2a12584561c228e54c3df67f9995071caadb11eb74ad4524dea137da16ab65fa"
+    },
+    "256_base": {
+      "smiles": "Cc1ccc2c([C@H](C(=O)N3CC[C@@H](O)[C@H](O)C3)c3c4ccccc4cc4ccccc34)ccnc2c1",
+      "QED": 0.3620990760177827,
+      "SA": 3.5767388430179956,
+      "inchi14": "LBQMDIFMZOOHJM",
+      "scaffold": "O=C(C(c1c2ccccc2cc2ccccc12)c1ccnc2ccccc12)N1CCCCC1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.985,
+      "Min": -7.367,
+      "Dock": -7.98,
+      "hashes": {
+        "mol.sdf": "034e1391f967f931e49f7ec15847ccd6fb2c547858a2ccd5fd2ff3f677389c2f",
+        "receptor.pdbqt": "b180a10b225a2f050caeecb0374e93742a16e00e984da47b095d027aa0df8d9d",
+        "score_plan.json": "b9145ca5692839f7b83030cd692959baaa494119f196872f40f81d4a39390afa",
+        "score.json": "b402667a4fe29415dc8b9ce525ab42e9293235e2ae7e7ccfd5c49a7bd85c3a78",
+        "dock/mol/result.json": "11e7453d9c0b7649d55afb56eba0e38876a13631c618bee74f6e4a9325caecf1"
+      },
+      "token": "33a565f4acc211f952d29297dcb6b03c287c84c191a154b3d3b8dff6e84aa5be"
+    },
+    "260_base": {
+      "smiles": "O=C1N=CN=C2C1=NC(=O)N2[C@H]1CC[C@@H](CO[P@](=O)(O)O[P@](=O)(O)OP(=O)(O)O)O1",
+      "QED": 0.3191185119227969,
+      "SA": 4.9394598507077205,
+      "inchi14": "ABRNRCCVRNYFBC",
+      "scaffold": "O=C1N=CN=C2C1=NC(=O)N2C1CCCO1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -1.21,
+      "Min": -5.083,
+      "Dock": -7.168,
+      "hashes": {
+        "mol.sdf": "bee819256c85817ce02e49d1c5d27e1d50e45ff301e068dbbdb69fd80191fd34",
+        "receptor.pdbqt": "b180a10b225a2f050caeecb0374e93742a16e00e984da47b095d027aa0df8d9d",
+        "score_plan.json": "de54d9f99bd6884a53f0342f2a95136b81a3e405d5b4b4cc056fb2a5e829f778",
+        "score.json": "8be9685c64f3eefc9aa0be61189cd40ca4f814228e02a3869d6a9a08f04a1c89",
+        "dock/mol/result.json": "784953b7e89b90594c9c57cbbf5113f017a597a0d6b6f82f588cc491faa0dc8a"
+      },
+      "token": "210d9e27a98d6510eb19c47b0ac6286e13576fdca2b9a61251d30cdb82485d24"
+    },
+    "268_edit": {
+      "smiles": "CC#Cc1c(C)cc2c(N([C@H](C)C(=O)NC)S(=O)(=O)N(C)C)c(O)cc(Cl)c2c1C",
+      "QED": 0.6837134666036382,
+      "SA": 3.91437355336169,
+      "inchi14": "HYBBPRDYCWBSDF",
+      "scaffold": "c1ccc2ccccc2c1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": 5.918,
+      "Min": -1.91,
+      "Dock": -4.903,
+      "hashes": {
+        "mol.sdf": "0f0f97da9b90841ddd149574e4319a9c6c2840f43f4263eb76bc9d620108c804",
+        "receptor.pdbqt": "92bf4a81341f9e596eca636206058a7d156b4e60b1bdcedb13e2c63c763d9480",
+        "score_plan.json": "7a992e176b5e620ceb8033aa6baee3629006b35809f378e610f5fb822d74ae86",
+        "score.json": "5291a220e42008f43ecf1907910b4eec5e2121a3acdc498d4c9de8d2a0887b41",
+        "dock/mol/result.json": "df964b5a779f4ffcd679065f23166e4513a40fc23dfafff2596c6a918a39d3e9"
+      },
+      "token": "39528f81eda463c3eadfad54938fd477187146fd85d6e8d5058815867bd8e940"
+    },
+    "272_edit": {
+      "smiles": "Oc1ccc([C@H](c2ccc(F)cc2)c2cc(-c3cccc(-c4ccccc4)c3)ccc2O)cc1",
+      "QED": 0.2709988187219878,
+      "SA": 2.6047135339717453,
+      "inchi14": "ZZWWDZFKBRFPIS",
+      "scaffold": "c1ccc(-c2cccc(-c3cccc(C(c4ccccc4)c4ccccc4)c3)c2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -8.72,
+      "Min": -9.239,
+      "Dock": -12.232,
+      "hashes": {
+        "mol.sdf": "8398bc5731fef900dfc3d40fd465d2e827e4d5eef73f3f9c6de581616e3456c9",
+        "receptor.pdbqt": "92bf4a81341f9e596eca636206058a7d156b4e60b1bdcedb13e2c63c763d9480",
+        "score_plan.json": "92be4a519d1071c46f65f2ece1a39c74f7692d3bdb2d56ccc24b9561bcea95ec",
+        "score.json": "ad66dc4cf0192fd482a0c83313c0f0b3ed0df720be2170fc0343b03c42bd245c",
+        "dock/mol/result.json": "656a78003d02ae3d784faa9e1c630ec3846a24b0bf9f5b5c36484dab1e6274e1"
+      },
+      "token": "2d1e0652543215d539e6387d80bd68c11be1592735dfb10bebfce70c4c36d499"
+    },
+    "276_base": {
+      "smiles": "Nc1nc(=O)c2c([nH]1)N([C@@H]1CC[C@@H](CO[P@](=O)(O)O[P@](=O)(O)OP(=O)(O)O)O1)CN2",
+      "QED": 0.22282626587426702,
+      "SA": 4.731095748143618,
+      "inchi14": "FVYBJBUBQBXDFE",
+      "scaffold": "O=c1nc[nH]c2c1NCN2C1CCCO1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -2.576,
+      "Min": -6.703,
+      "Dock": -6.783,
+      "hashes": {
+        "mol.sdf": "d76e67f5127fee7e187bda5d134e7b5f04779211611bfa01c734918d4222e3b6",
+        "receptor.pdbqt": "800190fa6c867c2b82aa155a73346be8b712a9afdc711c4e832f8e37910cc8a2",
+        "score_plan.json": "c8e77c0798c4c22af5e4fac47de3a946559555c1d9b2d7e6a89d076b96e13580",
+        "score.json": "8ce01eec6439a1fcc1b0fc1cb1c783a4070547be70404e91c4c304b7c324e63e",
+        "dock/mol/result.json": "22425aa482cfe7eef163c2c683fe606ed01ed9bfeac60505fcb07a54efa60aa1"
+      },
+      "token": "b3980f220e5adcd32be050a95e2987e2747d225be1aebe48ec67de8d91d61152"
+    },
+    "280_base": {
+      "smiles": "Nc1nc(=S)c2ncn([C@@H]3CC[C@@H](CO[P@](=O)(O)O[P@](=O)(O)OP(=O)(O)O)O3)c2[nH]1",
+      "QED": 0.21633266363239165,
+      "SA": 4.544651303699174,
+      "inchi14": "KGLHOIZZRNOURO",
+      "scaffold": "S=c1nc[nH]c2c1ncn2C1CCCO1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": 3.156,
+      "Min": -5.987,
+      "Dock": -7.184,
+      "hashes": {
+        "mol.sdf": "754e7d5fcf0e21a70d5713242f176d689f5d073281b3d42622a2670bad7010be",
+        "receptor.pdbqt": "800190fa6c867c2b82aa155a73346be8b712a9afdc711c4e832f8e37910cc8a2",
+        "score_plan.json": "c8e77c0798c4c22af5e4fac47de3a946559555c1d9b2d7e6a89d076b96e13580",
+        "score.json": "35256719ab3eefcdce3d1a2190bc7845997a946d500279fcf9e70687b9549c1b",
+        "dock/mol/result.json": "35d73d6386cc6fcbbf3497f12db349d4ad62183032801efd35454c69539b6542"
+      },
+      "token": "ff38378e3365e18bbfafa77d2d8da46fe924661a0f6a00442638f8db2bd05b56"
+    },
+    "280_edit": {
+      "smiles": "Nc1ncnc2c1ncn2[C@H]1CC[C@@H](CO[P@](=O)(O)O[P@](=O)(O)OP(=O)(O)O)O1",
+      "QED": 0.325249966271594,
+      "SA": 4.279300312140328,
+      "inchi14": "OAKPWEUQDVLTCN",
+      "scaffold": "c1ncc2ncn(C3CCCO3)c2n1",
+      "novel_mol": 0,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.595,
+      "Min": -6.18,
+      "Dock": -7.408,
+      "hashes": {
+        "mol.sdf": "2bcb867c1a94e29a4da6cc905cf7dfbbe50d2b70d162ab927a11ffd8501d9c63",
+        "receptor.pdbqt": "800190fa6c867c2b82aa155a73346be8b712a9afdc711c4e832f8e37910cc8a2",
+        "score_plan.json": "1dbd4b4aeae93e123676cf2d20e05c534ed5c6708b3d934dc2fe7d98fe37a4ac",
+        "score.json": "a8e0be217bcb47a7459ee518b8b955ebd5ca8498b2826cda7d45144ff3989004",
+        "dock/mol/result.json": "3a9dbd013dfa9c64281278d1120f52758042af983322ce673bb4d879d78bff7e"
+      },
+      "token": "f875d718dfa08b7b377b0a96a72f9a92a17400ba00c479517246d194e2418fd2"
+    },
+    "284_base": {
+      "smiles": "Nc1ncnc2c1ncn2[C@H]1CC[C@@H](COS(O)(O)NC=O)O1",
+      "QED": 0.545081194019954,
+      "SA": 4.113517131579757,
+      "inchi14": "ILNPUXHJQLZFHT",
+      "scaffold": "c1ncc2ncn(C3CCCO3)c2n1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": 1.129,
+      "Min": -1.063,
+      "Dock": -6.247,
+      "hashes": {
+        "mol.sdf": "3f32d9b7219b38b551e76fff7ed181f6a2cd262518cf371a1d664e0b0d4b5f21",
+        "receptor.pdbqt": "800190fa6c867c2b82aa155a73346be8b712a9afdc711c4e832f8e37910cc8a2",
+        "score_plan.json": "9103e48dd73144535d2cd0357ec766a8a8d0bdc4d3ea6544bd7d9a654897568f",
+        "score.json": "ce2426ee547ac7b9bd5f3516b6187b7609c965a7963fa1fc43bf2fd059bec724",
+        "dock/mol/result.json": "6e40fc66be7144d17e6ce8e0c4ca4c74d91d90301dedf7156d65cbe6a61f6f72"
+      },
+      "token": "0e620480d825728b17e3715c724971aab5fd56c86c3a6d28edc0c3bfcd14bcec"
+    },
+    "288_base": {
+      "smiles": "CC[C@H](NC[C@@H]1OC[C@@H](OC=O)[C@@H](O)[C@H]1O)c1cc(O)cc(-c2ccc([SH](=O)=O)cc2)c1",
+      "QED": 0.2675435433424215,
+      "SA": 4.6302297658311975,
+      "inchi14": "YZVBHFYUMYTNGO",
+      "scaffold": "c1ccc(-c2cccc(CNCC3CCCCO3)c2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.578,
+      "Min": -7.011,
+      "Dock": -7.175,
+      "hashes": {
+        "mol.sdf": "83f6fa4f80031a49c27b25b19ae1a805fc29d32d5785f908fe1412ba2f18cd26",
+        "receptor.pdbqt": "a4993e95ceef95cc973f0ab8fd08f30e96ac5b76e8f46e80b80df54af2355a1a",
+        "score_plan.json": "974a783f3a6cb70e03a30f07e441baccfcb434d4fc927f46a9bc75d7d1813843",
+        "score.json": "e52dbe01c1cba75acb05719ed36ed5b0a2c544a8d37427be5383511f3623eecf",
+        "dock/mol/result.json": "778f0cfe371fb52cd944aa8fadc63aa1dabed14587dd68b3deb27016d2f3b046"
+      },
+      "token": "4babac55195ee9744b1ac980b3164f2c5e05e7ac722f501279ac35e92ac5a1c9"
+    },
+    "292_base": {
+      "smiles": "CCCN[C@H](c1ccc(F)cc1)c1cccc(S(=O)(=O)c2ccc(C(=O)O)cc2)c1COC(N)=O",
+      "QED": 0.3821753580948551,
+      "SA": 3.024610630933113,
+      "inchi14": "RWBVCECZPMVPML",
+      "scaffold": "O=S(=O)(c1ccccc1)c1cccc(Cc2ccccc2)c1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": 0.389,
+      "Min": -2.531,
+      "Dock": -7.765,
+      "hashes": {
+        "mol.sdf": "3734403eeff00350d337069986961db0f8f812c08b9c38c769fac86076f58851",
+        "receptor.pdbqt": "a4993e95ceef95cc973f0ab8fd08f30e96ac5b76e8f46e80b80df54af2355a1a",
+        "score_plan.json": "11d69aa3c220decaae47e5165c766e227f01aef0770c0e6e14dbce1d67740599",
+        "score.json": "e82f72012992e3f8363ef34e9122246b6a2e2a09defbc97b498904b267a0e8eb",
+        "dock/mol/result.json": "1106016cc8fa27284f1710c3b43dd44bcd8ca899e55ce75055a2293348af9419"
+      },
+      "token": "51870cb4406069ed268c6194007cd724a24f77c5ead21c4487c177192b4cf423"
+    },
+    "296_base": {
+      "smiles": "CCCNc1ccc(CNC(=O)N2CCn3c(ccc3C(F)(F)F)C2)cc1",
+      "QED": 0.8221153400270802,
+      "SA": 2.5750024800566447,
+      "inchi14": "AZTJNMTVEMFWFB",
+      "scaffold": "O=C(NCc1ccccc1)N1CCn2cccc2C1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": 1.174,
+      "Min": -1.467,
+      "Dock": -8.455,
+      "hashes": {
+        "mol.sdf": "67af26d84e3f46716ade2df1f8e8d65f21fa6619d3cc0d89ef2e40714670ac6c",
+        "receptor.pdbqt": "a4993e95ceef95cc973f0ab8fd08f30e96ac5b76e8f46e80b80df54af2355a1a",
+        "score_plan.json": "b338f86bcaa0c39ec5bed41f8895f240a4c942a2f5361e9ed6b43552f031daaa",
+        "score.json": "9c872da2e9ccafe4746371b62535cd5a643c09b8cf827e39a382e62f426e25d8",
+        "dock/mol/result.json": "4674b60e42c6e634b1ce067c3f5823deb2626160963f17be657461cebf8273ac"
+      },
+      "token": "81dfb996f90125b5b571b386cf9d7db8de2d8dc61dc390182a33fd5898bc9619"
+    },
+    "300_base": {
+      "smiles": "Cc1c2c(n3c1C[C@H](CCN)Oc1cc(C(N)=O)ccc1-3)CCCC2=O",
+      "QED": 0.8817794891473816,
+      "SA": 3.460424868075327,
+      "inchi14": "HRWHPKKXTVAXCV",
+      "scaffold": "O=C1CCCc2c1cc1n2-c2ccccc2OCC1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -10.55,
+      "Min": -11.336,
+      "Dock": -11.48,
+      "hashes": {
+        "mol.sdf": "852ceb4fd9ebe956c038135364aea64273acf7f5f2e5267ee0c636bac6d5aeae",
+        "receptor.pdbqt": "fb41c21bd3ccf4a6e45b474f23a52cee0f0052fe26d211ce26f90f8e4503f6dd",
+        "score_plan.json": "e582fa933829f1d7bd8233f20d081822a10499c678cae0df73866d1bec619099",
+        "score.json": "ccc07dfc4856da5f35a541e1c9736a9a96a8ddf108830dab53cd64561ee54a1a",
+        "dock/mol/result.json": "822d5fd989dcebd2e4d1ba61b77bd00f8cf66133a54ee3fb652a794f70663f32"
+      },
+      "token": "2a7bfc2121e18f4f5c0fbee751305eba0067b8a3b691e4cc9582ca9cebb12051"
+    },
+    "304_base": {
+      "smiles": "Cc1ncccc1-c1ccccc1[C@@H]1C/C(=N\\O)c2c(N)ncnc2C1",
+      "QED": 0.5482654332366106,
+      "SA": 3.2426894834599427,
+      "inchi14": "RLXMYNZRUHUENF",
+      "scaffold": "N=C1CC(c2ccccc2-c2cccnc2)Cc2ncncc21",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -7.86,
+      "Min": -10.721,
+      "Dock": -10.293,
+      "hashes": {
+        "mol.sdf": "069f3a66c6a7aff789ca03e27ed34f89a6479e85c7ca43e603486dfb56987cb8",
+        "receptor.pdbqt": "fb41c21bd3ccf4a6e45b474f23a52cee0f0052fe26d211ce26f90f8e4503f6dd",
+        "score_plan.json": "e582fa933829f1d7bd8233f20d081822a10499c678cae0df73866d1bec619099",
+        "score.json": "56c69c6ace4f09fdf9aecf7be084697a164a6481ebce1b9bffca91c8ce7250bc",
+        "dock/mol/result.json": "f10d5e14c37ec5c817116ec5cd4aee0ff0de73eac718f346f110d54ae8a1569d"
+      },
+      "token": "b92ae1b7d5b998da1f8228c82f9f1eb83513b936e8a79c38d928358efef6cc41"
+    },
+    "308_base": {
+      "smiles": "Cc1ccc(-c2ccc([C@@H]3C/C(=N\\O)c4cncnc4C3)cc2)c(C)n1",
+      "QED": 0.5619142074228402,
+      "SA": 3.1803559449984036,
+      "inchi14": "SQKQFZJBOVHVDB",
+      "scaffold": "N=C1CC(c2ccc(-c3cccnc3)cc2)Cc2ncncc21",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -9.765,
+      "Min": -11.228,
+      "Dock": -10.476,
+      "hashes": {
+        "mol.sdf": "a847955e93d886adb4aa51346de46b079f5131933f9a8fdbb5a2f5a9b48a4e77",
+        "receptor.pdbqt": "fb41c21bd3ccf4a6e45b474f23a52cee0f0052fe26d211ce26f90f8e4503f6dd",
+        "score_plan.json": "e582fa933829f1d7bd8233f20d081822a10499c678cae0df73866d1bec619099",
+        "score.json": "1cc3e6c09eeecb4464d981b6eaa7c3fbf389bc84709e9353389b1672e20d8e76",
+        "dock/mol/result.json": "3bd932c266c0d770ff591e1bdefb20fb53d0c57b04be5cfa888d5635ef0b3daf"
+      },
+      "token": "9908f519a6777f8a116300c9e5b90929aa4e99788a880a4d04fc5d8a5e717664"
+    },
+    "308_edit": {
+      "smiles": "N=C1C[C@@H](c2ccc(F)cc2Nc2cccc(N)n2)Cc2ncncc21",
+      "QED": 0.6730657670006679,
+      "SA": 3.4474630219214815,
+      "inchi14": "VYFTXZMSEMAXMF",
+      "scaffold": "N=C1CC(c2ccccc2Nc2ccccn2)Cc2ncncc21",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -9.996,
+      "Min": -10.375,
+      "Dock": -10.004,
+      "hashes": {
+        "mol.sdf": "e7a91b7b3051aa5d6c79e910478b0c34d6c80a1cdb93b914b7fefe57256372f9",
+        "receptor.pdbqt": "fb41c21bd3ccf4a6e45b474f23a52cee0f0052fe26d211ce26f90f8e4503f6dd",
+        "score_plan.json": "e582fa933829f1d7bd8233f20d081822a10499c678cae0df73866d1bec619099",
+        "score.json": "fe46ee5ba7b09f366bb9a3ddcbcc9622721465b9f8d589641939eddb18888f03",
+        "dock/mol/result.json": "73186e5aad21e0cf8baeddad0529c9232b245259c98fd4f5cad28e5f19bd7de6"
+      },
+      "token": "058ee19242d929a8c6f01d2f490d13ce3622174f9597182ebfa9ab37c08bad3a"
+    },
+    "312_base": {
+      "smiles": "C[C@@H](C(=O)NO)c1ccccc1S(=O)(=O)c1cc2ccccc2s1",
+      "QED": 0.5513573530121842,
+      "SA": 2.990015553439802,
+      "inchi14": "XDEJWZXGNDQXLZ",
+      "scaffold": "O=S(=O)(c1ccccc1)c1cc2ccccc2s1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.376,
+      "Min": -5.304,
+      "Dock": -7.67,
+      "hashes": {
+        "mol.sdf": "16102592cbb95b94392e9f138487e2c81fe5d8261c0e19603788395aa1b299c2",
+        "receptor.pdbqt": "1b2533a753c145985f35c3b8174f98b028e7b3263c44d23c13902247ff22601e",
+        "score_plan.json": "56058c314a72219dfdde07ecf8238ad832c59e1f1c4e17e8391145705d56c7f6",
+        "score.json": "ecb71196c7b6596679063292fd693e518d97ef1aa47cf4109980e12666345c26",
+        "dock/mol/result.json": "e4bc6d6063d775b5251bedf8b12debc39b63a9eab9a30beeb18b3b6f62ef5fad"
+      },
+      "token": "143a355fcf3c31beb450bfaafde9d7676b98060285581c1cd479421668b33c54"
+    },
+    "316_base": {
+      "smiles": "COc1ccc(CNc2ccccc2S(=O)(=O)NS(=O)(=O)c2ccccc2)c(OC)c1",
+      "QED": 0.5028820174975938,
+      "SA": 2.2185408388809122,
+      "inchi14": "HRGSAGUDWJOFHK",
+      "scaffold": "O=S(=O)(NS(=O)(=O)c1ccccc1NCc1ccccc1)c1ccccc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": 5.057,
+      "Min": -4.82,
+      "Dock": -7.952,
+      "hashes": {
+        "mol.sdf": "dc94fdb16ffed0f865693788a7741422d017531929ed399a9581a73f9cff7794",
+        "receptor.pdbqt": "1b2533a753c145985f35c3b8174f98b028e7b3263c44d23c13902247ff22601e",
+        "score_plan.json": "0a8d262156fafa2b32a2e58dd9cdbaea82127541d11c1f7f03df02e1ee15229d",
+        "score.json": "395e818d1b3f1f04202fb604e448d8f8bd9a9d9d23279109ef69682d607817d1",
+        "dock/mol/result.json": "c3a5fadc2adfd045a11cb55273188d0dc8a5e7e5f1301aaa67b4d936fd9caf38"
+      },
+      "token": "2926d3dbba8baba41b7a5d966a53def8c633d4e6e6886b358771f6887436c92e"
+    },
+    "320_base": {
+      "smiles": "COC(=O)c1c(Cl)ccc(OCCC(=O)NCCNC(=O)c2ccccc2)c1O",
+      "QED": 0.422803494871147,
+      "SA": 2.1779315881878922,
+      "inchi14": "BTDPBPFJVBWKDZ",
+      "scaffold": "O=C(CCOc1ccccc1)NCCNC(=O)c1ccccc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -2.973,
+      "Min": -5.034,
+      "Dock": -7.029,
+      "hashes": {
+        "mol.sdf": "7fc94a1e536efd368822b9516873afccdebf5b81cdb54bd739631a08f8ed592a",
+        "receptor.pdbqt": "1b2533a753c145985f35c3b8174f98b028e7b3263c44d23c13902247ff22601e",
+        "score_plan.json": "b1d17d6f6235548bad90e7a2160fb413b4b6ff53ec15ef6c114c64e82db6588a",
+        "score.json": "3d9bdb221088310e6f52e17cf5eada551f15036b43bc0d1c7a742df7b9a72aeb",
+        "dock/mol/result.json": "593ffdcb0c98671fd263bc578de661de6cbae58aa35da062129a87b32d7b60d2"
+      },
+      "token": "8888c98667079560f48d40e42506465054bd6c2d75a6a3762b158049919c07c9"
+    },
+    "324_base": {
+      "smiles": "O=[P@@]1(O)OC[C@H]2O[C@@H](n3cnc4c([C@H]5CCCO5)ncnc43)[C@@H](O)[C@@H]2O1",
+      "QED": 0.7019112521470815,
+      "SA": 4.63436646794494,
+      "inchi14": "LJNVTJUXHHQYPF",
+      "scaffold": "O=[PH]1OCC2OC(n3cnc4c(C5CCCO5)ncnc43)CC2O1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.979,
+      "Min": -7.577,
+      "Dock": -8.506,
+      "hashes": {
+        "mol.sdf": "754b40950b7f9246d98673a133fc7a2110626a4cb3e848f6b4781dc52872e37e",
+        "receptor.pdbqt": "b3fca6a615a9659b5dd06cfa7a280226eedfabd1f6bd6ffab9636aa18f90fae4",
+        "score_plan.json": "5f0650b81e0902fe06bb31d393cf564bad62777482cd29d5d59739daa80ecbee",
+        "score.json": "9c7539915837f6ea089df42b4ceff52b2e269ac50d25290ff863f4362d9702e2",
+        "dock/mol/result.json": "2a7311e51339919ddb996e6e6b8d7181a78e071aa989d09b86b3008ea151b56a"
+      },
+      "token": "bc0832ff3adeabd306959832fe44df580cd5b7375360540b55939f2bdbdfec2e"
+    },
+    "328_base": {
+      "smiles": "CCN(CCC(=O)Nc1ccc([C@H](C(=O)O)c2ccccc2)cc1)C(=O)c1ccc[nH]1",
+      "QED": 0.49179114570616017,
+      "SA": 2.814367089207071,
+      "inchi14": "PJLGJKSFSXWQDI",
+      "scaffold": "O=C(CCNC(=O)c1ccc[nH]1)Nc1ccc(Cc2ccccc2)cc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -6.614,
+      "Min": -7.986,
+      "Dock": -8.675,
+      "hashes": {
+        "mol.sdf": "eb6b5c82fcf6da6cc63e3ee0807554b148940fa051ab0b9cdf94891fb5458ada",
+        "receptor.pdbqt": "b3fca6a615a9659b5dd06cfa7a280226eedfabd1f6bd6ffab9636aa18f90fae4",
+        "score_plan.json": "8e4b07c1c327645a43b1349027b0e70480bac7669365b489b7fa51688059b52a",
+        "score.json": "878074f7ddc8a34266589aae41ee199bbaf8e4778081bd10ffb1acad9812cb09",
+        "dock/mol/result.json": "39301257e35385876084560ebbd7afd47381cb4c851ac7a7a357ba9e3437a179"
+      },
+      "token": "7e372b2456bd754d9242ec5facdc9629337e0d0c87f293b60a366fffa5652b10"
+    },
+    "332_base": {
+      "smiles": "O=CN(CCO)[C@@H](Cc1ccccc1)C(=O)NC(c1ccccc1)c1ccccc1",
+      "QED": 0.5124787223020721,
+      "SA": 2.753689039997072,
+      "inchi14": "AWIWXFDHQUVVJT",
+      "scaffold": "O=C(CCc1ccccc1)NC(c1ccccc1)c1ccccc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -7.074,
+      "Min": -6.755,
+      "Dock": -8.312,
+      "hashes": {
+        "mol.sdf": "515228e1b57b84d396a73bcb2cf6c922f7c7e20654b0f3ed948eff2e922e4624",
+        "receptor.pdbqt": "b3fca6a615a9659b5dd06cfa7a280226eedfabd1f6bd6ffab9636aa18f90fae4",
+        "score_plan.json": "ef94621c34745dd9bb8db6b52612e9a7836922bce459608d7c765f15f3a974eb",
+        "score.json": "5a00b8ca9c6c4b49c51f6dacaa4f136851c45ec68b0975837189aa28bdd2a32d",
+        "dock/mol/result.json": "6e38c2d4dc7d14ab9ecf19db118d1ef7f233b8b0617ebfb8bb8ff0e98ffba627"
+      },
+      "token": "ab55ce53f1d0e21f8cab8939e52f07424f9cf4264189b54505879685c7e851d2"
+    },
+    "336_base": {
+      "smiles": "C[C@@H](Cc1cccc(-n2nccc2-c2c[nH]ncc2=O)c1)n1ccn2c3ccccc3nc12",
+      "QED": 0.4430437300632445,
+      "SA": 3.59148051600027,
+      "inchi14": "IWBRBLFSWHYZAQ",
+      "scaffold": "O=c1cn[nH]cc1-c1ccnn1-c1cccc(CCn2ccn3c4ccccc4nc23)c1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.196,
+      "Min": -7.979,
+      "Dock": -8.916,
+      "hashes": {
+        "mol.sdf": "20c4b5612c3855528ea5488457da1a7520e5367a759f11e57266c5db69af98fa",
+        "receptor.pdbqt": "ed2b610ed01626711c4aab1824cd6ae4ee315a784fca28d9896815fb7c64026c",
+        "score_plan.json": "0f9ff756dd8465d3f9a427e0f2fb9b6047e1c2764e3461081a7b41863347d7ba",
+        "score.json": "64e20895e0e84306e229c2ff85a9dfdd044891133ee7a71de302be53834d6701",
+        "dock/mol/result.json": "6d9df1fb3f1ba1c3400ee91a1063aa23b3b3a08ba709a05b37e45946fb1335ce"
+      },
+      "token": "e73a2902d94f3a7c6152b726e7705a1daa8fd00d84260497d7d9bbcb077be9db"
+    },
+    "340_base": {
+      "smiles": "COc1ccc(N)cc1-n1nc(C)c2cnc(N3CCS(=O)(=O)[C@@H](F)C3)nc21",
+      "QED": 0.646130312553562,
+      "SA": 3.5966591362920814,
+      "inchi14": "XLDVWRXTSYZWGN",
+      "scaffold": "O=S1(=O)CCN(c2ncc3cnn(-c4ccccc4)c3n2)CC1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.982,
+      "Min": -9.056,
+      "Dock": -9.549,
+      "hashes": {
+        "mol.sdf": "d1f8e2edf6bee1083a3ab0f9f46bf182069756c8e2e496ca7d07fb1f46ec5026",
+        "receptor.pdbqt": "ed2b610ed01626711c4aab1824cd6ae4ee315a784fca28d9896815fb7c64026c",
+        "score_plan.json": "7750f70014ef81d1ff65420e34ce788a2ea79bf264154f27aba130be22335058",
+        "score.json": "03e504a1fa2fefa16b5fc6dbbee2f9f97d3b469e74eea73d2dc3f2aa612f1107",
+        "dock/mol/result.json": "375776f98cb60df6e1a8a5f83e207effa12559bd4f7342f0a61cf7ad96aaeb36"
+      },
+      "token": "30ad16667fb45cb1e1f2f324abdfc9b08c2505432cc3cf6a19cabc5c32a0dbba"
+    },
+    "344_base": {
+      "smiles": "Cc1c(CN2CCN(c3ncccn3)CC2)sc2c1NC=NC2N1CCOCC1",
+      "QED": 0.8216260087868975,
+      "SA": 3.682789638236649,
+      "inchi14": "FLAUVVUHGYUNJF",
+      "scaffold": "C1=NC(N2CCOCC2)c2sc(CN3CCN(c4ncccn4)CC3)cc2N1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.098,
+      "Min": -5.042,
+      "Dock": -7.523,
+      "hashes": {
+        "mol.sdf": "d205f3a00b035a2c2746933ce9f94d210b8818bb3b6c5d96e023147d0f80039b",
+        "receptor.pdbqt": "ed2b610ed01626711c4aab1824cd6ae4ee315a784fca28d9896815fb7c64026c",
+        "score_plan.json": "bf4828c0285bbc92699c359bb041d206f9d89ed2d1369f7c48129efa11f02c8b",
+        "score.json": "22873d21b51b6b34affbe48fa1fd09307bea2fbc78f3e3cd3c7ea3d34e5c7a19",
+        "dock/mol/result.json": "4d18647cde2ead221ab922112b0dc292693b31ee2c643a58a51493f290a71fec"
+      },
+      "token": "b7d1a5c5c19d29e34d5ea011bf6398fa30d0371eaf68c48009929d8939e9c0f5"
+    },
+    "344_edit": {
+      "smiles": "Cc1c(CN2CCN(c3ncccn3)CC2)sc2c(N3CCOCC3)ncnc12",
+      "QED": 0.6452423168134122,
+      "SA": 2.730242202379902,
+      "inchi14": "UYSGKAUSQXBGET",
+      "scaffold": "c1cnc(N2CCN(Cc3cc4ncnc(N5CCOCC5)c4s3)CC2)nc1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -3.304,
+      "Min": -4.945,
+      "Dock": -7.612,
+      "hashes": {
+        "mol.sdf": "e9b60cbc6be98e439079bbaa40c8efdc2b15ac2d15e65817c9d68bc5a0e461dd",
+        "receptor.pdbqt": "ed2b610ed01626711c4aab1824cd6ae4ee315a784fca28d9896815fb7c64026c",
+        "score_plan.json": "bf4828c0285bbc92699c359bb041d206f9d89ed2d1369f7c48129efa11f02c8b",
+        "score.json": "1dc08b6673cd4ff35fff59c1c353b97799a2539c63406107934384f436221d61",
+        "dock/mol/result.json": "2e52b628a3b422f555cbb0c06c420d14acbf54d40aa2e2c61f4616719550eb09"
+      },
+      "token": "fcfde514a4042deadb0b973e30c31bc5e3921292626d9a039803f9090a1d60c0"
+    },
+    "348_base": {
+      "smiles": "Nc1ncnc2c1ncn2[C@H]1O[C@@H](COS(O)(O)NC(=O)c2ncc[nH]2)CC1(O)O",
+      "QED": 0.23105217478547388,
+      "SA": 4.5182419238884926,
+      "inchi14": "QKFMZQZPJGCEAB",
+      "scaffold": "O=C(NSOCC1CCC(n2cnc3cncnc32)O1)c1ncc[nH]1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -2.107,
+      "Min": -7.12,
+      "Dock": -10.45,
+      "hashes": {
+        "mol.sdf": "af6779926ad2b23177d5f2b7ee60789a66f21c89fe9e1fdb40a5f352c0258d9f",
+        "receptor.pdbqt": "56ea80ac1d85fde44d19d9b217fe1a52304ae88f5bc580c9f22ac69680d403af",
+        "score_plan.json": "c901d02f4a1bbe4144bb76a1f83833e1d1c7c3e2cb185c52282bbc08ec32216a",
+        "score.json": "62ec1c6519215210b9d97b426a7977e1a127c2d2772a6b8ffa0c37d4a2878594",
+        "dock/mol/result.json": "2b42c76e85e2e5d2538faca46097da7ae015805eb9dc55172c5c9daf22074745"
+      },
+      "token": "443ddd79e1eaf3856ded308e535c834541147a2b8ba526717fa0fae1052149d5"
+    },
+    "352_base": {
+      "smiles": "Cc1csc(-c2cccc(CN3C=CN4CC=CC=C43)c2)c1O[P@@](=O)(O)O[P@](=O)(O)O[C@H]1CCOC1",
+      "QED": 0.40579219158056395,
+      "SA": 4.686670047418525,
+      "inchi14": "CWCKMSAEUGFQPA",
+      "scaffold": "O=[PH](Oc1ccsc1-c1cccc(CN2C=CN3CC=CC=C32)c1)O[PH](=O)OC1CCOC1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -5.306,
+      "Min": -6.326,
+      "Dock": -6.036,
+      "hashes": {
+        "mol.sdf": "a0000c1fcd6708ffe4ab4418856cf481d7a713fdd9032a212b8835961128260e",
+        "receptor.pdbqt": "56ea80ac1d85fde44d19d9b217fe1a52304ae88f5bc580c9f22ac69680d403af",
+        "score_plan.json": "0a998b3d4e5229f86e784bdedccb4b3a5d0294848938fef6bdc7266167905baa",
+        "score.json": "afbce44849429ffcb5c067ca50ea473217f209c89947ed6db421645431dcfc3d",
+        "dock/mol/result.json": "9595ac3e7dbe272ce859469002786f600c9e8e260ebfbe3fbca11ea79603b98e"
+      },
+      "token": "c6dd92f6ed95c1dd2fec6043e90b944c7cad0030e3db42d7bfe0584581ffe985"
+    },
+    "356_base": {
+      "smiles": "CCN[P@](=O)(O)OC[C@H]1C[C@H](O)[C@@H](n2cnc3cnc(-n4cccnc4=O)nc32)O1",
+      "QED": 0.41698326724878704,
+      "SA": 4.506886074941004,
+      "inchi14": "ZWIMOUJGFVXDER",
+      "scaffold": "O=c1ncccn1-c1ncc2ncn(C3CCCO3)c2n1",
+      "novel_mol": 1,
+      "novel_scaffold": 1,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": 0.909,
+      "Min": -5.467,
+      "Dock": -6.191,
+      "hashes": {
+        "mol.sdf": "e59127c20e881ad577d8cbd6e9da256ad53c9157e0dd5fdb6cc9dfc29f57ce48",
+        "receptor.pdbqt": "56ea80ac1d85fde44d19d9b217fe1a52304ae88f5bc580c9f22ac69680d403af",
+        "score_plan.json": "c901d02f4a1bbe4144bb76a1f83833e1d1c7c3e2cb185c52282bbc08ec32216a",
+        "score.json": "455c0e7afe91c4b7b79b4ebbfe34c9bf16bf6943a563e731a57ad4795c02f641",
+        "dock/mol/result.json": "22905ff3cac586529e77c3218a700f85e2fd0df5ef4e1b548f1b9e5d89db0111"
+      },
+      "token": "0d41e48262a26b7e2add489ec1d43de73e1b220996796ceeff6dae51b97600ff"
+    },
+    "356_edit": {
+      "smiles": "CCN[P@](=O)(O)OC[C@@H]1CC[C@H](n2cnc3c(N=C(N)N)ncnc32)O1",
+      "QED": 0.2915244218490347,
+      "SA": 4.348867875770238,
+      "inchi14": "VTOYRGCFYJWYJF",
+      "scaffold": "c1ncc2ncn(C3CCCO3)c2n1",
+      "novel_mol": 1,
+      "novel_scaffold": 0,
+      "score_status": "OK",
+      "score_reason": null,
+      "dock_status": "OK",
+      "dock_reason": null,
+      "Score": -4.742,
+      "Min": -6.147,
+      "Dock": -9.422,
+      "hashes": {
+        "mol.sdf": "34a5a3b30b877214fd93b94477c19235b24d94373c52a3610b3102091f9888a3",
+        "receptor.pdbqt": "56ea80ac1d85fde44d19d9b217fe1a52304ae88f5bc580c9f22ac69680d403af",
+        "score_plan.json": "1732c16d081906c711094f65131b9558d547ce6d147f5a5f16a38839e5780733",
+        "score.json": "230ebd1e6e268ce66906bf2a266d2eb248708af2a2948f9904778fb6a867dffa",
+        "dock/mol/result.json": "4f0eaddf085975339d84be4cfc63a105e76a319d38a79166c826beafa5c65c8e"
+      },
+      "token": "6dea8dba33aae7a8e7885f27037300ae2b6d21edd7e06f16580ec2b523e205f4"
+    }
+  }
+}

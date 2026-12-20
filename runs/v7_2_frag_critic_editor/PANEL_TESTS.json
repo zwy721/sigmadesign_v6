@@ -1,0 +1,13 @@
+{
+  "zero": true,
+  "sign": true,
+  "protection": true,
+  "hashes": {
+    "rollback": "1fb4c70da60dfa18718b769e6bda394d60178f09bab6561023b7748c617a251e",
+    "trigger": "11d14b0d2bd0af1625be60233f3e660fc47e8594881647c9b1ea41209541e76c"
+  },
+  "baseline_terminal_checks": 90,
+  "no_reproposal": true,
+  "raw_pass": 76,
+  "regressions": 0
+}
