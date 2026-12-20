@@ -1,0 +1,79 @@
+{
+  "policy": "v6-4a certified subset of cd_deco_clean. test_dev > val_select > train. Exclude shared pocket, parent, identity, connectivity and Murcko scaffold between these three.",
+  "original_db": {
+    "train": 84662,
+    "val": 5600
+  },
+  "certified": {
+    "test_dev": 30,
+    "val_select": 5120,
+    "train": 74880
+  },
+  "removed_by_first_match": {
+    "test_dev": {},
+    "val_select": {
+      "scaffold": 540,
+      "identity": 759
+    },
+    "train": {
+      "scaffold": 21621,
+      "inchi14": 334
+    }
+  },
+  "kept": {
+    "test_dev": 30,
+    "val_select": 3821,
+    "train": 52925
+  },
+  "pockets": {
+    "test_dev": 30,
+    "val_select": 3812,
+    "train": 52690
+  },
+  "overlap": {
+    "test_dev__val_select": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0,
+      "parent": 0,
+      "scaffold": 0
+    },
+    "test_dev__train": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0,
+      "parent": 0,
+      "scaffold": 0
+    },
+    "val_select__train": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0,
+      "parent": 0,
+      "scaffold": 0
+    },
+    "test_dev__Official100": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0
+    },
+    "val_select__Official100": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0
+    },
+    "train__Official100": {
+      "pocket": 0,
+      "identity": 0,
+      "inchi14": 0
+    }
+  },
+  "official": "Inherited pocket, parent and connectivity exclusion from sealed aggregate audit. No Official files or pockets opened. Official scaffold holdout is not claimed.",
+  "audit_sha": "993dfad2dceedd32d0f96903b5f4ec91a8937ede66c3c5ca468ac286915107ea",
+  "exclusion_digest": "c17f6a2f1d0695f166c7ca3efc0957c499d629584440dca022b67a2594b77411",
+  "digests": {
+    "test_dev": "e6e19aadd6834a3593b40beb9d584d102bacc3eeb99c0236d281ee285b2628af",
+    "val_select": "a90d10da0f07210331e2fc11ba29cb5b15aaf8529900690cb6cce58b7673105a",
+    "train": "af949222990ed35a08a0b1ed13f7bdaa2d3ab9f7bb36f930487cbca6ac27756a"
+  }
+}

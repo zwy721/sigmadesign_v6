@@ -1,0 +1,9 @@
+{
+  "time": "2026-12-20T16:53:26+08:00",
+  "pid": 2826750,
+  "physical": 4,
+  "name": "NVIDIA A100-SXM4-80GB",
+  "uuid": "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+  "used_MiB": 19741,
+  "free_MiB": 61413
+}

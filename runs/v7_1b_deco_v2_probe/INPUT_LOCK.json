@@ -1,0 +1,12 @@
+{
+  "$SIGMADOCK_CHECKPOINT": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+  "$V6/runs/v6_2d_deco_ft/best_armA_cd_scratch.pt": "3b7ad8db00970ab4381d51c733001050f9649731416090a138c11aa7f2b6a837",
+  "$CACHE_ROOT/v6_2b_geom_cache/cd_deco_clean.sqlite": "7b17a755da7f7e8715333a021eb96079891b03476454c31b808ceab1eead223a",
+  "$V6/runs/v6_4a_pocket_proposer/POCKET_SPLIT_AUDIT.json": "993dfad2dceedd32d0f96903b5f4ec91a8937ede66c3c5ca468ac286915107ea",
+  "$V6/runs/v6_4a_pocket_proposer/train.csv.gz": "90c01e5e82597dc2176d8d680ae09f3dedd71202c2169d4928ff58bf034baff6",
+  "$V6/runs/v6_4a_pocket_proposer/val_select.csv.gz": "2ac4125914fc44e4399f775bcd71c747fcc34ba2072a547ee1f6e24cd9dcdae1",
+  "$V6/runs/v6_4a_pocket_proposer/test_dev.csv.gz": "39baad7b487f5e08d6ffc8c97a3feee1b3e294f0cdecd9080e80c9d1ffec7a05",
+  "$V6/runs/v6_6a_prot_soft_repulsion/FROZEN_AFTER.json": "665711d1563f38f3526df5d98eb5b5ed437bc485fe15817d23654a70ad45ab70",
+  "$V6/runs/v6_6a_prot_soft_repulsion/code/force6.py": "7ab52eb0bad3e57419d297078f7b68c90a2591c62c9acc8e213ef1ffea16898f",
+  "$V6/runs/v7_2_frag_critic_editor/TASKS.jsonl": "9e62c54990cf3a85182c049858246cbc7897731a7f63c8d54518c7d10fce47ad"
+}

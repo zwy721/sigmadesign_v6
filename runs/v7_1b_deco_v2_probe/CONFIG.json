@@ -1,0 +1,70 @@
+{
+  "task": "v7_1b_deco_v2_probe",
+  "labels": [
+    "NONE(-H)",
+    "-F",
+    "-Cl",
+    "-CH3",
+    "-OH",
+    "-NH2"
+  ],
+  "weights": [
+    1.0,
+    6.0,
+    6.0,
+    4.673294,
+    3.669537,
+    5.95438
+  ],
+  "probe_dim": 18,
+  "clash_lambda": 0.5,
+  "steps": 20000,
+  "batch": 12,
+  "optimizer": "AdamW",
+  "lr": 0.0003,
+  "cosine_end": 1e-06,
+  "weight_decay": 0.0001,
+  "clip": 1,
+  "drop": 0.05,
+  "augmented": {
+    "prob": 0.6,
+    "t": [
+      0.005,
+      0.06
+    ],
+    "atom_std": 0.04
+  },
+  "base_noise": {
+    "prob": 0.5,
+    "t": [
+      0.005,
+      0.05
+    ]
+  },
+  "seed": 71012,
+  "device": {
+    "time": "2026-12-20T16:57:01+08:00",
+    "pid": 3490123,
+    "physical": 3,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "uuid": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+    "used_MiB": 4,
+    "free_MiB": 81151,
+    "runtime": "82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+    "torch": "2.11.0+cu128",
+    "deterministic": true,
+    "tf32": false,
+    "amp": false,
+    "benchmark": false
+  },
+  "training": "CD only, scratch",
+  "selection": "max mean(AP,macro-F1) among nonempty predictions with raw soft rate per predicted non-H <= ArmA",
+  "validation_every": 2000,
+  "bootstrap": 2000,
+  "vina": {
+    "version": "1.2.5",
+    "seed": 642014,
+    "min_steps": 200,
+    "exhaustiveness": 8
+  }
+}
