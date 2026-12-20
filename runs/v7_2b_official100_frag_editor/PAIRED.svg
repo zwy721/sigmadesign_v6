@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="695" viewBox="0 0 1060 695" role="img" aria-label="Paired differences for Active versus A3_D0">
+<rect width="1060" height="695" fill="#f7f9fc"/><g font-family="Inter,DejaVu Sans,sans-serif" fill="#142941">
+<text x="36" y="43" font-size="27" font-weight="700" text-anchor="start" fill="#142941">Active vs A3_D0</text>
+<text x="36" y="70" font-size="16" font-weight="400" text-anchor="start" fill="#142941">Paired differences with 95% confidence intervals   /   2,000 pocket bootstrap samples</text>
+<text x="36" y="113" font-size="16" font-weight="700" text-anchor="start" fill="#142941">PASS RATE     •     percentage points, higher is better</text>
+<line x1="334.00" y1="129" x2="334.00" y2="234" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="334.0" y="254" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">-1.00</text>
+<line x1="379.50" y1="129" x2="379.50" y2="234" stroke="#8c9cb0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="379.5" y="254" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">0.00</text>
+<line x1="470.50" y1="129" x2="470.50" y2="234" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="470.5" y="254" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">2.00</text>
+<line x1="561.50" y1="129" x2="561.50" y2="234" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="561.5" y="254" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">4.00</text>
+<line x1="652.50" y1="129" x2="652.50" y2="234" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="652.5" y="254" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">6.00</text>
+<line x1="698.00" y1="129" x2="698.00" y2="234" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="698.0" y="254" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">7.00</text>
+<text x="38" y="153" font-size="15" font-weight="400" text-anchor="start" fill="#142941">All 100</text>
+<line x1="488.70" y1="148" x2="607.00" y2="148" stroke="#07685e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="543.30" cy="148" r="4.5" fill="#07685e" stroke="white" stroke-width="1"/>
+<text x="745" y="153" font-size="15" font-weight="700" text-anchor="start" fill="#07685e">+3.60 [2.40, 5.00]</text>
+<text x="38" y="188" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Missing 23</text>
+<line x1="419.07" y1="183" x2="676.24" y2="183" stroke="#3062a8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="537.76" cy="183" r="4.5" fill="#3062a8" stroke="white" stroke-width="1"/>
+<text x="745" y="188" font-size="15" font-weight="700" text-anchor="start" fill="#3062a8">+3.48 [0.87, 6.52]</text>
+<text x="38" y="223" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Double-unseen 37</text>
+<line x1="440.99" y1="218" x2="625.45" y2="218" stroke="#995731" stroke-width="3" stroke-linecap="round"/>
+<circle cx="527.07" cy="218" r="4.5" fill="#995731" stroke="white" stroke-width="1"/>
+<text x="745" y="223" font-size="15" font-weight="700" text-anchor="start" fill="#995731">+3.24 [1.35, 5.41]</text>
+<text x="36" y="294" font-size="16" font-weight="700" text-anchor="start" fill="#142941">VINA     •     kcal/mol, lower is better     /     99 usable receptors</text>
+<line x1="334.00" y1="309" x2="334.00" y2="484" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="334.0" y="504" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">-0.60</text>
+<line x1="412.00" y1="309" x2="412.00" y2="484" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="412.0" y="504" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">-0.45</text>
+<line x1="490.00" y1="309" x2="490.00" y2="484" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="490.0" y="504" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">-0.30</text>
+<line x1="568.00" y1="309" x2="568.00" y2="484" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="568.0" y="504" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">-0.15</text>
+<line x1="646.00" y1="309" x2="646.00" y2="484" stroke="#8c9cb0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="646.0" y="504" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">0.00</text>
+<line x1="698.00" y1="309" x2="698.00" y2="484" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="698.0" y="504" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">0.10</text>
+<text x="38" y="333" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Own pass sets   /   Score</text>
+<line x1="378.77" y1="328" x2="532.70" y2="328" stroke="#07685e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="461.01" cy="328" r="4.5" fill="#07685e" stroke="white" stroke-width="1"/>
+<text x="745" y="333" font-size="15" font-weight="700" text-anchor="start" fill="#07685e">-0.356 [-0.514, -0.218]</text>
+<text x="38" y="361" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Own pass sets   /   Min</text>
+<line x1="490.85" y1="356" x2="586.06" y2="356" stroke="#07685e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="541.33" cy="356" r="4.5" fill="#07685e" stroke="white" stroke-width="1"/>
+<text x="745" y="361" font-size="15" font-weight="700" text-anchor="start" fill="#07685e">-0.201 [-0.298, -0.115]</text>
+<text x="38" y="389" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Own pass sets   /   Dock</text>
+<line x1="605.78" y1="384" x2="649.78" y2="384" stroke="#07685e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="628.45" cy="384" r="4.5" fill="#07685e" stroke="white" stroke-width="1"/>
+<text x="745" y="389" font-size="15" font-weight="700" text-anchor="start" fill="#07685e">-0.034 [-0.077, 0.007]</text>
+<text x="38" y="417" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Common passes   /   Score</text>
+<line x1="357.38" y1="412" x2="509.49" y2="412" stroke="#3062a8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="437.89" cy="412" r="4.5" fill="#3062a8" stroke="white" stroke-width="1"/>
+<text x="745" y="417" font-size="15" font-weight="700" text-anchor="start" fill="#3062a8">-0.400 [-0.555, -0.263]</text>
+<text x="38" y="445" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Common passes   /   Min</text>
+<line x1="505.64" y1="440" x2="588.77" y2="440" stroke="#3062a8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="549.39" cy="440" r="4.5" fill="#3062a8" stroke="white" stroke-width="1"/>
+<text x="745" y="445" font-size="15" font-weight="700" text-anchor="start" fill="#3062a8">-0.186 [-0.270, -0.110]</text>
+<text x="38" y="473" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Common passes   /   Dock</text>
+<line x1="621.51" y1="468" x2="651.80" y2="468" stroke="#3062a8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="637.41" cy="468" r="4.5" fill="#3062a8" stroke="white" stroke-width="1"/>
+<text x="745" y="473" font-size="15" font-weight="700" text-anchor="start" fill="#3062a8">-0.017 [-0.047, 0.011]</text>
+<text x="36" y="548" font-size="16" font-weight="700" text-anchor="start" fill="#142941">ACCEPTED PAIRS     •     131 slots, expanded range</text>
+<line x1="334.00" y1="561" x2="334.00" y2="654" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="334.0" y="674" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">-3.50</text>
+<line x1="425.00" y1="561" x2="425.00" y2="654" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="425.0" y="674" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">-2.50</text>
+<line x1="516.00" y1="561" x2="516.00" y2="654" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="516.0" y="674" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">-1.50</text>
+<line x1="607.00" y1="561" x2="607.00" y2="654" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="607.0" y="674" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">-0.50</text>
+<line x1="652.50" y1="561" x2="652.50" y2="654" stroke="#8c9cb0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="652.5" y="674" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">0.00</text>
+<line x1="698.00" y1="561" x2="698.00" y2="654" stroke="#dae2eb" stroke-width="1" stroke-linecap="round"/>
+<text x="698.0" y="674" font-size="12" font-weight="400" text-anchor="middle" fill="#52667f">0.50</text>
+<text x="38" y="585" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Accepted pairs   /   Score</text>
+<line x1="354.50" y1="580" x2="490.54" y2="580" stroke="#995731" stroke-width="3" stroke-linecap="round"/>
+<circle cx="422.87" cy="580" r="4.5" fill="#995731" stroke="white" stroke-width="1"/>
+<text x="745" y="585" font-size="15" font-weight="700" text-anchor="start" fill="#995731">-2.523 [-3.275, -1.780]</text>
+<text x="38" y="614" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Accepted pairs   /   Min</text>
+<line x1="501.18" y1="609" x2="584.82" y2="609" stroke="#995731" stroke-width="3" stroke-linecap="round"/>
+<circle cx="545.90" cy="609" r="4.5" fill="#995731" stroke="white" stroke-width="1"/>
+<text x="745" y="614" font-size="15" font-weight="700" text-anchor="start" fill="#995731">-1.171 [-1.663, -0.744]</text>
+<text x="38" y="643" font-size="15" font-weight="400" text-anchor="start" fill="#142941">Accepted pairs   /   Dock</text>
+<line x1="625.68" y1="638" x2="659.02" y2="638" stroke="#995731" stroke-width="3" stroke-linecap="round"/>
+<circle cx="643.03" cy="638" r="4.5" fill="#995731" stroke="white" stroke-width="1"/>
+<text x="745" y="643" font-size="15" font-weight="700" text-anchor="start" fill="#995731">-0.104 [-0.295, 0.072]</text>
+</g></svg>

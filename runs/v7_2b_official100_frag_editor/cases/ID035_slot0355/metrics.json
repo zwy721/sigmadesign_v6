@@ -1,0 +1,110 @@
+{
+  "id": 35,
+  "slot": 355,
+  "seed": 74507,
+  "pocket": "44f8aafc46a436fa2b0bef4739a922ae967f2d70726a5293659bceb634a62418",
+  "panels": [
+    "all"
+  ],
+  "policy": "V7_Edit_Active",
+  "kind": "paired improvement",
+  "base_pass": 1,
+  "edit_pass": 1,
+  "base_failure": [],
+  "decision": "lower_E85",
+  "fragment": 0,
+  "old": 2030,
+  "new": 1,
+  "base": {
+    "score": -1.143,
+    "min": -2.348,
+    "dock": -4.997
+  },
+  "edit": {
+    "score": -5.876,
+    "min": -6.113,
+    "dock": -6.806
+  },
+  "gain": {
+    "score": 4.7330000000000005,
+    "min": 3.7650000000000006,
+    "dock": 1.8090000000000002
+  },
+  "native": {
+    "score": -6.606,
+    "min": -6.8,
+    "dock": -6.733
+  },
+  "base_geometry": {
+    "bare": {
+      "min_protein_A": 2.4566776752471924,
+      "pairs75": 0,
+      "E75": 0.0,
+      "pairs85": 4,
+      "E85": 0.09509044885635376,
+      "pairs90": 8,
+      "E90": 0.42239364981651306
+    },
+    "full": {
+      "min_protein_A": 2.4566776752471924,
+      "pairs75": 0,
+      "E75": 0.0,
+      "pairs85": 5,
+      "E85": 0.11646062135696411,
+      "pairs90": 10,
+      "E90": 0.5404388904571533
+    }
+  },
+  "edit_geometry": {
+    "bare": {
+      "min_protein_A": 2.7774572372436523,
+      "pairs75": 0,
+      "E75": 0.0,
+      "pairs85": 0,
+      "E85": 0.0,
+      "pairs90": 0,
+      "E90": 0.0
+    },
+    "full": {
+      "min_protein_A": 2.7774572372436523,
+      "pairs75": 0,
+      "E75": 0.0,
+      "pairs85": 0,
+      "E85": 0.0,
+      "pairs90": 0,
+      "E90": 0.0
+    }
+  },
+  "coords": "world Angstrom",
+  "base_source": "frozen full conformer",
+  "sdf": {
+    "base": {
+      "max_error_A": 6.168000182657611e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 18,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "C[C@@H]1CC=C(C[C@H](N)C(=O)O)c2c(o[nH]c2=O)C1",
+      "sha256": "8a5e5fc1d6e972b205675cbfee73abe26fa5862ed1771ca06b02c3c236fb87ae"
+    },
+    "edit": {
+      "max_error_A": 7.404339905481822e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 12,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "N[C@@H](Cc1ccccc1)C(=O)O",
+      "sha256": "23aece18ccda460174093adf59d9d6a12ab1b33817783549b529b9078b4e968c"
+    },
+    "native_ligand": {
+      "max_error_A": 0.0,
+      "atom_order": "input index, 0 based",
+      "atoms": 14,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "O=C(CO)[C@H](O)[C@H](O)COP(=O)(O)O",
+      "sha256": "440cb557fea3e90ca57b38179b35fd642a0f3d180c072051e182b368a20c3953"
+    }
+  },
+  "folder": "cases/ID035_slot0355"
+}

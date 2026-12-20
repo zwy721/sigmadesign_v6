@@ -1,0 +1,226 @@
+{
+  "method": "archived raw local and Dock outputs vs sealed v6-6b joined table, no rerun",
+  "checks": [
+    {
+      "id": 0,
+      "slot": 1,
+      "sha": "9833b758594bfbc3614292c720bc0b840635a40b9288a621562eca56c7dfb917",
+      "source": {
+        "score": 0.472,
+        "min": -1.012,
+        "dock": -8.468
+      },
+      "locked": {
+        "score": 0.472,
+        "min": -1.012,
+        "dock": -8.468
+      },
+      "abs_error": {
+        "score": 0.0,
+        "min": 0.0,
+        "dock": 0.0
+      },
+      "local_source": "R0001_bare",
+      "dock_source": "R0001_full"
+    },
+    {
+      "id": 1,
+      "slot": 10,
+      "sha": "9d6d63afeea041fa923f30eba3d10da098417f69a0c9f69929fc6f16ee17499b",
+      "source": {
+        "score": -2.036,
+        "min": -6.183,
+        "dock": -6.917
+      },
+      "locked": {
+        "score": -2.036,
+        "min": -6.183,
+        "dock": -6.917
+      },
+      "abs_error": {
+        "score": 0.0,
+        "min": 0.0,
+        "dock": 0.0
+      },
+      "local_source": "A0010_full",
+      "dock_source": "A0010_full"
+    },
+    {
+      "id": 2,
+      "slot": 20,
+      "sha": "e45ce720bf4ce76817c4826aca7cdaba3c356368875ffe9acce58f5aba8372e8",
+      "source": {
+        "score": -4.79,
+        "min": -7.717,
+        "dock": -8.34
+      },
+      "locked": {
+        "score": -4.79,
+        "min": -7.717,
+        "dock": -8.34
+      },
+      "abs_error": {
+        "score": 0.0,
+        "min": 0.0,
+        "dock": 0.0
+      },
+      "local_source": "A0020_full",
+      "dock_source": "A0020_full"
+    },
+    {
+      "id": 3,
+      "slot": 30,
+      "sha": "f2e1b7303b2a3c1da53e420d959bb3d34b9dba4ed8350ddd865c970d879dbcbe",
+      "source": {
+        "score": -2.674,
+        "min": -2.828,
+        "dock": -3.406
+      },
+      "locked": {
+        "score": -2.674,
+        "min": -2.828,
+        "dock": -3.406
+      },
+      "abs_error": {
+        "score": 0.0,
+        "min": 0.0,
+        "dock": 0.0
+      },
+      "local_source": "A0030_bare",
+      "dock_source": "A0030_bare"
+    },
+    {
+      "id": 4,
+      "slot": 41,
+      "sha": "7ded09f8067e2209614d9125f2adab81fccd1e634849da026acc05ef3eb7ce72",
+      "source": {
+        "score": -5.163,
+        "min": -6.459,
+        "dock": -7.931
+      },
+      "locked": {
+        "score": -5.163,
+        "min": -6.459,
+        "dock": -7.931
+      },
+      "abs_error": {
+        "score": 0.0,
+        "min": 0.0,
+        "dock": 0.0
+      },
+      "local_source": "A0041_full",
+      "dock_source": "A0041_full"
+    },
+    {
+      "id": 5,
+      "slot": 50,
+      "sha": "85dc43bb070c22a1aebb1169b9f241f853e22a42f8cce92727e789855a5e48be",
+      "source": {
+        "score": 3.203,
+        "min": -3.627,
+        "dock": -5.287
+      },
+      "locked": {
+        "score": 3.203,
+        "min": -3.627,
+        "dock": -5.287
+      },
+      "abs_error": {
+        "score": 0.0,
+        "min": 0.0,
+        "dock": 0.0
+      },
+      "local_source": "A0050_full",
+      "dock_source": "A0050_full"
+    },
+    {
+      "id": 6,
+      "slot": 60,
+      "sha": "61db54d0d677dda1d4c0983d8eeb401703296adb056f08fcb0bcaef62ba11ed8",
+      "source": {
+        "score": -6.619,
+        "min": -9.317,
+        "dock": -9.683
+      },
+      "locked": {
+        "score": -6.619,
+        "min": -9.317,
+        "dock": -9.683
+      },
+      "abs_error": {
+        "score": 0.0,
+        "min": 0.0,
+        "dock": 0.0
+      },
+      "local_source": "A0060_full",
+      "dock_source": "A0060_full"
+    },
+    {
+      "id": 7,
+      "slot": 70,
+      "sha": "b79a38df32ec8c62f114138fd87ba0494afcb69739c4ab26e7f766a7a56dea31",
+      "source": {
+        "score": 8.318,
+        "min": -0.003,
+        "dock": -8.632
+      },
+      "locked": {
+        "score": 8.318,
+        "min": -0.003,
+        "dock": -8.632
+      },
+      "abs_error": {
+        "score": 0.0,
+        "min": 0.0,
+        "dock": 0.0
+      },
+      "local_source": "A0070_full",
+      "dock_source": "A0070_full"
+    },
+    {
+      "id": 8,
+      "slot": 81,
+      "sha": "1f7fa5c89580efaa51f3fa84619e1516239f4847b2423df29c15c657a971eaa7",
+      "source": {
+        "score": -4.224,
+        "min": -4.638,
+        "dock": -5.941
+      },
+      "locked": {
+        "score": -4.224,
+        "min": -4.638,
+        "dock": -5.941
+      },
+      "abs_error": {
+        "score": 0.0,
+        "min": 0.0,
+        "dock": 0.0
+      },
+      "local_source": "A0081_full",
+      "dock_source": "A0081_full"
+    },
+    {
+      "id": 9,
+      "slot": 90,
+      "sha": "79ef5f708f50ca0387089db6d19847ff8abbebe7a9cd39e7d1834ee898e25631",
+      "source": {
+        "score": -3.206,
+        "min": -4.884,
+        "dock": -6.803
+      },
+      "locked": {
+        "score": -3.206,
+        "min": -4.884,
+        "dock": -6.803
+      },
+      "abs_error": {
+        "score": 0.0,
+        "min": 0.0,
+        "dock": 0.0
+      },
+      "local_source": "A0090_bare",
+      "dock_source": "A0090_bare"
+    }
+  ],
+  "max_abs": 0.0
+}

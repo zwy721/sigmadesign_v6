@@ -1,0 +1,60 @@
+{
+  "verified": true,
+  "counts": {
+    "A3_D0": {
+      "passed": 835,
+      "adopt": 0,
+      "trigger": 0,
+      "rescued": 0,
+      "strict_gain": 0,
+      "strict_loss": 0
+    },
+    "V7_Edit_Active": {
+      "passed": 871,
+      "adopt": 167,
+      "trigger": 244,
+      "rescued": 36,
+      "strict_gain": 51,
+      "strict_loss": 24
+    },
+    "V7_Edit_Cons": {
+      "passed": 862,
+      "adopt": 105,
+      "trigger": 149,
+      "rescued": 27,
+      "strict_gain": 33,
+      "strict_loss": 13
+    },
+    "Active_RescueOnly": {
+      "passed": 871,
+      "adopt": 36,
+      "trigger": 51,
+      "rescued": 36,
+      "strict_gain": 22,
+      "strict_loss": 0
+    }
+  },
+  "strict_definition": "success and added > 0",
+  "ineligible_after_11_steps": [
+    94,
+    299,
+    522,
+    604,
+    702,
+    838
+  ],
+  "shared_full_suffix": 238,
+  "paired_improvements": {
+    "score_better": 95,
+    "min_better": 98,
+    "dock_better": 74,
+    "both_better": 57
+  },
+  "decision_lock": "852884c35120aff40f0f968ba72641bd3ada4b04b0c84c46b22f83ab886b32b8",
+  "scoring": "383ae9a6254a236f4634a2a7d067bda24b08a7854760f6aa0c4dfb46e468ec31",
+  "incidents": [
+    "incident_2_01_python_compat",
+    "incident_4_01_report"
+  ],
+  "training_steps": 0
+}

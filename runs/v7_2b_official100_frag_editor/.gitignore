@@ -1,0 +1,7 @@
+/logs/
+/incident_*/*
+!/incident_*/RESOLUTION.md
+__pycache__/
+*.pt
+*.pyc
+*.tmp

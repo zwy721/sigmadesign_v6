@@ -1,0 +1,110 @@
+{
+  "id": 31,
+  "slot": 318,
+  "seed": 108433,
+  "pocket": "37c3582b079ba200a202fd74635946eee26d54c684c240fc1c93237dc52f2cdf",
+  "panels": [
+    "all"
+  ],
+  "policy": "V7_Edit_Active",
+  "kind": "paired improvement",
+  "base_pass": 1,
+  "edit_pass": 1,
+  "base_failure": [],
+  "decision": "lower_E85",
+  "fragment": 3,
+  "old": 144,
+  "new": 1,
+  "base": {
+    "score": -6.093,
+    "min": -7.779,
+    "dock": -9.343
+  },
+  "edit": {
+    "score": -7.878,
+    "min": -10.394,
+    "dock": -11.269
+  },
+  "gain": {
+    "score": 1.7850000000000001,
+    "min": 2.615,
+    "dock": 1.9260000000000002
+  },
+  "native": {
+    "score": -6.097,
+    "min": -6.122,
+    "dock": -5.929
+  },
+  "base_geometry": {
+    "bare": {
+      "min_protein_A": 2.399869680404663,
+      "pairs75": 0,
+      "E75": 0.0,
+      "pairs85": 2,
+      "E85": 0.059240080416202545,
+      "pairs90": 4,
+      "E90": 0.21567535400390625
+    },
+    "full": {
+      "min_protein_A": 2.399869680404663,
+      "pairs75": 0,
+      "E75": 0.0,
+      "pairs85": 2,
+      "E85": 0.059240080416202545,
+      "pairs90": 5,
+      "E90": 0.22504667937755585
+    }
+  },
+  "edit_geometry": {
+    "bare": {
+      "min_protein_A": 2.8095004558563232,
+      "pairs75": 0,
+      "E75": 0.0,
+      "pairs85": 0,
+      "E85": 0.0,
+      "pairs90": 4,
+      "E90": 0.014327339828014374
+    },
+    "full": {
+      "min_protein_A": 2.8095004558563232,
+      "pairs75": 0,
+      "E75": 0.0,
+      "pairs85": 0,
+      "E85": 0.0,
+      "pairs90": 4,
+      "E90": 0.014327339828014374
+    }
+  },
+  "coords": "world Angstrom",
+  "base_source": "frozen full conformer",
+  "sdf": {
+    "base": {
+      "max_error_A": 7.559575675818198e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 29,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "NC1=NN=C(N[C@H](c2ccc(F)cc2)c2ccc(Oc3ccc(F)cc3)cc2)C1",
+      "sha256": "96553010f39944145656c0a55fc9d934b41e29e685ff1bab3afc6f963e1db2d7"
+    },
+    "edit": {
+      "max_error_A": 7.065304741029557e-05,
+      "atom_order": "input index, 0 based",
+      "atoms": 27,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "Fc1ccc(Oc2ccc(C(c3ccccc3)c3ccccc3)cc2)cc1",
+      "sha256": "84d910e31a1148ea87cf2ea99efe8bce63d5cb0908b2755f0d4247105b40cc2b"
+    },
+    "native_ligand": {
+      "max_error_A": 0.0,
+      "atom_order": "input index, 0 based",
+      "atoms": 18,
+      "elements_bonds_charge_maps_stereo": true,
+      "all_atom_maps_zero": true,
+      "stereo_smiles": "CCCCCCCCCCCCCCCC(=O)O",
+      "sha256": "cad555ca3a13305ee74cea59b515d01317625dedefbe4eb789bf18749a53fb0d"
+    }
+  },
+  "folder": "cases/ID031_slot0318"
+}

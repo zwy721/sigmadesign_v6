@@ -1,0 +1,604 @@
+{
+  "selection": {
+    "disconnected_rescues": [
+      44,
+      103,
+      115,
+      273,
+      523,
+      605,
+      805,
+      922
+    ],
+    "all_rescues": [
+      19,
+      26,
+      40,
+      44,
+      68,
+      93,
+      103,
+      106,
+      115,
+      147,
+      148,
+      174,
+      182,
+      184,
+      232,
+      250,
+      273,
+      373,
+      485,
+      491,
+      523,
+      597,
+      605,
+      609,
+      745,
+      761,
+      762,
+      805,
+      858,
+      905,
+      922,
+      923,
+      926,
+      940,
+      955,
+      970
+    ],
+    "scorable_paired": 131,
+    "both_improve": 57,
+    "rule": "Active after lock. First disconnected rescue, then paired wins ranked by min(Score gain,Dock gain), sum, slot. Prioritize panel coverage and distinct IDs. Report any shortage.",
+    "shortage": null
+  },
+  "cases": [
+    {
+      "id": 4,
+      "slot": 44,
+      "seed": 63241,
+      "pocket": "2b4341747f359cbf12ba61b5365bc8d8af45732497d4a1f50332d3f57a3f3e2b",
+      "panels": [
+        "all"
+      ],
+      "policy": "V7_Edit_Active",
+      "kind": "disconnected rescue",
+      "base_pass": 0,
+      "edit_pass": 1,
+      "base_failure": [
+        "n_targets_bad",
+        "hard_overlaps",
+        "nonbond_clashes",
+        "disconnected"
+      ],
+      "decision": "rescue",
+      "fragment": 1,
+      "old": 1787,
+      "new": 280,
+      "base": {
+        "score": null,
+        "min": null,
+        "dock": null
+      },
+      "edit": {
+        "score": -4.262,
+        "min": -6.042,
+        "dock": -6.5
+      },
+      "gain": {
+        "score": null,
+        "min": null,
+        "dock": null
+      },
+      "native": {
+        "score": -8.638,
+        "min": -8.637,
+        "dock": -8.388
+      },
+      "base_geometry": {},
+      "edit_geometry": {
+        "bare": {
+          "min_protein_A": 2.834001302719116,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 2,
+          "E90": 0.005964129231870174
+        },
+        "full": {
+          "min_protein_A": 2.834001302719116,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 2,
+          "E90": 0.005964129231870174
+        }
+      },
+      "coords": "world Angstrom",
+      "base_source": "recomposed from verified terminal, disconnected, not scored",
+      "sdf": {
+        "base": {
+          "max_error_A": 6.682368775344953e-05,
+          "atom_order": "input index, 0 based",
+          "atoms": 16,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "C[C@H](N)C(=O)O.N=C(N)N[C@H]1CNC(=O)C1",
+          "sha256": "431e323d80e3f45a820a297e77523d5912c1014fec6cf4e4dd58d1bdff8131f2"
+        },
+        "edit": {
+          "max_error_A": 6.286209843592728e-05,
+          "atom_order": "input index, 0 based",
+          "atoms": 15,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "N[C@@H](CCCN[C@H]1CNC(=O)C1)C(=O)O",
+          "sha256": "51dd9a7b323fe563381f9a99d8b51578934cdfbb746815c8daaea95a295c2f63"
+        },
+        "native_ligand": {
+          "max_error_A": 0.0,
+          "atom_order": "input index, 0 based",
+          "atoms": 19,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "CC(C)NC[C@H](O)COc1cccc2ccccc12",
+          "sha256": "6c6014e9d5cc3026a01a43b785369fa52588280c476dc1da583a4ab9fedba147"
+        }
+      },
+      "folder": "cases/ID004_slot0044"
+    },
+    {
+      "id": 72,
+      "slot": 721,
+      "seed": 28109,
+      "pocket": "466711b63e966f9692535beaa8971f0a5349204fa4b44e19644b1a1417e636c2",
+      "panels": [
+        "all",
+        "missing23",
+        "strict"
+      ],
+      "policy": "V7_Edit_Active",
+      "kind": "paired improvement",
+      "base_pass": 1,
+      "edit_pass": 1,
+      "base_failure": [],
+      "decision": "lower_E85",
+      "fragment": 2,
+      "old": 1144,
+      "new": 1,
+      "base": {
+        "score": -1.573,
+        "min": -6.406,
+        "dock": -5.563
+      },
+      "edit": {
+        "score": -9.136,
+        "min": -10.59,
+        "dock": -8.405
+      },
+      "gain": {
+        "score": 7.562999999999999,
+        "min": 4.184,
+        "dock": 2.8419999999999996
+      },
+      "native": {
+        "score": -15.642,
+        "min": -15.585,
+        "dock": -9.215
+      },
+      "base_geometry": {
+        "bare": {
+          "min_protein_A": 2.1009747982025146,
+          "pairs75": 1,
+          "E75": 0.09861180186271667,
+          "pairs85": 2,
+          "E85": 0.4562607407569885,
+          "pairs90": 10,
+          "E90": 0.8377181887626648
+        },
+        "full": {
+          "min_protein_A": 2.1009747982025146,
+          "pairs75": 1,
+          "E75": 0.09861180186271667,
+          "pairs85": 2,
+          "E85": 0.4562607407569885,
+          "pairs90": 11,
+          "E90": 0.8615075349807739
+        }
+      },
+      "edit_geometry": {
+        "bare": {
+          "min_protein_A": 2.79555344581604,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 1,
+          "E90": 0.01049529667943716
+        },
+        "full": {
+          "min_protein_A": 2.79555344581604,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 1,
+          "E90": 0.01049529667943716
+        }
+      },
+      "coords": "world Angstrom",
+      "base_source": "frozen full conformer",
+      "sdf": {
+        "base": {
+          "max_error_A": 7.069940281591635e-05,
+          "atom_order": "input index, 0 based",
+          "atoms": 29,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "CC1(C)CC[C@H](n2cnc3c(N(c4ncc[nH]4)[C@H]4CC[C@@H](CS)O4)ncnc32)O1",
+          "sha256": "300beafd6e85a0f7c093139bbd563e565110866b0e651fd4f37006479d7e0a27"
+        },
+        "edit": {
+          "max_error_A": 7.261540918666579e-05,
+          "atom_order": "input index, 0 based",
+          "atoms": 31,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "C[C@H]1C[C@@H](O)[C@@H](n2cnc3c(Nc4ccc(-c5nccn5C)cc4CS)ncnc32)O1",
+          "sha256": "74bf393e125bf55dfd004acf15e6af117d3f5385da736fa69d585b1ba73f9c47"
+        },
+        "native_ligand": {
+          "max_error_A": 0.0,
+          "atom_order": "input index, 0 based",
+          "atoms": 42,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "CC1C=CC=C2N=C(Cn3c(=O)n(C[C@H]4CC[C@H](C(=O)NCc5ccccc5)CC4)c(=O)c4ccccc43)CC(=O)N21",
+          "sha256": "ab9cf0767e8d50c0d4a951c0b0ee18f2815a11f78d21db8595cc31d41b80f798"
+        }
+      },
+      "folder": "cases/ID072_slot0721"
+    },
+    {
+      "id": 12,
+      "slot": 122,
+      "seed": 46703,
+      "pocket": "ffdd0ad48dae9022f5e0ab80f243757a18439da72820b2381fc14df4a07639f0",
+      "panels": [
+        "all",
+        "strict"
+      ],
+      "policy": "V7_Edit_Active",
+      "kind": "paired improvement",
+      "base_pass": 1,
+      "edit_pass": 1,
+      "base_failure": [],
+      "decision": "lower_E85",
+      "fragment": 0,
+      "old": 501,
+      "new": 48,
+      "base": {
+        "score": -4.763,
+        "min": -5.944,
+        "dock": -6.218
+      },
+      "edit": {
+        "score": -7.936,
+        "min": -7.733,
+        "dock": -8.603
+      },
+      "gain": {
+        "score": 3.173,
+        "min": 1.7889999999999997,
+        "dock": 2.385
+      },
+      "native": {
+        "score": -9.175,
+        "min": -9.161,
+        "dock": -9.165
+      },
+      "base_geometry": {
+        "bare": {
+          "min_protein_A": 2.5759055614471436,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 3,
+          "E85": 0.036471471190452576,
+          "pairs90": 6,
+          "E90": 0.22400696575641632
+        },
+        "full": {
+          "min_protein_A": 2.5759055614471436,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 3,
+          "E85": 0.036471471190452576,
+          "pairs90": 6,
+          "E90": 0.22400696575641632
+        }
+      },
+      "edit_geometry": {
+        "bare": {
+          "min_protein_A": 3.106092929840088,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 0,
+          "E90": 0.0
+        },
+        "full": {
+          "min_protein_A": 2.990616798400879,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 0,
+          "E90": 0.0
+        }
+      },
+      "coords": "world Angstrom",
+      "base_source": "frozen full conformer",
+      "sdf": {
+        "base": {
+          "max_error_A": 8.153801524924638e-05,
+          "atom_order": "input index, 0 based",
+          "atoms": 26,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "COc1c([C@H](C)C2=C3NC=NC(=O)C3C=C3N=CN=C32)ccc(F)c1F",
+          "sha256": "49b8c10184857ce0566c029e53aff9696c17e41801af10b7f9f9c4c0ffdc55e3"
+        },
+        "edit": {
+          "max_error_A": 7.071662514135279e-05,
+          "atom_order": "input index, 0 based",
+          "atoms": 23,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "COc1c(Cl)cccc1[C@@H](C)c1cc2ccc(O)cc2oc1=O",
+          "sha256": "a0764105daa90b38d23be6fde866c0d883d688c423f3a1bcd3b39eef24b4564a"
+        },
+        "native_ligand": {
+          "max_error_A": 0.0,
+          "atom_order": "input index, 0 based",
+          "atoms": 21,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "C[C@]12CC[C@H](O)CC1=CC[C@@H]1[C@@H]2CC[C@]2(C)C(=O)CC[C@@H]12",
+          "sha256": "204b5b81c2068b4d1a13bc418ca1585ef11bed364e33bb345a5c97c3ba8914b8"
+        }
+      },
+      "folder": "cases/ID012_slot0122"
+    },
+    {
+      "id": 35,
+      "slot": 355,
+      "seed": 74507,
+      "pocket": "44f8aafc46a436fa2b0bef4739a922ae967f2d70726a5293659bceb634a62418",
+      "panels": [
+        "all"
+      ],
+      "policy": "V7_Edit_Active",
+      "kind": "paired improvement",
+      "base_pass": 1,
+      "edit_pass": 1,
+      "base_failure": [],
+      "decision": "lower_E85",
+      "fragment": 0,
+      "old": 2030,
+      "new": 1,
+      "base": {
+        "score": -1.143,
+        "min": -2.348,
+        "dock": -4.997
+      },
+      "edit": {
+        "score": -5.876,
+        "min": -6.113,
+        "dock": -6.806
+      },
+      "gain": {
+        "score": 4.7330000000000005,
+        "min": 3.7650000000000006,
+        "dock": 1.8090000000000002
+      },
+      "native": {
+        "score": -6.606,
+        "min": -6.8,
+        "dock": -6.733
+      },
+      "base_geometry": {
+        "bare": {
+          "min_protein_A": 2.4566776752471924,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 4,
+          "E85": 0.09509044885635376,
+          "pairs90": 8,
+          "E90": 0.42239364981651306
+        },
+        "full": {
+          "min_protein_A": 2.4566776752471924,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 5,
+          "E85": 0.11646062135696411,
+          "pairs90": 10,
+          "E90": 0.5404388904571533
+        }
+      },
+      "edit_geometry": {
+        "bare": {
+          "min_protein_A": 2.7774572372436523,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 0,
+          "E90": 0.0
+        },
+        "full": {
+          "min_protein_A": 2.7774572372436523,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 0,
+          "E90": 0.0
+        }
+      },
+      "coords": "world Angstrom",
+      "base_source": "frozen full conformer",
+      "sdf": {
+        "base": {
+          "max_error_A": 6.168000182657611e-05,
+          "atom_order": "input index, 0 based",
+          "atoms": 18,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "C[C@@H]1CC=C(C[C@H](N)C(=O)O)c2c(o[nH]c2=O)C1",
+          "sha256": "8a5e5fc1d6e972b205675cbfee73abe26fa5862ed1771ca06b02c3c236fb87ae"
+        },
+        "edit": {
+          "max_error_A": 7.404339905481822e-05,
+          "atom_order": "input index, 0 based",
+          "atoms": 12,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "N[C@@H](Cc1ccccc1)C(=O)O",
+          "sha256": "23aece18ccda460174093adf59d9d6a12ab1b33817783549b529b9078b4e968c"
+        },
+        "native_ligand": {
+          "max_error_A": 0.0,
+          "atom_order": "input index, 0 based",
+          "atoms": 14,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "O=C(CO)[C@H](O)[C@H](O)COP(=O)(O)O",
+          "sha256": "440cb557fea3e90ca57b38179b35fd642a0f3d180c072051e182b368a20c3953"
+        }
+      },
+      "folder": "cases/ID035_slot0355"
+    },
+    {
+      "id": 31,
+      "slot": 318,
+      "seed": 108433,
+      "pocket": "37c3582b079ba200a202fd74635946eee26d54c684c240fc1c93237dc52f2cdf",
+      "panels": [
+        "all"
+      ],
+      "policy": "V7_Edit_Active",
+      "kind": "paired improvement",
+      "base_pass": 1,
+      "edit_pass": 1,
+      "base_failure": [],
+      "decision": "lower_E85",
+      "fragment": 3,
+      "old": 144,
+      "new": 1,
+      "base": {
+        "score": -6.093,
+        "min": -7.779,
+        "dock": -9.343
+      },
+      "edit": {
+        "score": -7.878,
+        "min": -10.394,
+        "dock": -11.269
+      },
+      "gain": {
+        "score": 1.7850000000000001,
+        "min": 2.615,
+        "dock": 1.9260000000000002
+      },
+      "native": {
+        "score": -6.097,
+        "min": -6.122,
+        "dock": -5.929
+      },
+      "base_geometry": {
+        "bare": {
+          "min_protein_A": 2.399869680404663,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 2,
+          "E85": 0.059240080416202545,
+          "pairs90": 4,
+          "E90": 0.21567535400390625
+        },
+        "full": {
+          "min_protein_A": 2.399869680404663,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 2,
+          "E85": 0.059240080416202545,
+          "pairs90": 5,
+          "E90": 0.22504667937755585
+        }
+      },
+      "edit_geometry": {
+        "bare": {
+          "min_protein_A": 2.8095004558563232,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 4,
+          "E90": 0.014327339828014374
+        },
+        "full": {
+          "min_protein_A": 2.8095004558563232,
+          "pairs75": 0,
+          "E75": 0.0,
+          "pairs85": 0,
+          "E85": 0.0,
+          "pairs90": 4,
+          "E90": 0.014327339828014374
+        }
+      },
+      "coords": "world Angstrom",
+      "base_source": "frozen full conformer",
+      "sdf": {
+        "base": {
+          "max_error_A": 7.559575675818198e-05,
+          "atom_order": "input index, 0 based",
+          "atoms": 29,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "NC1=NN=C(N[C@H](c2ccc(F)cc2)c2ccc(Oc3ccc(F)cc3)cc2)C1",
+          "sha256": "96553010f39944145656c0a55fc9d934b41e29e685ff1bab3afc6f963e1db2d7"
+        },
+        "edit": {
+          "max_error_A": 7.065304741029557e-05,
+          "atom_order": "input index, 0 based",
+          "atoms": 27,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "Fc1ccc(Oc2ccc(C(c3ccccc3)c3ccccc3)cc2)cc1",
+          "sha256": "84d910e31a1148ea87cf2ea99efe8bce63d5cb0908b2755f0d4247105b40cc2b"
+        },
+        "native_ligand": {
+          "max_error_A": 0.0,
+          "atom_order": "input index, 0 based",
+          "atoms": 18,
+          "elements_bonds_charge_maps_stereo": true,
+          "all_atom_maps_zero": true,
+          "stereo_smiles": "CCCCCCCCCCCCCCCC(=O)O",
+          "sha256": "cad555ca3a13305ee74cea59b515d01317625dedefbe4eb789bf18749a53fb0d"
+        }
+      },
+      "folder": "cases/ID031_slot0318"
+    }
+  ],
+  "panel_coverage": [
+    "all",
+    "missing23",
+    "strict"
+  ],
+  "n": 5,
+  "max_error_A": 8.153801524924638e-05
+}

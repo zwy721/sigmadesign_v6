@@ -1,0 +1,89 @@
+{
+  "time": "2026-12-20T13:51:12+08:00",
+  "rows": 1000,
+  "stats": {
+    "A3_D0": {
+      "trigger": 0,
+      "adopt": 0,
+      "rescued": 0,
+      "protected": 0,
+      "passed": 835,
+      "lost": 0,
+      "reasons": {
+        "unchanged": 1000
+      }
+    },
+    "V7_Edit_Active": {
+      "trigger": 244,
+      "adopt": 167,
+      "rescued": 36,
+      "protected": 62,
+      "passed": 871,
+      "lost": 0,
+      "reasons": {
+        "lower_E85": 86,
+        "no_better_feasible_core": 755,
+        "rejected_hard_gate": 31,
+        "no_improvement": 46,
+        "rescue": 36,
+        "risk_decrease": 45,
+        "risk_below_threshold": 1
+      }
+    },
+    "V7_Edit_Cons": {
+      "trigger": 149,
+      "adopt": 105,
+      "rescued": 27,
+      "protected": 35,
+      "passed": 862,
+      "lost": 0,
+      "reasons": {
+        "lower_E85": 50,
+        "no_better_feasible_core": 698,
+        "rejected_hard_gate": 18,
+        "margin": 93,
+        "rescue": 27,
+        "risk_decrease": 28,
+        "risk_below_threshold": 60,
+        "no_improvement": 26
+      }
+    },
+    "Active_RescueOnly": {
+      "trigger": 51,
+      "adopt": 36,
+      "rescued": 36,
+      "protected": 0,
+      "passed": 871,
+      "lost": 0,
+      "reasons": {
+        "pass_excluded": 835,
+        "no_better_feasible_core": 113,
+        "rescue": 36,
+        "rejected_hard_gate": 15,
+        "risk_below_threshold": 1
+      }
+    }
+  },
+  "shared_trajectories": 244,
+  "shared_reasons": {
+    "lower_E85": 86,
+    "no_better_feasible_core": 756,
+    "rejected_hard_gate": 31,
+    "no_improvement": 46,
+    "rescue": 36,
+    "risk_decrease": 45
+  },
+  "seconds_per_slot": 1.4380975506789981,
+  "tasks": "da9c83b824c8b9a7a744b27947d2b3c6329dc1a32a14e3ae8cf8e31375f56161",
+  "config": "2f5854bad5125742fc772491e781e73a0c7b9a0d98ee2bb8a42643c9eb609efc",
+  "tests": "39ae0ae6fc0e0be51487a2c7113995134509fad41f1729bc7e736b46c6af5e0b",
+  "thresholds": "9214c9eeea90b5c8f1038f780426f980a822e0c2bb979ca35796eb7ba418308c",
+  "primary": "V7_Edit_Active",
+  "code": {
+    "env.sh": "4d082e30d450f6871980ca284bab3ebe348c25bee895a5a669ae1eb7717dfbec",
+    "gpu.sh": "e3ec2b84f5f1f6d3729074d9a047bfdeea6bb24f1c84f9a87f7b8de1b8412f2d",
+    "guard72.py": "83bc40b57bb3b936605ccc53a00c505074d11817c5639416ec6f8457497589fc",
+    "launch.py": "611b165e1127b33b283cd6a05aedebe5cecf1d8ca4a4bf061d27dfbc6d46b8d6",
+    "official.py": "e5fc737480e67b6846448f1c2fb4922952c5da355cff49102bc2f57cc6941fb6"
+  }
+}

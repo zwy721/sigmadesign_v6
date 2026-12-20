@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "stage": "5",
+  "time": "2026-12-20T16:09:27+08:00",
+  "message": "盲测、复核、配对统计、案例和中文报告均已完成，归档校验见 ARTIFACTS.sha256。",
+  "primary": "V7_Edit_Active",
+  "decision": "852884c35120aff40f0f968ba72641bd3ada4b04b0c84c46b22f83ab886b32b8"
+}
