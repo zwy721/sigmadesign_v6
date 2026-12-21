@@ -1,0 +1,869 @@
+{
+  "p0_sha": {
+    "CONFIG.json": "465960085acd0944555b5c4c681423d7f34bf3ea2f3b4262786fec40d17e5504",
+    "DATA_AUDIT.json": "91c722c3f0ca564f222d1a0f65de0a88c8149768cee90185ce703c6e87bf0ae5",
+    "CLEAVAGE_AUDIT.json": "df6d4d6b4ff6807d31baab38699e5c6e34ae960e608cf9f1637beec0c3d4cf11",
+    "OVERFIT_PROBE.json": "98d9da865935c918b6ef12b7d3929969413d9238463a94c45cfa815beaf81e57"
+  },
+  "u1_sha": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "bank_sha": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05",
+  "static_sha": "a6772ac95667dfa4a4341c8d62b405d1b3cbe21d8a69d366493c748aee7ec499",
+  "graph_sha": "486f13a7b118c8a091a9d6ac168895fbddeb685eb0480ce25d03eb173903289d",
+  "seed": 642021,
+  "ids": [
+    "A_B_pdb1uoq",
+    "B_D_pdb6a0f",
+    "A_C_pdb5gmi",
+    "C_G_pdb7ec3",
+    "B_E_pdb2aw6",
+    "A_B_pdb4bvg",
+    "A_B_pdb3obx",
+    "C_D_pdb6v7r",
+    "A_B_pdb3bfw",
+    "A_B_pdb5h5r",
+    "A_C_pdb8cir",
+    "A_E_pdb6wmq",
+    "1elr",
+    "1jrr",
+    "3ask",
+    "3brh",
+    "3v7d",
+    "4w50",
+    "5gr9",
+    "6seo",
+    "CP01",
+    "CP02",
+    "CP03",
+    "CP04",
+    "CP05",
+    "CP06",
+    "CP07",
+    "CP08",
+    "CP09",
+    "CP10"
+  ],
+  "train": [
+    "A_B_pdb1uoq",
+    "A_B_pdb4bvg",
+    "A_E_pdb6wmq",
+    "3ask",
+    "3v7d",
+    "5gr9",
+    "CP01",
+    "CP02"
+  ],
+  "arms": [
+    "B_Cov",
+    "C_NoCov",
+    "C_Cov"
+  ],
+  "stress": [
+    "A_E_pdb6wmq",
+    "CP07"
+  ],
+  "cases": [
+    "A_E_pdb6wmq",
+    "3ask",
+    "CP02"
+  ],
+  "grid": {
+    "time": [
+      1.0,
+      0.8338629007339478,
+      0.6872278451919556,
+      0.5588772892951965,
+      0.4475938379764557,
+      0.3521597385406494,
+      0.2713574469089508,
+      0.20396937429904938,
+      0.14877785742282867,
+      0.10456542670726776,
+      0.07011441886425018,
+      0.044207245111465454,
+      0.025626329705119133,
+      0.013154088519513607,
+      0.00557292252779007,
+      0.001665246207267046,
+      0.00021346876746974885,
+      1.0000001937626735e-09
+    ],
+    "noise": [
+      0.10000000149011612,
+      0.08858131617307663,
+      0.07785466313362122,
+      0.06782006472349167,
+      0.058477506041526794,
+      0.04982699081301689,
+      0.04186851158738136,
+      0.03460207208991051,
+      0.02802767977118492,
+      0.022145329043269157,
+      0.016955019906163216,
+      0.012456747703254223,
+      0.008650518953800201,
+      0.005536332260817289,
+      0.0031141869258135557,
+      0.0013840830652043223,
+      0.0003460207663010806,
+      0.0
+    ]
+  },
+  "seeds": {
+    "A_B_pdb1uoq": [
+      642021,
+      742021,
+      842021
+    ],
+    "A_B_pdb4bvg": [
+      642026,
+      742026,
+      842026
+    ],
+    "A_E_pdb6wmq": [
+      642032,
+      742032,
+      842032
+    ],
+    "3ask": [
+      642035,
+      742035,
+      842035
+    ],
+    "3v7d": [
+      642037,
+      742037,
+      842037
+    ],
+    "5gr9": [
+      642039,
+      742039,
+      842039
+    ],
+    "CP01": [
+      642041,
+      742041,
+      842041
+    ],
+    "CP02": [
+      642042,
+      742042,
+      842042
+    ]
+  },
+  "precision": "deterministic FP32",
+  "tf32": false,
+  "amp": false,
+  "A3": false,
+  "steps": 1200,
+  "ema": 0.99,
+  "batch": 2,
+  "optimizer": "AdamW",
+  "lr": 5e-05,
+  "cosine_steps": [
+    801,
+    1200
+  ],
+  "min_lr": 5e-06,
+  "wd": 0.01,
+  "clip": 1.0,
+  "loss": {
+    "translation": 2.0,
+    "rotation": 0.5,
+    "bondi": 0.9863632501472798,
+    "cutoff": 0.25,
+    "bondi_scale": 0.9,
+    "cov_components": [
+      "bond",
+      "angle13",
+      "omega",
+      "chiral"
+    ],
+    "coefficients": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ring_weight": 2.0,
+    "angle13": "one observation per center, neighbor and incident cut",
+    "omega": "sin(omega)^2",
+    "volume": "scalar triple product of unit N,C,CB directions"
+  },
+  "monitors": {
+    "interval": 200,
+    "noise": [
+      0.12,
+      0.48
+    ],
+    "pair_seed": 647021
+  },
+  "acceptance": {
+    "rmsd_A": 2.0,
+    "omega_deg": 5.0,
+    "ring_A": [
+      0.15,
+      0.2
+    ],
+    "flips": 0
+  },
+  "calibration": {
+    "alpha": 0.41924981834001884,
+    "target": 0.25,
+    "pooled_ratio": 0.25,
+    "method": "ratio of RMS backbone gradient norms, 4 matched microbatches per strategy",
+    "times": [
+      0.12,
+      0.2
+    ],
+    "calibration_seed": 650021,
+    "by_mode": {
+      "B": {
+        "all_finite": 948,
+        "structural": {
+          "names": {
+            "edge_degree_embedding.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "edge_degree_embedding.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "edge_degree_embedding.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "edge_degree_embedding.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "edge_degree_embedding.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.0.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.0.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.0.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.0.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.0.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.1.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.1.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.1.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.1.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.1.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.2.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.2.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.2.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.2.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.2.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.3.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.3.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.3.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.3.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.3.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.4.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.4.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.4.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.4.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.4.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.5.ga.so2_conv_1.rad_func.7.net.0.weight": "last_protein_virtual_no_path_to_force",
+            "blocks.5.ga.so2_conv_1.rad_func.7.net.1.weight": "last_protein_virtual_no_path_to_force",
+            "blocks.5.ga.so2_conv_1.rad_func.7.net.3.weight": "last_protein_virtual_no_path_to_force",
+            "blocks.5.ga.so2_conv_1.rad_func.7.net.4.weight": "last_protein_virtual_no_path_to_force",
+            "blocks.5.ga.so2_conv_1.rad_func.7.net.6.weight": "last_protein_virtual_no_path_to_force",
+            "blocks.5.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.5.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.5.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.5.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.5.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_1.rad_func.2.net.0.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.0.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.1.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.1.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.3.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.3.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.4.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.4.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.6.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.6.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.0.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.0.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.1.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.1.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.3.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.3.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.4.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.4.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.6.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.6.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.7.net.0.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.7.net.1.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.7.net.3.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.7.net.4.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.7.net.6.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.8.net.0.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.8.net.1.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.8.net.3.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.8.net.4.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.8.net.6.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_2.so2_m_conv.1.fc.weight": "m2_absent_from_l1",
+            "force_block.proj.bias": "l0_bias_absent_from_l1"
+          },
+          "groups": {
+            "no_inter_fragment_edges": 40,
+            "last_protein_virtual_no_path_to_force": 5,
+            "force_destination_not_ligand_atom": 30,
+            "m2_absent_from_l1": 1,
+            "l0_bias_absent_from_l1": 1
+          },
+          "edge_counts": [
+            {
+              "totals": [
+                282,
+                364,
+                1278,
+                180,
+                446,
+                178,
+                2264,
+                4052,
+                3452,
+                520,
+                0
+              ],
+              "last": [
+                282,
+                182,
+                0,
+                180,
+                446,
+                178,
+                0,
+                0,
+                0,
+                260,
+                0
+              ],
+              "penultimate": [
+                282,
+                364,
+                1278,
+                180,
+                446,
+                178,
+                174,
+                0,
+                1726,
+                520,
+                0
+              ]
+            },
+            {
+              "totals": [
+                600,
+                792,
+                4998,
+                392,
+                1014,
+                392,
+                2350,
+                3638,
+                6410,
+                410,
+                0
+              ],
+              "last": [
+                600,
+                396,
+                0,
+                392,
+                1014,
+                392,
+                0,
+                0,
+                0,
+                205,
+                0
+              ],
+              "penultimate": [
+                600,
+                792,
+                4998,
+                392,
+                1014,
+                392,
+                179,
+                0,
+                3205,
+                410,
+                0
+              ]
+            },
+            {
+              "totals": [
+                494,
+                598,
+                2672,
+                288,
+                742,
+                280,
+                2794,
+                5354,
+                5244,
+                738,
+                0
+              ],
+              "last": [
+                494,
+                299,
+                0,
+                288,
+                742,
+                280,
+                0,
+                0,
+                0,
+                369,
+                0
+              ],
+              "penultimate": [
+                494,
+                598,
+                2672,
+                288,
+                742,
+                280,
+                220,
+                0,
+                2622,
+                738,
+                0
+              ]
+            },
+            {
+              "totals": [
+                554,
+                682,
+                3644,
+                336,
+                864,
+                336,
+                1726,
+                2704,
+                4868,
+                856,
+                0
+              ],
+              "last": [
+                554,
+                341,
+                0,
+                336,
+                864,
+                336,
+                0,
+                0,
+                0,
+                428,
+                0
+              ],
+              "penultimate": [
+                554,
+                682,
+                3644,
+                336,
+                864,
+                336,
+                208,
+                0,
+                2434,
+                856,
+                0
+              ]
+            }
+          ]
+        },
+        "ratio": 0.22762086233058218,
+        "finite_nonzero": 871,
+        "per_pair": [
+          871,
+          871,
+          871,
+          871
+        ],
+        "rows": [
+          {
+            "pair": [
+              "A_B_pdb1uoq",
+              "A_B_pdb4bvg"
+            ],
+            "native": 36.70285415649414,
+            "cov": 16.530981063842773,
+            "terms": [
+              0.065107561647892,
+              0.14763760566711426,
+              0.09776423871517181,
+              0.022244488820433617
+            ]
+          },
+          {
+            "pair": [
+              "A_E_pdb6wmq",
+              "3ask"
+            ],
+            "native": 51.79383850097656,
+            "cov": 29.086566925048828,
+            "terms": [
+              0.12409239262342453,
+              0.2021353393793106,
+              0.16473184525966644,
+              0.05778976529836655
+            ]
+          },
+          {
+            "pair": [
+              "3v7d",
+              "5gr9"
+            ],
+            "native": 42.58590316772461,
+            "cov": 10.962885856628418,
+            "terms": [
+              0.09038341790437698,
+              0.16859209537506104,
+              0.115284264087677,
+              0.020777570083737373
+            ]
+          },
+          {
+            "pair": [
+              "CP01",
+              "CP02"
+            ],
+            "native": 65.79924774169922,
+            "cov": 41.94181823730469,
+            "terms": [
+              0.16664355993270874,
+              0.26976320147514343,
+              0.244181826710701,
+              0.2071131318807602
+            ]
+          }
+        ]
+      },
+      "C": {
+        "all_finite": 948,
+        "structural": {
+          "names": {
+            "edge_degree_embedding.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "edge_degree_embedding.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "edge_degree_embedding.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "edge_degree_embedding.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "edge_degree_embedding.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.0.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.0.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.0.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.0.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.0.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.1.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.1.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.1.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.1.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.1.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.2.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.2.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.2.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.2.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.2.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.3.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.3.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.3.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.3.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.3.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.4.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.4.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.4.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.4.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.4.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "blocks.5.ga.so2_conv_1.rad_func.7.net.0.weight": "last_protein_virtual_no_path_to_force",
+            "blocks.5.ga.so2_conv_1.rad_func.7.net.1.weight": "last_protein_virtual_no_path_to_force",
+            "blocks.5.ga.so2_conv_1.rad_func.7.net.3.weight": "last_protein_virtual_no_path_to_force",
+            "blocks.5.ga.so2_conv_1.rad_func.7.net.4.weight": "last_protein_virtual_no_path_to_force",
+            "blocks.5.ga.so2_conv_1.rad_func.7.net.6.weight": "last_protein_virtual_no_path_to_force",
+            "blocks.5.ga.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "blocks.5.ga.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "blocks.5.ga.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "blocks.5.ga.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "blocks.5.ga.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_1.rad_func.2.net.0.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.0.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.1.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.1.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.3.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.3.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.4.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.4.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.6.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.2.net.6.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.0.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.0.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.1.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.1.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.3.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.3.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.4.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.4.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.6.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.6.net.6.bias": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.7.net.0.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.7.net.1.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.7.net.3.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.7.net.4.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.7.net.6.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.8.net.0.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.8.net.1.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.8.net.3.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.8.net.4.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.8.net.6.weight": "force_destination_not_ligand_atom",
+            "force_block.so2_conv_1.rad_func.10.net.0.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_1.rad_func.10.net.1.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_1.rad_func.10.net.3.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_1.rad_func.10.net.4.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_1.rad_func.10.net.6.weight": "no_inter_fragment_edges",
+            "force_block.so2_conv_2.so2_m_conv.1.fc.weight": "m2_absent_from_l1",
+            "force_block.proj.bias": "l0_bias_absent_from_l1"
+          },
+          "groups": {
+            "no_inter_fragment_edges": 40,
+            "last_protein_virtual_no_path_to_force": 5,
+            "force_destination_not_ligand_atom": 30,
+            "m2_absent_from_l1": 1,
+            "l0_bias_absent_from_l1": 1
+          },
+          "edge_counts": [
+            {
+              "totals": [
+                202,
+                246,
+                414,
+                104,
+                200,
+                60,
+                2264,
+                4052,
+                2138,
+                628,
+                0
+              ],
+              "last": [
+                202,
+                123,
+                0,
+                104,
+                200,
+                60,
+                0,
+                0,
+                0,
+                314,
+                0
+              ],
+              "penultimate": [
+                202,
+                246,
+                414,
+                104,
+                200,
+                60,
+                175,
+                0,
+                1069,
+                628,
+                0
+              ]
+            },
+            {
+              "totals": [
+                434,
+                548,
+                1860,
+                236,
+                472,
+                148,
+                2350,
+                3638,
+                3898,
+                338,
+                0
+              ],
+              "last": [
+                434,
+                274,
+                0,
+                236,
+                472,
+                148,
+                0,
+                0,
+                0,
+                169,
+                0
+              ],
+              "penultimate": [
+                434,
+                548,
+                1860,
+                236,
+                472,
+                148,
+                129,
+                0,
+                1949,
+                338,
+                0
+              ]
+            },
+            {
+              "totals": [
+                396,
+                452,
+                1200,
+                192,
+                414,
+                134,
+                2794,
+                5354,
+                3554,
+                712,
+                0
+              ],
+              "last": [
+                396,
+                226,
+                0,
+                192,
+                414,
+                134,
+                0,
+                0,
+                0,
+                356,
+                0
+              ],
+              "penultimate": [
+                396,
+                452,
+                1200,
+                192,
+                414,
+                134,
+                196,
+                0,
+                1777,
+                712,
+                0
+              ]
+            },
+            {
+              "totals": [
+                458,
+                532,
+                1628,
+                228,
+                524,
+                186,
+                1726,
+                2704,
+                3346,
+                1072,
+                0
+              ],
+              "last": [
+                458,
+                266,
+                0,
+                228,
+                524,
+                186,
+                0,
+                0,
+                0,
+                536,
+                0
+              ],
+              "penultimate": [
+                458,
+                532,
+                1628,
+                228,
+                524,
+                186,
+                250,
+                0,
+                1673,
+                1072,
+                0
+              ]
+            }
+          ]
+        },
+        "ratio": 0.26563768599575127,
+        "finite_nonzero": 871,
+        "per_pair": [
+          871,
+          871,
+          871,
+          871
+        ],
+        "rows": [
+          {
+            "pair": [
+              "A_B_pdb1uoq",
+              "A_B_pdb4bvg"
+            ],
+            "native": 71.32015991210938,
+            "cov": 24.86834144592285,
+            "terms": [
+              0.09711559861898422,
+              0.1207289844751358,
+              0.1757979393005371,
+              0.14015629887580872
+            ]
+          },
+          {
+            "pair": [
+              "A_E_pdb6wmq",
+              "3ask"
+            ],
+            "native": 23.4964656829834,
+            "cov": 50.175254821777344,
+            "terms": [
+              0.06245553493499756,
+              0.10232488811016083,
+              0.15362636744976044,
+              0.14334583282470703
+            ]
+          },
+          {
+            "pair": [
+              "3v7d",
+              "5gr9"
+            ],
+            "native": 54.89997482299805,
+            "cov": 29.53226661682129,
+            "terms": [
+              0.17383210361003876,
+              0.1700860857963562,
+              0.1859261393547058,
+              0.19906583428382874
+            ]
+          },
+          {
+            "pair": [
+              "CP01",
+              "CP02"
+            ],
+            "native": 69.51486206054688,
+            "cov": 37.48897933959961,
+            "terms": [
+              0.20310986042022705,
+              0.16438476741313934,
+              0.18565118312835693,
+              0.09580759704113007
+            ]
+          }
+        ]
+      }
+    },
+    "high_noise_excluded": true
+  }
+}

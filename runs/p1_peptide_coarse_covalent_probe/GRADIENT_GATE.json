@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "policy": "948 finite, every structurally reachable tensor nonzero",
+  "literal_948_nonzero": false,
+  "calibration_sha256": "a7c08f06a04649f9c0dce0de925b6e231cf162fa38aad99caf66084647689160",
+  "audit_sha256": "b4b281bda56c2552f25dbf1ed58e0a205f10a59e415513b05a3602fc1fa5a949",
+  "p0_step0_max_deltas": {
+    "rmsd_A": 0.0,
+    "min_protein_A": 0.0,
+    "E85": 0.0,
+    "omega_plane_deg": 0.0,
+    "all_cuts_max_err_A": 0.0
+  },
+  "initialization_only": "runs/u1_unified_smallmol/best_unified.pt"
+}

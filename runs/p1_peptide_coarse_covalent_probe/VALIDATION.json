@@ -1,0 +1,49 @@
+{
+  "gpu_released": true,
+  "source_sha256_rechecked": true,
+  "ema1200_trajectories": {
+    "B_Cov": 24,
+    "C_NoCov": 24,
+    "C_Cov": 24
+  },
+  "paired_ema600": 24,
+  "step_0": 16,
+  "steps": 3600,
+  "same_batches": true,
+  "no_external_forces": true,
+  "no_weight_files": true,
+  "rechecked_world_metrics": true,
+  "finite": true,
+  "cases": [
+    {
+      "id": "A_E_pdb6wmq",
+      "path": "cases/A_E_pdb6wmq.sdf",
+      "seed": 642032,
+      "max_A": 8.183268034395538e-05,
+      "records": 4,
+      "source_tags": 22,
+      "topology": true,
+      "sha256": "ccb5525ec761ede7b210c478e99b7bc9afeb77778330e31f6b0aa74d4a9879aa"
+    },
+    {
+      "id": "3ask",
+      "path": "cases/3ask.sdf",
+      "seed": 642035,
+      "max_A": 7.98266186361844e-05,
+      "records": 4,
+      "source_tags": 13,
+      "topology": true,
+      "sha256": "f71fc07fadde12cd7a6a76baed289834a8927b7ec9da787fa338be0d7cb4e27e"
+    },
+    {
+      "id": "CP02",
+      "path": "cases/CP02.sdf",
+      "seed": 642042,
+      "max_A": 8.262405287540802e-05,
+      "records": 4,
+      "source_tags": 17,
+      "topology": true,
+      "sha256": "a6e5580a1e32ddddb8b19924c16c2805b2d899c7a966773e37aba1c17b1688a2"
+    }
+  ]
+}

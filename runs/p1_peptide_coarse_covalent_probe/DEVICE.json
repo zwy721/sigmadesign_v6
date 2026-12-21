@@ -1,0 +1,14 @@
+{
+  "physical": 7,
+  "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+  "name": "NVIDIA A100-SXM4-80GB",
+  "free_MiB": 81127,
+  "pid": 2080997,
+  "task": "p1_peptide_coarse_covalent_probe",
+  "torch": "2.11.0+cu128",
+  "runtime_uuid": "a791b56b-8def-77f2-626c-c2d790bcd96d",
+  "tf32": false,
+  "amp": false,
+  "deterministic": true,
+  "fp32_check": true
+}
