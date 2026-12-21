@@ -1,0 +1,39 @@
+{
+  "slot": 4,
+  "seed": 28109,
+  "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+  "coordinates": "world, angstrom",
+  "selection": "C_U1_A3_D2",
+  "files": [
+    {
+      "file": "cases/slot_004/A_SigmaDock.sdf",
+      "sha256": "109e7fab0de5c86e249ee87ab049aaf9fa5129d3ed446273e692cbf767214644",
+      "max_error_A": 4.759162604273115e-05
+    },
+    {
+      "file": "cases/slot_004/A_U1.sdf",
+      "sha256": "1cef353370441eff3bf728f215219b093324c77b13ff8f273fa8644f15fef0f6",
+      "max_error_A": 4.986230170800354e-05
+    },
+    {
+      "file": "cases/slot_004/B_U1_NN_D2.sdf",
+      "sha256": "6aabc8b6aa819a6cbd0ae84a899ab8d9a8ac853d03e6661c47c7c030b98d77d2",
+      "max_error_A": 4.931666062191198e-05
+    },
+    {
+      "file": "cases/slot_004/B_U1_A3_D2.sdf",
+      "sha256": "48b9aa8fc083c5ccf0a8fc102668ea414739445c1cb58d346b3cd06cba42d31f",
+      "max_error_A": 4.909876555103665e-05
+    },
+    {
+      "file": "cases/slot_004/C_U1_A3_D2.sdf",
+      "sha256": "0a1f926bbb789337165c4034670fd0b90fb344fc3d6bb45332ad99babac0aff0",
+      "max_error_A": 4.387527576454886e-05
+    },
+    {
+      "file": "cases/slot_004/v7-1b_Combined.sdf",
+      "sha256": "13d8d0888c0db3348388de5990d53c48b23f0818a06eb1e84cf702755afe08f8",
+      "max_error_A": 4.698454438312183e-05
+    }
+  ]
+}

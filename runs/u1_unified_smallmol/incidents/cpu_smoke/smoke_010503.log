@@ -1,0 +1,36 @@
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:72: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:169: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:249: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/layer_norm.py:339: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in /home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/tmp/igso/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+deco {'valid': 1, 'sanitize': 'SANITIZE_NONE', 'attached': 0, 'fallbacks': 0, 'ambiguous_placements': 0, 'protein_min': 2.805018663406372, 'intra_min': 2.3677759170532227, 'protein_clash': 0, 'intra_clash': 0, 'new_protein_clash': 0, 'new_intra_clash': 0}
+start 612ffb005d615f03c0ba859e7991dd148e5ad49cc7600ffe71788a2911db3bcb [1184, 2055, 1013]
+terminal {'id': 518748200770964729, 'complex': 518748200770964729, 'parent': -1, 'seed': 14317, 'N': 3, 'mono': 0, 'panel': 'dev', 'stratum': '2-3', 'arm': 'M2_OPEN_BASE', 'status': 'ok', 'error': '', 'init': '4011eb1e76c35a3adce539b9703665fe1a050e1e700c37eaa69533af45c085a5', 'steps': 17, 'heads': 10, 'connector_nfe': 10, 'native_batches': 17, 'encoder_batches': 10, 'complete': 1, 'success': 1, 'physical': 1, 'cycles': 0, 'warnings': 0, 'locked_checks': 0, 'changes': 7, 'fallbacks': 0, 'last': '{"0": 10, "1": 1367}', 'locked_hash': '', 'blocked': 0, 'terminal_blocked': 0, 'decode_ms': 27.959316968917847, 'start_jump_A': 0.0, 'valid': 1, 'sanitize': 'SANITIZE_NONE', 'excess': 0, 'connected': 1, 'components': 1, 'geometry': 1, 'rigid': 1, 'short': 0, 'long': 0, 'bad_length': 0, 'bad_direction': 0, 'pred_min': 1.4763538837432861, 'pred_max': 1.6136565208435059, 'pred_MAE': 0.050933241844177246, 'bond_lengths_A': '[1.6137, 1.4764]', 'collision_ok': 1, 'hard_overlaps': 0, 'nonbond_clashes': 0, 'pocket_clashes': 0, 'min_nonbond_A': 2.323984146118164, 'min_pocket_A': 2.1940088272094727, 'region_ok': 1, 'escaped': 0, 'wall_radius_A': 9.41888108253479, 'max_radius_A': 5.841148376464844, 'max_nearest_pocket_A': 2.78275203704834, 'det_error': 2.384185791015625e-06, 'ortho_error': 2.1457672119140625e-06, 'all_atoms': 1, 'absolute': 1, 'edges': 2, 'ok_target': 1, 'ok_direction': 1, 'ok_nonbond': 1, 'ok_protein': 1, 'ok_overlap': 1, 'n_targets_bad': 0, 'distance_sum_A': 3.090010404586792, 'target_error_sum_A': 0.10186648368835449, 'terminal': 'afdc9355fb3426e9ea418ab5fbd958e0eba46a97c13de300e5921394066be449', 'output_hash': 'a71f3323ff2e6d46fefa', 'buildable': 1, 'eligible': 1, 'output': '{"0": 10, "1": 1367}', 'last_success': 1, 'last_physical': 1, 'last_direction': 1, 'template_only_change': 0, 'endpoint_change': 0, 'final_k': 17, 'final_t': 1.0000001937626735e-09}
+edit tensor([[-0.0582, -0.4182,  0.3937],
+        [ 2.6314, -3.3844,  2.4683],
+        [ 4.7073, -4.2848,  0.6322]])
+{'id': 518748200770964729, 'complex': 518748200770964729, 'parent': -1, 'seed': 14317, 'N': 3, 'mono': 0, 'panel': 'dev', 'stratum': '2-3', 'arm': 'M2_OPEN_W1_UNCOND', 'status': 'ok', 'error': '', 'init': 'afdc9355fb3426e9ea418ab5fbd958e0eba46a97c13de300e5921394066be449', 'steps': 9, 'heads': 6, 'connector_nfe': 6, 'native_batches': 9, 'encoder_batches': 6, 'complete': 1, 'success': 1, 'physical': 1, 'cycles': 0, 'warnings': 0, 'locked_checks': 9, 'changes': 1, 'fallbacks': 0, 'last': '{"0": 10, "1": 1360}', 'locked_hash': 'f59109cb972fa5b780e86c19f8db117897da51203a45d0cabe19072f71110ae3', 'blocked': 0, 'terminal_blocked': 0, 'decode_ms': 0, 'start_jump_A': 0.0, 'valid': 1, 'sanitize': 'SANITIZE_NONE', 'excess': 0, 'connected': 1, 'components': 1, 'geometry': 1, 'rigid': 1, 'short': 0, 'long': 0, 'bad_length': 0, 'bad_direction': 0, 'pred_min': 1.4853565692901611, 'pred_max': 1.7137194871902466, 'pred_MAE': 0.09826016426086426, 'bond_lengths_A': '[1.7137, 1.4854]', 'collision_ok': 1, 'hard_overlaps': 0, 'nonbond_clashes': 0, 'pocket_clashes': 0, 'min_nonbond_A': 2.3394381999969482, 'min_pocket_A': 2.414771795272827, 'region_ok': 1, 'escaped': 0, 'wall_radius_A': 9.41888108253479, 'max_radius_A': 5.78145694732666, 'max_nearest_pocket_A': 2.990172863006592, 'det_error': 2.9802322387695312e-06, 'ortho_error': 2.6226043701171875e-06, 'all_atoms': 1, 'absolute': 1, 'edges': 2, 'ok_target': 1, 'ok_direction': 1, 'ok_nonbond': 1, 'ok_protein': 1, 'ok_overlap': 1, 'n_targets_bad': 0, 'distance_sum_A': 3.1990761756896973, 'target_error_sum_A': 0.19652032852172852, 'terminal': '7fd93393676dcf100c2e5a82fb56dc43f0c5bd576e4040c53638133d8a4e0734', 'output_hash': '300ccc7b770fc6a65806', 'buildable': 1, 'eligible': 1, 'output': '{"0": 10, "1": 1360}', 'last_success': 1, 'last_physical': 1, 'last_direction': 1, 'template_only_change': 0, 'endpoint_change': 0, 'final_k': 17, 'final_t': 1.0000001937626735e-09, 'same_template_success': 1}
+[WARNING] Using provided HPARAMS that could be modified from oracle.py
+[INFO] DIST | Skipping inter_fragments edges as ligand_ligand_interactions is False
+Using cached IGSO3 in /home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/tmp/igso/eps_1000_omega_2000_min_sigma_0_1_max_sigma_1_5_schedule_logarithmic
+mode1 original tensor([-2.7092, -0.2328,  0.6599])
+mode1 delta 0.0005131959915161133
+Traceback (most recent call last):
+  File "/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/smoke.py", line 66, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/home/zhouwanyao/anaconda3/envs/sigmadock/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/smoke.py", line 59, in run
+    assert torch.equal(a,b)
+           ^^^^^^^^^^^^^^^^
+AssertionError

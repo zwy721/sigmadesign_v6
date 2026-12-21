@@ -1,0 +1,83 @@
+{
+  "status": "HARD_STOP",
+  "at": "2026-12-21T00:41:31.896518+08:00",
+  "stage": "Gate-0",
+  "failure": "step-0 mismatch",
+  "max_abs_required": {
+    "forces": 0.0,
+    "scalars": 0.0
+  },
+  "observed": {
+    "forces": 2.4531036615371704e-06,
+    "scalars": 4.76837158203125e-07,
+    "nodes": 1266,
+    "bitwise": false
+  },
+  "seed": 20261221,
+  "train_input_ids": [
+    0,
+    1,
+    2
+  ],
+  "t": 0.1,
+  "step0_comparisons": 1,
+  "se3": "NOT_RUN",
+  "gradients": "NOT_RUN",
+  "calibration": "NOT_RUN",
+  "memory_stress": "NOT_RUN",
+  "train_steps": {
+    "frozen": 0,
+    "joint": 0
+  },
+  "val_count": 0,
+  "checkpoints": [],
+  "dev_evaluations": 0,
+  "split": {
+    "kept": {
+      "test_dev": 30,
+      "val_select": 3821,
+      "train": 52925
+    },
+    "digests": {
+      "test_dev": "e6e19aadd6834a3593b40beb9d584d102bacc3eeb99c0236d281ee285b2628af",
+      "val_select": "a90d10da0f07210331e2fc11ba29cb5b15aaf8529900690cb6cce58b7673105a",
+      "train": "af949222990ed35a08a0b1ed13f7bdaa2d3ab9f7bb36f930487cbca6ac27756a"
+    },
+    "overlap": {
+      "train__val_select": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "train__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "val_select__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      }
+    },
+    "exclusion_digest": "c17f6a2f1d0695f166c7ca3efc0957c499d629584440dca022b67a2594b77411",
+    "geom_train": 137260,
+    "geom_digest": "5cd9f1ff4ee17e3ad467b0d6de9adfb9efc40c0aafae3a66c07945d44ebd7517",
+    "geom_excluded": 0,
+    "geom_source": "v6-2b train only, further filtered against val_select and test_dev scaffold + InChIKey14",
+    "official_access": false
+  },
+  "total_params": 19384228,
+  "device": 3,
+  "lock_released": true,
+  "process_exited": true,
+  "automatic_retries": 0,
+  "root_cause": "unresolved",
+  "report": "REPORT_U1_UNIFIED_SMALLMOL_ZH.md"
+}

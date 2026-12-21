@@ -1,0 +1,53 @@
+{
+  "split": "test_dev",
+  "seeds": [
+    14317,
+    28109,
+    46703
+  ],
+  "pockets": 30,
+  "slots": 90,
+  "lock": "6db0d5fb188ba87aeae96f987eb66e7c04092412463de3052bce01c4ac010d0e",
+  "plan": "5108340168a4f4f255955e90fb37cc3ed7eae1f0744c363c41cef736038eab3e",
+  "mode1": "paired native reverse, unaligned heavy-atom RMSD, same cubic 17-step grid and noise as generation",
+  "baseline": "SigmaDock EMA only (A)",
+  "ablation": "Frozen: separate stage1_frozen_best.pt (A,B)",
+  "generators": [
+    "B: paired bags",
+    "C: isolated pocket, U1.bag_head only"
+  ],
+  "grid": "v6-6a M2_OPEN_BASE",
+  "nfe": "17 native updates. Each connection refresh uses its own real-only graph. One backbone pass per graph.",
+  "forces": [
+    "NN: no hand forces",
+    "A3: v6-6a 0.90 M, suffix only"
+  ],
+  "editor": "per-checkpoint val_select F1 threshold, margin > 0, one proposal, 11+9, v7-2 rollback",
+  "thresholds": {
+    "frozen": 0.86,
+    "joint": 0.75
+  },
+  "proposal": {
+    "temp": 0.85,
+    "top_p": 0.9,
+    "attempts": 8,
+    "budget": 25000
+  },
+  "deco": [
+    "D0",
+    "D2"
+  ],
+  "primary": "A3_D2",
+  "vina": {
+    "version": "1.2.5",
+    "seed": 642014,
+    "Min": 200,
+    "exhaustiveness": 8
+  },
+  "bootstrap": {
+    "unit": "pocket",
+    "n": 2000,
+    "seed": 642011
+  },
+  "official_access": false
+}

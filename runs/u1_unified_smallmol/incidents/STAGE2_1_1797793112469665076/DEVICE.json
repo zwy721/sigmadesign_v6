@@ -1,0 +1,14 @@
+{
+  "physical": 3,
+  "uuid": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+  "name": "NVIDIA A100-SXM4-80GB",
+  "free_MiB": 81154,
+  "pid": 267757,
+  "task": "u1_unified_smallmol",
+  "torch": "2.11.0+cu128",
+  "runtime_uuid": "82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+  "tf32": false,
+  "amp": false,
+  "deterministic": true,
+  "fp32_check": true
+}

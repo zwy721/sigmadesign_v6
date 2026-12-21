@@ -1,0 +1,12 @@
+{
+  "error": "RuntimeError",
+  "reason": "The size of tensor a (66) must match the size of tensor b (3) at non-singleton dimension 1",
+  "at": {
+    "stage": "VALIDATE",
+    "pid": 257223,
+    "time": "2026-12-21T00:52:10.203670+08:00",
+    "step": 0,
+    "ema": false
+  },
+  "trace": "Traceback (most recent call last):\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/runtime.py\", line 95, in main\n    train(net,src,params)\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/train.py\", line 191, in train\n    evaluate()\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/train.py\", line 163, in evaluate\n    v=validate(net,src,step)\n      ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/anaconda3/envs/sigmadock/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/train.py\", line 58, in validate\n    xyz=trajectory(net,ex)\n        ^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/anaconda3/envs/sigmadock/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/train.py\", line 25, in trajectory\n    args=d._compute_fragment_dynamics(batch,rot,T,R0,f,idx)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/diff/denoiser.py\", line 968, in _compute_fragment_dynamics\n    force_per_fragment, torque_per_fragment = self.linear_mechanics(\n                                              ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/diff/denoiser.py\", line 855, in linear_mechanics\n    rel = pos_atoms - coms[frag_idx_continuous]  # [K,3]\n          ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~\nRuntimeError: The size of tensor a (66) must match the size of tensor b (3) at non-singleton dimension 1\n"
+}

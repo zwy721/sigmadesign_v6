@@ -1,0 +1,25 @@
+{
+  "status": "NOT_RUN",
+  "reason": "Gate-0 exact parity failed before training",
+  "metrics": null,
+  "panels": {
+    "A_mode1": {
+      "planned_slots": 90,
+      "evaluated_slots": 0
+    },
+    "B_paired_bag": {
+      "planned_slots": 90,
+      "evaluated_slots": 0
+    },
+    "C_own_bag": {
+      "planned_slots": 90,
+      "evaluated_slots": 0
+    },
+    "frozen_ablation": {
+      "planned_slots": 90,
+      "evaluated_slots": 0
+    }
+  },
+  "vina_calls": 0,
+  "paired_intervals": null
+}

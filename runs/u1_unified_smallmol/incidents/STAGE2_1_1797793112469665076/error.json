@@ -1,0 +1,25 @@
+{
+  "error": "AssertionError",
+  "reason": "",
+  "at": {
+    "stage": "STAGE2",
+    "pid": 267757,
+    "time": "2026-12-21T02:56:03.631895+08:00",
+    "step": 4950,
+    "losses": {
+      "pose": 2.0612524577549527,
+      "linker": 7.9586710929870605,
+      "editor": 1.454185128211975,
+      "deco": 1.0393640995025635,
+      "bag": 2.2736566066741943
+    },
+    "lr": [
+      1.9928307173566415e-05,
+      0.00014771212195203277
+    ],
+    "gradient_norm": 52.38744354248047,
+    "bag": "detach",
+    "seconds_per_step": 3.3084839355788733
+  },
+  "trace": "Traceback (most recent call last):\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/runtime.py\", line 95, in main\n    train(net,src,params)\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/train.py\", line 219, in train\n    for group,lr in zip(opt.param_groups,lrs):\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/train.py\", line 109, in run_step\n    rows=[src.rows['train'][i] for i in rng.integers(len(src.rows['train']),size=size)]\n                               ^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/dataset.py\", line 243, in pose\n    x=self.record(r)\n           ^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/dataset.py\", line 164, in pose_graph\n    rl=radii(ligand['x'][:n,0]),rp=radii(g['x'][:,0]),nfrag=info['num_fragments'])\n       ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/v6_6a_prot_soft_repulsion/code/force6.py\", line 5, in radii\n    assert all(int(x)>1 for x in z)\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

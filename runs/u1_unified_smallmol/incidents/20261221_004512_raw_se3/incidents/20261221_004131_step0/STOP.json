@@ -1,0 +1,10 @@
+{
+  "error": "Stop",
+  "reason": "step-0 mismatch",
+  "trace": "Traceback (most recent call last):\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/runtime.py\", line 92, in main\n    net,src,params=gate(dev,audit)\n                   ^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/gates.py\", line 179, in gate\n    check(out['step0']['bitwise'] and out['step0']['forces']==out['step0']['scalars']==0.,'step-0 mismatch')\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/safety.py\", line 19, in check\n    raise Stop(msg)\nsafety.Stop: step-0 mismatch\n",
+  "at": {
+    "stage": "GATE0",
+    "pid": 160025,
+    "time": "2026-12-21T00:41:26.225822+08:00"
+  }
+}

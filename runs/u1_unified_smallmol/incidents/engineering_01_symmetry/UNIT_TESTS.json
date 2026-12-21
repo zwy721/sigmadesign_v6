@@ -1,0 +1,212 @@
+{
+  "passed": false,
+  "split": {
+    "kept": {
+      "test_dev": 30,
+      "val_select": 3821,
+      "train": 52925
+    },
+    "digests": {
+      "test_dev": "e6e19aadd6834a3593b40beb9d584d102bacc3eeb99c0236d281ee285b2628af",
+      "val_select": "a90d10da0f07210331e2fc11ba29cb5b15aaf8529900690cb6cce58b7673105a",
+      "train": "af949222990ed35a08a0b1ed13f7bdaa2d3ab9f7bb36f930487cbca6ac27756a"
+    },
+    "overlap": {
+      "train__val_select": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "train__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "val_select__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      }
+    },
+    "exclusion_digest": "c17f6a2f1d0695f166c7ca3efc0957c499d629584440dca022b67a2594b77411",
+    "geom_train": 137260,
+    "geom_digest": "5cd9f1ff4ee17e3ad467b0d6de9adfb9efc40c0aafae3a66c07945d44ebd7517",
+    "geom_excluded": 0,
+    "geom_source": "v6-2b train only, further filtered against val_select and test_dev scaffold + InChIKey14",
+    "official_access": false
+  },
+  "step0": {
+    "nodes": 1266,
+    "train_ids": [
+      0,
+      1,
+      2
+    ],
+    "t": [
+      0.10000000149011612,
+      0.10000000149011612,
+      0.10000000149011612
+    ],
+    "limits": {
+      "parameter_max_abs": 0.0,
+      "output_max_abs": 1e-05,
+      "cosine_min": 0.999999
+    },
+    "parameter_tensors": 948,
+    "parameter_count": 14979441,
+    "differing_parameters": [],
+    "parameters_bitwise": true,
+    "unmatched_buffers": [],
+    "parameter_max_abs": 0.0,
+    "input_sha256": "19b025405d05a1cc2583e90c0d2f171a30a9bf7e24fde42e69559236b91c12b5",
+    "eval_frozen_no_grad": {
+      "forces": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "scalars": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "layer_max_abs": {
+        "edge_degree": 0.0,
+        "block_0": 0.0,
+        "block_1": 0.0,
+        "block_2": 0.0,
+        "block_3": 0.0,
+        "block_4": 0.0,
+        "block_5": 0.0,
+        "norm": 0.0,
+        "scalar": 0.0
+      }
+    },
+    "original_repeat": {
+      "forces": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "scalars": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "layer_max_abs": {
+        "edge_degree": 0.0,
+        "block_0": 0.0,
+        "block_1": 0.0,
+        "block_2": 0.0,
+        "block_3": 0.0,
+        "block_4": 0.0,
+        "block_5": 0.0,
+        "norm": 0.0,
+        "scalar": 0.0
+      }
+    },
+    "eval_trainable_no_grad": {
+      "forces": {
+        "max_abs": 2.4531036615371704e-06,
+        "cosine": 0.9999999999998097,
+        "bitwise": false
+      },
+      "scalars": {
+        "max_abs": 4.76837158203125e-07,
+        "cosine": 0.9999999999999848,
+        "bitwise": false
+      },
+      "layer_max_abs": {
+        "edge_degree": 0.0,
+        "block_0": 7.450580596923828e-09,
+        "block_1": 3.632158041000366e-08,
+        "block_2": 5.774199962615967e-08,
+        "block_3": 7.566995918750763e-08,
+        "block_4": 1.1455267667770386e-07,
+        "block_5": 2.1047890186309814e-07,
+        "norm": 1.8747523427009583e-06,
+        "scalar": 4.76837158203125e-07
+      }
+    },
+    "frozen_repeat": {
+      "forces": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "scalars": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "layer_max_abs": {
+        "edge_degree": 0.0,
+        "block_0": 0.0,
+        "block_1": 0.0,
+        "block_2": 0.0,
+        "block_3": 0.0,
+        "block_4": 0.0,
+        "block_5": 0.0,
+        "norm": 0.0,
+        "scalar": 0.0
+      }
+    },
+    "forces": 2.4531036615371704e-06,
+    "scalars": 4.76837158203125e-07,
+    "bitwise": false,
+    "passed": true,
+    "interpretation": "Residual only with trainable parameters in this comparison. Compatible with dispatch dependence."
+  },
+  "se3": [
+    {
+      "case": 0,
+      "transform": 0,
+      "rotation": [
+        [
+          0.8457774707538395,
+          -0.19485891001756125,
+          -0.4966794490936845
+        ],
+        [
+          -0.46681344493491694,
+          -0.7210425320849492,
+          -0.5120379620228561
+        ],
+        [
+          -0.25835184844168085,
+          0.6649268171094413,
+          -0.7008042881543133
+        ]
+      ],
+      "translation": [
+        2.32412800377051,
+        -6.06863941595426,
+        1.2639143413441507
+      ]
+    }
+  ],
+  "gradients": null,
+  "stress": null,
+  "case_ids": [
+    "0",
+    "1",
+    "2"
+  ],
+  "tolerance": {
+    "production_exclusive": 0.0001,
+    "fixed_scalars_exclusive": 1e-05
+  },
+  "scope": {
+    "frame": "entity 4 protein only, ligand-only fallback uses current atoms and tips",
+    "world_forces": "F_local @ axes.T",
+    "synced_stream": 20261252,
+    "new_heads": "fixed scalars, no canonicalization, world probes and local health recomputed",
+    "precision": "FP64 coordinate transforms and geometry preparation, FP32 model, TF32 off"
+  }
+}

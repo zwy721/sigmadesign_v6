@@ -1,0 +1,53 @@
+{
+  "passed": false,
+  "split": {
+    "kept": {
+      "test_dev": 30,
+      "val_select": 3821,
+      "train": 52925
+    },
+    "digests": {
+      "test_dev": "e6e19aadd6834a3593b40beb9d584d102bacc3eeb99c0236d281ee285b2628af",
+      "val_select": "a90d10da0f07210331e2fc11ba29cb5b15aaf8529900690cb6cce58b7673105a",
+      "train": "af949222990ed35a08a0b1ed13f7bdaa2d3ab9f7bb36f930487cbca6ac27756a"
+    },
+    "overlap": {
+      "train__val_select": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "train__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "val_select__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      }
+    },
+    "exclusion_digest": "c17f6a2f1d0695f166c7ca3efc0957c499d629584440dca022b67a2594b77411",
+    "geom_train": 137260,
+    "geom_digest": "5cd9f1ff4ee17e3ad467b0d6de9adfb9efc40c0aafae3a66c07945d44ebd7517",
+    "geom_excluded": 0,
+    "geom_source": "v6-2b train only, further filtered against val_select and test_dev scaffold + InChIKey14",
+    "official_access": false
+  },
+  "step0": {
+    "forces": 2.4531036615371704e-06,
+    "scalars": 4.76837158203125e-07,
+    "nodes": 1266,
+    "bitwise": false
+  },
+  "se3": null,
+  "gradients": null,
+  "stress": null
+}

@@ -1,0 +1,745 @@
+{
+  "passed": true,
+  "split": {
+    "kept": {
+      "test_dev": 30,
+      "val_select": 3821,
+      "train": 52925
+    },
+    "digests": {
+      "test_dev": "e6e19aadd6834a3593b40beb9d584d102bacc3eeb99c0236d281ee285b2628af",
+      "val_select": "a90d10da0f07210331e2fc11ba29cb5b15aaf8529900690cb6cce58b7673105a",
+      "train": "af949222990ed35a08a0b1ed13f7bdaa2d3ab9f7bb36f930487cbca6ac27756a"
+    },
+    "overlap": {
+      "train__val_select": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "train__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "val_select__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      }
+    },
+    "exclusion_digest": "c17f6a2f1d0695f166c7ca3efc0957c499d629584440dca022b67a2594b77411",
+    "geom_train": 137260,
+    "geom_digest": "5cd9f1ff4ee17e3ad467b0d6de9adfb9efc40c0aafae3a66c07945d44ebd7517",
+    "geom_excluded": 0,
+    "geom_source": "v6-2b train only, further filtered against val_select and test_dev scaffold + InChIKey14",
+    "official_access": false
+  },
+  "step0": {
+    "nodes": 1266,
+    "train_ids": [
+      0,
+      1,
+      2
+    ],
+    "t": [
+      0.10000000149011612,
+      0.10000000149011612,
+      0.10000000149011612
+    ],
+    "limits": {
+      "parameter_max_abs": 0.0,
+      "output_max_abs": 1e-05,
+      "cosine_min": 0.999999
+    },
+    "parameter_tensors": 948,
+    "parameter_count": 14979441,
+    "differing_parameters": [],
+    "parameters_bitwise": true,
+    "unmatched_buffers": [],
+    "parameter_max_abs": 0.0,
+    "input_sha256": "19b025405d05a1cc2583e90c0d2f171a30a9bf7e24fde42e69559236b91c12b5",
+    "eval_frozen_no_grad": {
+      "forces": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "scalars": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "layer_max_abs": {
+        "edge_degree": 0.0,
+        "block_0": 0.0,
+        "block_1": 0.0,
+        "block_2": 0.0,
+        "block_3": 0.0,
+        "block_4": 0.0,
+        "block_5": 0.0,
+        "norm": 0.0,
+        "scalar": 0.0
+      }
+    },
+    "original_repeat": {
+      "forces": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "scalars": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "layer_max_abs": {
+        "edge_degree": 0.0,
+        "block_0": 0.0,
+        "block_1": 0.0,
+        "block_2": 0.0,
+        "block_3": 0.0,
+        "block_4": 0.0,
+        "block_5": 0.0,
+        "norm": 0.0,
+        "scalar": 0.0
+      }
+    },
+    "eval_trainable_no_grad": {
+      "forces": {
+        "max_abs": 2.4531036615371704e-06,
+        "cosine": 0.9999999999998097,
+        "bitwise": false
+      },
+      "scalars": {
+        "max_abs": 4.76837158203125e-07,
+        "cosine": 0.9999999999999848,
+        "bitwise": false
+      },
+      "layer_max_abs": {
+        "edge_degree": 0.0,
+        "block_0": 7.450580596923828e-09,
+        "block_1": 3.632158041000366e-08,
+        "block_2": 5.774199962615967e-08,
+        "block_3": 7.566995918750763e-08,
+        "block_4": 1.1455267667770386e-07,
+        "block_5": 2.1047890186309814e-07,
+        "norm": 1.8747523427009583e-06,
+        "scalar": 4.76837158203125e-07
+      }
+    },
+    "frozen_repeat": {
+      "forces": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "scalars": {
+        "max_abs": 0.0,
+        "cosine": 1.0,
+        "bitwise": true
+      },
+      "layer_max_abs": {
+        "edge_degree": 0.0,
+        "block_0": 0.0,
+        "block_1": 0.0,
+        "block_2": 0.0,
+        "block_3": 0.0,
+        "block_4": 0.0,
+        "block_5": 0.0,
+        "norm": 0.0,
+        "scalar": 0.0
+      }
+    },
+    "forces": 2.4531036615371704e-06,
+    "scalars": 4.76837158203125e-07,
+    "bitwise": false,
+    "passed": true,
+    "interpretation": "Residual only with trainable parameters in this comparison. Compatible with dispatch dependence."
+  },
+  "se3": [
+    {
+      "case": 0,
+      "transform": 0,
+      "rotation": [
+        [
+          0.8457774707538395,
+          -0.19485891001756125,
+          -0.4966794490936845
+        ],
+        [
+          -0.46681344493491694,
+          -0.7210425320849492,
+          -0.5120379620228561
+        ],
+        [
+          -0.25835184844168085,
+          0.6649268171094413,
+          -0.7008042881543133
+        ]
+      ],
+      "translation": [
+        2.32412800377051,
+        -6.06863941595426,
+        1.2639143413441507
+      ],
+      "production": {
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0,
+        "forces": 5.960464477539063e-08,
+        "ligand_only_forces": 2.9802322387695312e-08,
+        "editor_forces": 8.940696716308594e-08,
+        "deco_forces": 8.940696716308594e-08,
+        "pocket_forces": 2.9802322387695312e-08
+      },
+      "fixed_scalars": {
+        "link_edges": 2.9802322387695312e-08,
+        "link_ports": 1.1920928955078125e-07,
+        "ligand_only_edges": 3.725290298461914e-08,
+        "ligand_only_ports": 2.086162567138672e-07,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      }
+    },
+    {
+      "case": 0,
+      "transform": 1,
+      "rotation": [
+        [
+          0.18589751116678832,
+          -0.6100897464211591,
+          0.7702159545567463
+        ],
+        [
+          0.4082297474554498,
+          -0.6650653836814814,
+          -0.6253291203207028
+        ],
+        [
+          0.8937508537811049,
+          0.4306721917425944,
+          0.12542278351709657
+        ]
+      ],
+      "translation": [
+        7.9655204609360535,
+        1.1090157693426554,
+        0.29843090463822214
+      ],
+      "production": {
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0,
+        "forces": 5.960464477539063e-08,
+        "ligand_only_forces": 2.9802322387695312e-08,
+        "editor_forces": 5.960464477539063e-08,
+        "deco_forces": 6.891787052154541e-08,
+        "pocket_forces": 2.9802322387695312e-08
+      },
+      "fixed_scalars": {
+        "link_edges": 2.9802322387695312e-08,
+        "link_ports": 1.4901161193847656e-07,
+        "ligand_only_edges": 2.7939677238464355e-08,
+        "ligand_only_ports": 1.1920928955078125e-07,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      }
+    },
+    {
+      "case": 0,
+      "transform": 2,
+      "rotation": [
+        [
+          0.8055265945611191,
+          -0.3540385955838175,
+          0.4751668951976822
+        ],
+        [
+          -0.44286617740503026,
+          0.1730751852126008,
+          0.8797241210597108
+        ],
+        [
+          -0.39369589071442346,
+          -0.9190765218961164,
+          -0.01737505493270941
+        ]
+      ],
+      "translation": [
+        -2.3189802188557427,
+        3.859924215998814,
+        -0.5199886655869594
+      ],
+      "production": {
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0,
+        "forces": 5.960464477539063e-08,
+        "ligand_only_forces": 1.4901161193847656e-08,
+        "editor_forces": 2.9802322387695312e-08,
+        "deco_forces": 5.960464477539063e-08,
+        "pocket_forces": 1.4901161193847656e-08
+      },
+      "fixed_scalars": {
+        "link_edges": 2.9802322387695312e-08,
+        "link_ports": 1.341104507446289e-07,
+        "ligand_only_edges": 3.725290298461914e-08,
+        "ligand_only_ports": 1.7881393432617188e-07,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      }
+    },
+    {
+      "case": 1,
+      "transform": 0,
+      "rotation": [
+        [
+          -0.2934580699757864,
+          0.9196890120692123,
+          0.26087254022844714
+        ],
+        [
+          -0.9408209645234298,
+          -0.2294543171787039,
+          -0.24941256792964123
+        ],
+        [
+          -0.16952366760806467,
+          -0.31862648572774216,
+          0.9325979244634309
+        ]
+      ],
+      "translation": [
+        6.012284150306672,
+        -0.5144598766340515,
+        -1.9805504134337975
+      ],
+      "production": {
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0,
+        "forces": 1.1920928955078125e-07,
+        "ligand_only_forces": 5.960464477539063e-08,
+        "editor_forces": 2.384185791015625e-07,
+        "deco_forces": 5.960464477539063e-08,
+        "pocket_forces": 2.9802322387695312e-08
+      },
+      "fixed_scalars": {
+        "link_edges": 2.2351741790771484e-08,
+        "link_ports": 1.341104507446289e-07,
+        "ligand_only_edges": 2.60770320892334e-08,
+        "ligand_only_ports": 1.1920928955078125e-07,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      }
+    },
+    {
+      "case": 1,
+      "transform": 1,
+      "rotation": [
+        [
+          0.9379076264615634,
+          -0.13209386736592335,
+          0.3207498938886033
+        ],
+        [
+          -0.06551986236263277,
+          0.8405539429323591,
+          0.5377510731340721
+        ],
+        [
+          -0.3406412069336564,
+          -0.5253763215307464,
+          0.7797071815198342
+        ]
+      ],
+      "translation": [
+        -0.3672920192116448,
+        0.1510223053550885,
+        -3.4235526435391
+      ],
+      "production": {
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0,
+        "forces": 1.1920928955078125e-07,
+        "ligand_only_forces": 5.960464477539063e-08,
+        "editor_forces": 2.384185791015625e-07,
+        "deco_forces": 5.960464477539063e-08,
+        "pocket_forces": 1.4901161193847656e-08
+      },
+      "fixed_scalars": {
+        "link_edges": 2.9802322387695312e-08,
+        "link_ports": 1.341104507446289e-07,
+        "ligand_only_edges": 2.9802322387695312e-08,
+        "ligand_only_ports": 1.1920928955078125e-07,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      }
+    },
+    {
+      "case": 1,
+      "transform": 2,
+      "rotation": [
+        [
+          0.9051288372895753,
+          -0.3421389482094342,
+          0.25235436993435173
+        ],
+        [
+          -0.07898393840661061,
+          -0.7185788460798966,
+          -0.6909457138156839
+        ],
+        [
+          0.41773595174536066,
+          0.6054629485646718,
+          -0.6774299170650581
+        ]
+      ],
+      "translation": [
+        -2.984985696200078,
+        3.896619177897502,
+        -0.09419711316449214
+      ],
+      "production": {
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0,
+        "forces": 2.384185791015625e-07,
+        "ligand_only_forces": 5.960464477539063e-08,
+        "editor_forces": 2.384185791015625e-07,
+        "deco_forces": 1.1920928955078125e-07,
+        "pocket_forces": 2.9802322387695312e-08
+      },
+      "fixed_scalars": {
+        "link_edges": 2.2351741790771484e-08,
+        "link_ports": 1.341104507446289e-07,
+        "ligand_only_edges": 2.2351741790771484e-08,
+        "ligand_only_ports": 1.1920928955078125e-07,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      }
+    },
+    {
+      "case": 2,
+      "transform": 0,
+      "rotation": [
+        [
+          -0.6491128515435266,
+          0.17189847515158835,
+          -0.7410151281867263
+        ],
+        [
+          -0.6101658714011597,
+          -0.699375012273921,
+          0.37225287317106937
+        ],
+        [
+          -0.45425776310184846,
+          0.6937762654108396,
+          0.5588598913988132
+        ]
+      ],
+      "translation": [
+        -5.660264775956991,
+        4.422221718353578,
+        -3.1846629969818707
+      ],
+      "production": {
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0,
+        "forces": 2.682209014892578e-07,
+        "ligand_only_forces": 2.9802322387695312e-08,
+        "editor_forces": 1.4901161193847656e-07,
+        "deco_forces": 5.960464477539063e-08,
+        "pocket_forces": 2.2351741790771484e-08
+      },
+      "fixed_scalars": {
+        "link_edges": 2.9802322387695312e-08,
+        "link_ports": 5.960464477539063e-08,
+        "ligand_only_edges": 2.9802322387695312e-08,
+        "ligand_only_ports": 1.1920928955078125e-07,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      }
+    },
+    {
+      "case": 2,
+      "transform": 1,
+      "rotation": [
+        [
+          0.9245963771261317,
+          0.2443888389804482,
+          0.292225315102954
+        ],
+        [
+          0.19362271510560794,
+          -0.9621064980068782,
+          0.19199304854101762
+        ],
+        [
+          0.32807283276791566,
+          -0.12093461818160067,
+          -0.9368794130115711
+        ]
+      ],
+      "translation": [
+        3.3793253890953676,
+        1.8172875640690571,
+        -1.6335258827537942
+      ],
+      "production": {
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0,
+        "forces": 2.384185791015625e-07,
+        "ligand_only_forces": 2.9802322387695312e-08,
+        "editor_forces": 2.384185791015625e-07,
+        "deco_forces": 5.960464477539063e-08,
+        "pocket_forces": 2.9802322387695312e-08
+      },
+      "fixed_scalars": {
+        "link_edges": 1.4901161193847656e-08,
+        "link_ports": 7.450580596923828e-08,
+        "ligand_only_edges": 2.2351741790771484e-08,
+        "ligand_only_ports": 8.940696716308594e-08,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      }
+    },
+    {
+      "case": 2,
+      "transform": 2,
+      "rotation": [
+        [
+          0.1662110969014185,
+          -0.770186759753761,
+          0.6157809889618466
+        ],
+        [
+          -0.6528228239272851,
+          0.38207865704255867,
+          0.654093464569216
+        ],
+        [
+          -0.7390508993475569,
+          -0.5107134763569074,
+          -0.43928978276419106
+        ]
+      ],
+      "translation": [
+        1.1274879436688778,
+        0.604092209532582,
+        4.651635174240486
+      ],
+      "production": {
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0,
+        "forces": 2.384185791015625e-07,
+        "ligand_only_forces": 2.9802322387695312e-08,
+        "editor_forces": 2.384185791015625e-07,
+        "deco_forces": 1.1920928955078125e-07,
+        "pocket_forces": 2.2351741790771484e-08
+      },
+      "fixed_scalars": {
+        "link_edges": 2.2351741790771484e-08,
+        "link_ports": 7.450580596923828e-08,
+        "ligand_only_edges": 2.2351741790771484e-08,
+        "ligand_only_ports": 8.940696716308594e-08,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      }
+    }
+  ],
+  "gradients": {
+    "backbone": 66.68606567382812,
+    "pose": 8.571742057800293,
+    "linker": 0.9399892687797546,
+    "editor": 13.063901901245117,
+    "deco": 4.368797779083252,
+    "bag": 3.865729808807373
+  },
+  "stress": {
+    "micro": 4,
+    "N": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "native_fragment_counts": [
+      9,
+      11,
+      10,
+      9
+    ],
+    "peak_allocated_GiB": 10.417884826660156,
+    "peak_reserved_GiB": 11.41796875
+  },
+  "case_ids": [
+    "0",
+    "1",
+    "2"
+  ],
+  "tolerance": {
+    "production_exclusive": 0.0001,
+    "fixed_scalars_exclusive": 1e-05
+  },
+  "scope": {
+    "frame": "entity 4 protein only, ligand-only fallback uses current atoms and tips",
+    "world_forces": "F_local @ axes.T",
+    "synced_stream": 20261252,
+    "new_heads": "fixed scalars, no canonicalization, world probes and local health recomputed",
+    "precision": "FP64 coordinate transforms and geometry preparation, FP32 model, TF32 off"
+  },
+  "raw_frozen_background_only": {
+    "forces": 0.010634824633598328,
+    "ligand_forces": 0.010634824633598328
+  },
+  "se3_max": {
+    "production": {
+      "link_edges": 0.0,
+      "link_ports": 0.0,
+      "ligand_only_edges": 0.0,
+      "ligand_only_ports": 0.0,
+      "critic": 0.0,
+      "editor": 0.0,
+      "editor_geometry": 0.0,
+      "deco_probes": 0.0,
+      "deco": 0.0,
+      "bag": 0.0,
+      "forces": 2.682209014892578e-07,
+      "ligand_only_forces": 5.960464477539063e-08,
+      "editor_forces": 2.384185791015625e-07,
+      "deco_forces": 1.1920928955078125e-07,
+      "pocket_forces": 2.9802322387695312e-08
+    },
+    "fixed_scalars": {
+      "link_edges": 2.9802322387695312e-08,
+      "link_ports": 1.4901161193847656e-07,
+      "ligand_only_edges": 3.725290298461914e-08,
+      "ligand_only_ports": 2.086162567138672e-07,
+      "critic": 0.0,
+      "editor": 0.0,
+      "editor_geometry": 0.0,
+      "deco_probes": 0.0,
+      "deco": 0.0,
+      "bag": 0.0
+    }
+  },
+  "calibration": {
+    "native": 119.7873306274414,
+    "bondi": 12.144342422485352,
+    "weight": 0.9863632501472798,
+    "gradient_ratio": 0.1
+  }
+}

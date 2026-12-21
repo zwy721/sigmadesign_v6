@@ -1,0 +1,5 @@
+{"stage": "CPU_AUDIT", "pid": 160025, "time": "2026-12-21T00:41:04.609765+08:00"}
+{"stage": "DATA_PASS", "pid": 160025, "time": "2026-12-21T00:41:19.280149+08:00", "counts": {"test_dev": 30, "val_select": 3821, "train": 52925}}
+{"stage": "GPU_CHECK_ONLY", "pid": 160025, "time": "2026-12-21T00:41:23.162030+08:00", "device": 3}
+{"stage": "GATE0", "pid": 160025, "time": "2026-12-21T00:41:26.225822+08:00"}
+{"stage": "HARD_STOP", "pid": 160025, "time": "2026-12-21T00:41:31.896518+08:00", "reason": "step-0 mismatch"}

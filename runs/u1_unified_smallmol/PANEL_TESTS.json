@@ -1,0 +1,2114 @@
+{
+  "A": {
+    "matched_frozen": 90
+  },
+  "B/U1": {
+    "slots": 90,
+    "proposed": 90,
+    "matched_prior": 90,
+    "matched_bag": 90,
+    "distinct_D0_D2": 0,
+    "neural_steps": 1767,
+    "A3_steps": 522,
+    "edit_regressions": 0,
+    "accepted_rewinds": 10,
+    "main_complete": 90
+  },
+  "B/Frozen": {
+    "slots": 90,
+    "proposed": 90,
+    "matched_prior": 90,
+    "matched_bag": 90,
+    "distinct_D0_D2": 0,
+    "neural_steps": 1880,
+    "A3_steps": 792,
+    "edit_regressions": 0,
+    "accepted_rewinds": 13,
+    "main_complete": 90
+  },
+  "C/U1": {
+    "slots": 90,
+    "proposed": 90,
+    "matched_prior": 0,
+    "matched_bag": 0,
+    "distinct_D0_D2": 0,
+    "neural_steps": 1982,
+    "A3_steps": 585,
+    "edit_regressions": 0,
+    "accepted_rewinds": 20,
+    "main_complete": 90
+  },
+  "prior_records": [
+    {
+      "arm": "B/U1",
+      "slot": 0,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "seed": 14317,
+      "prior": "103350da4ee941330571633cc087630b0026c4bfe8f172f7e26e2a3fee144bb4",
+      "R1_prior": "103350da4ee941330571633cc087630b0026c4bfe8f172f7e26e2a3fee144bb4"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 0,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "seed": 14317,
+      "prior": "103350da4ee941330571633cc087630b0026c4bfe8f172f7e26e2a3fee144bb4",
+      "R1_prior": "103350da4ee941330571633cc087630b0026c4bfe8f172f7e26e2a3fee144bb4"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 0,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "seed": 14317,
+      "prior": "5e7221e900094d5d8ca2dfb3030ba5f4d467968847947ef1465923f1696d7702"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 4,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "seed": 28109,
+      "prior": "50e0801e91765ed6a2415371b2f020737315c8ddaa72a51f4b70c479e5f0aef3",
+      "R1_prior": "50e0801e91765ed6a2415371b2f020737315c8ddaa72a51f4b70c479e5f0aef3"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 4,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "seed": 28109,
+      "prior": "50e0801e91765ed6a2415371b2f020737315c8ddaa72a51f4b70c479e5f0aef3",
+      "R1_prior": "50e0801e91765ed6a2415371b2f020737315c8ddaa72a51f4b70c479e5f0aef3"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 4,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "seed": 28109,
+      "prior": "de9231871772f4e65ddcc622ec46387fd2f6f47f74deae42040c42329211d5b0"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 8,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "seed": 46703,
+      "prior": "82ea0d36c16d12575382cd4c594fc34dd927df6777d589ccb48122ad86f4552f",
+      "R1_prior": "82ea0d36c16d12575382cd4c594fc34dd927df6777d589ccb48122ad86f4552f"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 8,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "seed": 46703,
+      "prior": "82ea0d36c16d12575382cd4c594fc34dd927df6777d589ccb48122ad86f4552f",
+      "R1_prior": "82ea0d36c16d12575382cd4c594fc34dd927df6777d589ccb48122ad86f4552f"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 8,
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "seed": 46703,
+      "prior": "5c47afc46a62fa95d5c2deeed68779a80cf2476b3e04328d5235ef69e863279c"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 12,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "seed": 14317,
+      "prior": "be993c283059b5ece27c8f0fa592465b2216d09c43b70434a4f01c23b2c19414",
+      "R1_prior": "be993c283059b5ece27c8f0fa592465b2216d09c43b70434a4f01c23b2c19414"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 12,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "seed": 14317,
+      "prior": "be993c283059b5ece27c8f0fa592465b2216d09c43b70434a4f01c23b2c19414",
+      "R1_prior": "be993c283059b5ece27c8f0fa592465b2216d09c43b70434a4f01c23b2c19414"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 12,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "seed": 14317,
+      "prior": "82f9c1e2edff1de91c0bdc2bc1ba555b811fa1c742fa51e3cc3b3433790fe455"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 16,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "seed": 28109,
+      "prior": "bd7c52420db5f4ec441dcc49cf7da7449ab69d50e81c6387cc13e0b1ac1efc26",
+      "R1_prior": "bd7c52420db5f4ec441dcc49cf7da7449ab69d50e81c6387cc13e0b1ac1efc26"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 16,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "seed": 28109,
+      "prior": "bd7c52420db5f4ec441dcc49cf7da7449ab69d50e81c6387cc13e0b1ac1efc26",
+      "R1_prior": "bd7c52420db5f4ec441dcc49cf7da7449ab69d50e81c6387cc13e0b1ac1efc26"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 16,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "seed": 28109,
+      "prior": "bd7c52420db5f4ec441dcc49cf7da7449ab69d50e81c6387cc13e0b1ac1efc26"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 20,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "seed": 46703,
+      "prior": "296d463871514e5f9a954c4cb3fad6e600288f7e74ee6f1f8b10037e03ee4713",
+      "R1_prior": "296d463871514e5f9a954c4cb3fad6e600288f7e74ee6f1f8b10037e03ee4713"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 20,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "seed": 46703,
+      "prior": "296d463871514e5f9a954c4cb3fad6e600288f7e74ee6f1f8b10037e03ee4713",
+      "R1_prior": "296d463871514e5f9a954c4cb3fad6e600288f7e74ee6f1f8b10037e03ee4713"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 20,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "seed": 46703,
+      "prior": "28eac211e1ec98036c5aa1134bb9b0c436ca9ed12c28c3931c9cfe9564225a03"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 24,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "seed": 14317,
+      "prior": "a164033c706c4a0780f44d2f4350a1e9a58343d10b82363f5f9773ca1e71a5e3",
+      "R1_prior": "a164033c706c4a0780f44d2f4350a1e9a58343d10b82363f5f9773ca1e71a5e3"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 24,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "seed": 14317,
+      "prior": "a164033c706c4a0780f44d2f4350a1e9a58343d10b82363f5f9773ca1e71a5e3",
+      "R1_prior": "a164033c706c4a0780f44d2f4350a1e9a58343d10b82363f5f9773ca1e71a5e3"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 24,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "seed": 14317,
+      "prior": "b86a8307e36ceed38da0f89dd767d474c1be25739f178af5620855b5c4e4a369"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 28,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "seed": 28109,
+      "prior": "83003977527de6ed23af47d685ac915d5ccf46ab6ee50aa58c61748f6c72f3ad",
+      "R1_prior": "83003977527de6ed23af47d685ac915d5ccf46ab6ee50aa58c61748f6c72f3ad"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 28,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "seed": 28109,
+      "prior": "83003977527de6ed23af47d685ac915d5ccf46ab6ee50aa58c61748f6c72f3ad",
+      "R1_prior": "83003977527de6ed23af47d685ac915d5ccf46ab6ee50aa58c61748f6c72f3ad"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 28,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "seed": 28109,
+      "prior": "0fbc1baa8adab1bacf5ac89af50c1ce1856687d7415539a8c68735e11489cc33"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 32,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "seed": 46703,
+      "prior": "a42e8e0b0742c6ab89d691e8ceae937d8180cdb2518869b7ff948f2d285a314e",
+      "R1_prior": "a42e8e0b0742c6ab89d691e8ceae937d8180cdb2518869b7ff948f2d285a314e"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 32,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "seed": 46703,
+      "prior": "a42e8e0b0742c6ab89d691e8ceae937d8180cdb2518869b7ff948f2d285a314e",
+      "R1_prior": "a42e8e0b0742c6ab89d691e8ceae937d8180cdb2518869b7ff948f2d285a314e"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 32,
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "seed": 46703,
+      "prior": "c2ce15784475a9f97c621bfa5dfd53677ed8220a2c09fc1fc0e2a70a5479718d"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 36,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "seed": 14317,
+      "prior": "7a4e9665d1e641311918f31e4b5b77c77eea01d39482053fc77880204d274f30",
+      "R1_prior": "7a4e9665d1e641311918f31e4b5b77c77eea01d39482053fc77880204d274f30"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 36,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "seed": 14317,
+      "prior": "7a4e9665d1e641311918f31e4b5b77c77eea01d39482053fc77880204d274f30",
+      "R1_prior": "7a4e9665d1e641311918f31e4b5b77c77eea01d39482053fc77880204d274f30"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 36,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "seed": 14317,
+      "prior": "feaaf310ae043988f44b3bbac4108dbeb3b480b1503a1c084ef03653cb56736e"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 40,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "seed": 28109,
+      "prior": "c61e5e3675fbfe6b51173e36dab23b9dac60d25ade395b6c45f0923a26cd8aa0",
+      "R1_prior": "c61e5e3675fbfe6b51173e36dab23b9dac60d25ade395b6c45f0923a26cd8aa0"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 40,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "seed": 28109,
+      "prior": "c61e5e3675fbfe6b51173e36dab23b9dac60d25ade395b6c45f0923a26cd8aa0",
+      "R1_prior": "c61e5e3675fbfe6b51173e36dab23b9dac60d25ade395b6c45f0923a26cd8aa0"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 40,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "seed": 28109,
+      "prior": "c61e5e3675fbfe6b51173e36dab23b9dac60d25ade395b6c45f0923a26cd8aa0"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 44,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "seed": 46703,
+      "prior": "d80307e8f9cd7c4615e58c4ce2a39c0b3473f3a1227e8aad3cd164aab1532720",
+      "R1_prior": "d80307e8f9cd7c4615e58c4ce2a39c0b3473f3a1227e8aad3cd164aab1532720"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 44,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "seed": 46703,
+      "prior": "d80307e8f9cd7c4615e58c4ce2a39c0b3473f3a1227e8aad3cd164aab1532720",
+      "R1_prior": "d80307e8f9cd7c4615e58c4ce2a39c0b3473f3a1227e8aad3cd164aab1532720"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 44,
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "seed": 46703,
+      "prior": "d80307e8f9cd7c4615e58c4ce2a39c0b3473f3a1227e8aad3cd164aab1532720"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 48,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "seed": 14317,
+      "prior": "be9038607c9dc0ac8db8f01609c26a6f8896b79a8e9eb6d326341c79823ada0f",
+      "R1_prior": "be9038607c9dc0ac8db8f01609c26a6f8896b79a8e9eb6d326341c79823ada0f"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 48,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "seed": 14317,
+      "prior": "be9038607c9dc0ac8db8f01609c26a6f8896b79a8e9eb6d326341c79823ada0f",
+      "R1_prior": "be9038607c9dc0ac8db8f01609c26a6f8896b79a8e9eb6d326341c79823ada0f"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 48,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "seed": 14317,
+      "prior": "be9038607c9dc0ac8db8f01609c26a6f8896b79a8e9eb6d326341c79823ada0f"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 52,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "seed": 28109,
+      "prior": "6b8f586039e5425711998ecf3052499f386564b80441ff97d4d271b6796a90ba",
+      "R1_prior": "6b8f586039e5425711998ecf3052499f386564b80441ff97d4d271b6796a90ba"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 52,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "seed": 28109,
+      "prior": "6b8f586039e5425711998ecf3052499f386564b80441ff97d4d271b6796a90ba",
+      "R1_prior": "6b8f586039e5425711998ecf3052499f386564b80441ff97d4d271b6796a90ba"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 52,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "seed": 28109,
+      "prior": "bd97d07ae4b8a3de71ec579bc0a2483a61bbcd024a59abe2d30110c35bbae952"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 56,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "seed": 46703,
+      "prior": "426fd7085eeb19a94935272ffdef8fe172371357f650b7c87d3f528b0bb2ee23",
+      "R1_prior": "426fd7085eeb19a94935272ffdef8fe172371357f650b7c87d3f528b0bb2ee23"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 56,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "seed": 46703,
+      "prior": "426fd7085eeb19a94935272ffdef8fe172371357f650b7c87d3f528b0bb2ee23",
+      "R1_prior": "426fd7085eeb19a94935272ffdef8fe172371357f650b7c87d3f528b0bb2ee23"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 56,
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "seed": 46703,
+      "prior": "426fd7085eeb19a94935272ffdef8fe172371357f650b7c87d3f528b0bb2ee23"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 60,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "seed": 14317,
+      "prior": "6524851e89af0020507b57d05e38545dca1a4d03f098327d397d569505db1a36",
+      "R1_prior": "6524851e89af0020507b57d05e38545dca1a4d03f098327d397d569505db1a36"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 60,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "seed": 14317,
+      "prior": "6524851e89af0020507b57d05e38545dca1a4d03f098327d397d569505db1a36",
+      "R1_prior": "6524851e89af0020507b57d05e38545dca1a4d03f098327d397d569505db1a36"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 60,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "seed": 14317,
+      "prior": "85ba46d876f06c9048e5db4a78d0cb2839de756b752c9ac02ed6890af51816ab"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 64,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "seed": 28109,
+      "prior": "be172f5bb78c48edef92b75b45fb421b2ba128d18cf6fc687584cbe023bcd849",
+      "R1_prior": "be172f5bb78c48edef92b75b45fb421b2ba128d18cf6fc687584cbe023bcd849"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 64,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "seed": 28109,
+      "prior": "be172f5bb78c48edef92b75b45fb421b2ba128d18cf6fc687584cbe023bcd849",
+      "R1_prior": "be172f5bb78c48edef92b75b45fb421b2ba128d18cf6fc687584cbe023bcd849"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 64,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "seed": 28109,
+      "prior": "1c975ece0e06520ca27b5497fe2df4d6347e74c6d9a863ff7eacbc2378c603e6"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 68,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "seed": 46703,
+      "prior": "0e811bf135af0bb2f8b2f6fc99c4df2da1345219588d096ebdd31a6f6625dc57",
+      "R1_prior": "0e811bf135af0bb2f8b2f6fc99c4df2da1345219588d096ebdd31a6f6625dc57"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 68,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "seed": 46703,
+      "prior": "0e811bf135af0bb2f8b2f6fc99c4df2da1345219588d096ebdd31a6f6625dc57",
+      "R1_prior": "0e811bf135af0bb2f8b2f6fc99c4df2da1345219588d096ebdd31a6f6625dc57"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 68,
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "seed": 46703,
+      "prior": "e3da8a2cb1ce139cf9c5e1d163a39bd7d912dcc48aab4d774f28bf9dce140175"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 72,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "seed": 14317,
+      "prior": "252ab8393b372f4caec10cbfcc87a06654fad6f76cadb2e50f54382c6f69e984",
+      "R1_prior": "252ab8393b372f4caec10cbfcc87a06654fad6f76cadb2e50f54382c6f69e984"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 72,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "seed": 14317,
+      "prior": "252ab8393b372f4caec10cbfcc87a06654fad6f76cadb2e50f54382c6f69e984",
+      "R1_prior": "252ab8393b372f4caec10cbfcc87a06654fad6f76cadb2e50f54382c6f69e984"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 72,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "seed": 14317,
+      "prior": "56521feadec547cedeb53dc81e8f81313f709c1c65efce8ed0ee38133a889a57"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 76,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "seed": 28109,
+      "prior": "db5a123d4147041a7abe86023feae158cc0c51aed64e39f6ebb3b2f70c66fc82",
+      "R1_prior": "db5a123d4147041a7abe86023feae158cc0c51aed64e39f6ebb3b2f70c66fc82"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 76,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "seed": 28109,
+      "prior": "db5a123d4147041a7abe86023feae158cc0c51aed64e39f6ebb3b2f70c66fc82",
+      "R1_prior": "db5a123d4147041a7abe86023feae158cc0c51aed64e39f6ebb3b2f70c66fc82"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 76,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "seed": 28109,
+      "prior": "0f4301e26ac40f509741de4f4ea81c023935f2567d7b0b4106f89722525067c6"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 80,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "seed": 46703,
+      "prior": "b40f735d22bb28f9829133ac7fba25607408b0ace237c46e0f85887a01c8781d",
+      "R1_prior": "b40f735d22bb28f9829133ac7fba25607408b0ace237c46e0f85887a01c8781d"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 80,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "seed": 46703,
+      "prior": "b40f735d22bb28f9829133ac7fba25607408b0ace237c46e0f85887a01c8781d",
+      "R1_prior": "b40f735d22bb28f9829133ac7fba25607408b0ace237c46e0f85887a01c8781d"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 80,
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "seed": 46703,
+      "prior": "b40f735d22bb28f9829133ac7fba25607408b0ace237c46e0f85887a01c8781d"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 84,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "seed": 14317,
+      "prior": "0636d5fef8ab84aaeb641735515f5d2fe0bbff8aab8d33c582a31f6eef5c9f01",
+      "R1_prior": "0636d5fef8ab84aaeb641735515f5d2fe0bbff8aab8d33c582a31f6eef5c9f01"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 84,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "seed": 14317,
+      "prior": "0636d5fef8ab84aaeb641735515f5d2fe0bbff8aab8d33c582a31f6eef5c9f01",
+      "R1_prior": "0636d5fef8ab84aaeb641735515f5d2fe0bbff8aab8d33c582a31f6eef5c9f01"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 84,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "seed": 14317,
+      "prior": "603213e24ed8bd51dfff7c9870c1b678f75e4c8824dcb4905396936ffd3dd2b9"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 88,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "seed": 28109,
+      "prior": "ec717a6ce4ad18ed2e0f1caf57cd26a7f23707b1a1a5486e1bf84d08111b9a8b",
+      "R1_prior": "ec717a6ce4ad18ed2e0f1caf57cd26a7f23707b1a1a5486e1bf84d08111b9a8b"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 88,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "seed": 28109,
+      "prior": "ec717a6ce4ad18ed2e0f1caf57cd26a7f23707b1a1a5486e1bf84d08111b9a8b",
+      "R1_prior": "ec717a6ce4ad18ed2e0f1caf57cd26a7f23707b1a1a5486e1bf84d08111b9a8b"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 88,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "seed": 28109,
+      "prior": "ec717a6ce4ad18ed2e0f1caf57cd26a7f23707b1a1a5486e1bf84d08111b9a8b"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 92,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "seed": 46703,
+      "prior": "2d22d9961bb700bd1be849d7565f91f16e8a01209992e5b04f16cdb27247c590",
+      "R1_prior": "2d22d9961bb700bd1be849d7565f91f16e8a01209992e5b04f16cdb27247c590"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 92,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "seed": 46703,
+      "prior": "2d22d9961bb700bd1be849d7565f91f16e8a01209992e5b04f16cdb27247c590",
+      "R1_prior": "2d22d9961bb700bd1be849d7565f91f16e8a01209992e5b04f16cdb27247c590"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 92,
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "seed": 46703,
+      "prior": "2d22d9961bb700bd1be849d7565f91f16e8a01209992e5b04f16cdb27247c590"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 96,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "seed": 14317,
+      "prior": "dbc0c599bf56a22fa39b96b0942d5de310789033a879d6ccd3cff20230a06c21",
+      "R1_prior": "dbc0c599bf56a22fa39b96b0942d5de310789033a879d6ccd3cff20230a06c21"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 96,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "seed": 14317,
+      "prior": "dbc0c599bf56a22fa39b96b0942d5de310789033a879d6ccd3cff20230a06c21",
+      "R1_prior": "dbc0c599bf56a22fa39b96b0942d5de310789033a879d6ccd3cff20230a06c21"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 96,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "seed": 14317,
+      "prior": "e5609d5b7f9e2047e249d84f49b9ac416fb9909b93d73901ee3ff1eecea13ffc"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 100,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "seed": 28109,
+      "prior": "faa4cc6b2e0913d48bb45c6ac2fb8183998c23db3f49af934502a8948255955f",
+      "R1_prior": "faa4cc6b2e0913d48bb45c6ac2fb8183998c23db3f49af934502a8948255955f"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 100,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "seed": 28109,
+      "prior": "faa4cc6b2e0913d48bb45c6ac2fb8183998c23db3f49af934502a8948255955f",
+      "R1_prior": "faa4cc6b2e0913d48bb45c6ac2fb8183998c23db3f49af934502a8948255955f"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 100,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "seed": 28109,
+      "prior": "82f291781a96a8860481266089d506c5fc4ff8560c06d1ab476c989971c59746"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 104,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "seed": 46703,
+      "prior": "ba236dea0e0d4a1de74929a3cfc4ff04555e2535ecef3a7f824dc3968aa99cc3",
+      "R1_prior": "ba236dea0e0d4a1de74929a3cfc4ff04555e2535ecef3a7f824dc3968aa99cc3"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 104,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "seed": 46703,
+      "prior": "ba236dea0e0d4a1de74929a3cfc4ff04555e2535ecef3a7f824dc3968aa99cc3",
+      "R1_prior": "ba236dea0e0d4a1de74929a3cfc4ff04555e2535ecef3a7f824dc3968aa99cc3"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 104,
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "seed": 46703,
+      "prior": "1eec99f0489cc7f71c312f6019e9dd609446eb5a6f7a825f90dc9a075caabbe0"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 108,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "seed": 14317,
+      "prior": "9ed8a467f382dac8191d4017566d210cd07bf96328ed0811ddfba93365b72b76",
+      "R1_prior": "9ed8a467f382dac8191d4017566d210cd07bf96328ed0811ddfba93365b72b76"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 108,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "seed": 14317,
+      "prior": "9ed8a467f382dac8191d4017566d210cd07bf96328ed0811ddfba93365b72b76",
+      "R1_prior": "9ed8a467f382dac8191d4017566d210cd07bf96328ed0811ddfba93365b72b76"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 108,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "seed": 14317,
+      "prior": "0846a3047ca471bf72a180c3fbe2661d8db1bd9fb3c1481b183ac2981f9d184b"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 112,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "seed": 28109,
+      "prior": "b35d15fdab97bbaa21e4fb9c2fa0fe646c3aeb4a85c96c7ef0ef54057951d2d1",
+      "R1_prior": "b35d15fdab97bbaa21e4fb9c2fa0fe646c3aeb4a85c96c7ef0ef54057951d2d1"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 112,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "seed": 28109,
+      "prior": "b35d15fdab97bbaa21e4fb9c2fa0fe646c3aeb4a85c96c7ef0ef54057951d2d1",
+      "R1_prior": "b35d15fdab97bbaa21e4fb9c2fa0fe646c3aeb4a85c96c7ef0ef54057951d2d1"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 112,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "seed": 28109,
+      "prior": "b35d15fdab97bbaa21e4fb9c2fa0fe646c3aeb4a85c96c7ef0ef54057951d2d1"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 116,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "seed": 46703,
+      "prior": "0d69c5cd2c9b4ad2bc79f9e1d41bc623aa3bb16298e9fe9da8d058fc12977564",
+      "R1_prior": "0d69c5cd2c9b4ad2bc79f9e1d41bc623aa3bb16298e9fe9da8d058fc12977564"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 116,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "seed": 46703,
+      "prior": "0d69c5cd2c9b4ad2bc79f9e1d41bc623aa3bb16298e9fe9da8d058fc12977564",
+      "R1_prior": "0d69c5cd2c9b4ad2bc79f9e1d41bc623aa3bb16298e9fe9da8d058fc12977564"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 116,
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "seed": 46703,
+      "prior": "e4f5967c7b8cdcff0afd897d70024a61453dca2fcb2641890d0dfa6abd8f6c53"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 120,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "seed": 14317,
+      "prior": "66174498c72298077159a63acb875d4bf9c166f8f6012399e40cc255270af7de",
+      "R1_prior": "66174498c72298077159a63acb875d4bf9c166f8f6012399e40cc255270af7de"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 120,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "seed": 14317,
+      "prior": "66174498c72298077159a63acb875d4bf9c166f8f6012399e40cc255270af7de",
+      "R1_prior": "66174498c72298077159a63acb875d4bf9c166f8f6012399e40cc255270af7de"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 120,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "seed": 14317,
+      "prior": "66174498c72298077159a63acb875d4bf9c166f8f6012399e40cc255270af7de"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 124,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "seed": 28109,
+      "prior": "e07501b7721ef6457a865945961492f76f93cc57045c9d2e395e986cc0da2c54",
+      "R1_prior": "e07501b7721ef6457a865945961492f76f93cc57045c9d2e395e986cc0da2c54"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 124,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "seed": 28109,
+      "prior": "e07501b7721ef6457a865945961492f76f93cc57045c9d2e395e986cc0da2c54",
+      "R1_prior": "e07501b7721ef6457a865945961492f76f93cc57045c9d2e395e986cc0da2c54"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 124,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "seed": 28109,
+      "prior": "47dca5525bc496f6b50282a7a676e0ac388f8b220e5c3e99c54fe4567988f510"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 128,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "seed": 46703,
+      "prior": "70fae6a548e2972f8778da8bbbb421e07df82c2911eac79af7738732970055ca",
+      "R1_prior": "70fae6a548e2972f8778da8bbbb421e07df82c2911eac79af7738732970055ca"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 128,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "seed": 46703,
+      "prior": "70fae6a548e2972f8778da8bbbb421e07df82c2911eac79af7738732970055ca",
+      "R1_prior": "70fae6a548e2972f8778da8bbbb421e07df82c2911eac79af7738732970055ca"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 128,
+      "pocket": "8b7a285906b2cdd03ca17e5a17ae90919fd0ed6e810dac5588c8f2551430d685",
+      "seed": 46703,
+      "prior": "a0d73974f095b1fcce6ea17016908dd8b5c3fdaa819ee03d5cab67ea1a50faa6"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 132,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "seed": 14317,
+      "prior": "03f67453cd5e9ea2c52ef73fc50500e400ab410abc78d18b9026baee4b97a434",
+      "R1_prior": "03f67453cd5e9ea2c52ef73fc50500e400ab410abc78d18b9026baee4b97a434"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 132,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "seed": 14317,
+      "prior": "03f67453cd5e9ea2c52ef73fc50500e400ab410abc78d18b9026baee4b97a434",
+      "R1_prior": "03f67453cd5e9ea2c52ef73fc50500e400ab410abc78d18b9026baee4b97a434"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 132,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "seed": 14317,
+      "prior": "f81f75cf0b2f31a7dec0d531c01ad9e85074f7e53feceb194ffa810a578d2dc4"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 136,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "seed": 28109,
+      "prior": "6e96615c842b4c092de855ca87da4b1853fb6eeccc321e7bec6f5dc8c0340d9c",
+      "R1_prior": "6e96615c842b4c092de855ca87da4b1853fb6eeccc321e7bec6f5dc8c0340d9c"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 136,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "seed": 28109,
+      "prior": "6e96615c842b4c092de855ca87da4b1853fb6eeccc321e7bec6f5dc8c0340d9c",
+      "R1_prior": "6e96615c842b4c092de855ca87da4b1853fb6eeccc321e7bec6f5dc8c0340d9c"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 136,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "seed": 28109,
+      "prior": "6e96615c842b4c092de855ca87da4b1853fb6eeccc321e7bec6f5dc8c0340d9c"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 140,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "seed": 46703,
+      "prior": "1d42994b956c9c04c9a52cc43ecab31890cdcc26d91d7333abcc94019331c2f6",
+      "R1_prior": "1d42994b956c9c04c9a52cc43ecab31890cdcc26d91d7333abcc94019331c2f6"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 140,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "seed": 46703,
+      "prior": "1d42994b956c9c04c9a52cc43ecab31890cdcc26d91d7333abcc94019331c2f6",
+      "R1_prior": "1d42994b956c9c04c9a52cc43ecab31890cdcc26d91d7333abcc94019331c2f6"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 140,
+      "pocket": "712c5124571081d280617b3965f66aeb0e438d43ce55e34f6f7bf38e76f846ad",
+      "seed": 46703,
+      "prior": "448d64e875cfd418d4ba5cabd1892ac86ac87370351390004fde697c711cb772"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 144,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "seed": 14317,
+      "prior": "76f124026ab6f5693f5d6b46d95e9c2710a564c74bf088f6c794aee4512cbdbb",
+      "R1_prior": "76f124026ab6f5693f5d6b46d95e9c2710a564c74bf088f6c794aee4512cbdbb"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 144,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "seed": 14317,
+      "prior": "76f124026ab6f5693f5d6b46d95e9c2710a564c74bf088f6c794aee4512cbdbb",
+      "R1_prior": "76f124026ab6f5693f5d6b46d95e9c2710a564c74bf088f6c794aee4512cbdbb"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 144,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "seed": 14317,
+      "prior": "599cf28519233531902f5a00ffffe1c75f9c6ecbf46d0670eb3e6dae2634c4b9"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 148,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "seed": 28109,
+      "prior": "8ac08bc7af5ac10b18a449482521ee8f0d83410337698728d4c0a2d915a66ff8",
+      "R1_prior": "8ac08bc7af5ac10b18a449482521ee8f0d83410337698728d4c0a2d915a66ff8"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 148,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "seed": 28109,
+      "prior": "8ac08bc7af5ac10b18a449482521ee8f0d83410337698728d4c0a2d915a66ff8",
+      "R1_prior": "8ac08bc7af5ac10b18a449482521ee8f0d83410337698728d4c0a2d915a66ff8"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 148,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "seed": 28109,
+      "prior": "da8e12e4601f3ce4814ebbaa5636ae337147975ee4ea50af515fece32c138bfe"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 152,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "seed": 46703,
+      "prior": "220d07a3e7a54db09bbb9bf8398825f595b598da376e5b414f4696544e5b5928",
+      "R1_prior": "220d07a3e7a54db09bbb9bf8398825f595b598da376e5b414f4696544e5b5928"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 152,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "seed": 46703,
+      "prior": "220d07a3e7a54db09bbb9bf8398825f595b598da376e5b414f4696544e5b5928",
+      "R1_prior": "220d07a3e7a54db09bbb9bf8398825f595b598da376e5b414f4696544e5b5928"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 152,
+      "pocket": "43482fafcda60af7198b58484cb369a7652bc14521895c0ea5f258cac451a88d",
+      "seed": 46703,
+      "prior": "7aaca7639a6374e66d5f55b50e42baa86ea683b5546bd191a9a502a4d5fd3bb7"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 156,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "seed": 14317,
+      "prior": "2728ed90dcce6d24842690e06cb022269330a75240be9a56147245a0eb7dff0b",
+      "R1_prior": "2728ed90dcce6d24842690e06cb022269330a75240be9a56147245a0eb7dff0b"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 156,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "seed": 14317,
+      "prior": "2728ed90dcce6d24842690e06cb022269330a75240be9a56147245a0eb7dff0b",
+      "R1_prior": "2728ed90dcce6d24842690e06cb022269330a75240be9a56147245a0eb7dff0b"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 156,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "seed": 14317,
+      "prior": "2728ed90dcce6d24842690e06cb022269330a75240be9a56147245a0eb7dff0b"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 160,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "seed": 28109,
+      "prior": "8a1e34c3c0f6cbbe56d8930204c8a4a5953d1e2fe577978a1d1eab2ef7c1f505",
+      "R1_prior": "8a1e34c3c0f6cbbe56d8930204c8a4a5953d1e2fe577978a1d1eab2ef7c1f505"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 160,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "seed": 28109,
+      "prior": "8a1e34c3c0f6cbbe56d8930204c8a4a5953d1e2fe577978a1d1eab2ef7c1f505",
+      "R1_prior": "8a1e34c3c0f6cbbe56d8930204c8a4a5953d1e2fe577978a1d1eab2ef7c1f505"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 160,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "seed": 28109,
+      "prior": "8a1e34c3c0f6cbbe56d8930204c8a4a5953d1e2fe577978a1d1eab2ef7c1f505"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 164,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "seed": 46703,
+      "prior": "bc58e3a8c2ed0cb34e156f3dded5aadc784ddb9e5d4b4a5cda890b243df84803",
+      "R1_prior": "bc58e3a8c2ed0cb34e156f3dded5aadc784ddb9e5d4b4a5cda890b243df84803"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 164,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "seed": 46703,
+      "prior": "bc58e3a8c2ed0cb34e156f3dded5aadc784ddb9e5d4b4a5cda890b243df84803",
+      "R1_prior": "bc58e3a8c2ed0cb34e156f3dded5aadc784ddb9e5d4b4a5cda890b243df84803"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 164,
+      "pocket": "56641f8b50cfe2d8dc5068bec7aa0ca9336633e65e5de121b44df17fc0197eb0",
+      "seed": 46703,
+      "prior": "bc58e3a8c2ed0cb34e156f3dded5aadc784ddb9e5d4b4a5cda890b243df84803"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 168,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "seed": 14317,
+      "prior": "5a3c581745e2e176c8e688a7f8caa084fe2cb4cbfa565f4c368c7008fd6c779d",
+      "R1_prior": "5a3c581745e2e176c8e688a7f8caa084fe2cb4cbfa565f4c368c7008fd6c779d"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 168,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "seed": 14317,
+      "prior": "5a3c581745e2e176c8e688a7f8caa084fe2cb4cbfa565f4c368c7008fd6c779d",
+      "R1_prior": "5a3c581745e2e176c8e688a7f8caa084fe2cb4cbfa565f4c368c7008fd6c779d"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 168,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "seed": 14317,
+      "prior": "6210d8e54e4fd28d75b4fc14f74367a927c770c5af84a932a1aabf183b5f3833"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 172,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "seed": 28109,
+      "prior": "79bf2c86d6f050f2698dda9a77f001310391214c6e7e3eb5631b64dc8994b38a",
+      "R1_prior": "79bf2c86d6f050f2698dda9a77f001310391214c6e7e3eb5631b64dc8994b38a"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 172,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "seed": 28109,
+      "prior": "79bf2c86d6f050f2698dda9a77f001310391214c6e7e3eb5631b64dc8994b38a",
+      "R1_prior": "79bf2c86d6f050f2698dda9a77f001310391214c6e7e3eb5631b64dc8994b38a"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 172,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "seed": 28109,
+      "prior": "c9344ec0182d1ec81a67d56f1c547d1c8a08cfc91783a81284bf2d689874fe1f"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 176,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "seed": 46703,
+      "prior": "12334dea1920cd7a2bc29914734a1addb8abafffc2b6ed13b33a7c2976cd7c83",
+      "R1_prior": "12334dea1920cd7a2bc29914734a1addb8abafffc2b6ed13b33a7c2976cd7c83"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 176,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "seed": 46703,
+      "prior": "12334dea1920cd7a2bc29914734a1addb8abafffc2b6ed13b33a7c2976cd7c83",
+      "R1_prior": "12334dea1920cd7a2bc29914734a1addb8abafffc2b6ed13b33a7c2976cd7c83"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 176,
+      "pocket": "aecc279c8c0b1170291abcccb806f0de732ec18afa55fb3e3fbc25f68e988784",
+      "seed": 46703,
+      "prior": "12334dea1920cd7a2bc29914734a1addb8abafffc2b6ed13b33a7c2976cd7c83"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 180,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "seed": 14317,
+      "prior": "67ae0ca989e7d6c181fe5e4e4db84754fb680d5e44cbf736bedc2fc86be802cc",
+      "R1_prior": "67ae0ca989e7d6c181fe5e4e4db84754fb680d5e44cbf736bedc2fc86be802cc"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 180,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "seed": 14317,
+      "prior": "67ae0ca989e7d6c181fe5e4e4db84754fb680d5e44cbf736bedc2fc86be802cc",
+      "R1_prior": "67ae0ca989e7d6c181fe5e4e4db84754fb680d5e44cbf736bedc2fc86be802cc"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 180,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "seed": 14317,
+      "prior": "d959c1289eaa1d2fcbd1e00eac2d519ec507b4b93bed0407b0a9562cd7d68669"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 184,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "seed": 28109,
+      "prior": "6ca2fe4d1a3182f28e2548897ec4e27e309ab0c15f5b939560b0548a4bc15a90",
+      "R1_prior": "6ca2fe4d1a3182f28e2548897ec4e27e309ab0c15f5b939560b0548a4bc15a90"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 184,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "seed": 28109,
+      "prior": "6ca2fe4d1a3182f28e2548897ec4e27e309ab0c15f5b939560b0548a4bc15a90",
+      "R1_prior": "6ca2fe4d1a3182f28e2548897ec4e27e309ab0c15f5b939560b0548a4bc15a90"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 184,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "seed": 28109,
+      "prior": "ff94736a536bfe4ca5c69ef339a3ab6d00e233d429a91dc0c4f72ff5cd304fc7"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 188,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "seed": 46703,
+      "prior": "a6180f7e69ffd048b575b31122f0db8341d4b0ba9f775a957bfaffdb01aed182",
+      "R1_prior": "a6180f7e69ffd048b575b31122f0db8341d4b0ba9f775a957bfaffdb01aed182"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 188,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "seed": 46703,
+      "prior": "a6180f7e69ffd048b575b31122f0db8341d4b0ba9f775a957bfaffdb01aed182",
+      "R1_prior": "a6180f7e69ffd048b575b31122f0db8341d4b0ba9f775a957bfaffdb01aed182"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 188,
+      "pocket": "c13d55ae5e97b870e3ea9ed0a23a7fd437e0a5005307ae32250674de71be0054",
+      "seed": 46703,
+      "prior": "a6180f7e69ffd048b575b31122f0db8341d4b0ba9f775a957bfaffdb01aed182"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 192,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "seed": 14317,
+      "prior": "94b5478b837745c0975cc890b6666661cacd6e2547fcd1bc38d00ab4728e47a7",
+      "R1_prior": "94b5478b837745c0975cc890b6666661cacd6e2547fcd1bc38d00ab4728e47a7"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 192,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "seed": 14317,
+      "prior": "94b5478b837745c0975cc890b6666661cacd6e2547fcd1bc38d00ab4728e47a7",
+      "R1_prior": "94b5478b837745c0975cc890b6666661cacd6e2547fcd1bc38d00ab4728e47a7"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 192,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "seed": 14317,
+      "prior": "800b211a7310b930679afef77b28e179d084525efa4d219fa3e763decc337d04"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 196,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "seed": 28109,
+      "prior": "51bd57aae31fa4afbc46fd150d3deaf68cf66c02d66488428641897c26a68b62",
+      "R1_prior": "51bd57aae31fa4afbc46fd150d3deaf68cf66c02d66488428641897c26a68b62"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 196,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "seed": 28109,
+      "prior": "51bd57aae31fa4afbc46fd150d3deaf68cf66c02d66488428641897c26a68b62",
+      "R1_prior": "51bd57aae31fa4afbc46fd150d3deaf68cf66c02d66488428641897c26a68b62"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 196,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "seed": 28109,
+      "prior": "51bd57aae31fa4afbc46fd150d3deaf68cf66c02d66488428641897c26a68b62"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 200,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "seed": 46703,
+      "prior": "1544105638ac5184c8c5694495509d99d8887b1fe15a4ce3f94a9c1ac375ff1d",
+      "R1_prior": "1544105638ac5184c8c5694495509d99d8887b1fe15a4ce3f94a9c1ac375ff1d"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 200,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "seed": 46703,
+      "prior": "1544105638ac5184c8c5694495509d99d8887b1fe15a4ce3f94a9c1ac375ff1d",
+      "R1_prior": "1544105638ac5184c8c5694495509d99d8887b1fe15a4ce3f94a9c1ac375ff1d"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 200,
+      "pocket": "f344911af0c88180c956ca71b55074407872fca78ef76e401a8eb0b193f9f2c1",
+      "seed": 46703,
+      "prior": "9872f0a2358570df1289bc509c31f1f9173a71f1031d6b0943648b31129ae66f"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 204,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "seed": 14317,
+      "prior": "e7bf7791c7f8af00c869466a3730fec0f06eac0a579589a9e0609c1747fa9728",
+      "R1_prior": "e7bf7791c7f8af00c869466a3730fec0f06eac0a579589a9e0609c1747fa9728"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 204,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "seed": 14317,
+      "prior": "e7bf7791c7f8af00c869466a3730fec0f06eac0a579589a9e0609c1747fa9728",
+      "R1_prior": "e7bf7791c7f8af00c869466a3730fec0f06eac0a579589a9e0609c1747fa9728"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 204,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "seed": 14317,
+      "prior": "6f5529e81a7991ed49e4898662cbcb99b38672beec8d3125c973777ae1fe4d83"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 208,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "seed": 28109,
+      "prior": "080225fba25d59bb1e8fb9443ba9d7282647e82dca460398e820d3c911f9c80c",
+      "R1_prior": "080225fba25d59bb1e8fb9443ba9d7282647e82dca460398e820d3c911f9c80c"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 208,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "seed": 28109,
+      "prior": "080225fba25d59bb1e8fb9443ba9d7282647e82dca460398e820d3c911f9c80c",
+      "R1_prior": "080225fba25d59bb1e8fb9443ba9d7282647e82dca460398e820d3c911f9c80c"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 208,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "seed": 28109,
+      "prior": "10c2e388ef30dcf816f2f1e1ee774921bdb95d103b1911b61cb25c11007dd6f4"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 212,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "seed": 46703,
+      "prior": "2eff228d4588ba57b0fad02bf9f7c018ef6d4a99a48eeb0548c1039f5595af81",
+      "R1_prior": "2eff228d4588ba57b0fad02bf9f7c018ef6d4a99a48eeb0548c1039f5595af81"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 212,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "seed": 46703,
+      "prior": "2eff228d4588ba57b0fad02bf9f7c018ef6d4a99a48eeb0548c1039f5595af81",
+      "R1_prior": "2eff228d4588ba57b0fad02bf9f7c018ef6d4a99a48eeb0548c1039f5595af81"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 212,
+      "pocket": "ff83b669117c25fcfafffb3b3f487bbf6ee027693ca4c905b6959ebe26e41894",
+      "seed": 46703,
+      "prior": "900fef7ce6af7869f4bfcb2d47a140f6cbe8556e1ac214d5e032c68650ace7cc"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 216,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "seed": 14317,
+      "prior": "599bcd9d8201438f1da80deb34510880b73f60849d71b89681f4e8265af96367",
+      "R1_prior": "599bcd9d8201438f1da80deb34510880b73f60849d71b89681f4e8265af96367"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 216,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "seed": 14317,
+      "prior": "599bcd9d8201438f1da80deb34510880b73f60849d71b89681f4e8265af96367",
+      "R1_prior": "599bcd9d8201438f1da80deb34510880b73f60849d71b89681f4e8265af96367"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 216,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "seed": 14317,
+      "prior": "599bcd9d8201438f1da80deb34510880b73f60849d71b89681f4e8265af96367"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 220,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "seed": 28109,
+      "prior": "ba02052b03b44898332e4918cd4483f01926d9235a34d64ec1985f4b27daba96",
+      "R1_prior": "ba02052b03b44898332e4918cd4483f01926d9235a34d64ec1985f4b27daba96"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 220,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "seed": 28109,
+      "prior": "ba02052b03b44898332e4918cd4483f01926d9235a34d64ec1985f4b27daba96",
+      "R1_prior": "ba02052b03b44898332e4918cd4483f01926d9235a34d64ec1985f4b27daba96"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 220,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "seed": 28109,
+      "prior": "a0f9a9d34aba837a8c4927eaa8292652875ceba946a28cbaa2e8115ad7309475"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 224,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "seed": 46703,
+      "prior": "13f3e108b56c58194c4927f5cce99e81f377bbad502c43333f149abb341a70b9",
+      "R1_prior": "13f3e108b56c58194c4927f5cce99e81f377bbad502c43333f149abb341a70b9"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 224,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "seed": 46703,
+      "prior": "13f3e108b56c58194c4927f5cce99e81f377bbad502c43333f149abb341a70b9",
+      "R1_prior": "13f3e108b56c58194c4927f5cce99e81f377bbad502c43333f149abb341a70b9"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 224,
+      "pocket": "9e6a0b6df019b3a57ff57b7b6ca933e13d06b29296b4995f0180e829ccfe0709",
+      "seed": 46703,
+      "prior": "06a17f643591332265d3a80885c665e09799ae4d93fe6a7687e757934852c700"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 228,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "seed": 14317,
+      "prior": "9b1f364cbc7120ad20a9e01b66bb29299319e4044449165d8df6a550d328531f",
+      "R1_prior": "9b1f364cbc7120ad20a9e01b66bb29299319e4044449165d8df6a550d328531f"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 228,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "seed": 14317,
+      "prior": "9b1f364cbc7120ad20a9e01b66bb29299319e4044449165d8df6a550d328531f",
+      "R1_prior": "9b1f364cbc7120ad20a9e01b66bb29299319e4044449165d8df6a550d328531f"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 228,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "seed": 14317,
+      "prior": "a24864905c451729ebe7a652b9ba89ca53c582d15416e255bab8c123feb3e474"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 232,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "seed": 28109,
+      "prior": "8fc6780d51fba0217c7aa463e46c64727adeffe31b1c9ff7907cf88a70542e2f",
+      "R1_prior": "8fc6780d51fba0217c7aa463e46c64727adeffe31b1c9ff7907cf88a70542e2f"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 232,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "seed": 28109,
+      "prior": "8fc6780d51fba0217c7aa463e46c64727adeffe31b1c9ff7907cf88a70542e2f",
+      "R1_prior": "8fc6780d51fba0217c7aa463e46c64727adeffe31b1c9ff7907cf88a70542e2f"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 232,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "seed": 28109,
+      "prior": "eb9f4c3c4b587e73dbe9ca0a97e87f1c5cdc0762f08d3a9168fa9b6761669849"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 236,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "seed": 46703,
+      "prior": "0f7e602179caa52cdf8a423ca191ba4b431520aaceaa1f5dee6007aeb5339c93",
+      "R1_prior": "0f7e602179caa52cdf8a423ca191ba4b431520aaceaa1f5dee6007aeb5339c93"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 236,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "seed": 46703,
+      "prior": "0f7e602179caa52cdf8a423ca191ba4b431520aaceaa1f5dee6007aeb5339c93",
+      "R1_prior": "0f7e602179caa52cdf8a423ca191ba4b431520aaceaa1f5dee6007aeb5339c93"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 236,
+      "pocket": "3ee94270f0ae488282ae3e8b7eab47b0166cb8ed0954a3178541d32336bd8a1d",
+      "seed": 46703,
+      "prior": "e26f7c31bc586bb1c198e91965ae68b8dc46c400b5afa5b8dfab60b5395f050a"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 240,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "seed": 14317,
+      "prior": "da5300ddc914dbfbb6f48540df4ed2f23ef5d57901177940d5311462bcb92849",
+      "R1_prior": "da5300ddc914dbfbb6f48540df4ed2f23ef5d57901177940d5311462bcb92849"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 240,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "seed": 14317,
+      "prior": "da5300ddc914dbfbb6f48540df4ed2f23ef5d57901177940d5311462bcb92849",
+      "R1_prior": "da5300ddc914dbfbb6f48540df4ed2f23ef5d57901177940d5311462bcb92849"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 240,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "seed": 14317,
+      "prior": "87c8f2a7031e6a6f34ca0a1a12ebff87f1e7843904d222297b18a7c4382d9855"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 244,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "seed": 28109,
+      "prior": "ef2c052f425e2a54d0de039b19680a7ef517ffd764638cc64fd2536bc20e94da",
+      "R1_prior": "ef2c052f425e2a54d0de039b19680a7ef517ffd764638cc64fd2536bc20e94da"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 244,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "seed": 28109,
+      "prior": "ef2c052f425e2a54d0de039b19680a7ef517ffd764638cc64fd2536bc20e94da",
+      "R1_prior": "ef2c052f425e2a54d0de039b19680a7ef517ffd764638cc64fd2536bc20e94da"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 244,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "seed": 28109,
+      "prior": "5fd0790e80bbc0de3ca2b2c27aa0e308b7de1e6eb7cdb77dd8bfd6f8f46d2820"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 248,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "seed": 46703,
+      "prior": "ac7af0114d299f2de851a47b70fa348b2134f07ae73fe40f1be8bdd128aded50",
+      "R1_prior": "ac7af0114d299f2de851a47b70fa348b2134f07ae73fe40f1be8bdd128aded50"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 248,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "seed": 46703,
+      "prior": "ac7af0114d299f2de851a47b70fa348b2134f07ae73fe40f1be8bdd128aded50",
+      "R1_prior": "ac7af0114d299f2de851a47b70fa348b2134f07ae73fe40f1be8bdd128aded50"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 248,
+      "pocket": "d33149479d55052f0a97304055b169d64746b135f290436592bfc0158eee01f8",
+      "seed": 46703,
+      "prior": "ac7af0114d299f2de851a47b70fa348b2134f07ae73fe40f1be8bdd128aded50"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 252,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "seed": 14317,
+      "prior": "30da1b558b03d3aa9e58c92894b02effc9fb76cf8482956a066634c9a6f86279",
+      "R1_prior": "30da1b558b03d3aa9e58c92894b02effc9fb76cf8482956a066634c9a6f86279"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 252,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "seed": 14317,
+      "prior": "30da1b558b03d3aa9e58c92894b02effc9fb76cf8482956a066634c9a6f86279",
+      "R1_prior": "30da1b558b03d3aa9e58c92894b02effc9fb76cf8482956a066634c9a6f86279"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 252,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "seed": 14317,
+      "prior": "40a1b2ce2a70c06dd9ffdb25ca117d0e9db6aae10b978b7d8eecd485b45286c8"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 256,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "seed": 28109,
+      "prior": "4f4ca243b480b2938fc3a228afa91c4a0702aea5230b65e3dc9e8767a6cf58de",
+      "R1_prior": "4f4ca243b480b2938fc3a228afa91c4a0702aea5230b65e3dc9e8767a6cf58de"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 256,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "seed": 28109,
+      "prior": "4f4ca243b480b2938fc3a228afa91c4a0702aea5230b65e3dc9e8767a6cf58de",
+      "R1_prior": "4f4ca243b480b2938fc3a228afa91c4a0702aea5230b65e3dc9e8767a6cf58de"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 256,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "seed": 28109,
+      "prior": "5bd13b47627b8b3ad62a7ffe9706a083c08110c6797f15a4adc66751c6a9583a"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 260,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "seed": 46703,
+      "prior": "365eb7dff79e44dcd99a813155aa0d21846e488f9c924d3f5e33f30c942dc28f",
+      "R1_prior": "365eb7dff79e44dcd99a813155aa0d21846e488f9c924d3f5e33f30c942dc28f"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 260,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "seed": 46703,
+      "prior": "365eb7dff79e44dcd99a813155aa0d21846e488f9c924d3f5e33f30c942dc28f",
+      "R1_prior": "365eb7dff79e44dcd99a813155aa0d21846e488f9c924d3f5e33f30c942dc28f"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 260,
+      "pocket": "3c0276f4bbbb96bbeb49f749c6cc79feb334a1c4c2292109a993f4317119e274",
+      "seed": 46703,
+      "prior": "65e9986cffaac74b4873020e39640eaf68ff4fee6982a31e1b07ad3bee29d8bc"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 264,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "seed": 14317,
+      "prior": "c568fd9e63344131e66bc558e25232f2c40f958cd8810ebc1713e19917e42432",
+      "R1_prior": "c568fd9e63344131e66bc558e25232f2c40f958cd8810ebc1713e19917e42432"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 264,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "seed": 14317,
+      "prior": "c568fd9e63344131e66bc558e25232f2c40f958cd8810ebc1713e19917e42432",
+      "R1_prior": "c568fd9e63344131e66bc558e25232f2c40f958cd8810ebc1713e19917e42432"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 264,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "seed": 14317,
+      "prior": "29f20a789fd0730eae9b1cac266ca2921ff198e0732226a788b6b744e4e3ed52"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 268,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "seed": 28109,
+      "prior": "07bedee2ad665ae1bebf11f6ef072e97689aba7dab95ed95cf3c2d3a700c96c4",
+      "R1_prior": "07bedee2ad665ae1bebf11f6ef072e97689aba7dab95ed95cf3c2d3a700c96c4"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 268,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "seed": 28109,
+      "prior": "07bedee2ad665ae1bebf11f6ef072e97689aba7dab95ed95cf3c2d3a700c96c4",
+      "R1_prior": "07bedee2ad665ae1bebf11f6ef072e97689aba7dab95ed95cf3c2d3a700c96c4"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 268,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "seed": 28109,
+      "prior": "d049193f6400a5c39cf3671184c977bda497fec1b08ef67ccd99af72d508a23a"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 272,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "seed": 46703,
+      "prior": "0ce07575bf9cb5029c37a9b473774972e7022252709f8dc36fd55aceaadae792",
+      "R1_prior": "0ce07575bf9cb5029c37a9b473774972e7022252709f8dc36fd55aceaadae792"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 272,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "seed": 46703,
+      "prior": "0ce07575bf9cb5029c37a9b473774972e7022252709f8dc36fd55aceaadae792",
+      "R1_prior": "0ce07575bf9cb5029c37a9b473774972e7022252709f8dc36fd55aceaadae792"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 272,
+      "pocket": "f41b616a948f76b02e628c3a6abc84bf65d7597baced9febdaef249bb1a8d2e5",
+      "seed": 46703,
+      "prior": "0e6b71a2daf94c0997f006d12aa6b97f2fc665e59199e97d3c955768779c5a1f"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 276,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "seed": 14317,
+      "prior": "ef39eb830f8b6442d2ca0f5dba846026ada12d66512a48c100aba2ab879021f3",
+      "R1_prior": "ef39eb830f8b6442d2ca0f5dba846026ada12d66512a48c100aba2ab879021f3"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 276,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "seed": 14317,
+      "prior": "ef39eb830f8b6442d2ca0f5dba846026ada12d66512a48c100aba2ab879021f3",
+      "R1_prior": "ef39eb830f8b6442d2ca0f5dba846026ada12d66512a48c100aba2ab879021f3"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 276,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "seed": 14317,
+      "prior": "61bda02ed9b972b0074760cd698458a36404a5c5dafd991264399d9cc105d3de"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 280,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "seed": 28109,
+      "prior": "2f84b455d399e0e159b1918fb9ff3e4456fc742cc1fd7203697f4b0368854a17",
+      "R1_prior": "2f84b455d399e0e159b1918fb9ff3e4456fc742cc1fd7203697f4b0368854a17"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 280,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "seed": 28109,
+      "prior": "2f84b455d399e0e159b1918fb9ff3e4456fc742cc1fd7203697f4b0368854a17",
+      "R1_prior": "2f84b455d399e0e159b1918fb9ff3e4456fc742cc1fd7203697f4b0368854a17"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 280,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "seed": 28109,
+      "prior": "0d3378d68632b14b9349d5ef6906f295de412f64e257a57d40e89f6c0650b0dd"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 284,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "seed": 46703,
+      "prior": "c7581eadca391e3b6f1e2ec5532fea937b7575094fe0c4156e3e59cd944dd57c",
+      "R1_prior": "c7581eadca391e3b6f1e2ec5532fea937b7575094fe0c4156e3e59cd944dd57c"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 284,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "seed": 46703,
+      "prior": "c7581eadca391e3b6f1e2ec5532fea937b7575094fe0c4156e3e59cd944dd57c",
+      "R1_prior": "c7581eadca391e3b6f1e2ec5532fea937b7575094fe0c4156e3e59cd944dd57c"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 284,
+      "pocket": "df987318130e70667d6ce9d27003849162c7f53fce462f46667aeeeaa15e943b",
+      "seed": 46703,
+      "prior": "29134360a7a9f488e72c388cab31080018db446ce0fcd15ed579712cab7add08"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 288,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "seed": 14317,
+      "prior": "1b44ed0d9bd1a12f6ad751c94cfa684f05adb11328c31204f12001f8b95984d5",
+      "R1_prior": "1b44ed0d9bd1a12f6ad751c94cfa684f05adb11328c31204f12001f8b95984d5"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 288,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "seed": 14317,
+      "prior": "1b44ed0d9bd1a12f6ad751c94cfa684f05adb11328c31204f12001f8b95984d5",
+      "R1_prior": "1b44ed0d9bd1a12f6ad751c94cfa684f05adb11328c31204f12001f8b95984d5"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 288,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "seed": 14317,
+      "prior": "6d915c79c79c843040a5962fb8f56550b1b3b9443dc4df3dc6dd2502930386bf"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 292,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "seed": 28109,
+      "prior": "4c8f12546c1f9e0e91226fc1af3603d793b8a02b69ac6c579eca678b87f84507",
+      "R1_prior": "4c8f12546c1f9e0e91226fc1af3603d793b8a02b69ac6c579eca678b87f84507"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 292,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "seed": 28109,
+      "prior": "4c8f12546c1f9e0e91226fc1af3603d793b8a02b69ac6c579eca678b87f84507",
+      "R1_prior": "4c8f12546c1f9e0e91226fc1af3603d793b8a02b69ac6c579eca678b87f84507"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 292,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "seed": 28109,
+      "prior": "8e7a468d8b7ea4fad88e2bbf57256b53ace651fd6ff4809cec23a080c96379fa"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 296,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "seed": 46703,
+      "prior": "e38778dae99206e09b2061d10748dc33ddc73c433f845c1284b5ebdc243dea33",
+      "R1_prior": "e38778dae99206e09b2061d10748dc33ddc73c433f845c1284b5ebdc243dea33"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 296,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "seed": 46703,
+      "prior": "e38778dae99206e09b2061d10748dc33ddc73c433f845c1284b5ebdc243dea33",
+      "R1_prior": "e38778dae99206e09b2061d10748dc33ddc73c433f845c1284b5ebdc243dea33"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 296,
+      "pocket": "2c904c455c34bb962d706b11c1a0d2efd74959f720f3188d2a83d2611ef5297f",
+      "seed": 46703,
+      "prior": "dac6c766cc9d40a8f9bf268cd8923de70e175117421488eed3a6622fc5f6fcb1"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 300,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "seed": 14317,
+      "prior": "7bd4e157f25e8d24135c413dcc2b92bcb3273396a191ce5e5b4af5eb3b010556",
+      "R1_prior": "7bd4e157f25e8d24135c413dcc2b92bcb3273396a191ce5e5b4af5eb3b010556"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 300,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "seed": 14317,
+      "prior": "7bd4e157f25e8d24135c413dcc2b92bcb3273396a191ce5e5b4af5eb3b010556",
+      "R1_prior": "7bd4e157f25e8d24135c413dcc2b92bcb3273396a191ce5e5b4af5eb3b010556"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 300,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "seed": 14317,
+      "prior": "cbf53fe0fecdd31a91113c7ad1912945decc0f83eb3a9e82c9d95e93da7c853f"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 304,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "seed": 28109,
+      "prior": "3bc72d0db640bcf4bf49aee5d322d7140dcfefe02fe08bff4ae0b677f9147591",
+      "R1_prior": "3bc72d0db640bcf4bf49aee5d322d7140dcfefe02fe08bff4ae0b677f9147591"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 304,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "seed": 28109,
+      "prior": "3bc72d0db640bcf4bf49aee5d322d7140dcfefe02fe08bff4ae0b677f9147591",
+      "R1_prior": "3bc72d0db640bcf4bf49aee5d322d7140dcfefe02fe08bff4ae0b677f9147591"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 304,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "seed": 28109,
+      "prior": "3bc72d0db640bcf4bf49aee5d322d7140dcfefe02fe08bff4ae0b677f9147591"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 308,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "seed": 46703,
+      "prior": "e7b31711533a6605ceb7eac5422af6610abd49bfa641d1618bfdfd4f56e83079",
+      "R1_prior": "e7b31711533a6605ceb7eac5422af6610abd49bfa641d1618bfdfd4f56e83079"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 308,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "seed": 46703,
+      "prior": "e7b31711533a6605ceb7eac5422af6610abd49bfa641d1618bfdfd4f56e83079",
+      "R1_prior": "e7b31711533a6605ceb7eac5422af6610abd49bfa641d1618bfdfd4f56e83079"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 308,
+      "pocket": "13c43f1b7249e855d164a331ced1d71017c3b82ac13791c71b5a178bd9215b1d",
+      "seed": 46703,
+      "prior": "48eb3f299a69157043c79c68c538e3139dde2f1d40a9ee2b20477a9577c35b0e"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 312,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "seed": 14317,
+      "prior": "6b3019889ec0e3ce36006652e8d5cee4827143d4fe922267bff25fb581ab0e72",
+      "R1_prior": "6b3019889ec0e3ce36006652e8d5cee4827143d4fe922267bff25fb581ab0e72"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 312,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "seed": 14317,
+      "prior": "6b3019889ec0e3ce36006652e8d5cee4827143d4fe922267bff25fb581ab0e72",
+      "R1_prior": "6b3019889ec0e3ce36006652e8d5cee4827143d4fe922267bff25fb581ab0e72"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 312,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "seed": 14317,
+      "prior": "c0ac14a2d9d5144007c2b9c7d8d04bf528fc63e01b50534d65f18da01cfcf5a2"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 316,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "seed": 28109,
+      "prior": "1f0a47b058bd620911ecf3f1f285b5847dd68b50644869a4554cf59576560394",
+      "R1_prior": "1f0a47b058bd620911ecf3f1f285b5847dd68b50644869a4554cf59576560394"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 316,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "seed": 28109,
+      "prior": "1f0a47b058bd620911ecf3f1f285b5847dd68b50644869a4554cf59576560394",
+      "R1_prior": "1f0a47b058bd620911ecf3f1f285b5847dd68b50644869a4554cf59576560394"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 316,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "seed": 28109,
+      "prior": "1b9a5c8928a1dc7ed7bc4ea36a09e132dc6c5b8b2fa0bb877fb8c02c50326155"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 320,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "seed": 46703,
+      "prior": "2571e6d844dee53e69a92a17ab1ee6b082d52ec81c2676cbc3765a4b56449dce",
+      "R1_prior": "2571e6d844dee53e69a92a17ab1ee6b082d52ec81c2676cbc3765a4b56449dce"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 320,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "seed": 46703,
+      "prior": "2571e6d844dee53e69a92a17ab1ee6b082d52ec81c2676cbc3765a4b56449dce",
+      "R1_prior": "2571e6d844dee53e69a92a17ab1ee6b082d52ec81c2676cbc3765a4b56449dce"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 320,
+      "pocket": "67a83811eaf9483c4e9bc002c7ba6855f9e3c9b0d8e6ba0ee835636662a9e863",
+      "seed": 46703,
+      "prior": "09042859547a48a65aebca7c4d25cb4242cf9f9d64e03f3e0deaa7e33ca97a3b"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 324,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "seed": 14317,
+      "prior": "4e0d3f92279affac8191d27c4438dd3b139e0375ea18c903caafa696d957b4dd",
+      "R1_prior": "4e0d3f92279affac8191d27c4438dd3b139e0375ea18c903caafa696d957b4dd"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 324,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "seed": 14317,
+      "prior": "4e0d3f92279affac8191d27c4438dd3b139e0375ea18c903caafa696d957b4dd",
+      "R1_prior": "4e0d3f92279affac8191d27c4438dd3b139e0375ea18c903caafa696d957b4dd"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 324,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "seed": 14317,
+      "prior": "037ff8b719cb70da87819bec5ae6ef53bbce3ea2e69963190dc226af0754307f"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 328,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "seed": 28109,
+      "prior": "42a806e76a58d47d7d0428655de34ccc59b7f012e89d87b0b671ae6e6619ddc9",
+      "R1_prior": "42a806e76a58d47d7d0428655de34ccc59b7f012e89d87b0b671ae6e6619ddc9"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 328,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "seed": 28109,
+      "prior": "42a806e76a58d47d7d0428655de34ccc59b7f012e89d87b0b671ae6e6619ddc9",
+      "R1_prior": "42a806e76a58d47d7d0428655de34ccc59b7f012e89d87b0b671ae6e6619ddc9"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 328,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "seed": 28109,
+      "prior": "42a806e76a58d47d7d0428655de34ccc59b7f012e89d87b0b671ae6e6619ddc9"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 332,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "seed": 46703,
+      "prior": "8cb22ff0de7b945196a7edde8ffdf73c27d53e3a14659cf2fc043935e419fdd1",
+      "R1_prior": "8cb22ff0de7b945196a7edde8ffdf73c27d53e3a14659cf2fc043935e419fdd1"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 332,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "seed": 46703,
+      "prior": "8cb22ff0de7b945196a7edde8ffdf73c27d53e3a14659cf2fc043935e419fdd1",
+      "R1_prior": "8cb22ff0de7b945196a7edde8ffdf73c27d53e3a14659cf2fc043935e419fdd1"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 332,
+      "pocket": "eabf4f15ec680be34ad525d899ba61ac8658b03507a44b0f4f1f1c9a9c9028e7",
+      "seed": 46703,
+      "prior": "4a870a161067ac43f4aab6228132004615f7c826d9a95a88d58c67b8004cb84b"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 336,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "seed": 14317,
+      "prior": "c5a39884b6a7911921ca0802ebb37ab0b2339f04533875efd95420459db55ad3",
+      "R1_prior": "c5a39884b6a7911921ca0802ebb37ab0b2339f04533875efd95420459db55ad3"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 336,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "seed": 14317,
+      "prior": "c5a39884b6a7911921ca0802ebb37ab0b2339f04533875efd95420459db55ad3",
+      "R1_prior": "c5a39884b6a7911921ca0802ebb37ab0b2339f04533875efd95420459db55ad3"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 336,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "seed": 14317,
+      "prior": "56f5614aa22c736b1e1b833c31280da50529442217b728a0d5078510fdad020c"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 340,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "seed": 28109,
+      "prior": "8eabfd0b9535bbb12ab4d70fb0d97adca9d329930b886ef5847a8c3803d867d7",
+      "R1_prior": "8eabfd0b9535bbb12ab4d70fb0d97adca9d329930b886ef5847a8c3803d867d7"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 340,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "seed": 28109,
+      "prior": "8eabfd0b9535bbb12ab4d70fb0d97adca9d329930b886ef5847a8c3803d867d7",
+      "R1_prior": "8eabfd0b9535bbb12ab4d70fb0d97adca9d329930b886ef5847a8c3803d867d7"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 340,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "seed": 28109,
+      "prior": "fd5c1ad9624074f9a1ff702c1277685cfd6d6eecb2b950dc120eb6dcadd3949c"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 344,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "seed": 46703,
+      "prior": "4023ef591ac7e815c0894cb8d6b644104cc6617efd014d377118e28902ef084c",
+      "R1_prior": "4023ef591ac7e815c0894cb8d6b644104cc6617efd014d377118e28902ef084c"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 344,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "seed": 46703,
+      "prior": "4023ef591ac7e815c0894cb8d6b644104cc6617efd014d377118e28902ef084c",
+      "R1_prior": "4023ef591ac7e815c0894cb8d6b644104cc6617efd014d377118e28902ef084c"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 344,
+      "pocket": "d5ee95420714d77fe0b6e0a03b0fa5d9ec7ddc732d9f15ca54661e7f6373dc39",
+      "seed": 46703,
+      "prior": "5b6338639f2359097b8ad2a907f437851fa80d66061132fb92047abda6e66bc3"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 348,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "seed": 14317,
+      "prior": "2ecb7b0ffe287de92257e19053c50805f332cb3a700b685e3ccd5dd5ade6f025",
+      "R1_prior": "2ecb7b0ffe287de92257e19053c50805f332cb3a700b685e3ccd5dd5ade6f025"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 348,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "seed": 14317,
+      "prior": "2ecb7b0ffe287de92257e19053c50805f332cb3a700b685e3ccd5dd5ade6f025",
+      "R1_prior": "2ecb7b0ffe287de92257e19053c50805f332cb3a700b685e3ccd5dd5ade6f025"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 348,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "seed": 14317,
+      "prior": "17e7e131b92011afe84efa358e4d74a21c186513ed74853b56d4c76c0300f143"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 352,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "seed": 28109,
+      "prior": "c7e12765bd98e32d526f6a26a4595bd7573ce4c7e3aee922be53e3d84057ee6a",
+      "R1_prior": "c7e12765bd98e32d526f6a26a4595bd7573ce4c7e3aee922be53e3d84057ee6a"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 352,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "seed": 28109,
+      "prior": "c7e12765bd98e32d526f6a26a4595bd7573ce4c7e3aee922be53e3d84057ee6a",
+      "R1_prior": "c7e12765bd98e32d526f6a26a4595bd7573ce4c7e3aee922be53e3d84057ee6a"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 352,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "seed": 28109,
+      "prior": "2ea4d1e96ecef530ac14f2a4d7c33c2c23a749c027a49f8752340e8baab4143d"
+    },
+    {
+      "arm": "B/U1",
+      "slot": 356,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "seed": 46703,
+      "prior": "998e12eaa7111e19821e7a008f605aeb647892b96d96d8076dc3740935e7400c",
+      "R1_prior": "998e12eaa7111e19821e7a008f605aeb647892b96d96d8076dc3740935e7400c"
+    },
+    {
+      "arm": "B/Frozen",
+      "slot": 356,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "seed": 46703,
+      "prior": "998e12eaa7111e19821e7a008f605aeb647892b96d96d8076dc3740935e7400c",
+      "R1_prior": "998e12eaa7111e19821e7a008f605aeb647892b96d96d8076dc3740935e7400c"
+    },
+    {
+      "arm": "C/U1",
+      "slot": 356,
+      "pocket": "4933cb0d4027ede9a917421fba021b19dbf35e1a22fa8fcb61224f6d3fc846be",
+      "seed": 46703,
+      "prior": "bcbbde7277c8e9887b2dd230eddf5b24bb1131786937c3db82f76c112491c6d6"
+    }
+  ],
+  "source_D0_sha256": "a6fcc23e317c3b93c7eade042317b27201e89cc7f6f5c3841d3a6981cc4ee3ef"
+}

@@ -1,0 +1,334 @@
+{
+  "ema_sha256": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+  "hp": {
+    "denoiser_config": {
+      "include_interactions": true,
+      "min_beta": 0.1,
+      "max_beta": 20.0,
+      "schedule": "logarithmic",
+      "min_sigma": 0.1,
+      "max_sigma": 1.5,
+      "num_sigma": 1000,
+      "num_omega": 2000,
+      "cache_path": "alphadock/diff/cache",
+      "use_cached_score": true,
+      "L": 1000,
+      "rot_score_method": "space",
+      "rot_score_scaling": "rms",
+      "reverse_rotations": false,
+      "cutoff_complex_interactions": 4.0,
+      "cutoff_fragment_interactions": -1,
+      "cutoff_complex_virtual": 15,
+      "verbose": false
+    },
+    "equiformer_config": {
+      "atom_feature_dims": [
+        54,
+        5,
+        3,
+        4,
+        4,
+        7,
+        2,
+        2,
+        4,
+        3
+      ],
+      "edge_feature_dims": [
+        5,
+        2,
+        2,
+        4
+      ],
+      "average_degrees": [
+        9.600000381469727,
+        16.100000381469727,
+        3.5,
+        27.0,
+        2.9000000953674316,
+        21.0
+      ],
+      "use_esm_embeddings": false,
+      "rel_distance": true,
+      "zero_init_last": true,
+      "use_edge_mixer": false,
+      "protein_ligand_interactions": true,
+      "ligand_ligand_interactions": false,
+      "num_layers": 6,
+      "num_heads": 4,
+      "sphere_channels": 128,
+      "edge_channels": 32,
+      "smearing_type": "fourier",
+      "radial_cutoff_function": "bessel",
+      "distance_expansion_dim": 32,
+      "num_polynomial_cutoff": 8,
+      "residue_emb_dim": 16,
+      "t_emb_dim": 32,
+      "t_emb_type": "sinusoidal",
+      "time_in_edges": false,
+      "t_emb_scale": 512.0,
+      "attn_hidden_channels": 64,
+      "attn_alpha_channels": 32,
+      "attn_value_channels": 16,
+      "ffn_hidden_channels": 128,
+      "norm_type": "rms_norm_sh",
+      "lmax_list": [
+        3
+      ],
+      "mmax_list": [
+        2
+      ],
+      "share_edge_mlp": false,
+      "grid_resolution": null,
+      "use_m_share_rad": false,
+      "attn_activation": "scaled_silu",
+      "use_s2_act_attn": false,
+      "use_attn_renorm": true,
+      "ffn_activation": "scaled_silu",
+      "use_gate_act": false,
+      "use_grid_mlp": false,
+      "use_sep_s2_act": true,
+      "alpha_drop": 0.3,
+      "drop_path_rate": 0.1,
+      "proj_drop": 0.0,
+      "weight_init": "normal",
+      "hparams": {
+        "node_entity": {
+          "entity_indices": {
+            "ligand_atom": 0,
+            "ligand_anchor": 1,
+            "ligand_dummy": 2,
+            "ligand_virtual": 3,
+            "protein_atom": 4,
+            "protein_virtual": 5
+          },
+          "entity_groups": {
+            "ligand": [
+              "ligand_atom",
+              "ligand_anchor",
+              "ligand_dummy",
+              "ligand_virtual"
+            ],
+            "protein": [
+              "protein_atom",
+              "protein_virtual"
+            ]
+          },
+          "global_degrees": {
+            "ligand_atom": 3.3,
+            "ligand_anchor": 10,
+            "ligand_dummy": 3.5,
+            "ligand_virtual": 27,
+            "protein_atom": 1.8,
+            "protein_virtual": 21
+          },
+          "local_degrees": {
+            "ligand_atom": 6.3,
+            "ligand_anchor": 6.1,
+            "protein_atom": 1.1
+          }
+        },
+        "edge_entity": {
+          "entity_indices": {
+            "ligand_bonds": 0,
+            "ligand_v2a": 1,
+            "ligand_v2v": 2,
+            "ligand_torsional_bond": 3,
+            "fragment_triangulation": 4,
+            "ligand_anchor_dummy": 5,
+            "protein_bonds": 6,
+            "protein_v2v": 7,
+            "complex_lv2pv": 8,
+            "inter_complex": 9,
+            "inter_fragments": 10
+          },
+          "entity_groups": {
+            "chemistry": [
+              "ligand_bonds",
+              "protein_bonds"
+            ],
+            "boundary": [
+              "ligand_torsional_bond",
+              "fragment_triangulation",
+              "ligand_anchor_dummy"
+            ],
+            "virtual": [
+              "ligand_v2a",
+              "ligand_v2v",
+              "complex_lv2pv",
+              "protein_v2v"
+            ],
+            "global_static": [
+              "ligand_v2a",
+              "protein_v2v",
+              "ligand_bonds",
+              "protein_bonds"
+            ],
+            "global_dynamic": [
+              "ligand_torsional_bond",
+              "fragment_triangulation",
+              "ligand_anchor_dummy",
+              "ligand_v2v"
+            ],
+            "local_dynamic": [
+              "inter_complex",
+              "inter_fragments",
+              "complex_lv2pv"
+            ],
+            "has_cutoff": [
+              "inter_complex",
+              "inter_fragments",
+              "protein_v2v",
+              "complex_lv2pv"
+            ]
+          }
+        },
+        "edge_specs": {
+          "inter_complex": {
+            "r_max": 4.0,
+            "start": null,
+            "stop": null,
+            "basis_width_scalar": null,
+            "scaling": 0.125
+          },
+          "inter_fragments": {
+            "r_max": 4.0,
+            "start": null,
+            "stop": null,
+            "basis_width_scalar": null,
+            "scaling": 0.125
+          },
+          "protein_v2v": {
+            "r_max": 18,
+            "start": null,
+            "stop": 18,
+            "basis_width_scalar": null,
+            "scaling": 0.125
+          },
+          "complex_lv2pv": {
+            "r_max": 15,
+            "start": null,
+            "stop": 15,
+            "basis_width_scalar": null,
+            "scaling": 0.125
+          },
+          "ligand_bonds": {
+            "r_max": null,
+            "start": 0.0,
+            "stop": 2.0,
+            "basis_width_scalar": null,
+            "scaling": null
+          },
+          "protein_bonds": {
+            "r_max": null,
+            "start": 0.0,
+            "stop": 2.0,
+            "basis_width_scalar": null,
+            "scaling": null
+          },
+          "ligand_v2a": {
+            "r_max": null,
+            "start": 0.0,
+            "stop": 4.0,
+            "basis_width_scalar": null,
+            "scaling": null
+          },
+          "ligand_v2v": {
+            "r_max": null,
+            "start": 0.0,
+            "stop": 10.0,
+            "basis_width_scalar": null,
+            "scaling": null
+          },
+          "ligand_anchor_dummy": {
+            "r_max": null,
+            "start": 0,
+            "stop": 6.0,
+            "basis_width_scalar": null,
+            "scaling": null
+          },
+          "ligand_torsional_bond": {
+            "r_max": null,
+            "start": 0,
+            "stop": 6.0,
+            "basis_width_scalar": null,
+            "scaling": null
+          },
+          "fragment_triangulation": {
+            "r_max": null,
+            "start": 0,
+            "stop": 6.0,
+            "basis_width_scalar": null,
+            "scaling": null
+          }
+        },
+        "general": {
+          "dimensional_scale": 2.7,
+          "epsilon_t": 0.01
+        },
+        "esm": {
+          "embedding_dim": 1536,
+          "pos_dim": 32
+        }
+      }
+    },
+    "fragment_scaling": 1.0,
+    "trans_score_weight": 2.0,
+    "rot_score_weight": 0.5,
+    "trans_data_weight": 0.0,
+    "rot_data_weight": 0.0
+  },
+  "original_ligand_ligand_interactions": false,
+  "backbone_parameters": 14979441,
+  "parameters": {
+    "denoiser": 14979441,
+    "linker_head": 1037627,
+    "editor_head": 1302346,
+    "deco_head": 46630,
+    "bag_head": 2018184
+  },
+  "upstream": {
+    "diff/denoiser.py": "9678b0e8069bc0d5e460a4e2c4987bc0c1bfe6b5762b135281cf13ba4a8c9ea4",
+    "diff/criterion.py": "f9c9f9cef8f7b6f0e9492d6ebc4b30c7af8b21f1cd2da0ff4dab9b84e1de3445",
+    "net/model.py": "fd3cc78abe56f492fa26cb52c4a7bed1f4e51d69e8820b14d5d61784105159b8",
+    "trainer.py": "be1173ee2645ac8f8d5019ce156f711caf1177bd303e79ca169dddd9b3f0305a"
+  },
+  "score_loss": "mean_mol sum_frag (2 ||sT-sT*||^2 / scaling_T^2 + 0.5 ||sR-sR*||_F^2 / scaling_R^2) / nfrag",
+  "criterion": "native SigmaDockDenoiser.compute_losses and scaled_fragmented_loss. criterion.scale_rotational_score is unused upstream.",
+  "precision": "FP32, deterministic, TF32 off",
+  "seed": 20261221,
+  "stage1_steps": 4000,
+  "stage2_steps": 12000,
+  "validation_interval": 2000,
+  "lr_warmup": 500,
+  "ema_decay": 0.999,
+  "lr_stage1": 0.0003,
+  "lr_stage2": [
+    2e-05,
+    0.00015
+  ],
+  "lr_floor": 1e-06,
+  "clip": 1.0,
+  "weight_decay": 0.0001,
+  "batch": 16,
+  "stage2_weights": [
+    1.0,
+    0.6,
+    0.5,
+    0.4,
+    0.3
+  ],
+  "bag_backbone": "detach",
+  "bag_drop": 0.1,
+  "bag_noise_A": 0.04,
+  "linker_labels": "observed T_t,R_t only, joint port RMS tip to opposite site, softmax tau=0.35 A",
+  "se3": "3 train complexes x 3 independent SE(3) transforms, direct FP32 outputs, no pose alignment, matched random edge frames",
+  "clash": "t<=0.25, 0.90 Bondi inter and hop>=3 intra, squared overlap per heavy atom",
+  "selection": "both fixed val pose ratios <=1.05, then minimize mean relative CE of linker, critic/editor, deco",
+  "step0_limits": {
+    "parameter_max_abs": 0.0,
+    "output_max_abs": 1e-05,
+    "cosine_min": 0.999999
+  },
+  "phase": "preflight"
+}

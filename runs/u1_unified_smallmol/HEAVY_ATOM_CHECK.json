@@ -1,0 +1,27 @@
+{
+  "rows": 52925,
+  "affected": [
+    {
+      "id": "59565",
+      "keys": [
+        "44/[H]/N=C/N"
+      ],
+      "heavy": 31
+    },
+    {
+      "id": "78664",
+      "keys": [
+        "44/[H]/N=C/N"
+      ],
+      "heavy": 31
+    }
+  ],
+  "templates": [
+    "44/[H]/N=C/N",
+    "68/[H]N=C(N)N"
+  ],
+  "reproduction_step": 4995,
+  "retained": true,
+  "coordinates_bitwise": true,
+  "hydrogen_count_preserved": true
+}

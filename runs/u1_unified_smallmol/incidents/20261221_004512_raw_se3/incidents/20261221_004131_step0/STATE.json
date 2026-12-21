@@ -1,0 +1,6 @@
+{
+  "stage": "HARD_STOP",
+  "pid": 160025,
+  "time": "2026-12-21T00:41:31.896518+08:00",
+  "reason": "step-0 mismatch"
+}

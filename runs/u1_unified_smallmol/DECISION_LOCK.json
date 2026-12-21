@@ -1,0 +1,52 @@
+{
+  "best": {
+    "frozen": {
+      "step": 4000,
+      "ema": false,
+      "threshold": 0.86,
+      "val_count": 128,
+      "trajectory_count": 32,
+      "pose": 3.181503465399146,
+      "trajectory": 5.377227455377579,
+      "linker": 8.750757083296776,
+      "editor": 2.454783088993281,
+      "deco": 0.8436131754424423,
+      "bag": 3.7274617440998554,
+      "ratios": {
+        "pose": 0.9999999274028822,
+        "trajectory": 1.0001095712268826
+      },
+      "selection_score": 0.5330957202498903,
+      "eligible": true,
+      "lr_reductions": 0,
+      "index": 2
+    },
+    "joint": {
+      "step": 16000,
+      "ema": true,
+      "threshold": 0.75,
+      "val_count": 128,
+      "trajectory_count": 32,
+      "pose": 1.6569248861633241,
+      "trajectory": 3.6215263418853283,
+      "linker": 8.691092908382416,
+      "editor": 2.1533736493438482,
+      "deco": 0.6128327688202262,
+      "bag": 3.637530818581581,
+      "ratios": {
+        "pose": 0.5207992962746869,
+        "trajectory": 0.673567035619376
+      },
+      "selection_score": 0.48149437163127834,
+      "eligible": true,
+      "lr_reductions": 0,
+      "index": 8
+    }
+  },
+  "fallback": false,
+  "lr_reductions": 0,
+  "weights": {
+    "stage1_frozen_best.pt": "28d9585169bd1986b148a416b21e21283c83ede9d1e351a44c5f0a0d1a53da4f",
+    "best_unified.pt": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805"
+  }
+}

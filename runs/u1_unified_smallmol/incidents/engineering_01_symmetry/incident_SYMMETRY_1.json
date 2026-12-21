@@ -1,0 +1,132 @@
+{
+  "error": "RuntimeError",
+  "reason": "expected scalar type Double but found Float",
+  "trace": "Traceback (most recent call last):\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/runtime.py\", line 92, in main\n    net,src,params=gate(dev,audit)\n                   ^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/gates.py\", line 195, in gate\n    symmetry(net,base,src,out,SEED)\n  File \"/home/zhouwanyao/anaconda3/envs/sigmadock/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/symmetry.py\", line 100, in symmetry\n    ref_raw,rot_raw=[raw_reference(net,base,o) for o in (inputs[0],obs[0])]\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/anaconda3/envs/sigmadock/lib/python3.12/site-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v6/runs/u1_unified_smallmol/code/symmetry.py\", line 67, in raw_reference\n    return base(graph,t)\n           ^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/anaconda3/envs/sigmadock/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n    return self._call_impl(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/anaconda3/envs/sigmadock/lib/python3.12/site-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n    return forward_call(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/model.py\", line 692, in forward\n    edge_embedding = self.compute_edge_embedding(\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/zhouwanyao/dock/sigmadesign_v4/upstream/SigmaDock/src/sigmadock/net/model.py\", line 627, in compute_edge_embedding\n    final_edge_embedding[edge_mask] = torch.cat([edge_feats, dist_feats], dim=1)\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\nRuntimeError: expected scalar type Double but found Float\n",
+  "at": {
+    "stage": "SYMMETRY",
+    "pid": 242420,
+    "time": "2026-12-21T00:50:10.069252+08:00",
+    "step0": {
+      "nodes": 1266,
+      "train_ids": [
+        0,
+        1,
+        2
+      ],
+      "t": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "limits": {
+        "parameter_max_abs": 0.0,
+        "output_max_abs": 1e-05,
+        "cosine_min": 0.999999
+      },
+      "parameter_tensors": 948,
+      "parameter_count": 14979441,
+      "differing_parameters": [],
+      "parameters_bitwise": true,
+      "unmatched_buffers": [],
+      "parameter_max_abs": 0.0,
+      "input_sha256": "19b025405d05a1cc2583e90c0d2f171a30a9bf7e24fde42e69559236b91c12b5",
+      "eval_frozen_no_grad": {
+        "forces": {
+          "max_abs": 0.0,
+          "cosine": 1.0,
+          "bitwise": true
+        },
+        "scalars": {
+          "max_abs": 0.0,
+          "cosine": 1.0,
+          "bitwise": true
+        },
+        "layer_max_abs": {
+          "edge_degree": 0.0,
+          "block_0": 0.0,
+          "block_1": 0.0,
+          "block_2": 0.0,
+          "block_3": 0.0,
+          "block_4": 0.0,
+          "block_5": 0.0,
+          "norm": 0.0,
+          "scalar": 0.0
+        }
+      },
+      "original_repeat": {
+        "forces": {
+          "max_abs": 0.0,
+          "cosine": 1.0,
+          "bitwise": true
+        },
+        "scalars": {
+          "max_abs": 0.0,
+          "cosine": 1.0,
+          "bitwise": true
+        },
+        "layer_max_abs": {
+          "edge_degree": 0.0,
+          "block_0": 0.0,
+          "block_1": 0.0,
+          "block_2": 0.0,
+          "block_3": 0.0,
+          "block_4": 0.0,
+          "block_5": 0.0,
+          "norm": 0.0,
+          "scalar": 0.0
+        }
+      },
+      "eval_trainable_no_grad": {
+        "forces": {
+          "max_abs": 2.4531036615371704e-06,
+          "cosine": 0.9999999999998097,
+          "bitwise": false
+        },
+        "scalars": {
+          "max_abs": 4.76837158203125e-07,
+          "cosine": 0.9999999999999848,
+          "bitwise": false
+        },
+        "layer_max_abs": {
+          "edge_degree": 0.0,
+          "block_0": 7.450580596923828e-09,
+          "block_1": 3.632158041000366e-08,
+          "block_2": 5.774199962615967e-08,
+          "block_3": 7.566995918750763e-08,
+          "block_4": 1.1455267667770386e-07,
+          "block_5": 2.1047890186309814e-07,
+          "norm": 1.8747523427009583e-06,
+          "scalar": 4.76837158203125e-07
+        }
+      },
+      "frozen_repeat": {
+        "forces": {
+          "max_abs": 0.0,
+          "cosine": 1.0,
+          "bitwise": true
+        },
+        "scalars": {
+          "max_abs": 0.0,
+          "cosine": 1.0,
+          "bitwise": true
+        },
+        "layer_max_abs": {
+          "edge_degree": 0.0,
+          "block_0": 0.0,
+          "block_1": 0.0,
+          "block_2": 0.0,
+          "block_3": 0.0,
+          "block_4": 0.0,
+          "block_5": 0.0,
+          "norm": 0.0,
+          "scalar": 0.0
+        }
+      },
+      "forces": 2.4531036615371704e-06,
+      "scalars": 4.76837158203125e-07,
+      "bitwise": false,
+      "passed": true,
+      "interpretation": "Residual only with trainable parameters in this comparison. Compatible with dispatch dependence."
+    }
+  }
+}

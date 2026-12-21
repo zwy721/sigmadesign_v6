@@ -1,0 +1,16 @@
+{
+  "sha256": "a9ce68c4b001f725fcccd23685d73f9ca9bfce112ac0ca8d0cf5ecabb75a1dcf",
+  "name": "stage1_frozen_best.pt",
+  "n": 14979441,
+  "scope": "train only",
+  "pocket": "c51f99f5f8216c44701768099c9851812874be11f576aa62ac10bf5540b690b7",
+  "source_weights_disabled": true,
+  "proposal": [
+    1,
+    1,
+    1,
+    1382,
+    2
+  ],
+  "attempts": 1
+}

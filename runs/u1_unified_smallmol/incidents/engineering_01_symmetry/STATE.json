@@ -1,0 +1,8 @@
+{
+  "stage": "ENGINEERING_ERROR",
+  "pid": 242420,
+  "time": "2026-12-21T00:50:11.309060+08:00",
+  "stage_name": "SYMMETRY",
+  "count": 1,
+  "reason": "expected scalar type Double but found Float"
+}

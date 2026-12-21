@@ -1,0 +1,11 @@
+{
+  "micro": 4,
+  "activation_checkpoint": false,
+  "lr_scale": 1.0,
+  "clip": 1.0,
+  "counts": {
+    "GATE0": 1,
+    "STAGE1": 1,
+    "STAGE2": 1
+  }
+}
