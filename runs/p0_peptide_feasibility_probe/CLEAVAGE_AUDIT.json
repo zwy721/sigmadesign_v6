@@ -1,0 +1,7083 @@
+{
+  "passed": true,
+  "aggregate": {
+    "combined": {
+      "aa": {
+        "min": 4,
+        "median": 11.0,
+        "max": 16
+      },
+      "N_lig": {
+        "min": 29,
+        "median": 87.0,
+        "max": 134
+      },
+      "N_prot": {
+        "min": 324,
+        "median": 497.5,
+        "max": 1301
+      },
+      "A": {
+        "n_frag": {
+          "min": 8,
+          "median": 16.0,
+          "max": 44
+        },
+        "graph_edges": {
+          "min": 2144,
+          "median": 3785.0,
+          "max": 11282
+        },
+        "graph_nodes": {
+          "min": 435,
+          "median": 631.0,
+          "max": 1489
+        },
+        "one_piece": 0,
+        "ring_open": 0,
+        "amide_cut": 65,
+        "backbone_CN_cut": 56
+      },
+      "B": {
+        "n_frag": {
+          "min": 12,
+          "median": 40.0,
+          "max": 57
+        },
+        "graph_edges": {
+          "min": 2890,
+          "median": 6091.0,
+          "max": 12310
+        },
+        "graph_nodes": {
+          "min": 490,
+          "median": 716.0,
+          "max": 1519
+        },
+        "one_piece": 0,
+        "ring_open": 12,
+        "amide_cut": 0,
+        "backbone_CN_cut": 0
+      }
+    },
+    "pepbench": {
+      "aa": {
+        "min": 4,
+        "median": 8.5,
+        "max": 15
+      },
+      "N_lig": {
+        "min": 29,
+        "median": 64.5,
+        "max": 120
+      },
+      "N_prot": {
+        "min": 332,
+        "median": 508.0,
+        "max": 867
+      },
+      "A": {
+        "n_frag": {
+          "min": 8,
+          "median": 21.5,
+          "max": 40
+        },
+        "graph_edges": {
+          "min": 2572,
+          "median": 4014.0,
+          "max": 6472
+        },
+        "graph_nodes": {
+          "min": 475,
+          "median": 650.0,
+          "max": 972
+        },
+        "one_piece": 0,
+        "ring_open": 0,
+        "amide_cut": 26,
+        "backbone_CN_cut": 26
+      },
+      "B": {
+        "n_frag": {
+          "min": 12,
+          "median": 30.0,
+          "max": 57
+        },
+        "graph_edges": {
+          "min": 2890,
+          "median": 4632.0,
+          "max": 7628
+        },
+        "graph_nodes": {
+          "min": 490,
+          "median": 683.0,
+          "max": 993
+        },
+        "one_piece": 0,
+        "ring_open": 1,
+        "amide_cut": 0,
+        "backbone_CN_cut": 0
+      }
+    },
+    "LNR": {
+      "aa": {
+        "min": 5,
+        "median": 11.0,
+        "max": 16
+      },
+      "N_lig": {
+        "min": 45,
+        "median": 87.5,
+        "max": 134
+      },
+      "N_prot": {
+        "min": 492,
+        "median": 546.5,
+        "max": 1301
+      },
+      "A": {
+        "n_frag": {
+          "min": 14,
+          "median": 28.5,
+          "max": 44
+        },
+        "graph_edges": {
+          "min": 3750,
+          "median": 5313.0,
+          "max": 11282
+        },
+        "graph_nodes": {
+          "min": 623,
+          "median": 761.0,
+          "max": 1489
+        },
+        "one_piece": 0,
+        "ring_open": 0,
+        "amide_cut": 31,
+        "backbone_CN_cut": 30
+      },
+      "B": {
+        "n_frag": {
+          "min": 23,
+          "median": 39.5,
+          "max": 53
+        },
+        "graph_edges": {
+          "min": 4388,
+          "median": 6328.0,
+          "max": 12310
+        },
+        "graph_nodes": {
+          "min": 650,
+          "median": 788.0,
+          "max": 1519
+        },
+        "one_piece": 0,
+        "ring_open": 1,
+        "amide_cut": 0,
+        "backbone_CN_cut": 0
+      }
+    },
+    "CPSea": {
+      "aa": {
+        "min": 8,
+        "median": 13.0,
+        "max": 15
+      },
+      "N_lig": {
+        "min": 73,
+        "median": 108.0,
+        "max": 119
+      },
+      "N_prot": {
+        "min": 324,
+        "median": 460.5,
+        "max": 609
+      },
+      "A": {
+        "n_frag": {
+          "min": 9,
+          "median": 14.0,
+          "max": 16
+        },
+        "graph_edges": {
+          "min": 2144,
+          "median": 3073.0,
+          "max": 3940
+        },
+        "graph_nodes": {
+          "min": 435,
+          "median": 593.5,
+          "max": 767
+        },
+        "one_piece": 0,
+        "ring_open": 0,
+        "amide_cut": 8,
+        "backbone_CN_cut": 0
+      },
+      "B": {
+        "n_frag": {
+          "min": 32,
+          "median": 52.0,
+          "max": 56
+        },
+        "graph_edges": {
+          "min": 3966,
+          "median": 6396.0,
+          "max": 7464
+        },
+        "graph_nodes": {
+          "min": 521,
+          "median": 707.5,
+          "max": 882
+        },
+        "one_piece": 0,
+        "ring_open": 10,
+        "amide_cut": 0,
+        "backbone_CN_cut": 0
+      }
+    }
+  },
+  "vocabulary": {
+    "entries": 2183,
+    "excluded": "920/C1CCCCCCCCC1",
+    "distinct_keys": [
+      2086,
+      2179
+    ],
+    "sources": {
+      "combined": {
+        "all": {
+          "nonisomeric": {
+            "n": 1170,
+            "hits": 1154,
+            "coverage": 0.9863247863247864,
+            "unique": 26,
+            "unique_hits": 21,
+            "missing_types": 5,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                9
+              ],
+              [
+                "O=[PH]([O-])[O-]",
+                2
+              ],
+              [
+                "O=C[OH2+]",
+                2
+              ],
+              [
+                "O=CN1CCC(O)C1",
+                2
+              ],
+              [
+                "C[NH+](C)C",
+                1
+              ]
+            ]
+          },
+          "isomeric": {
+            "n": 1170,
+            "hits": 1154,
+            "coverage": 0.9863247863247864,
+            "unique": 26,
+            "unique_hits": 21,
+            "missing_types": 5,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                9
+              ],
+              [
+                "O=[PH]([O-])[O-]",
+                2
+              ],
+              [
+                "O=C[OH2+]",
+                2
+              ],
+              [
+                "O=CN1CC[C@@H](O)C1",
+                2
+              ],
+              [
+                "C[NH+](C)C",
+                1
+              ]
+            ]
+          }
+        },
+        "side": {
+          "nonisomeric": {
+            "n": 551,
+            "hits": 538,
+            "coverage": 0.9764065335753176,
+            "unique": 19,
+            "unique_hits": 15,
+            "missing_types": 4,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                9
+              ],
+              [
+                "O=[PH]([O-])[O-]",
+                2
+              ],
+              [
+                "C[NH+](C)C",
+                1
+              ],
+              [
+                "O=C[OH2+]",
+                1
+              ]
+            ]
+          },
+          "isomeric": {
+            "n": 551,
+            "hits": 538,
+            "coverage": 0.9764065335753176,
+            "unique": 19,
+            "unique_hits": 15,
+            "missing_types": 4,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                9
+              ],
+              [
+                "O=[PH]([O-])[O-]",
+                2
+              ],
+              [
+                "C[NH+](C)C",
+                1
+              ],
+              [
+                "O=C[OH2+]",
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "pepbench": {
+        "all": {
+          "nonisomeric": {
+            "n": 387,
+            "hits": 383,
+            "coverage": 0.9896640826873385,
+            "unique": 18,
+            "unique_hits": 17,
+            "missing_types": 1,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                4
+              ]
+            ]
+          },
+          "isomeric": {
+            "n": 387,
+            "hits": 383,
+            "coverage": 0.9896640826873385,
+            "unique": 18,
+            "unique_hits": 17,
+            "missing_types": 1,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                4
+              ]
+            ]
+          }
+        },
+        "side": {
+          "nonisomeric": {
+            "n": 179,
+            "hits": 175,
+            "coverage": 0.9776536312849162,
+            "unique": 15,
+            "unique_hits": 14,
+            "missing_types": 1,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                4
+              ]
+            ]
+          },
+          "isomeric": {
+            "n": 179,
+            "hits": 175,
+            "coverage": 0.9776536312849162,
+            "unique": 15,
+            "unique_hits": 14,
+            "missing_types": 1,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                4
+              ]
+            ]
+          }
+        }
+      },
+      "LNR": {
+        "all": {
+          "nonisomeric": {
+            "n": 304,
+            "hits": 295,
+            "coverage": 0.9703947368421053,
+            "unique": 24,
+            "unique_hits": 19,
+            "missing_types": 5,
+            "top20": [
+              [
+                "O=[PH]([O-])[O-]",
+                2
+              ],
+              [
+                "Oc1ccccc1",
+                2
+              ],
+              [
+                "O=C[OH2+]",
+                2
+              ],
+              [
+                "O=CN1CCC(O)C1",
+                2
+              ],
+              [
+                "C[NH+](C)C",
+                1
+              ]
+            ]
+          },
+          "isomeric": {
+            "n": 304,
+            "hits": 295,
+            "coverage": 0.9703947368421053,
+            "unique": 24,
+            "unique_hits": 19,
+            "missing_types": 5,
+            "top20": [
+              [
+                "O=[PH]([O-])[O-]",
+                2
+              ],
+              [
+                "Oc1ccccc1",
+                2
+              ],
+              [
+                "O=C[OH2+]",
+                2
+              ],
+              [
+                "O=CN1CC[C@@H](O)C1",
+                2
+              ],
+              [
+                "C[NH+](C)C",
+                1
+              ]
+            ]
+          }
+        },
+        "side": {
+          "nonisomeric": {
+            "n": 138,
+            "hits": 132,
+            "coverage": 0.9565217391304348,
+            "unique": 19,
+            "unique_hits": 15,
+            "missing_types": 4,
+            "top20": [
+              [
+                "O=[PH]([O-])[O-]",
+                2
+              ],
+              [
+                "Oc1ccccc1",
+                2
+              ],
+              [
+                "C[NH+](C)C",
+                1
+              ],
+              [
+                "O=C[OH2+]",
+                1
+              ]
+            ]
+          },
+          "isomeric": {
+            "n": 138,
+            "hits": 132,
+            "coverage": 0.9565217391304348,
+            "unique": 19,
+            "unique_hits": 15,
+            "missing_types": 4,
+            "top20": [
+              [
+                "O=[PH]([O-])[O-]",
+                2
+              ],
+              [
+                "Oc1ccccc1",
+                2
+              ],
+              [
+                "C[NH+](C)C",
+                1
+              ],
+              [
+                "O=C[OH2+]",
+                1
+              ]
+            ]
+          }
+        }
+      },
+      "CPSea": {
+        "all": {
+          "nonisomeric": {
+            "n": 479,
+            "hits": 476,
+            "coverage": 0.9937369519832986,
+            "unique": 17,
+            "unique_hits": 16,
+            "missing_types": 1,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                3
+              ]
+            ]
+          },
+          "isomeric": {
+            "n": 479,
+            "hits": 476,
+            "coverage": 0.9937369519832986,
+            "unique": 17,
+            "unique_hits": 16,
+            "missing_types": 1,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                3
+              ]
+            ]
+          }
+        },
+        "side": {
+          "nonisomeric": {
+            "n": 234,
+            "hits": 231,
+            "coverage": 0.9871794871794872,
+            "unique": 14,
+            "unique_hits": 13,
+            "missing_types": 1,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                3
+              ]
+            ]
+          },
+          "isomeric": {
+            "n": 234,
+            "hits": 231,
+            "coverage": 0.9871794871794872,
+            "unique": 14,
+            "unique_hits": 13,
+            "missing_types": 1,
+            "top20": [
+              [
+                "Oc1ccccc1",
+                3
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "A_B_pdb1uoq",
+      "source": "pepbench",
+      "aa": 4,
+      "N_lig": 34,
+      "N_prot": 619,
+      "A": {
+        "n_frag": 10,
+        "graph_edges": 4088,
+        "graph_nodes": 681,
+        "num_cuts": 9,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 1,
+        "backbone_CN_cut": 1,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 1.4376806708161215e-07,
+          "CN_MAE_A": 2.9630900992098457e-08,
+          "CN_abs_1p33_A": 0.006498203171547627,
+          "omega_plane_deg": 8.337160751478345,
+          "omega_drift_max_deg": 6.175113128392695e-06,
+          "flips": 0,
+          "centers": 4,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4968132511393977,
+          "all_cuts_max_err_A": 3.5754251492825517e-07,
+          "max_A": 2.470731099317737e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 13,
+        "graph_edges": 4232,
+        "graph_nodes": 690,
+        "num_cuts": 12,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 1.4376806708161215e-07,
+          "CN_MAE_A": 2.9630900992098457e-08,
+          "CN_abs_1p33_A": 0.006498203171547627,
+          "omega_plane_deg": 8.337160751478345,
+          "omega_drift_max_deg": 6.175113128392695e-06,
+          "flips": 0,
+          "centers": 4,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5226607671273849,
+          "all_cuts_max_err_A": 3.5754251492825517e-07,
+          "max_A": 2.470731099317737e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "B_D_pdb6a0f",
+      "source": "pepbench",
+      "aa": 4,
+      "N_lig": 29,
+      "N_prot": 603,
+      "A": {
+        "n_frag": 8,
+        "graph_edges": 4038,
+        "graph_nodes": 654,
+        "num_cuts": 7,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 1,
+        "backbone_CN_cut": 1,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 1.3958820867787944e-07,
+          "CN_MAE_A": 8.140071283690986e-08,
+          "CN_abs_1p33_A": 0.0012441217167620255,
+          "omega_plane_deg": 2.3980797845742075,
+          "omega_drift_max_deg": 5.147421063611546e-06,
+          "flips": 0,
+          "centers": 4,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4790182804155536,
+          "all_cuts_max_err_A": 2.799303779887907e-07,
+          "max_A": 3.1654790638335196e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 12,
+        "graph_edges": 4228,
+        "graph_nodes": 666,
+        "num_cuts": 11,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 1.3958820867787944e-07,
+          "CN_MAE_A": 8.140071283690986e-08,
+          "CN_abs_1p33_A": 0.0012441217167620255,
+          "omega_plane_deg": 2.3980797845742075,
+          "omega_drift_max_deg": 5.147421063611546e-06,
+          "flips": 0,
+          "centers": 4,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.504155522199887,
+          "all_cuts_max_err_A": 2.799303779887907e-07,
+          "max_A": 3.1654790638335196e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "A_C_pdb5gmi",
+      "source": "pepbench",
+      "aa": 5,
+      "N_lig": 39,
+      "N_prot": 490,
+      "A": {
+        "n_frag": 12,
+        "graph_edges": 3318,
+        "graph_nodes": 563,
+        "num_cuts": 11,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 1.8480572849899819e-07,
+          "CN_MAE_A": 3.6635358857672884e-08,
+          "CN_abs_1p33_A": 0.0018171825131801378,
+          "omega_plane_deg": 4.843792731053419,
+          "omega_drift_max_deg": 1.0268062538898448e-05,
+          "flips": 0,
+          "centers": 5,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4994957102472242,
+          "all_cuts_max_err_A": 3.806945887419033e-07,
+          "max_A": 4.810856809977172e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 17,
+        "graph_edges": 3604,
+        "graph_nodes": 578,
+        "num_cuts": 16,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 1.8480572849899819e-07,
+          "CN_MAE_A": 3.6635358857672884e-08,
+          "CN_abs_1p33_A": 0.0018171825131801378,
+          "omega_plane_deg": 4.843792731053419,
+          "omega_drift_max_deg": 1.0268062538898448e-05,
+          "flips": 0,
+          "centers": 5,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5099571337008406,
+          "all_cuts_max_err_A": 3.806945887419033e-07,
+          "max_A": 4.810856809977172e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "C_G_pdb7ec3",
+      "source": "pepbench",
+      "aa": 6,
+      "N_lig": 42,
+      "N_prot": 398,
+      "A": {
+        "n_frag": 16,
+        "graph_edges": 2572,
+        "graph_nodes": 486,
+        "num_cuts": 15,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 1,
+        "backbone_CN_cut": 1,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.2485771088346584e-07,
+          "CN_MAE_A": 1.0626039741445936e-07,
+          "CN_abs_1p33_A": 0.0062114795264681,
+          "omega_plane_deg": 3.298878195190099,
+          "omega_drift_max_deg": 2.0003226410381103e-05,
+          "flips": 0,
+          "centers": 6,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4921984733344833,
+          "all_cuts_max_err_A": 4.7116153356618895e-07,
+          "max_A": 4.842337986652288e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 21,
+        "graph_edges": 2890,
+        "graph_nodes": 501,
+        "num_cuts": 20,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.2485771088346584e-07,
+          "CN_MAE_A": 1.0626039741445936e-07,
+          "CN_abs_1p33_A": 0.0062114795264681,
+          "omega_plane_deg": 3.298878195190099,
+          "omega_drift_max_deg": 2.0003226410381103e-05,
+          "flips": 0,
+          "centers": 6,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.506612341700777,
+          "all_cuts_max_err_A": 4.7116153356618895e-07,
+          "max_A": 4.842337986652288e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "B_E_pdb2aw6",
+      "source": "pepbench",
+      "aa": 7,
+      "N_lig": 56,
+      "N_prot": 867,
+      "A": {
+        "n_frag": 17,
+        "graph_edges": 5850,
+        "graph_nodes": 972,
+        "num_cuts": 16,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 2,
+        "backbone_CN_cut": 2,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 1.623050133669706e-07,
+          "CN_MAE_A": 8.897218321350191e-08,
+          "CN_abs_1p33_A": 0.003529114872380686,
+          "omega_plane_deg": 6.195867922520454,
+          "omega_drift_max_deg": 1.292258946250513e-05,
+          "flips": 0,
+          "centers": 7,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4896266242295477,
+          "all_cuts_max_err_A": 4.1552226481833543e-07,
+          "max_A": 3.759027443701678e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 24,
+        "graph_edges": 6336,
+        "graph_nodes": 993,
+        "num_cuts": 23,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 1.623050133669706e-07,
+          "CN_MAE_A": 8.897218321350191e-08,
+          "CN_abs_1p33_A": 0.003529114872380686,
+          "omega_plane_deg": 6.195867922520454,
+          "omega_drift_max_deg": 1.292258946250513e-05,
+          "flips": 0,
+          "centers": 7,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5133016523243765,
+          "all_cuts_max_err_A": 4.1552226481833543e-07,
+          "max_A": 3.759027443701678e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "A_B_pdb4bvg",
+      "source": "pepbench",
+      "aa": 8,
+      "N_lig": 63,
+      "N_prot": 513,
+      "A": {
+        "n_frag": 24,
+        "graph_edges": 3990,
+        "graph_nodes": 646,
+        "num_cuts": 23,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 2,
+        "backbone_CN_cut": 2,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.5740880924006157e-07,
+          "CN_MAE_A": 1.3947544278255668e-07,
+          "CN_abs_1p33_A": 0.009097005942260752,
+          "omega_plane_deg": 4.486381837915068,
+          "omega_drift_max_deg": 8.260386934466624e-05,
+          "flips": 0,
+          "centers": 7,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.49161954570246,
+          "all_cuts_max_err_A": 1.1576097327381518e-06,
+          "max_A": 8.735004475940414e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 34,
+        "graph_edges": 4818,
+        "graph_nodes": 676,
+        "num_cuts": 33,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.5740880924006157e-07,
+          "CN_MAE_A": 1.3947544278255668e-07,
+          "CN_abs_1p33_A": 0.009097005942260752,
+          "omega_plane_deg": 4.486381837915068,
+          "omega_drift_max_deg": 8.260386934466624e-05,
+          "flips": 0,
+          "centers": 7,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5234177336159451,
+          "all_cuts_max_err_A": 1.1576097327381518e-06,
+          "max_A": 8.735004475940414e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "A_B_pdb3obx",
+      "source": "pepbench",
+      "aa": 9,
+      "N_lig": 66,
+      "N_prot": 348,
+      "A": {
+        "n_frag": 21,
+        "graph_edges": 3012,
+        "graph_nodes": 475,
+        "num_cuts": 20,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 4,
+        "backbone_CN_cut": 4,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.718610035467331e-07,
+          "CN_MAE_A": 8.655716121630519e-08,
+          "CN_abs_1p33_A": 0.003960943577319798,
+          "omega_plane_deg": 0.2296671036625355,
+          "omega_drift_max_deg": 1.3694513143036602e-05,
+          "flips": 0,
+          "centers": 9,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.473304909126854,
+          "all_cuts_max_err_A": 3.119836227138961e-07,
+          "max_A": 5.728206693139977e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 26,
+        "graph_edges": 3376,
+        "graph_nodes": 490,
+        "num_cuts": 25,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.718610035467331e-07,
+          "CN_MAE_A": 8.655716121630519e-08,
+          "CN_abs_1p33_A": 0.003960943577319798,
+          "omega_plane_deg": 0.2296671036625355,
+          "omega_drift_max_deg": 1.3694513143036602e-05,
+          "flips": 0,
+          "centers": 9,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5088142976595527,
+          "all_cuts_max_err_A": 3.369863752489266e-07,
+          "max_A": 5.728206693139977e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "C_D_pdb6v7r",
+      "source": "pepbench",
+      "aa": 10,
+      "N_lig": 77,
+      "N_prot": 332,
+      "A": {
+        "n_frag": 28,
+        "graph_edges": 3308,
+        "graph_nodes": 491,
+        "num_cuts": 27,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 3,
+        "backbone_CN_cut": 3,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.7140914688820324e-07,
+          "CN_MAE_A": 1.2756376189927545e-07,
+          "CN_abs_1p33_A": 0.002996726775780297,
+          "omega_plane_deg": 4.21024140621119,
+          "omega_drift_max_deg": 4.791482842847472e-05,
+          "flips": 0,
+          "centers": 9,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4849039409892233,
+          "all_cuts_max_err_A": 6.602529309951422e-07,
+          "max_A": 9.837938068383187e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 40,
+        "graph_edges": 4446,
+        "graph_nodes": 527,
+        "num_cuts": 39,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.7140914688820324e-07,
+          "CN_MAE_A": 1.2756376189927545e-07,
+          "CN_abs_1p33_A": 0.002996726775780297,
+          "omega_plane_deg": 4.21024140621119,
+          "omega_drift_max_deg": 4.791482842847472e-05,
+          "flips": 0,
+          "centers": 9,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5068726515953048,
+          "all_cuts_max_err_A": 9.59880408935021e-07,
+          "max_A": 9.837938068383187e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "A_B_pdb3bfw",
+      "source": "pepbench",
+      "aa": 11,
+      "N_lig": 89,
+      "N_prot": 666,
+      "A": {
+        "n_frag": 31,
+        "graph_edges": 6472,
+        "graph_nodes": 846,
+        "num_cuts": 30,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 3,
+        "backbone_CN_cut": 3,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.900847726496302e-07,
+          "CN_MAE_A": 2.6921821041359093e-07,
+          "CN_abs_1p33_A": 0.000916188442069954,
+          "omega_plane_deg": 0.5292414828562244,
+          "omega_drift_max_deg": 5.376512658017418e-05,
+          "flips": 0,
+          "centers": 10,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4777578543498535,
+          "all_cuts_max_err_A": 1.416797048348073e-06,
+          "max_A": 9.481302550992591e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 42,
+        "graph_edges": 7584,
+        "graph_nodes": 879,
+        "num_cuts": 41,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.900847726496302e-07,
+          "CN_MAE_A": 2.6921821041359093e-07,
+          "CN_abs_1p33_A": 0.000916188442069954,
+          "omega_plane_deg": 0.5292414828562244,
+          "omega_drift_max_deg": 5.376512658017418e-05,
+          "flips": 0,
+          "centers": 10,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5079380743705544,
+          "all_cuts_max_err_A": 1.416797048348073e-06,
+          "max_A": 9.481302550992591e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "A_B_pdb5h5r",
+      "source": "pepbench",
+      "aa": 13,
+      "N_lig": 118,
+      "N_prot": 438,
+      "A": {
+        "n_frag": 22,
+        "graph_edges": 3676,
+        "graph_nodes": 621,
+        "num_cuts": 21,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 1,
+        "backbone_CN_cut": 1,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.973537375146283e-07,
+          "CN_MAE_A": 2.498151253453133e-07,
+          "CN_abs_1p33_A": 0.004045479291394316,
+          "omega_plane_deg": 3.846907413860066,
+          "omega_drift_max_deg": 2.6717752831473263e-05,
+          "flips": 0,
+          "centers": 13,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 2.121866114569309,
+          "seam_max_err_A": 2.808477068683146e-07,
+          "seam_lengths_A": [
+            2.121866114569309
+          ],
+          "seam_errors_A": [
+            2.808477068683146e-07
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4923779721125552,
+          "all_cuts_max_err_A": 8.237323878557135e-07,
+          "max_A": 6.58530623167261e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 55,
+        "graph_edges": 7136,
+        "graph_nodes": 722,
+        "num_cuts": 55,
+        "ring_cuts": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            37,
+            36
+          ],
+          [
+            38,
+            37
+          ],
+          [
+            49,
+            48
+          ],
+          [
+            50,
+            49
+          ],
+          [
+            58,
+            57
+          ],
+          [
+            59,
+            58
+          ],
+          [
+            66,
+            65
+          ],
+          [
+            67,
+            66
+          ],
+          [
+            78,
+            77
+          ],
+          [
+            81,
+            78
+          ],
+          [
+            82,
+            81
+          ],
+          [
+            82,
+            5
+          ]
+        ],
+        "closure": [
+          [
+            82,
+            5
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.973537375146283e-07,
+          "CN_MAE_A": 2.498151253453133e-07,
+          "CN_abs_1p33_A": 0.004045479291394316,
+          "omega_plane_deg": 3.846907413860066,
+          "omega_drift_max_deg": 2.6717752831473263e-05,
+          "flips": 0,
+          "centers": 13,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 2.121866114569309,
+          "seam_max_err_A": 2.808477068683146e-07,
+          "seam_lengths_A": [
+            2.121866114569309
+          ],
+          "seam_errors_A": [
+            2.808477068683146e-07
+          ],
+          "closure_mean_A": 2.121866114569309,
+          "closure_max_err_A": 2.808477068683146e-07,
+          "closure_lengths_A": [
+            2.121866114569309
+          ],
+          "closure_errors_A": [
+            2.808477068683146e-07
+          ],
+          "ring_cuts_mean_A": 1.5530382973245054,
+          "ring_cuts_max_err_A": 6.013179854047479e-07,
+          "all_cuts_mean_A": 1.5254625502509198,
+          "all_cuts_max_err_A": 8.237323878557135e-07,
+          "max_A": 6.58530623167261e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "A_C_pdb8cir",
+      "source": "pepbench",
+      "aa": 14,
+      "N_lig": 107,
+      "N_prot": 523,
+      "A": {
+        "n_frag": 33,
+        "graph_edges": 4914,
+        "graph_nodes": 728,
+        "num_cuts": 32,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 3,
+        "backbone_CN_cut": 3,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.704204484807764e-07,
+          "CN_MAE_A": 1.9310407630189167e-07,
+          "CN_abs_1p33_A": 0.013615153967901524,
+          "omega_plane_deg": 7.068310937719334,
+          "omega_drift_max_deg": 3.777779082270172e-05,
+          "flips": 0,
+          "centers": 11,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4904672042870897,
+          "all_cuts_max_err_A": 4.4106453644943144e-07,
+          "max_A": 5.953155757738839e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 46,
+        "graph_edges": 6306,
+        "graph_nodes": 767,
+        "num_cuts": 45,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.704204484807764e-07,
+          "CN_MAE_A": 1.9310407630189167e-07,
+          "CN_abs_1p33_A": 0.013615153967901524,
+          "omega_plane_deg": 7.068310937719334,
+          "omega_drift_max_deg": 3.777779082270172e-05,
+          "flips": 0,
+          "centers": 11,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5073821889462544,
+          "all_cuts_max_err_A": 5.613047764363444e-07,
+          "max_A": 5.953155757738839e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "A_E_pdb6wmq",
+      "source": "pepbench",
+      "aa": 15,
+      "N_lig": 120,
+      "N_prot": 503,
+      "A": {
+        "n_frag": 40,
+        "graph_edges": 5506,
+        "graph_nodes": 741,
+        "num_cuts": 39,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 5,
+        "backbone_CN_cut": 5,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.024321341020358e-07,
+          "CN_MAE_A": 1.7220160429344743e-07,
+          "CN_abs_1p33_A": 0.005469038679749746,
+          "omega_plane_deg": 4.019134890245799,
+          "omega_drift_max_deg": 3.3292750799773785e-05,
+          "flips": 0,
+          "centers": 15,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4871850094627999,
+          "all_cuts_max_err_A": 4.4369452534276377e-07,
+          "max_A": 5.793291890864373e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 57,
+        "graph_edges": 7628,
+        "graph_nodes": 792,
+        "num_cuts": 56,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.024321341020358e-07,
+          "CN_MAE_A": 1.7220160429344743e-07,
+          "CN_abs_1p33_A": 0.005469038679749746,
+          "omega_plane_deg": 4.019134890245799,
+          "omega_drift_max_deg": 3.3292750799773785e-05,
+          "flips": 0,
+          "centers": 15,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.512617635716597,
+          "all_cuts_max_err_A": 5.233963615847159e-07,
+          "max_A": 5.793291890864373e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "1elr",
+      "source": "LNR",
+      "aa": 5,
+      "N_lig": 45,
+      "N_prot": 538,
+      "A": {
+        "n_frag": 14,
+        "graph_edges": 3820,
+        "graph_nodes": 623,
+        "num_cuts": 13,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.113276888948066e-07,
+          "CN_MAE_A": 1.7727264167710644e-07,
+          "CN_abs_1p33_A": 0.0017165600627257471,
+          "omega_plane_deg": 2.097078900377248,
+          "omega_drift_max_deg": 1.0419046674314814e-05,
+          "flips": 0,
+          "centers": 5,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4994902772900507,
+          "all_cuts_max_err_A": 2.668895073831834e-07,
+          "max_A": 4.785933158036525e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 23,
+        "graph_edges": 4388,
+        "graph_nodes": 650,
+        "num_cuts": 22,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.113276888948066e-07,
+          "CN_MAE_A": 1.7727264167710644e-07,
+          "CN_abs_1p33_A": 0.0017165600627257471,
+          "omega_plane_deg": 2.097078900377248,
+          "omega_drift_max_deg": 1.0419046674314814e-05,
+          "flips": 0,
+          "centers": 5,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5250593930928857,
+          "all_cuts_max_err_A": 2.668895073831834e-07,
+          "max_A": 4.785933158036525e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "1jrr",
+      "source": "LNR",
+      "aa": 14,
+      "N_lig": 91,
+      "N_prot": 1301,
+      "A": {
+        "n_frag": 33,
+        "graph_edges": 11282,
+        "graph_nodes": 1489,
+        "num_cuts": 32,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 7,
+        "backbone_CN_cut": 7,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.856179458262208e-07,
+          "CN_MAE_A": 2.3762200692582033e-07,
+          "CN_abs_1p33_A": 0.00748248022838204,
+          "omega_plane_deg": 4.175952628799142,
+          "omega_drift_max_deg": 2.555405882276318e-05,
+          "flips": 0,
+          "centers": 10,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.459068540165547,
+          "all_cuts_max_err_A": 5.189572087616057e-07,
+          "max_A": 9.473334152991215e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 43,
+        "graph_edges": 12310,
+        "graph_nodes": 1519,
+        "num_cuts": 42,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.856179458262208e-07,
+          "CN_MAE_A": 2.3762200692582033e-07,
+          "CN_abs_1p33_A": 0.00748248022838204,
+          "omega_plane_deg": 4.175952628799142,
+          "omega_drift_max_deg": 2.555405882276318e-05,
+          "flips": 0,
+          "centers": 10,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.501956587275764,
+          "all_cuts_max_err_A": 1.5422975836454356e-06,
+          "max_A": 9.473334152991215e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "3ask",
+      "source": "LNR",
+      "aa": 10,
+      "N_lig": 82,
+      "N_prot": 669,
+      "A": {
+        "n_frag": 31,
+        "graph_edges": 5356,
+        "graph_nodes": 842,
+        "num_cuts": 30,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 2,
+        "backbone_CN_cut": 2,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              4,
+              2,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 1.7582301581752491e-07,
+          "CN_MAE_A": 5.246436724565879e-08,
+          "CN_abs_1p33_A": 0.004174324911009923,
+          "omega_plane_deg": 6.381284990412167,
+          "omega_drift_max_deg": 1.2722216382599072e-05,
+          "flips": 0,
+          "centers": 10,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4913484661807124,
+          "all_cuts_max_err_A": 2.7399819679807536e-07,
+          "max_A": 4.4710963583648753e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 43,
+        "graph_edges": 6548,
+        "graph_nodes": 878,
+        "num_cuts": 42,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              4,
+              2,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 1.7582301581752491e-07,
+          "CN_MAE_A": 5.246436724565879e-08,
+          "CN_abs_1p33_A": 0.004174324911009923,
+          "omega_plane_deg": 6.381284990412167,
+          "omega_drift_max_deg": 1.2722216382599072e-05,
+          "flips": 0,
+          "centers": 10,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5134144637721485,
+          "all_cuts_max_err_A": 2.7399819679807536e-07,
+          "max_A": 4.4710963583648753e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "3brh",
+      "source": "LNR",
+      "aa": 7,
+      "N_lig": 59,
+      "N_prot": 533,
+      "A": {
+        "n_frag": 21,
+        "graph_edges": 4132,
+        "graph_nodes": 653,
+        "num_cuts": 20,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 3,
+        "backbone_CN_cut": 3,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.329620773422536e-07,
+          "CN_MAE_A": 1.2925771745534811e-07,
+          "CN_abs_1p33_A": 0.014861884271172854,
+          "omega_plane_deg": 28.956446296660275,
+          "omega_drift_max_deg": 1.605464152021341e-05,
+          "flips": 0,
+          "centers": 7,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4761890859782372,
+          "all_cuts_max_err_A": 3.3762984652518924e-07,
+          "max_A": 6.974612358986197e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 28,
+        "graph_edges": 4652,
+        "graph_nodes": 674,
+        "num_cuts": 27,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.329620773422536e-07,
+          "CN_MAE_A": 1.2925771745534811e-07,
+          "CN_abs_1p33_A": 0.014861884271172854,
+          "omega_plane_deg": 28.956446296660275,
+          "omega_drift_max_deg": 1.605464152021341e-05,
+          "flips": 0,
+          "centers": 7,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.500112253618705,
+          "all_cuts_max_err_A": 3.83406504766981e-07,
+          "max_A": 6.974612358986197e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "3v7d",
+      "source": "LNR",
+      "aa": 10,
+      "N_lig": 85,
+      "N_prot": 555,
+      "A": {
+        "n_frag": 30,
+        "graph_edges": 5270,
+        "graph_nodes": 728,
+        "num_cuts": 29,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 6,
+        "backbone_CN_cut": 6,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              4,
+              1,
+              3,
+              3,
+              5,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.4087768058548413e-07,
+          "CN_MAE_A": 1.0167196460051129e-07,
+          "CN_abs_1p33_A": 0.0023323586866578574,
+          "omega_plane_deg": 3.28557672379302,
+          "omega_drift_max_deg": 2.226220408374502e-05,
+          "flips": 0,
+          "centers": 9,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.471994171489377,
+          "all_cuts_max_err_A": 5.351908365369695e-07,
+          "max_A": 5.333370752456758e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 39,
+        "graph_edges": 6108,
+        "graph_nodes": 755,
+        "num_cuts": 38,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              4,
+              1,
+              3,
+              3,
+              5,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.4087768058548413e-07,
+          "CN_MAE_A": 1.0167196460051129e-07,
+          "CN_abs_1p33_A": 0.0023323586866578574,
+          "omega_plane_deg": 3.28557672379302,
+          "omega_drift_max_deg": 2.226220408374502e-05,
+          "flips": 0,
+          "centers": 9,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5091265922868242,
+          "all_cuts_max_err_A": 5.351908365369695e-07,
+          "max_A": 5.333370752456758e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "4w50",
+      "source": "LNR",
+      "aa": 12,
+      "N_lig": 97,
+      "N_prot": 492,
+      "A": {
+        "n_frag": 16,
+        "graph_edges": 3750,
+        "graph_nodes": 636,
+        "num_cuts": 15,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 2,
+        "backbone_CN_cut": 2,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.661853982611753e-07,
+          "CN_MAE_A": 1.3322906573924473e-07,
+          "CN_abs_1p33_A": 0.004471557027651734,
+          "omega_plane_deg": 4.744602932720898,
+          "omega_drift_max_deg": 4.3884689830520074e-05,
+          "flips": 0,
+          "centers": 11,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 2.068090235762659,
+          "seam_max_err_A": 5.3976575209446764e-08,
+          "seam_lengths_A": [
+            2.068090235762659
+          ],
+          "seam_errors_A": [
+            5.3976575209446764e-08
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4953174996489362,
+          "all_cuts_max_err_A": 4.7121389901150224e-07,
+          "max_A": 5.911996519767155e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 40,
+        "graph_edges": 5760,
+        "graph_nodes": 710,
+        "num_cuts": 40,
+        "ring_cuts": [
+          [
+            26,
+            25
+          ],
+          [
+            28,
+            25
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            32,
+            31
+          ],
+          [
+            38,
+            37
+          ],
+          [
+            39,
+            38
+          ],
+          [
+            50,
+            49
+          ],
+          [
+            51,
+            50
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            62,
+            61
+          ],
+          [
+            65,
+            64
+          ],
+          [
+            66,
+            65
+          ],
+          [
+            71,
+            70
+          ],
+          [
+            72,
+            71
+          ],
+          [
+            85,
+            84
+          ],
+          [
+            86,
+            85
+          ],
+          [
+            91,
+            90
+          ],
+          [
+            94,
+            91
+          ],
+          [
+            95,
+            94
+          ],
+          [
+            95,
+            29
+          ]
+        ],
+        "closure": [
+          [
+            95,
+            29
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.661853982611753e-07,
+          "CN_MAE_A": 1.3322906573924473e-07,
+          "CN_abs_1p33_A": 0.004471557027651734,
+          "omega_plane_deg": 4.744602932720898,
+          "omega_drift_max_deg": 4.3884689830520074e-05,
+          "flips": 0,
+          "centers": 11,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 2.068090235762659,
+          "seam_max_err_A": 5.3976575209446764e-08,
+          "seam_lengths_A": [
+            2.068090235762659
+          ],
+          "seam_errors_A": [
+            5.3976575209446764e-08
+          ],
+          "closure_mean_A": 2.068090235762659,
+          "closure_max_err_A": 5.3976575209446764e-08,
+          "closure_lengths_A": [
+            2.068090235762659
+          ],
+          "closure_errors_A": [
+            5.3976575209446764e-08
+          ],
+          "ring_cuts_mean_A": 1.5500918790526659,
+          "ring_cuts_max_err_A": 2.5755856536413546e-07,
+          "all_cuts_mean_A": 1.5348043722028166,
+          "all_cuts_max_err_A": 4.7121389901150224e-07,
+          "max_A": 5.911996519767155e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "5gr9",
+      "source": "LNR",
+      "aa": 12,
+      "N_lig": 90,
+      "N_prot": 841,
+      "A": {
+        "n_frag": 27,
+        "graph_edges": 6430,
+        "graph_nodes": 1010,
+        "num_cuts": 26,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 4,
+        "backbone_CN_cut": 4,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              2,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.7084127009067605e-07,
+          "CN_MAE_A": 1.3758210752486247e-07,
+          "CN_abs_1p33_A": 0.0067215409318325155,
+          "omega_plane_deg": 5.376892554443972,
+          "omega_drift_max_deg": 1.721687101507996e-05,
+          "flips": 0,
+          "centers": 11,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.478801840782925,
+          "all_cuts_max_err_A": 7.04370288762135e-07,
+          "max_A": 8.152617436901672e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 35,
+        "graph_edges": 7138,
+        "graph_nodes": 1034,
+        "num_cuts": 34,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              2,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.7084127009067605e-07,
+          "CN_MAE_A": 1.3758210752486247e-07,
+          "CN_abs_1p33_A": 0.0067215409318325155,
+          "omega_plane_deg": 5.376892554443972,
+          "omega_drift_max_deg": 1.721687101507996e-05,
+          "flips": 0,
+          "centers": 11,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5101391158418165,
+          "all_cuts_max_err_A": 7.04370288762135e-07,
+          "max_A": 8.152617436901672e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "6seo",
+      "source": "LNR",
+      "aa": 16,
+      "N_lig": 134,
+      "N_prot": 530,
+      "A": {
+        "n_frag": 44,
+        "graph_edges": 6240,
+        "graph_nodes": 794,
+        "num_cuts": 43,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 7,
+        "backbone_CN_cut": 6,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              8,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.0384362339520573e-07,
+          "CN_MAE_A": 1.603861765768026e-07,
+          "CN_abs_1p33_A": 0.025633357392045576,
+          "omega_plane_deg": 1.313788907658079,
+          "omega_drift_max_deg": 3.0797332129850474e-05,
+          "flips": 0,
+          "centers": 16,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.4839807957324915,
+          "all_cuts_max_err_A": 7.998412678844602e-07,
+          "max_A": 6.286533148050645e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 53,
+        "graph_edges": 7342,
+        "graph_nodes": 821,
+        "num_cuts": 52,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              8,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.0384362339520573e-07,
+          "CN_MAE_A": 1.603861765768026e-07,
+          "CN_abs_1p33_A": 0.025633357392045576,
+          "omega_plane_deg": 1.313788907658079,
+          "omega_drift_max_deg": 3.0797332129850474e-05,
+          "flips": 0,
+          "centers": 16,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": null,
+          "seam_max_err_A": null,
+          "seam_lengths_A": [],
+          "seam_errors_A": [],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5152493124475745,
+          "all_cuts_max_err_A": 7.998412678844602e-07,
+          "max_A": 6.286533148050645e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "CP01",
+      "source": "CPSea",
+      "aa": 8,
+      "N_lig": 73,
+      "N_prot": 390,
+      "A": {
+        "n_frag": 9,
+        "graph_edges": 2454,
+        "graph_nodes": 489,
+        "num_cuts": 8,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 1,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.405170942985028e-07,
+          "CN_MAE_A": 1.1580157524956494e-07,
+          "CN_abs_1p33_A": 0.01608784432956464,
+          "omega_plane_deg": 7.1225082158050315,
+          "omega_drift_max_deg": 3.552090453240453e-05,
+          "flips": 0,
+          "centers": 8,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.339550113449257,
+          "seam_max_err_A": 1.84225301236296e-07,
+          "seam_lengths_A": [
+            1.339550113449257
+          ],
+          "seam_errors_A": [
+            1.84225301236296e-07
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5036908176144541,
+          "all_cuts_max_err_A": 5.594691077082103e-07,
+          "max_A": 4.6462255226882807e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 32,
+        "graph_edges": 3966,
+        "graph_nodes": 559,
+        "num_cuts": 32,
+        "ring_cuts": [
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            39,
+            38
+          ],
+          [
+            40,
+            39
+          ],
+          [
+            51,
+            50
+          ],
+          [
+            52,
+            51
+          ],
+          [
+            59,
+            58
+          ],
+          [
+            60,
+            59
+          ],
+          [
+            65,
+            64
+          ],
+          [
+            67,
+            65
+          ],
+          [
+            69,
+            67
+          ]
+        ],
+        "closure": [
+          [
+            69,
+            67
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.405170942985028e-07,
+          "CN_MAE_A": 1.1580157524956494e-07,
+          "CN_abs_1p33_A": 0.01608784432956464,
+          "omega_plane_deg": 7.1225082158050315,
+          "omega_drift_max_deg": 3.552090453240453e-05,
+          "flips": 0,
+          "centers": 8,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.339550113449257,
+          "seam_max_err_A": 1.84225301236296e-07,
+          "seam_lengths_A": [
+            1.339550113449257
+          ],
+          "seam_errors_A": [
+            1.84225301236296e-07
+          ],
+          "closure_mean_A": 1.5077665910311688,
+          "closure_max_err_A": 3.0076610091356315e-07,
+          "closure_lengths_A": [
+            1.5077665910311688
+          ],
+          "closure_errors_A": [
+            3.0076610091356315e-07
+          ],
+          "ring_cuts_mean_A": 1.5058127111135904,
+          "ring_cuts_max_err_A": 5.317475859634158e-07,
+          "all_cuts_mean_A": 1.5251167228520246,
+          "all_cuts_max_err_A": 5.317475859634158e-07,
+          "max_A": 4.6462255226882807e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "CP02",
+      "source": "CPSea",
+      "aa": 14,
+      "N_lig": 114,
+      "N_prot": 468,
+      "A": {
+        "n_frag": 15,
+        "graph_edges": 3470,
+        "graph_nodes": 626,
+        "num_cuts": 14,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.037387895677696e-07,
+          "CN_MAE_A": 1.2114657428024295e-07,
+          "CN_abs_1p33_A": 0.020150134769343846,
+          "omega_plane_deg": 10.703789833547361,
+          "omega_drift_max_deg": 3.367648361063402e-05,
+          "flips": 0,
+          "centers": 14,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3585293925468325,
+          "seam_max_err_A": 4.063720204783294e-08,
+          "seam_lengths_A": [
+            1.3585293925468325
+          ],
+          "seam_errors_A": [
+            4.063720204783294e-08
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5413883080870086,
+          "all_cuts_max_err_A": 8.168494256555192e-07,
+          "max_A": 8.022693287747945e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 52,
+        "graph_edges": 6880,
+        "graph_nodes": 738,
+        "num_cuts": 52,
+        "ring_cuts": [
+          [
+            2,
+            1
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            28,
+            27
+          ],
+          [
+            38,
+            37
+          ],
+          [
+            39,
+            38
+          ],
+          [
+            46,
+            45
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            52,
+            51
+          ],
+          [
+            53,
+            52
+          ],
+          [
+            64,
+            63
+          ],
+          [
+            65,
+            64
+          ],
+          [
+            72,
+            71
+          ],
+          [
+            73,
+            72
+          ],
+          [
+            83,
+            82
+          ],
+          [
+            84,
+            83
+          ],
+          [
+            90,
+            89
+          ],
+          [
+            91,
+            90
+          ],
+          [
+            99,
+            98
+          ],
+          [
+            100,
+            99
+          ],
+          [
+            107,
+            106
+          ],
+          [
+            108,
+            107
+          ]
+        ],
+        "closure": [
+          [
+            108,
+            107
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.037387895677696e-07,
+          "CN_MAE_A": 1.2114657428024295e-07,
+          "CN_abs_1p33_A": 0.020150134769343846,
+          "omega_plane_deg": 10.703789833547361,
+          "omega_drift_max_deg": 3.367648361063402e-05,
+          "flips": 0,
+          "centers": 14,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3585293925468325,
+          "seam_max_err_A": 4.063720204783294e-08,
+          "seam_lengths_A": [
+            1.3585293925468325
+          ],
+          "seam_errors_A": [
+            4.063720204783294e-08
+          ],
+          "closure_mean_A": 1.5533714033538935,
+          "closure_max_err_A": 2.3071034505051102e-07,
+          "closure_lengths_A": [
+            1.5533714033538935
+          ],
+          "closure_errors_A": [
+            2.3071034505051102e-07
+          ],
+          "ring_cuts_mean_A": 1.4957462818216836,
+          "ring_cuts_max_err_A": 7.170783018484173e-07,
+          "all_cuts_mean_A": 1.5181145879339701,
+          "all_cuts_max_err_A": 8.168494256555192e-07,
+          "max_A": 8.022693287747945e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "CP03",
+      "source": "CPSea",
+      "aa": 13,
+      "N_lig": 105,
+      "N_prot": 352,
+      "A": {
+        "n_frag": 16,
+        "graph_edges": 2478,
+        "graph_nodes": 504,
+        "num_cuts": 15,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.0464568190824317e-07,
+          "CN_MAE_A": 1.6754954946539814e-07,
+          "CN_abs_1p33_A": 0.015352919576805983,
+          "omega_plane_deg": 17.10753076149876,
+          "omega_drift_max_deg": 3.7350498246269126e-05,
+          "flips": 0,
+          "centers": 13,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3445454714653777,
+          "seam_max_err_A": 1.7669983032320147e-07,
+          "seam_lengths_A": [
+            1.3445454714653777
+          ],
+          "seam_errors_A": [
+            1.7669983032320147e-07
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5339136292873268,
+          "all_cuts_max_err_A": 8.718789203943089e-07,
+          "max_A": 6.545024755197046e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 52,
+        "graph_edges": 5826,
+        "graph_nodes": 613,
+        "num_cuts": 52,
+        "ring_cuts": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            32,
+            31
+          ],
+          [
+            41,
+            40
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            48,
+            47
+          ],
+          [
+            55,
+            54
+          ],
+          [
+            56,
+            55
+          ],
+          [
+            62,
+            61
+          ],
+          [
+            63,
+            62
+          ],
+          [
+            73,
+            72
+          ],
+          [
+            74,
+            73
+          ],
+          [
+            81,
+            80
+          ],
+          [
+            82,
+            81
+          ],
+          [
+            87,
+            86
+          ],
+          [
+            88,
+            87
+          ],
+          [
+            95,
+            94
+          ],
+          [
+            96,
+            95
+          ]
+        ],
+        "closure": [
+          [
+            96,
+            95
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.0464568190824317e-07,
+          "CN_MAE_A": 1.6754954946539814e-07,
+          "CN_abs_1p33_A": 0.015352919576805983,
+          "omega_plane_deg": 17.10753076149876,
+          "omega_drift_max_deg": 3.7350498246269126e-05,
+          "flips": 0,
+          "centers": 13,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3445454714653777,
+          "seam_max_err_A": 1.7669983032320147e-07,
+          "seam_lengths_A": [
+            1.3445454714653777
+          ],
+          "seam_errors_A": [
+            1.7669983032320147e-07
+          ],
+          "closure_mean_A": 1.5298788763519953,
+          "closure_max_err_A": 1.229862260920811e-07,
+          "closure_lengths_A": [
+            1.5298788763519953
+          ],
+          "closure_errors_A": [
+            1.229862260920811e-07
+          ],
+          "ring_cuts_mean_A": 1.4920935113572185,
+          "ring_cuts_max_err_A": 6.225539130877422e-07,
+          "all_cuts_mean_A": 1.517686249287356,
+          "all_cuts_max_err_A": 8.718789203943089e-07,
+          "max_A": 6.545024755197046e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "CP04",
+      "source": "CPSea",
+      "aa": 14,
+      "N_lig": 114,
+      "N_prot": 470,
+      "A": {
+        "n_frag": 14,
+        "graph_edges": 3324,
+        "graph_nodes": 625,
+        "num_cuts": 13,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 1,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.677711490311531e-07,
+          "CN_MAE_A": 1.4712900916394963e-07,
+          "CN_abs_1p33_A": 0.0185911783746075,
+          "omega_plane_deg": 7.948704532766077,
+          "omega_drift_max_deg": 1.5888965975818792e-05,
+          "flips": 0,
+          "centers": 12,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.342112415418431,
+          "seam_max_err_A": 9.849387105909102e-08,
+          "seam_lengths_A": [
+            1.342112415418431
+          ],
+          "seam_errors_A": [
+            9.849387105909102e-08
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5118797829830561,
+          "all_cuts_max_err_A": 6.114354358377483e-07,
+          "max_A": 5.643573133570282e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 56,
+        "graph_edges": 7418,
+        "graph_nodes": 753,
+        "num_cuts": 56,
+        "ring_cuts": [
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            34,
+            33
+          ],
+          [
+            35,
+            34
+          ],
+          [
+            43,
+            42
+          ],
+          [
+            44,
+            43
+          ],
+          [
+            51,
+            50
+          ],
+          [
+            52,
+            51
+          ],
+          [
+            60,
+            59
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            69,
+            68
+          ],
+          [
+            70,
+            69
+          ],
+          [
+            83,
+            82
+          ],
+          [
+            84,
+            83
+          ],
+          [
+            91,
+            90
+          ],
+          [
+            92,
+            91
+          ],
+          [
+            102,
+            101
+          ],
+          [
+            103,
+            102
+          ],
+          [
+            106,
+            105
+          ],
+          [
+            108,
+            106
+          ],
+          [
+            110,
+            108
+          ]
+        ],
+        "closure": [
+          [
+            110,
+            108
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.677711490311531e-07,
+          "CN_MAE_A": 1.4712900916394963e-07,
+          "CN_abs_1p33_A": 0.0185911783746075,
+          "omega_plane_deg": 7.948704532766077,
+          "omega_drift_max_deg": 1.5888965975818792e-05,
+          "flips": 0,
+          "centers": 12,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.342112415418431,
+          "seam_max_err_A": 9.849387105909102e-08,
+          "seam_lengths_A": [
+            1.342112415418431
+          ],
+          "seam_errors_A": [
+            9.849387105909102e-08
+          ],
+          "closure_mean_A": 1.5026476908946134,
+          "closure_max_err_A": 2.7601585017578145e-08,
+          "closure_lengths_A": [
+            1.5026476908946134
+          ],
+          "closure_errors_A": [
+            2.7601585017578145e-08
+          ],
+          "ring_cuts_mean_A": 1.496156479982518,
+          "ring_cuts_max_err_A": 6.525484175234908e-07,
+          "all_cuts_mean_A": 1.5115863820030409,
+          "all_cuts_max_err_A": 6.525484175234908e-07,
+          "max_A": 5.643573133570282e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "CP05",
+      "source": "CPSea",
+      "aa": 11,
+      "N_lig": 80,
+      "N_prot": 467,
+      "A": {
+        "n_frag": 9,
+        "graph_edges": 3112,
+        "graph_nodes": 572,
+        "num_cuts": 8,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              8,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.190175498617115e-07,
+          "CN_MAE_A": 1.481578330726889e-07,
+          "CN_abs_1p33_A": 0.016612657306391995,
+          "omega_plane_deg": 6.903004121330254,
+          "omega_drift_max_deg": 3.282871062992854e-05,
+          "flips": 0,
+          "centers": 8,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3528272549091833,
+          "seam_max_err_A": 1.5462981717284663e-07,
+          "seam_lengths_A": [
+            1.3528272549091833
+          ],
+          "seam_errors_A": [
+            1.5462981717284663e-07
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5362574403831943,
+          "all_cuts_max_err_A": 5.262526356908381e-07,
+          "max_A": 6.067986813561231e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 37,
+        "graph_edges": 5130,
+        "graph_nodes": 658,
+        "num_cuts": 37,
+        "ring_cuts": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            24,
+            23
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            32,
+            31
+          ],
+          [
+            33,
+            32
+          ],
+          [
+            39,
+            38
+          ],
+          [
+            40,
+            39
+          ],
+          [
+            50,
+            49
+          ],
+          [
+            51,
+            50
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            55,
+            54
+          ],
+          [
+            62,
+            61
+          ],
+          [
+            63,
+            62
+          ],
+          [
+            69,
+            68
+          ],
+          [
+            70,
+            69
+          ],
+          [
+            77,
+            76
+          ],
+          [
+            78,
+            77
+          ]
+        ],
+        "closure": [
+          [
+            78,
+            77
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              8,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 3.190175498617115e-07,
+          "CN_MAE_A": 1.481578330726889e-07,
+          "CN_abs_1p33_A": 0.016612657306391995,
+          "omega_plane_deg": 6.903004121330254,
+          "omega_drift_max_deg": 3.282871062992854e-05,
+          "flips": 0,
+          "centers": 8,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3528272549091833,
+          "seam_max_err_A": 1.5462981717284663e-07,
+          "seam_lengths_A": [
+            1.3528272549091833
+          ],
+          "seam_errors_A": [
+            1.5462981717284663e-07
+          ],
+          "closure_mean_A": 1.5188320614646633,
+          "closure_max_err_A": 2.7354343323793273e-07,
+          "closure_lengths_A": [
+            1.5188320614646633
+          ],
+          "closure_errors_A": [
+            2.7354343323793273e-07
+          ],
+          "ring_cuts_mean_A": 1.4861196535867855,
+          "ring_cuts_max_err_A": 5.395779059114147e-07,
+          "all_cuts_mean_A": 1.5070519073417383,
+          "all_cuts_max_err_A": 7.556454222346076e-07,
+          "max_A": 6.067986813561231e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "CP06",
+      "source": "CPSea",
+      "aa": 11,
+      "N_lig": 90,
+      "N_prot": 454,
+      "A": {
+        "n_frag": 13,
+        "graph_edges": 3034,
+        "graph_nodes": 581,
+        "num_cuts": 12,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.443350187645556e-07,
+          "CN_MAE_A": 1.500003266243575e-07,
+          "CN_abs_1p33_A": 0.016974942832642226,
+          "omega_plane_deg": 8.806843812859777,
+          "omega_drift_max_deg": 4.827681371466497e-05,
+          "flips": 0,
+          "centers": 10,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3555587856435836,
+          "seam_max_err_A": 2.2918060293974918e-07,
+          "seam_lengths_A": [
+            1.3555587856435836
+          ],
+          "seam_errors_A": [
+            2.2918060293974918e-07
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5409663334067412,
+          "all_cuts_max_err_A": 5.281097636977705e-07,
+          "max_A": 5.250176277810634e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 48,
+        "graph_edges": 6074,
+        "graph_nodes": 688,
+        "num_cuts": 48,
+        "ring_cuts": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            27,
+            26
+          ],
+          [
+            35,
+            34
+          ],
+          [
+            36,
+            35
+          ],
+          [
+            39,
+            38
+          ],
+          [
+            40,
+            39
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            48,
+            47
+          ],
+          [
+            56,
+            55
+          ],
+          [
+            57,
+            56
+          ],
+          [
+            66,
+            65
+          ],
+          [
+            67,
+            66
+          ],
+          [
+            75,
+            74
+          ],
+          [
+            76,
+            75
+          ],
+          [
+            86,
+            85
+          ],
+          [
+            87,
+            86
+          ]
+        ],
+        "closure": [
+          [
+            87,
+            86
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              1,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.443350187645556e-07,
+          "CN_MAE_A": 1.500003266243575e-07,
+          "CN_abs_1p33_A": 0.016974942832642226,
+          "omega_plane_deg": 8.806843812859777,
+          "omega_drift_max_deg": 4.827681371466497e-05,
+          "flips": 0,
+          "centers": 10,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3555587856435836,
+          "seam_max_err_A": 2.2918060293974918e-07,
+          "seam_lengths_A": [
+            1.3555587856435836
+          ],
+          "seam_errors_A": [
+            2.2918060293974918e-07
+          ],
+          "closure_mean_A": 1.5344592397256958,
+          "closure_max_err_A": 2.742400522226518e-07,
+          "closure_lengths_A": [
+            1.5344592397256958
+          ],
+          "closure_errors_A": [
+            2.742400522226518e-07
+          ],
+          "ring_cuts_mean_A": 1.4875622286525074,
+          "ring_cuts_max_err_A": 3.2153359197373277e-07,
+          "all_cuts_mean_A": 1.5160545374781609,
+          "all_cuts_max_err_A": 5.281097636977705e-07,
+          "max_A": 5.250176277810634e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "CP07",
+      "source": "CPSea",
+      "aa": 15,
+      "N_lig": 111,
+      "N_prot": 471,
+      "A": {
+        "n_frag": 14,
+        "graph_edges": 3146,
+        "graph_nodes": 622,
+        "num_cuts": 13,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 2,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.60911763294582e-07,
+          "CN_MAE_A": 1.5462082847417236e-07,
+          "CN_abs_1p33_A": 0.015796132525412232,
+          "omega_plane_deg": 5.424995539719794,
+          "omega_drift_max_deg": 2.355441392865032e-05,
+          "flips": 0,
+          "centers": 14,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3449565308411824,
+          "seam_max_err_A": 2.5968255989994304e-08,
+          "seam_lengths_A": [
+            1.3449565308411824
+          ],
+          "seam_errors_A": [
+            2.5968255989994304e-08
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5077492924897204,
+          "all_cuts_max_err_A": 4.682461607341537e-07,
+          "max_A": 6.139075161960962e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 54,
+        "graph_edges": 6900,
+        "graph_nodes": 744,
+        "num_cuts": 54,
+        "ring_cuts": [
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            38,
+            37
+          ],
+          [
+            39,
+            38
+          ],
+          [
+            46,
+            45
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            55,
+            54
+          ],
+          [
+            60,
+            59
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            65,
+            64
+          ],
+          [
+            66,
+            65
+          ],
+          [
+            72,
+            71
+          ],
+          [
+            73,
+            72
+          ],
+          [
+            78,
+            77
+          ],
+          [
+            79,
+            78
+          ],
+          [
+            82,
+            81
+          ],
+          [
+            83,
+            82
+          ],
+          [
+            87,
+            86
+          ],
+          [
+            88,
+            87
+          ],
+          [
+            95,
+            94
+          ],
+          [
+            96,
+            95
+          ],
+          [
+            103,
+            102
+          ],
+          [
+            105,
+            103
+          ],
+          [
+            107,
+            105
+          ]
+        ],
+        "closure": [
+          [
+            107,
+            105
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.60911763294582e-07,
+          "CN_MAE_A": 1.5462082847417236e-07,
+          "CN_abs_1p33_A": 0.015796132525412232,
+          "omega_plane_deg": 5.424995539719794,
+          "omega_drift_max_deg": 2.355441392865032e-05,
+          "flips": 0,
+          "centers": 14,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3449565308411824,
+          "seam_max_err_A": 2.5968255989994304e-08,
+          "seam_lengths_A": [
+            1.3449565308411824
+          ],
+          "seam_errors_A": [
+            2.5968255989994304e-08
+          ],
+          "closure_mean_A": 1.4947153805671516,
+          "closure_max_err_A": 2.304920698747992e-08,
+          "closure_lengths_A": [
+            1.4947153805671516
+          ],
+          "closure_errors_A": [
+            2.304920698747992e-08
+          ],
+          "ring_cuts_mean_A": 1.4924902352258687,
+          "ring_cuts_max_err_A": 5.143312360456065e-07,
+          "all_cuts_mean_A": 1.5081853752641041,
+          "all_cuts_max_err_A": 6.64817021434061e-07,
+          "max_A": 6.139075161960962e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "CP08",
+      "source": "CPSea",
+      "aa": 14,
+      "N_lig": 119,
+      "N_prot": 440,
+      "A": {
+        "n_frag": 16,
+        "graph_edges": 2854,
+        "graph_nodes": 606,
+        "num_cuts": 15,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 1,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.446742737896838e-07,
+          "CN_MAE_A": 1.785225908810763e-07,
+          "CN_abs_1p33_A": 0.015888234941416328,
+          "omega_plane_deg": 7.097497719893635,
+          "omega_drift_max_deg": 2.4568389648038647e-05,
+          "flips": 0,
+          "centers": 13,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3347230762818412,
+          "seam_max_err_A": 1.1599437010900715e-07,
+          "seam_lengths_A": [
+            1.3347230762818412
+          ],
+          "seam_errors_A": [
+            1.1599437010900715e-07
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5134881273119996,
+          "all_cuts_max_err_A": 3.2659097226606093e-07,
+          "max_A": 5.10904031610657e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 56,
+        "graph_edges": 6718,
+        "graph_nodes": 727,
+        "num_cuts": 56,
+        "ring_cuts": [
+          [
+            5,
+            4
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            32,
+            31
+          ],
+          [
+            33,
+            32
+          ],
+          [
+            40,
+            39
+          ],
+          [
+            41,
+            40
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            48,
+            47
+          ],
+          [
+            58,
+            57
+          ],
+          [
+            59,
+            58
+          ],
+          [
+            67,
+            66
+          ],
+          [
+            68,
+            67
+          ],
+          [
+            75,
+            74
+          ],
+          [
+            76,
+            75
+          ],
+          [
+            87,
+            86
+          ],
+          [
+            93,
+            92
+          ],
+          [
+            94,
+            93
+          ],
+          [
+            100,
+            99
+          ],
+          [
+            101,
+            100
+          ],
+          [
+            107,
+            106
+          ],
+          [
+            108,
+            107
+          ],
+          [
+            111,
+            110
+          ],
+          [
+            113,
+            111
+          ],
+          [
+            115,
+            113
+          ]
+        ],
+        "closure": [
+          [
+            115,
+            113
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.446742737896838e-07,
+          "CN_MAE_A": 1.785225908810763e-07,
+          "CN_abs_1p33_A": 0.015888234941416328,
+          "omega_plane_deg": 7.097497719893635,
+          "omega_drift_max_deg": 2.4568389648038647e-05,
+          "flips": 0,
+          "centers": 13,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3347230762818412,
+          "seam_max_err_A": 1.1599437010900715e-07,
+          "seam_lengths_A": [
+            1.3347230762818412
+          ],
+          "seam_errors_A": [
+            1.1599437010900715e-07
+          ],
+          "closure_mean_A": 1.4884989830969904,
+          "closure_max_err_A": 7.480044805774355e-08,
+          "closure_lengths_A": [
+            1.4884989830969904
+          ],
+          "closure_errors_A": [
+            7.480044805774355e-08
+          ],
+          "ring_cuts_mean_A": 1.495475432643068,
+          "ring_cuts_max_err_A": 8.76799328031197e-07,
+          "all_cuts_mean_A": 1.5130680910746495,
+          "all_cuts_max_err_A": 8.76799328031197e-07,
+          "max_A": 5.10904031610657e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "CP09",
+      "source": "CPSea",
+      "aa": 9,
+      "N_lig": 77,
+      "N_prot": 324,
+      "A": {
+        "n_frag": 12,
+        "graph_edges": 2144,
+        "graph_nodes": 435,
+        "num_cuts": 11,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 2,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.1860958769805132e-07,
+          "CN_MAE_A": 9.538256406926848e-08,
+          "CN_abs_1p33_A": 0.01702317404531714,
+          "omega_plane_deg": 4.9067640228612746,
+          "omega_drift_max_deg": 2.7784232997873914e-05,
+          "flips": 0,
+          "centers": 9,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3426611906174897,
+          "seam_max_err_A": 2.710675262029838e-08,
+          "seam_lengths_A": [
+            1.3426611906174897
+          ],
+          "seam_errors_A": [
+            2.710675262029838e-08
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5053518832229615,
+          "all_cuts_max_err_A": 6.938328371841607e-07,
+          "max_A": 4.878284742188299e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 40,
+        "graph_edges": 4322,
+        "graph_nodes": 521,
+        "num_cuts": 40,
+        "ring_cuts": [
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            21,
+            20
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            31,
+            30
+          ],
+          [
+            38,
+            37
+          ],
+          [
+            39,
+            38
+          ],
+          [
+            46,
+            45
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            53,
+            52
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            60,
+            59
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            69,
+            68
+          ],
+          [
+            71,
+            69
+          ],
+          [
+            73,
+            71
+          ]
+        ],
+        "closure": [
+          [
+            73,
+            71
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.1860958769805132e-07,
+          "CN_MAE_A": 9.538256406926848e-08,
+          "CN_abs_1p33_A": 0.01702317404531714,
+          "omega_plane_deg": 4.9067640228612746,
+          "omega_drift_max_deg": 2.7784232997873914e-05,
+          "flips": 0,
+          "centers": 9,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3426611906174897,
+          "seam_max_err_A": 2.710675262029838e-08,
+          "seam_lengths_A": [
+            1.3426611906174897
+          ],
+          "seam_errors_A": [
+            2.710675262029838e-08
+          ],
+          "closure_mean_A": 1.5041148577340455,
+          "closure_max_err_A": 1.6446339312636837e-07,
+          "closure_lengths_A": [
+            1.5041148577340455
+          ],
+          "closure_errors_A": [
+            1.6446339312636837e-07
+          ],
+          "ring_cuts_mean_A": 1.499842440867066,
+          "ring_cuts_max_err_A": 3.5309517065762464e-07,
+          "all_cuts_mean_A": 1.5158416076063124,
+          "all_cuts_max_err_A": 6.938328371841607e-07,
+          "max_A": 4.878284742188299e-07,
+          "max_port_A": 0.0
+        }
+      }
+    },
+    {
+      "id": "CP10",
+      "source": "CPSea",
+      "aa": 13,
+      "N_lig": 116,
+      "N_prot": 609,
+      "A": {
+        "n_frag": 14,
+        "graph_edges": 3940,
+        "graph_nodes": 767,
+        "num_cuts": 13,
+        "ring_cuts": [],
+        "closure": [],
+        "amide_cut": 1,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.3104497692300403e-07,
+          "CN_MAE_A": 8.462628209304768e-08,
+          "CN_abs_1p33_A": 0.017272826565636445,
+          "omega_plane_deg": 8.675411203762673,
+          "omega_drift_max_deg": 2.350704716036489e-05,
+          "flips": 0,
+          "centers": 13,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3484310760578606,
+          "seam_max_err_A": 1.3603905490988666e-07,
+          "seam_lengths_A": [
+            1.3484310760578606
+          ],
+          "seam_errors_A": [
+            1.3603905490988666e-07
+          ],
+          "closure_mean_A": null,
+          "closure_max_err_A": null,
+          "closure_lengths_A": [],
+          "closure_errors_A": [],
+          "ring_cuts_mean_A": null,
+          "ring_cuts_max_err_A": null,
+          "all_cuts_mean_A": 1.5171927110502528,
+          "all_cuts_max_err_A": 5.109569529704316e-07,
+          "max_A": 4.863837076581946e-07,
+          "max_port_A": 0.0
+        }
+      },
+      "B": {
+        "n_frag": 52,
+        "graph_edges": 7464,
+        "graph_nodes": 882,
+        "num_cuts": 52,
+        "ring_cuts": [
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            8,
+            6
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            25,
+            24
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            34,
+            33
+          ],
+          [
+            35,
+            34
+          ],
+          [
+            41,
+            40
+          ],
+          [
+            42,
+            41
+          ],
+          [
+            51,
+            50
+          ],
+          [
+            57,
+            56
+          ],
+          [
+            58,
+            57
+          ],
+          [
+            65,
+            64
+          ],
+          [
+            66,
+            65
+          ],
+          [
+            73,
+            72
+          ],
+          [
+            74,
+            73
+          ],
+          [
+            87,
+            86
+          ],
+          [
+            88,
+            87
+          ],
+          [
+            95,
+            94
+          ],
+          [
+            96,
+            95
+          ],
+          [
+            103,
+            102
+          ],
+          [
+            104,
+            103
+          ],
+          [
+            108,
+            107
+          ],
+          [
+            110,
+            108
+          ],
+          [
+            112,
+            110
+          ]
+        ],
+        "closure": [
+          [
+            112,
+            110
+          ]
+        ],
+        "amide_cut": 0,
+        "backbone_CN_cut": 0,
+        "tag_loss": [],
+        "bounds": {
+          "atom": {
+            "min": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              16,
+              3,
+              0,
+              3,
+              3,
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "invalid": []
+          },
+          "edge": {
+            "min": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "max": [
+              4,
+              1,
+              1,
+              0
+            ],
+            "invalid": []
+          }
+        },
+        "roundtrip": {
+          "rmsd_A": 2.3104497692300403e-07,
+          "CN_MAE_A": 8.462628209304768e-08,
+          "CN_abs_1p33_A": 0.017272826565636445,
+          "omega_plane_deg": 8.675411203762673,
+          "omega_drift_max_deg": 2.350704716036489e-05,
+          "flips": 0,
+          "centers": 13,
+          "flat_CA": 0,
+          "flip_rate": 0.0,
+          "seam_mean_A": 1.3484310760578606,
+          "seam_max_err_A": 1.3603905490988666e-07,
+          "seam_lengths_A": [
+            1.3484310760578606
+          ],
+          "seam_errors_A": [
+            1.3603905490988666e-07
+          ],
+          "closure_mean_A": 1.510663475292972,
+          "closure_max_err_A": 4.4875725357940155e-08,
+          "closure_lengths_A": [
+            1.510663475292972
+          ],
+          "closure_errors_A": [
+            4.4875725357940155e-08
+          ],
+          "ring_cuts_mean_A": 1.5014152220669341,
+          "ring_cuts_max_err_A": 4.038660563754348e-07,
+          "all_cuts_mean_A": 1.5154763802008944,
+          "all_cuts_max_err_A": 5.109569529704316e-07,
+          "max_A": 4.863837076581946e-07,
+          "max_port_A": 0.0
+        }
+      }
+    }
+  ]
+}

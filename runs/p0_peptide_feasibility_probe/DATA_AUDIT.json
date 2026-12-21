@@ -1,0 +1,4711 @@
+{
+  "passed": true,
+  "inventory": {
+    "root": "/data2/zhouwanyao/peptide",
+    "version": "v2",
+    "manifest_sha256": "22a014b8b0a167007365a1c780822771bd795f966df5e0ff675699f13e3abdef",
+    "record": "https://zenodo.org/records/13373108",
+    "CPSea": {
+      "archive": "/data2/zhouwanyao/data/peptide_cyclic/cpsea/CPSea_samples.tar.gz",
+      "sha256": "e1caed968c2cd2d651c1912751474e5a1ee2b03a1100a4e9eeefcbf332936297",
+      "formats": {
+        ".pdb.gz": 100
+      },
+      "chain_sets": {
+        "LR": 100
+      },
+      "n": 100
+    },
+    "pepbench": {
+      "entries": [
+        "all.txt",
+        "pdbs",
+        "train.cluster",
+        "train.txt",
+        "valid.cluster",
+        "valid.txt"
+      ],
+      "pdbs": 6142,
+      "index": {
+        "train.txt": 4157,
+        "valid.txt": 114,
+        "all.txt": 6105
+      },
+      "other_peptide_chain_labels": {}
+    },
+    "LNR": {
+      "entries": [
+        "pdbs",
+        "test.txt"
+      ],
+      "pdbs": 96,
+      "index": {
+        "test.txt": 93
+      },
+      "other_peptide_chain_labels": {
+        "ACE": 5,
+        "SO4": 2,
+        "SRT": 2,
+        "UNX": 1,
+        "NH2": 1
+      },
+      "unlisted_receptor_peptide_chains": {
+        "3ask": [
+          "A",
+          "P"
+        ],
+        "3v7d": [
+          "B",
+          "E"
+        ],
+        "5gr9": [
+          "B",
+          "C"
+        ]
+      }
+    },
+    "ProtFrag": {
+      "entries": [
+        "all.txt",
+        "pdbs"
+      ],
+      "pdbs": 70498,
+      "index": {
+        "all.txt": 70498
+      }
+    }
+  },
+  "summary": {
+    "aa": 314,
+    "L": 290,
+    "D": 3,
+    "amides": 338,
+    "backbone_CN": 288,
+    "ncaa_label": 5,
+    "closed": 12,
+    "raw_sanitized": 30,
+    "types": {
+      "disulfide": 2,
+      "sidechain_lactam": 6,
+      "head_tail": 4
+    }
+  },
+  "dims": {
+    "atom_feature_dims": [
+      54,
+      5,
+      3,
+      4,
+      4,
+      7,
+      2,
+      2,
+      4,
+      3
+    ],
+    "edge_feature_dims": [
+      5,
+      2,
+      2,
+      4
+    ]
+  },
+  "invalid": [],
+  "rows": [
+    {
+      "id": "A_B_pdb1uoq",
+      "source": "pepbench",
+      "file": "A_B_pdb1uoq.pdb",
+      "sha256": "44dacbc4c42771eeb50eb2c0639d2f8a3973628af1612501f29516920d11b7f4",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "aa": 4,
+      "sequence": [
+        "GLU",
+        "PHE",
+        "SER",
+        "PRO"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": true,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 34,
+      "N_prot": 619,
+      "N_prot_strict_10A": 420,
+      "L": 4,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 4,
+      "amides": 3,
+      "backbone_CN": 3,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 4,
+        "C": 22,
+        "O": 8
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            2,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "B_D_pdb6a0f",
+      "source": "pepbench",
+      "file": "B_D_pdb6a0f.pdb",
+      "sha256": "a986a5cea8257761ad4926c9419cb4f60c8da5443aec821d41f8d6a28c08da49",
+      "chains": [
+        "B",
+        "D"
+      ],
+      "aa": 4,
+      "sequence": [
+        "ASN",
+        "PHE",
+        "ALA",
+        "ALA"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 29,
+      "N_prot": 603,
+      "N_prot_strict_10A": 442,
+      "L": 4,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 4,
+      "amides": 4,
+      "backbone_CN": 3,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 5,
+        "C": 19,
+        "O": 5
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "A_C_pdb5gmi",
+      "source": "pepbench",
+      "file": "A_C_pdb5gmi.pdb",
+      "sha256": "77316278acb2460ad71b8e5300df95cf60bf9e8cb9ea88a542656fc182986871",
+      "chains": [
+        "A",
+        "C"
+      ],
+      "aa": 5,
+      "sequence": [
+        "SER",
+        "SER",
+        "PHE",
+        "VAL",
+        "ILE"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": true,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 39,
+      "N_prot": 490,
+      "N_prot_strict_10A": 381,
+      "L": 5,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 7,
+      "amides": 4,
+      "backbone_CN": 4,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 5,
+        "C": 26,
+        "O": 8
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "C_G_pdb7ec3",
+      "source": "pepbench",
+      "file": "C_G_pdb7ec3.pdb",
+      "sha256": "9128bb6b47c63e6ee66ea735e99e5e281272c459a9335e35b101aa3856d90689",
+      "chains": [
+        "C",
+        "G"
+      ],
+      "aa": 6,
+      "sequence": [
+        "SER",
+        "ASP",
+        "SER",
+        "ASP",
+        "SER",
+        "ASP"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 42,
+      "N_prot": 398,
+      "N_prot_strict_10A": 256,
+      "L": 6,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 6,
+      "amides": 5,
+      "backbone_CN": 5,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 6,
+        "C": 21,
+        "O": 15
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            2,
+            4,
+            0,
+            0,
+            0,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "B_E_pdb2aw6",
+      "source": "pepbench",
+      "file": "B_E_pdb2aw6.pdb",
+      "sha256": "ca3957f5634466e0de6315f3b3230a01a63aa61ca449c8d1a50c4085cd5a1005",
+      "chains": [
+        "B",
+        "E"
+      ],
+      "aa": 7,
+      "sequence": [
+        "LEU",
+        "VAL",
+        "THR",
+        "LEU",
+        "VAL",
+        "PHE",
+        "VAL"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": true,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 56,
+      "N_prot": 867,
+      "N_prot_strict_10A": 622,
+      "L": 7,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 13,
+      "amides": 6,
+      "backbone_CN": 6,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 7,
+        "C": 40,
+        "O": 9
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "A_B_pdb4bvg",
+      "source": "pepbench",
+      "file": "A_B_pdb4bvg.pdb",
+      "sha256": "76df53f7e2d2b0e54f271beaae9273a7da44167483f3344ae94d4308cb502062",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "aa": 8,
+      "sequence": [
+        "THR",
+        "ARG",
+        "SER",
+        "GLY",
+        "LYS",
+        "VAL",
+        "MET",
+        "ARG"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 63,
+      "N_prot": 513,
+      "N_prot_strict_10A": 375,
+      "L": 7,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 9,
+      "amides": 7,
+      "backbone_CN": 7,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 15,
+        "C": 37,
+        "O": 10,
+        "S": 1
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            0,
+            0,
+            0,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "A_B_pdb3obx",
+      "source": "pepbench",
+      "file": "A_B_pdb3obx.pdb",
+      "sha256": "8cd89e3b0bbaaccd14d93f29f539413bf9463d00714c471930f019c04d97380c",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "aa": 9,
+      "sequence": [
+        "PRO",
+        "GLU",
+        "ALA",
+        "THR",
+        "ALA",
+        "PRO",
+        "PRO",
+        "GLU",
+        "GLU"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": true,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 66,
+      "N_prot": 348,
+      "N_prot_strict_10A": 294,
+      "L": 9,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 10,
+      "amides": 8,
+      "backbone_CN": 8,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 9,
+        "C": 40,
+        "O": 17
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            0,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "C_D_pdb6v7r",
+      "source": "pepbench",
+      "file": "C_D_pdb6v7r.pdb",
+      "sha256": "4be34e521fa9683cd7d10b880f4c858344c283304a76bd3dffa88eab4a2b93bd",
+      "chains": [
+        "C",
+        "D"
+      ],
+      "aa": 10,
+      "sequence": [
+        "GLY",
+        "GLU",
+        "ALA",
+        "GLU",
+        "GLU",
+        "ARG",
+        "ILE",
+        "ILE",
+        "SER",
+        "LEU"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 77,
+      "N_prot": 332,
+      "N_prot_strict_10A": 254,
+      "L": 9,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 12,
+      "amides": 9,
+      "backbone_CN": 9,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 13,
+        "C": 47,
+        "O": 17
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            0,
+            0,
+            0,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "A_B_pdb3bfw",
+      "source": "pepbench",
+      "file": "A_B_pdb3bfw.pdb",
+      "sha256": "174f8dfe10aefaf6ae4a5feef1785a9c12f3a3fc16b5d64e81aed2c5172a2762",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "aa": 11,
+      "sequence": [
+        "ASP",
+        "SER",
+        "THR",
+        "ILE",
+        "THR",
+        "ILE",
+        "ARG",
+        "GLY",
+        "TYR",
+        "VAL",
+        "ARG"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 89,
+      "N_prot": 666,
+      "N_prot_strict_10A": 548,
+      "L": 10,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 15,
+      "amides": 10,
+      "backbone_CN": 10,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 17,
+        "C": 55,
+        "O": 17
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "A_B_pdb5h5r",
+      "source": "pepbench",
+      "file": "A_B_pdb5h5r.pdb",
+      "sha256": "16bc98b61168415fb25255beb52ae5fad429633da801b9f88e1978294cb9e3a2",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "aa": 13,
+      "sequence": [
+        "CYS",
+        "ARG",
+        "ALA",
+        "TRP",
+        "TYR",
+        "GLN",
+        "ASN",
+        "TYR",
+        "CYS",
+        "ALA",
+        "LEU",
+        "ARG",
+        "ARG"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 118,
+      "N_prot": 438,
+      "N_prot_strict_10A": 360,
+      "L": 13,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 14,
+      "amides": 14,
+      "backbone_CN": 12,
+      "closure_type": [
+        "disulfide"
+      ],
+      "closure_pairs": [
+        [
+          82,
+          5
+        ]
+      ],
+      "closure_A": [
+        2.121866395417016
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 25,
+        "C": 74,
+        "O": 17,
+        "S": 2
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "A_C_pdb8cir",
+      "source": "pepbench",
+      "file": "A_C_pdb8cir.pdb",
+      "sha256": "3ef89f0d9e21dc091fcf9290c5f1a2d587da565c0e42b2f277eb2da9120577f9",
+      "chains": [
+        "A",
+        "C"
+      ],
+      "aa": 14,
+      "sequence": [
+        "GLY",
+        "GLY",
+        "SER",
+        "TRP",
+        "LYS",
+        "TYR",
+        "PRO",
+        "ASP",
+        "ALA",
+        "PHE",
+        "GLU",
+        "LEU",
+        "SER",
+        "GLY"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 107,
+      "N_prot": 523,
+      "N_prot_strict_10A": 370,
+      "L": 11,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 12,
+      "amides": 13,
+      "backbone_CN": 13,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 16,
+        "C": 70,
+        "O": 21
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "A_E_pdb6wmq",
+      "source": "pepbench",
+      "file": "A_E_pdb6wmq.pdb",
+      "sha256": "96d5e1754aa4884165e69e6fa19027664434ae58a67a5a545c0084bdd18e40a9",
+      "chains": [
+        "A",
+        "E"
+      ],
+      "aa": 15,
+      "sequence": [
+        "ILE",
+        "THR",
+        "LEU",
+        "ALA",
+        "ASP",
+        "HIS",
+        "ILE",
+        "CYS",
+        "GLN",
+        "ILE",
+        "ILE",
+        "THR",
+        "GLN",
+        "ASP",
+        "PHE"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 120,
+      "N_prot": 503,
+      "N_prot_strict_10A": 390,
+      "L": 15,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 22,
+      "amides": 16,
+      "backbone_CN": 14,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 19,
+        "C": 77,
+        "O": 23,
+        "S": 1
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "1elr",
+      "source": "LNR",
+      "file": "1elr.pdb",
+      "sha256": "4421d5701503d38536c640113882bf6bd916ade1ee85c0743793e54182053bfa",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "aa": 5,
+      "sequence": [
+        "MET",
+        "GLU",
+        "GLU",
+        "VAL",
+        "ASP"
+      ],
+      "caps": [
+        "ACE"
+      ],
+      "missing_heavy": {},
+      "terminal_OXT": true,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "carbonyl",
+            0,
+            1
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 45,
+      "N_prot": 538,
+      "N_prot_strict_10A": 390,
+      "L": 5,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 6,
+      "amides": 5,
+      "backbone_CN": 4,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 3,
+      "elements": {
+        "C": 26,
+        "O": 13,
+        "N": 5,
+        "S": 1
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            0,
+            0,
+            0,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "1jrr",
+      "source": "LNR",
+      "file": "1jrr.pdb",
+      "sha256": "d2679e71c5bc814b082de2bbc7d6d080718d338c2a4b11bdc37ab66afc44dd13",
+      "chains": [
+        "A",
+        "P"
+      ],
+      "aa": 14,
+      "sequence": [
+        "THR",
+        "GLU",
+        "ALA",
+        "ALA",
+        "ALA",
+        "GLY",
+        "THR",
+        "GLY",
+        "GLY",
+        "VAL",
+        "MET",
+        "THR",
+        "GLY",
+        "ARG"
+      ],
+      "caps": [
+        "ACE"
+      ],
+      "missing_heavy": {},
+      "terminal_OXT": true,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "carbonyl",
+            0,
+            1
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 91,
+      "N_prot": 1301,
+      "N_prot_strict_10A": 1058,
+      "L": 10,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 14,
+      "amides": 14,
+      "backbone_CN": 13,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 3,
+      "elements": {
+        "C": 52,
+        "O": 21,
+        "N": 17,
+        "S": 1
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            0,
+            0,
+            0,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "3ask",
+      "source": "LNR",
+      "file": "3ask.pdb",
+      "sha256": "0cc5c127e1c3d413b48298ee856e46b933dc37791b8bc5119ce2ab86981bb27b",
+      "chains": [
+        "A",
+        "P"
+      ],
+      "aa": 10,
+      "sequence": [
+        "ALA",
+        "ARG",
+        "THR",
+        "LYS",
+        "GLN",
+        "THR",
+        "ALA",
+        "ARG",
+        "M3L",
+        "SER"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "quaternary_N+",
+            70
+          ],
+          [
+            "carbonyl",
+            71,
+            72
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 82,
+      "N_prot": 669,
+      "N_prot_strict_10A": 505,
+      "L": 10,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 1,
+      "chiral_tags": 13,
+      "amides": 10,
+      "backbone_CN": 9,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 13,
+      "elements": {
+        "N": 19,
+        "C": 49,
+        "O": 14
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            4,
+            2,
+            3,
+            3,
+            4,
+            0,
+            0,
+            0,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "3brh",
+      "source": "LNR",
+      "file": "3brh.pdb",
+      "sha256": "7e49ad1831a708c659826dd6a2c4cf9ffdb52bae6a2acae97e11757f71fecb6f",
+      "chains": [
+        "A",
+        "C"
+      ],
+      "aa": 7,
+      "sequence": [
+        "ASP",
+        "ASN",
+        "GLU",
+        "TYR",
+        "THR",
+        "ALA",
+        "ARG"
+      ],
+      "caps": [],
+      "missing_heavy": {
+        "TYR C 394 ": 1
+      },
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 59,
+      "N_prot": 533,
+      "N_prot_strict_10A": 354,
+      "L": 4,
+      "D": 3,
+      "D_geometry": [
+        "TYR C 394 ",
+        "THR C 395 ",
+        "ALA C 396 "
+      ],
+      "ncaa_label": 0,
+      "chiral_tags": 8,
+      "amides": 7,
+      "backbone_CN": 6,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 0,
+      "elements": {
+        "N": 11,
+        "C": 35,
+        "O": 13
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "3v7d",
+      "source": "LNR",
+      "file": "3v7d.pdb",
+      "sha256": "6a9ed1636b605596d1204dcc69748198267440ba7b741576f7b666d39ddcb66b",
+      "chains": [
+        "B",
+        "E"
+      ],
+      "aa": 10,
+      "sequence": [
+        "PHE",
+        "ASN",
+        "GLY",
+        "LEU",
+        "THR",
+        "SEP",
+        "PRO",
+        "GLN",
+        "ARG",
+        "SEP"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "phosphate_O-",
+            46
+          ],
+          [
+            "phosphate_O-",
+            47
+          ],
+          [
+            "carbonyl",
+            42,
+            43
+          ],
+          [
+            "carbonyl",
+            44,
+            45
+          ],
+          [
+            "phosphate_O-",
+            83
+          ],
+          [
+            "phosphate_O-",
+            84
+          ],
+          [
+            "carbonyl",
+            79,
+            80
+          ],
+          [
+            "carbonyl",
+            81,
+            82
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 85,
+      "N_prot": 555,
+      "N_prot_strict_10A": 441,
+      "L": 9,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 2,
+      "chiral_tags": 13,
+      "amides": 11,
+      "backbone_CN": 9,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 21,
+      "elements": {
+        "N": 15,
+        "C": 47,
+        "O": 21,
+        "P": 2
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            15,
+            4,
+            1,
+            3,
+            3,
+            5,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "4w50",
+      "source": "LNR",
+      "file": "4w50.pdb",
+      "sha256": "fb7992701029c4cd0a8e002ed95c76c3e1e95603437c2bcf1338c1d8abf813ab",
+      "chains": [
+        "B",
+        "F"
+      ],
+      "aa": 12,
+      "sequence": [
+        "ALA",
+        "PRO",
+        "TYR",
+        "CYS",
+        "VAL",
+        "TYR",
+        "ARG",
+        "GLY",
+        "SER",
+        "TRP",
+        "SER",
+        "CYS"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": true,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 97,
+      "N_prot": 492,
+      "N_prot_strict_10A": 382,
+      "L": 11,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 12,
+      "amides": 11,
+      "backbone_CN": 11,
+      "closure_type": [
+        "disulfide"
+      ],
+      "closure_pairs": [
+        [
+          95,
+          29
+        ]
+      ],
+      "closure_A": [
+        2.0680901817860837
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 1,
+      "elements": {
+        "N": 16,
+        "C": 62,
+        "O": 17,
+        "S": 2
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "5gr9",
+      "source": "LNR",
+      "file": "5gr9.pdb",
+      "sha256": "60e1564122b7a0fb13f28c6c51d93b397258c949a66856e45173ab729814b5df",
+      "chains": [
+        "B",
+        "C"
+      ],
+      "aa": 12,
+      "sequence": [
+        "HIS",
+        "GLU",
+        "VAL",
+        "HYP",
+        "SER",
+        "GLY",
+        "HYP",
+        "ASN",
+        "PRO",
+        "ILE",
+        "SER",
+        "ASN"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": true,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "carbonyl",
+            28,
+            29
+          ],
+          [
+            "carbonyl",
+            46,
+            47
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 90,
+      "N_prot": 841,
+      "N_prot_strict_10A": 599,
+      "L": 11,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 2,
+      "chiral_tags": 15,
+      "amides": 13,
+      "backbone_CN": 11,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 20,
+      "elements": {
+        "N": 16,
+        "C": 53,
+        "O": 21
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            2,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            2,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "6seo",
+      "source": "LNR",
+      "file": "6seo.pdb",
+      "sha256": "eb21ba451c20f5db676c75d96c9f51319eaeca7ac44947929ebeaf9c9eb0ceb2",
+      "chains": [
+        "A",
+        "L"
+      ],
+      "aa": 16,
+      "sequence": [
+        "VAL",
+        "PRO",
+        "LEU",
+        "ARG",
+        "ALA",
+        "ARG",
+        "ASN",
+        "LEU",
+        "PRO",
+        "PRO",
+        "SER",
+        "PHE",
+        "PHE",
+        "THR",
+        "GLU",
+        "PRO"
+      ],
+      "caps": [
+        "ACE",
+        "NH2"
+      ],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "carbonyl",
+            0,
+            1
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 134,
+      "N_prot": 530,
+      "N_prot_strict_10A": 402,
+      "L": 16,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 20,
+      "amides": 18,
+      "backbone_CN": 15,
+      "closure_type": [],
+      "closure_pairs": [],
+      "closure_A": [],
+      "closed": false,
+      "ligand_CONECT_count": 4,
+      "elements": {
+        "C": 88,
+        "O": 22,
+        "N": 24
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "CP01",
+      "source": "CPSea",
+      "file": "AF-A0A6L5Y5N7-F1_0_264_271_relaxed_relaxed.pdb",
+      "sha256": "fcd5c39cf2ff97091acda8016006e93a247f4da63c082bb1a6824f82d4834b52",
+      "chains": [
+        "R",
+        "L"
+      ],
+      "aa": 8,
+      "sequence": [
+        "LYS",
+        "ASN",
+        "PRO",
+        "PHE",
+        "TYR",
+        "MET",
+        "SER",
+        "ASP"
+      ],
+      "caps": [
+        "ACE",
+        "NME"
+      ],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "carbonyl",
+            1,
+            2
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 73,
+      "N_prot": 390,
+      "N_prot_strict_10A": 296,
+      "L": 8,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 8,
+      "amides": 11,
+      "backbone_CN": 7,
+      "closure_type": [
+        "sidechain_lactam"
+      ],
+      "closure_pairs": [
+        [
+          69,
+          11
+        ]
+      ],
+      "closure_A": [
+        1.3395502976745581
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 6,
+      "elements": {
+        "C": 48,
+        "O": 13,
+        "N": 11,
+        "S": 1
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "CP02",
+      "source": "CPSea",
+      "file": "AF-A0A842K4W5-F1_0_220_233_relaxed_relaxed.pdb",
+      "sha256": "01bb29419f77b52476a8e25e199ee17fa149b16960c4334f9a0e720ed4bd70e4",
+      "chains": [
+        "R",
+        "L"
+      ],
+      "aa": 14,
+      "sequence": [
+        "PRO",
+        "ASN",
+        "ALA",
+        "SER",
+        "ARG",
+        "ASP",
+        "SER",
+        "TYR",
+        "ILE",
+        "PHE",
+        "THR",
+        "LYS",
+        "LEU",
+        "ASN"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 114,
+      "N_prot": 468,
+      "N_prot_strict_10A": 336,
+      "L": 14,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 17,
+      "amides": 16,
+      "backbone_CN": 14,
+      "closure_type": [
+        "head_tail"
+      ],
+      "closure_pairs": [
+        [
+          108,
+          0
+        ]
+      ],
+      "closure_A": [
+        1.3585293519096304
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 1,
+      "elements": {
+        "N": 20,
+        "C": 72,
+        "O": 22
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "CP03",
+      "source": "CPSea",
+      "file": "AF-A0A4P6BB34-F1_1_414_426_relaxed_relaxed.pdb",
+      "sha256": "b7d0582e0d8800251e76e3d369b9d0fb8cf766b763e92f43273c265b31c7b83e",
+      "chains": [
+        "R",
+        "L"
+      ],
+      "aa": 13,
+      "sequence": [
+        "ASP",
+        "ASN",
+        "ASN",
+        "CYS",
+        "LYS",
+        "PRO",
+        "LEU",
+        "THR",
+        "ARG",
+        "ASN",
+        "SER",
+        "ASN",
+        "ARG"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 105,
+      "N_prot": 352,
+      "N_prot_strict_10A": 260,
+      "L": 13,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 15,
+      "amides": 17,
+      "backbone_CN": 13,
+      "closure_type": [
+        "head_tail"
+      ],
+      "closure_pairs": [
+        [
+          96,
+          0
+        ]
+      ],
+      "closure_A": [
+        1.344545648165208
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 1,
+      "elements": {
+        "N": 24,
+        "C": 59,
+        "O": 21,
+        "S": 1
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            0,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "CP04",
+      "source": "CPSea",
+      "file": "AF-A0A839HIT9-F1_0_299_312_relaxed_relaxed.pdb",
+      "sha256": "6c1fa7e2d39145444de7fe86d58d634020b23917ec5e40fba4a5160c5ed08aa0",
+      "chains": [
+        "R",
+        "L"
+      ],
+      "aa": 14,
+      "sequence": [
+        "LYS",
+        "ALA",
+        "VAL",
+        "ALA",
+        "GLY",
+        "GLN",
+        "ASN",
+        "LYS",
+        "GLU",
+        "TRP",
+        "ASP",
+        "ARG",
+        "GLY",
+        "ASP"
+      ],
+      "caps": [
+        "ACE",
+        "NME"
+      ],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "carbonyl",
+            1,
+            2
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 114,
+      "N_prot": 470,
+      "N_prot_strict_10A": 351,
+      "L": 12,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 13,
+      "amides": 18,
+      "backbone_CN": 13,
+      "closure_type": [
+        "sidechain_lactam"
+      ],
+      "closure_pairs": [
+        [
+          110,
+          11
+        ]
+      ],
+      "closure_A": [
+        1.342112513912302
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 6,
+      "elements": {
+        "C": 69,
+        "O": 22,
+        "N": 23
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "CP05",
+      "source": "CPSea",
+      "file": "AF-A0A0Q7QMQ7-F1_0_263_273_relaxed_relaxed.pdb",
+      "sha256": "db4c1c6d0264a9b52c44e1c2f82a0152f41c0c19b8e557df13af3d0a733b1cf9",
+      "chains": [
+        "R",
+        "L"
+      ],
+      "aa": 11,
+      "sequence": [
+        "GLN",
+        "HIS",
+        "GLY",
+        "LEU",
+        "VAL",
+        "PHE",
+        "GLY",
+        "ASP",
+        "VAL",
+        "ASP",
+        "GLY"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 80,
+      "N_prot": 467,
+      "N_prot_strict_10A": 328,
+      "L": 8,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 11,
+      "amides": 12,
+      "backbone_CN": 11,
+      "closure_type": [
+        "head_tail"
+      ],
+      "closure_pairs": [
+        [
+          78,
+          0
+        ]
+      ],
+      "closure_A": [
+        1.3528274095390005
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 1,
+      "elements": {
+        "N": 14,
+        "C": 50,
+        "O": 16
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "CP06",
+      "source": "CPSea",
+      "file": "AF-A0A7V7X5A4-F1_0_263_273_relaxed_relaxed.pdb",
+      "sha256": "d5df42e828c90be90c8872608265fe89ffebdd437c6a980edca5c4b7e4f0662d",
+      "chains": [
+        "R",
+        "L"
+      ],
+      "aa": 11,
+      "sequence": [
+        "LYS",
+        "ASN",
+        "ILE",
+        "LYS",
+        "GLY",
+        "LEU",
+        "GLN",
+        "HIS",
+        "GLU",
+        "ARG",
+        "ALA"
+      ],
+      "caps": [],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 90,
+      "N_prot": 454,
+      "N_prot_strict_10A": 306,
+      "L": 10,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 12,
+      "amides": 13,
+      "backbone_CN": 11,
+      "closure_type": [
+        "head_tail"
+      ],
+      "closure_pairs": [
+        [
+          87,
+          0
+        ]
+      ],
+      "closure_A": [
+        1.3555585564629806
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 1,
+      "elements": {
+        "N": 20,
+        "C": 55,
+        "O": 15
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "CP07",
+      "source": "CPSea",
+      "file": "AF-A0A7S3UVM4-F1_0_5_19_relaxed_relaxed.pdb",
+      "sha256": "d4856899e3e10818c752d03af1ea27a381faab2ddfc70ba4efd64127eba23641",
+      "chains": [
+        "R",
+        "L"
+      ],
+      "aa": 15,
+      "sequence": [
+        "LYS",
+        "CYS",
+        "HIS",
+        "GLN",
+        "LEU",
+        "ASP",
+        "SER",
+        "ALA",
+        "THR",
+        "SER",
+        "GLY",
+        "ALA",
+        "LEU",
+        "LEU",
+        "ASP"
+      ],
+      "caps": [
+        "ACE",
+        "NME"
+      ],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "carbonyl",
+            1,
+            2
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 111,
+      "N_prot": 471,
+      "N_prot_strict_10A": 336,
+      "L": 14,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 18,
+      "amides": 18,
+      "backbone_CN": 14,
+      "closure_type": [
+        "sidechain_lactam"
+      ],
+      "closure_pairs": [
+        [
+          107,
+          11
+        ]
+      ],
+      "closure_A": [
+        1.3449565048729264
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 6,
+      "elements": {
+        "C": 67,
+        "O": 23,
+        "N": 20,
+        "S": 1
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "CP08",
+      "source": "CPSea",
+      "file": "AF-A0A7X6AIM7-F1_0_29_42_relaxed_relaxed.pdb",
+      "sha256": "e83389bb20554c5506dabc87ea725109478d2cd23f7866f144af2149250db811",
+      "chains": [
+        "R",
+        "L"
+      ],
+      "aa": 14,
+      "sequence": [
+        "LYS",
+        "ASN",
+        "ARG",
+        "LEU",
+        "VAL",
+        "PHE",
+        "GLU",
+        "ASN",
+        "ARG",
+        "PRO",
+        "VAL",
+        "VAL",
+        "GLY",
+        "ASP"
+      ],
+      "caps": [
+        "ACE",
+        "NME"
+      ],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "carbonyl",
+            1,
+            2
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 119,
+      "N_prot": 440,
+      "N_prot_strict_10A": 347,
+      "L": 13,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 17,
+      "amides": 18,
+      "backbone_CN": 13,
+      "closure_type": [
+        "sidechain_lactam"
+      ],
+      "closure_pairs": [
+        [
+          115,
+          11
+        ]
+      ],
+      "closure_A": [
+        1.3347231922762113
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 6,
+      "elements": {
+        "C": 75,
+        "O": 20,
+        "N": 24
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "CP09",
+      "source": "CPSea",
+      "file": "AF-A0A382W4T4-F1_0_53_61_relaxed_relaxed.pdb",
+      "sha256": "d2b7e17841110a7d968d5297ca1cdf125983c9816ea42ec6e695d4622d768c44",
+      "chains": [
+        "R",
+        "L"
+      ],
+      "aa": 9,
+      "sequence": [
+        "LYS",
+        "ILE",
+        "LYS",
+        "ASN",
+        "LEU",
+        "THR",
+        "VAL",
+        "GLU",
+        "ASP"
+      ],
+      "caps": [
+        "ACE",
+        "NME"
+      ],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "carbonyl",
+            1,
+            2
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 77,
+      "N_prot": 324,
+      "N_prot_strict_10A": 256,
+      "L": 9,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 13,
+      "amides": 12,
+      "backbone_CN": 8,
+      "closure_type": [
+        "sidechain_lactam"
+      ],
+      "closure_pairs": [
+        [
+          73,
+          11
+        ]
+      ],
+      "closure_A": [
+        1.342661163510737
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 6,
+      "elements": {
+        "C": 49,
+        "O": 15,
+        "N": 13
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            0,
+            1,
+            1,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    },
+    {
+      "id": "CP10",
+      "source": "CPSea",
+      "file": "AF-A0A1D1V0R4-F1_0_313_325_relaxed_relaxed.pdb",
+      "sha256": "22463068bb1240041b099dbdeae69bf57361a08467a94019138d9c7483e23cc4",
+      "chains": [
+        "R",
+        "L"
+      ],
+      "aa": 13,
+      "sequence": [
+        "LYS",
+        "TYR",
+        "GLU",
+        "THR",
+        "LYS",
+        "PRO",
+        "ILE",
+        "ASP",
+        "TRP",
+        "LEU",
+        "LEU",
+        "ALA",
+        "ASP"
+      ],
+      "caps": [
+        "ACE",
+        "NME"
+      ],
+      "missing_heavy": {},
+      "terminal_OXT": false,
+      "ligand": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": [
+          [
+            "carbonyl",
+            1,
+            2
+          ]
+        ]
+      },
+      "pocket": {
+        "raw_sanitize": true,
+        "sanitize": true,
+        "max_coord_error_A": 0.0,
+        "template_changes": []
+      },
+      "N_lig": 116,
+      "N_prot": 609,
+      "N_prot_strict_10A": 423,
+      "L": 13,
+      "D": 0,
+      "D_geometry": [],
+      "ncaa_label": 0,
+      "chiral_tags": 17,
+      "amides": 15,
+      "backbone_CN": 12,
+      "closure_type": [
+        "sidechain_lactam"
+      ],
+      "closure_pairs": [
+        [
+          112,
+          11
+        ]
+      ],
+      "closure_A": [
+        1.3484309400188057
+      ],
+      "closed": true,
+      "ligand_CONECT_count": 6,
+      "elements": {
+        "C": 78,
+        "O": 21,
+        "N": 17
+      },
+      "bounds": {
+        "lig": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            8,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "prot": {
+          "min": [
+            6,
+            1,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            16,
+            3,
+            0,
+            3,
+            3,
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "invalid": []
+        },
+        "lig_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        },
+        "prot_edge": {
+          "min": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "max": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "invalid": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "cpu_passed": true,
+  "inputs_rehashed": true,
+  "all_scores_finite": true,
+  "uuid": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f",
+  "gpu_released": true,
+  "graphs": 60,
+  "slots": 144,
+  "steps": 600,
+  "ema_pairs": 8,
+  "seeded_pairs": true,
+  "sdf": [
+    {
+      "id": "A_E_pdb6wmq",
+      "path": "cases/pepbench_A_E_pdb6wmq.sdf",
+      "steps": [
+        0,
+        600
+      ],
+      "max_error_A": 8.183268034395538e-05,
+      "tags": 22,
+      "topology": true,
+      "sha256": "c50fe3200d809f2df4def923f6d3bedc65b27f6e86f46058b597abead40d91d6"
+    },
+    {
+      "id": "3ask",
+      "path": "cases/LNR_3ask.sdf",
+      "steps": [
+        0,
+        600
+      ],
+      "max_error_A": 8.011809637907232e-05,
+      "tags": 13,
+      "topology": true,
+      "sha256": "5bab26a21d88500cef42e6e9da50296777ec07db496bc93cb04e4df30572cfc3"
+    },
+    {
+      "id": "CP02",
+      "path": "cases/CPSea_CP02.sdf",
+      "steps": [
+        0,
+        600
+      ],
+      "max_error_A": 8.262405287540802e-05,
+      "tags": 17,
+      "topology": true,
+      "sha256": "e9886ff6a74d90338846307b4c84705faaca371375eada6fadd6bc517b5fbd86"
+    }
+  ],
+  "weights_written": false
+}
