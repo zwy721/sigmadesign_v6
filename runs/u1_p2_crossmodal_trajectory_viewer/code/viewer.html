@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>SigmaDesign · 跨模态分子轨迹</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M32 7H10L21 20 10 33H32" fill="none" stroke="white" stroke-width="3.5" stroke-linejoin="round"/><circle cx="29" cy="20" r="3.3" fill="#6dffda"/><circle cx="32" cy="7" r="3" fill="#6dffda"/></svg></div>
+  <div class="brand">SigmaDesign</div><h1>跨模态分子轨迹</h1>
+  <span id="source"></span><div class="space"></div>
+  <span class="offline"><i></i>离线 · 5 例</span>
+  <button id="help" data-icon="help" title="打开操作与指标说明">说明</button>
+</header>
+<nav aria-label="选择分子案例" id="tabs"></nav>
+<div id="workspace">
+<section class="sheet" id="chemical">
+  <div class="panelhead">
+    <h2><span>2D</span>化学切割</h2>
+    <span class="space"></span>
+    <div class="seg"><button id="map" data-icon="structure">全景</button><button id="pieces" data-icon="grid">片段 <span id="count"></span></button></div>
+  </div>
+  <div id="chemBody"><div id="mapArea">
+    <div id="paper"></div>
+    <div class="zooms"><button id="in2" title="放大 2D" data-icon="plus"></button><button id="out2" title="缩小 2D" data-icon="minus"></button><button id="fit2" title="重置 2D" data-icon="fit"></button></div>
+    <div id="chip2"></div>
+  </div><div id="cards" hidden></div></div>
+  <div id="legend"></div>
+  <div id="inspector" aria-live="polite"></div>
+</section>
+<section id="spatial" class="sheet">
+  <div class="panelhead">
+    <h2><span>3D</span>扩散轨迹</h2>
+    <div class="space"></div>
+    <div class="seg"><button id="frag">片段</button><button id="cpk">元素 CPK</button></div>
+    <div class="layers">
+      <button id="pocket" title="关键蛋白口袋" data-icon="layers">口袋</button>
+      <button id="ref" title="叠合实验或来源构象" data-icon="ref">参考</button>
+      <button id="phys" title="软碰撞和环切口" data-icon="pulse">诊断</button>
+    </div>
+    <button id="fit3" data-icon="fit" title="镜头居中并重置旋转"></button>
+  </div>
+  <div id="stage">
+    <canvas id="scene" tabindex="0" aria-label="可旋转的分子轨迹三维画布"></canvas>
+    <div id="sceneTop"><div id="sceneName"></div><div id="sceneMeta"></div></div>
+    <div id="corner"></div>
+    <div id="hint3"></div>
+    <div id="diag"></div>
+    <div id="toast" hidden></div>
+    <div id="empty" hidden></div>
+    <div class="zooms"><button id="in3" data-icon="plus" title="放大 3D"></button><button id="out3" data-icon="minus" title="缩小 3D"></button></div>
+  </div>
+</section>
+</div>
+<section class="sheet" id="controls">
+  <div id="transport">
+    <div id="actions">
+      <button id="start" title="第一帧（Home）" data-icon="start"></button>
+      <button id="back" title="上一帧（←）" data-icon="back"></button>
+      <button id="play" title="播放（空格）" data-icon="play"></button>
+      <button id="next" title="下一帧（→）" data-icon="next"></button>
+      <button id="end" title="最后一帧（End）" data-icon="end"></button>
+      <button id="speed" title="切换播放速度">1×</button>
+    </div>
+    <div id="track">
+      <div id="phases"></div>
+      <div id="bar"><div id="rail"></div><input id="seek" type="range" min="0" max="17" value="17" step="1" aria-label="时间轴"></div>
+    </div>
+    <div id="pos"></div>
+  </div>
+  <div id="readings">
+    <div id="numbers"></div>
+    <div id="trendBox"><button id="trendTitle" title="切换曲线指标"></button><div id="trend"></div></div>
+  </div>
+</section>
+<footer><span id="context"></span><span>空格 播放 <b>·</b> ← → 逐帧 <b>·</b> Esc 清除选择</span></footer>
+</main>
+<dialog id="guide"><div class="panelhead"><h2>操作与读数</h2><span class="space"></span><button data-icon="close" id="close" title="关闭"></button></div>
+<div class="copy">
+<h3>追踪一个刚体</h3><p>在切割图、片段卡片或三维原子上悬停即可联动。单击锁定片段，再次单击或按 Esc 取消。滚轮缩放，拖动平移二维图。三维图可拖动旋转，按住 Shift 拖动或右键拖动可平移，双击居中。触屏支持双指缩放。</p>
+<h3>逐帧查看</h3><p>首次打开停在终态。点击播放会从头回放。拖动时间轴、点击阶段名或点击趋势图即可跳转。点击曲线标题切换指标。画面只展示采样器的实际离散状态，物理时间 t 沿反向扩散递减。A3 和换核会重启局部时间网格。</p>
+<h3>小分子 · U1</h3><p>第 0 槽来自严格双未见口袋。只给 BagHead 输入蛋白口袋。绿色或橙色虚线表示当前连接，橙色表示刷新时端点发生变动。D2 修饰后的两个氯在终态亮起。Vina 的 Score、Min、Dock 为封存终态的计算代理值，单位 kcal/mol。</p>
+<h3>肽对接 · P2</h3><p>四个案例均为 Bplus_NoInter 训练集原种子回放，只展示过拟合复现。青白色参考线取自来源结构，按世界坐标直接叠合。金色断口表示 B+ 切分指定的闭环边，未必是化学成环键。全环最差取所有环内切口键长绝对误差的最大值。</p>
+<h3>物理定义</h3><p>RMSD 按重原子对应顺序计算，未对齐。ΔCN 为主链肽键相对参考的平均绝对长度误差。ω 为主链酰胺相对 0° 或 180° 的平均偏面角。Cα 翻转按有向体积与来源构象比较。图例说明切分意图，实际翻转数见当前帧。</p>
+<p>红线指蛋白与配体间距离小于 0.75 倍 Bondi 半径之和的原子对。E85 为 0.85 倍阈值下重叠量的平方和。小分子硬碰撞统计蛋白间距小于 1.50 Å 和配体内非直接键合间距小于 1.60 Å 的原子对。口袋显示范围只影响画面，计算使用完整缓存。</p>
+<p>片段卡片使用氢封端副本与 2,183 个裸核的规范含立体 SMILES 匹配。三维重原子顺序、手性和参考坐标均保留。</p>
+</div></dialog>
+<script id="dataset" type="application/json">@@DATA@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

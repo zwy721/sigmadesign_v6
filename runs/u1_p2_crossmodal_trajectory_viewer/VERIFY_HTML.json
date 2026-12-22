@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "html": "crossmodal_trajectory_viewer.html",
+  "bytes": 833095,
+  "sha256": "2b924a3a4542d6fb108e61f68d819174ed3b4f885d4d4c0922f727eefd454275",
+  "external_resources": [],
+  "http_urls": 0,
+  "connect_src": "none",
+  "javascript": "node --check passed",
+  "svg_valid": 136,
+  "cases": {
+    "C_U1_A3_D2": {
+      "frames": 51,
+      "stages": {
+        "空白口袋": 1,
+        "主轨扩散": 18,
+        "A3 精修": 9,
+        "换核回拨": 12,
+        "换核后 A3": 9,
+        "D2 挂接前": 1,
+        "D2 挂接后": 1
+      },
+      "fragments": 4,
+      "atoms": 19,
+      "pocket_display": 155,
+      "pocket_full": 409
+    },
+    "A_B_pdb4bvg": {
+      "frames": 18,
+      "stages": {
+        "反向扩散": 18
+      },
+      "fragments": 25,
+      "atoms": 63,
+      "pocket_display": 188,
+      "pocket_full": 513
+    },
+    "3v7d": {
+      "frames": 18,
+      "stages": {
+        "反向扩散": 18
+      },
+      "fragments": 29,
+      "atoms": 85,
+      "pocket_display": 203,
+      "pocket_full": 555
+    },
+    "CP01": {
+      "frames": 18,
+      "stages": {
+        "反向扩散": 18
+      },
+      "fragments": 27,
+      "atoms": 73,
+      "pocket_display": 160,
+      "pocket_full": 390
+    },
+    "CP02": {
+      "frames": 18,
+      "stages": {
+        "反向扩散": 18
+      },
+      "fragments": 40,
+      "atoms": 114,
+      "pocket_display": 195,
+      "pocket_full": 468
+    }
+  },
+  "trajectory_frames": 123,
+  "parity_report_sha256": "ff68e9e148127216423482fc1a1849fa12c3c3237d9b21451cd549ee946543c4",
+  "all_five_below_1e_4_A": true,
+  "max_display_error_A": 8.038557483545128e-06,
+  "browser_test": {
+    "sha256": "2b924a3a4542d6fb108e61f68d819174ed3b4f885d4d4c0922f727eefd454275",
+    "browser": "Chromium 156.0.8078.4",
+    "local_file": true,
+    "offline": true,
+    "network_requests": [],
+    "errors": [],
+    "cases": [
+      {
+        "id": "U1 · 0000",
+        "frames": 51,
+        "distinct_canvas": 50,
+        "atoms": 19,
+        "render_ms_median": 2.4
+      },
+      {
+        "id": "4BVG",
+        "frames": 18,
+        "distinct_canvas": 18,
+        "atoms": 63,
+        "render_ms_median": 4.6
+      },
+      {
+        "id": "3V7D",
+        "frames": 18,
+        "distinct_canvas": 18,
+        "atoms": 85,
+        "render_ms_median": 4.8
+      },
+      {
+        "id": "CP01",
+        "frames": 18,
+        "distinct_canvas": 18,
+        "atoms": 73,
+        "render_ms_median": 3.8
+      },
+      {
+        "id": "CP02",
+        "frames": 18,
+        "distinct_canvas": 18,
+        "atoms": 114,
+        "render_ms_median": 5.5
+      }
+    ],
+    "viewport_and_document_widths": [
+      [
+        1280,
+        1280
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        390,
+        390
+      ]
+    ],
+    "load_ms": 136,
+    "rotation_fps_headless": 60,
+    "control_tests": [
+      "tabs",
+      "all frames",
+      "2D hover",
+      "3D hover & pin",
+      "fragment cards",
+      "zoom",
+      "pan",
+      "rotation",
+      "overlay",
+      "CPK",
+      "pocket",
+      "diagnostics",
+      "keyboard",
+      "speed",
+      "play/pause",
+      "step and jump",
+      "range",
+      "trend",
+      "guide",
+      "mobile width"
+    ]
+  }
+}
