@@ -1,0 +1,91 @@
+{
+  "P0_P1_U1_hashes_verified": true,
+  "no_new_weights": true,
+  "devices_released": true,
+  "P1_frozen_statistics_reproduced": true,
+  "P1_step_order_matched": true,
+  "world_metrics_recomputed": true,
+  "same_loss_scale": true,
+  "gate_passed": true,
+  "finite": true,
+  "case_files": [
+    {
+      "id": "A_E_pdb6wmq",
+      "path": "cases/A_E_pdb6wmq.sdf",
+      "seeds": [
+        642032
+      ],
+      "max_A": 8.193918060704487e-05,
+      "records": 11,
+      "source_tags": 22,
+      "topology": true,
+      "sha256": "80f76d02e1bbfb9bb39021d4724f5fdadf1e6d4c093b3056ff8b923bca7a8723"
+    },
+    {
+      "id": "3ask",
+      "path": "cases/3ask.sdf",
+      "seeds": [
+        642035
+      ],
+      "max_A": 7.98266186361844e-05,
+      "records": 11,
+      "source_tags": 13,
+      "topology": true,
+      "sha256": "8f890e07924125cb8cb8609a3bdcbcb30f4d7be24ab3eb55bf84b30fab4b6015"
+    },
+    {
+      "id": "CP02",
+      "path": "cases/CP02.sdf",
+      "seeds": [
+        642042,
+        742042,
+        842042
+      ],
+      "max_A": 8.247884728707642e-05,
+      "records": 21,
+      "source_tags": 17,
+      "topology": true,
+      "sha256": "a4fb2b360b96d65410dead7fa6c33802212ee02cf281ed79111f5cf9d10ab56c"
+    }
+  ],
+  "counts": {
+    "B_Cov": {
+      "1200": 24
+    },
+    "C_Cov": {
+      "1200": 24
+    },
+    "Bplus_NoInter": {
+      "0": 24,
+      "600": 24,
+      "1200": 24
+    },
+    "Bplus_Inter": {
+      "0": 24,
+      "600": 24,
+      "1200": 24
+    },
+    "C_Inter": {
+      "0": 24,
+      "600": 24,
+      "1200": 24
+    }
+  },
+  "new_trajectories": 216,
+  "controls": 48,
+  "extra_step0_controls": 16,
+  "matched_step0": {
+    "on_vs_off_same_flags": 0.0,
+    "off_flags_only": 0.09192308439954289,
+    "frozen_vs_P1": 0.0,
+    "on_vs_P1": 0.09192308439954289,
+    "same_flags_RMSD_delta_A": 0.0,
+    "flags_RMSD_delta_A": 0.004881403869827494,
+    "frozen_RMSD_delta_A": 0.0
+  },
+  "steps": 3600,
+  "step0": {
+    "max_Bplus_world_diff_A": 0.0,
+    "max_C_P1_seed_RMSD_diff_A": 0.004881403869827494
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "upstream_equivalence": true,
+  "batch_pairs_checked": 8,
+  "ring_side_atoms": {
+    "CYS": 4,
+    "LYS": 24,
+    "ASP": 6
+  },
+  "totals": {
+    "upstream_raw": 93830,
+    "touching_dummy": 68896,
+    "bonds": 1862,
+    "already_in_static": 2892,
+    "observed": 20180
+  },
+  "rows": [
+    {
+      "id": "A_B_pdb1uoq",
+      "upstream_raw": 1012,
+      "touching_dummy": 708,
+      "bonds": 20,
+      "already_in_static": 40,
+      "observed": 244
+    },
+    {
+      "id": "B_D_pdb6a0f",
+      "upstream_raw": 730,
+      "touching_dummy": 524,
+      "bonds": 18,
+      "already_in_static": 36,
+      "observed": 152
+    },
+    {
+      "id": "A_C_pdb5gmi",
+      "upstream_raw": 1246,
+      "touching_dummy": 896,
+      "bonds": 28,
+      "already_in_static": 46,
+      "observed": 276
+    },
+    {
+      "id": "C_G_pdb7ec3",
+      "upstream_raw": 1632,
+      "touching_dummy": 1202,
+      "bonds": 34,
+      "already_in_static": 48,
+      "observed": 348
+    },
+    {
+      "id": "B_E_pdb2aw6",
+      "upstream_raw": 1810,
+      "touching_dummy": 1322,
+      "bonds": 40,
+      "already_in_static": 66,
+      "observed": 382
+    },
+    {
+      "id": "A_B_pdb4bvg",
+      "upstream_raw": 1926,
+      "touching_dummy": 1442,
+      "bonds": 48,
+      "already_in_static": 74,
+      "observed": 362
+    },
+    {
+      "id": "A_B_pdb3obx",
+      "upstream_raw": 1978,
+      "touching_dummy": 1402,
+      "bonds": 44,
+      "already_in_static": 96,
+      "observed": 436
+    },
+    {
+      "id": "C_D_pdb6v7r",
+      "upstream_raw": 2680,
+      "touching_dummy": 1998,
+      "bonds": 62,
+      "already_in_static": 104,
+      "observed": 516
+    },
+    {
+      "id": "A_B_pdb3bfw",
+      "upstream_raw": 2770,
+      "touching_dummy": 2050,
+      "bonds": 66,
+      "already_in_static": 104,
+      "observed": 550
+    },
+    {
+      "id": "A_B_pdb5h5r",
+      "upstream_raw": 4714,
+      "touching_dummy": 3484,
+      "bonds": 86,
+      "already_in_static": 122,
+      "observed": 1022
+    },
+    {
+      "id": "A_C_pdb8cir",
+      "upstream_raw": 3704,
+      "touching_dummy": 2630,
+      "bonds": 72,
+      "already_in_static": 112,
+      "observed": 890
+    },
+    {
+      "id": "A_E_pdb6wmq",
+      "upstream_raw": 5124,
+      "touching_dummy": 3798,
+      "bonds": 90,
+      "already_in_static": 146,
+      "observed": 1090
+    },
+    {
+      "id": "1elr",
+      "upstream_raw": 1470,
+      "touching_dummy": 1102,
+      "bonds": 34,
+      "already_in_static": 54,
+      "observed": 280
+    },
+    {
+      "id": "1jrr",
+      "upstream_raw": 2916,
+      "touching_dummy": 2152,
+      "bonds": 74,
+      "already_in_static": 128,
+      "observed": 562
+    },
+    {
+      "id": "3ask",
+      "upstream_raw": 3230,
+      "touching_dummy": 2408,
+      "bonds": 62,
+      "already_in_static": 106,
+      "observed": 654
+    },
+    {
+      "id": "3brh",
+      "upstream_raw": 1982,
+      "touching_dummy": 1452,
+      "bonds": 42,
+      "already_in_static": 70,
+      "observed": 418
+    },
+    {
+      "id": "3v7d",
+      "upstream_raw": 2820,
+      "touching_dummy": 2008,
+      "bonds": 56,
+      "already_in_static": 90,
+      "observed": 666
+    },
+    {
+      "id": "4w50",
+      "upstream_raw": 3784,
+      "touching_dummy": 2796,
+      "bonds": 70,
+      "already_in_static": 96,
+      "observed": 822
+    },
+    {
+      "id": "5gr9",
+      "upstream_raw": 2800,
+      "touching_dummy": 1952,
+      "bonds": 58,
+      "already_in_static": 106,
+      "observed": 684
+    },
+    {
+      "id": "6seo",
+      "upstream_raw": 4800,
+      "touching_dummy": 3352,
+      "bonds": 84,
+      "already_in_static": 148,
+      "observed": 1216
+    },
+    {
+      "id": "CP01",
+      "upstream_raw": 2910,
+      "touching_dummy": 2136,
+      "bonds": 54,
+      "already_in_static": 66,
+      "observed": 654
+    },
+    {
+      "id": "CP02",
+      "upstream_raw": 4042,
+      "touching_dummy": 2968,
+      "bonds": 80,
+      "already_in_static": 122,
+      "observed": 872
+    },
+    {
+      "id": "CP03",
+      "upstream_raw": 4140,
+      "touching_dummy": 3024,
+      "bonds": 78,
+      "already_in_static": 114,
+      "observed": 924
+    },
+    {
+      "id": "CP04",
+      "upstream_raw": 4992,
+      "touching_dummy": 3730,
+      "bonds": 92,
+      "already_in_static": 132,
+      "observed": 1038
+    },
+    {
+      "id": "CP05",
+      "upstream_raw": 3062,
+      "touching_dummy": 2274,
+      "bonds": 62,
+      "already_in_static": 92,
+      "observed": 634
+    },
+    {
+      "id": "CP06",
+      "upstream_raw": 3692,
+      "touching_dummy": 2750,
+      "bonds": 68,
+      "already_in_static": 106,
+      "observed": 768
+    },
+    {
+      "id": "CP07",
+      "upstream_raw": 4712,
+      "touching_dummy": 3516,
+      "bonds": 96,
+      "already_in_static": 132,
+      "observed": 968
+    },
+    {
+      "id": "CP08",
+      "upstream_raw": 4386,
+      "touching_dummy": 3276,
+      "bonds": 94,
+      "already_in_static": 132,
+      "observed": 884
+    },
+    {
+      "id": "CP09",
+      "upstream_raw": 3770,
+      "touching_dummy": 2870,
+      "bonds": 66,
+      "already_in_static": 86,
+      "observed": 748
+    },
+    {
+      "id": "CP10",
+      "upstream_raw": 4996,
+      "touching_dummy": 3674,
+      "bonds": 84,
+      "already_in_static": 118,
+      "observed": 1120
+    }
+  ]
+}

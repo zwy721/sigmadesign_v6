@@ -1,0 +1,364 @@
+{
+  "ids": [
+    "A_B_pdb1uoq",
+    "B_D_pdb6a0f",
+    "A_C_pdb5gmi",
+    "C_G_pdb7ec3",
+    "B_E_pdb2aw6",
+    "A_B_pdb4bvg",
+    "A_B_pdb3obx",
+    "C_D_pdb6v7r",
+    "A_B_pdb3bfw",
+    "A_B_pdb5h5r",
+    "A_C_pdb8cir",
+    "A_E_pdb6wmq",
+    "1elr",
+    "1jrr",
+    "3ask",
+    "3brh",
+    "3v7d",
+    "4w50",
+    "5gr9",
+    "6seo",
+    "CP01",
+    "CP02",
+    "CP03",
+    "CP04",
+    "CP05",
+    "CP06",
+    "CP07",
+    "CP08",
+    "CP09",
+    "CP10"
+  ],
+  "train": [
+    "A_B_pdb1uoq",
+    "A_B_pdb4bvg",
+    "A_E_pdb6wmq",
+    "3ask",
+    "3v7d",
+    "5gr9",
+    "CP01",
+    "CP02"
+  ],
+  "stress": [
+    "A_E_pdb6wmq",
+    "CP07"
+  ],
+  "cases": [
+    "A_E_pdb6wmq",
+    "3ask",
+    "CP02"
+  ],
+  "grid": {
+    "time": [
+      1.0,
+      0.8338629007339478,
+      0.6872278451919556,
+      0.5588772892951965,
+      0.4475938379764557,
+      0.3521597385406494,
+      0.2713574469089508,
+      0.20396937429904938,
+      0.14877785742282867,
+      0.10456542670726776,
+      0.07011441886425018,
+      0.044207245111465454,
+      0.025626329705119133,
+      0.013154088519513607,
+      0.00557292252779007,
+      0.001665246207267046,
+      0.00021346876746974885,
+      1.0000001937626735e-09
+    ],
+    "noise": [
+      0.10000000149011612,
+      0.08858131617307663,
+      0.07785466313362122,
+      0.06782006472349167,
+      0.058477506041526794,
+      0.04982699081301689,
+      0.04186851158738136,
+      0.03460207208991051,
+      0.02802767977118492,
+      0.022145329043269157,
+      0.016955019906163216,
+      0.012456747703254223,
+      0.008650518953800201,
+      0.005536332260817289,
+      0.0031141869258135557,
+      0.0013840830652043223,
+      0.0003460207663010806,
+      0.0
+    ]
+  },
+  "seed": 642021,
+  "seeds": {
+    "A_B_pdb1uoq": [
+      642021,
+      742021,
+      842021
+    ],
+    "A_B_pdb4bvg": [
+      642026,
+      742026,
+      842026
+    ],
+    "A_E_pdb6wmq": [
+      642032,
+      742032,
+      842032
+    ],
+    "3ask": [
+      642035,
+      742035,
+      842035
+    ],
+    "3v7d": [
+      642037,
+      742037,
+      842037
+    ],
+    "5gr9": [
+      642039,
+      742039,
+      842039
+    ],
+    "CP01": [
+      642041,
+      742041,
+      842041
+    ],
+    "CP02": [
+      642042,
+      742042,
+      842042
+    ]
+  },
+  "optimizer": "AdamW",
+  "steps": 1200,
+  "batch": 2,
+  "lr": 5e-05,
+  "wd": 0.01,
+  "min_lr": 5e-06,
+  "cosine_steps": [
+    801,
+    1200
+  ],
+  "ema": 0.99,
+  "clip": 1.0,
+  "loss": {
+    "translation": 2.0,
+    "rotation": 0.5,
+    "bondi": 0.9863632501472798,
+    "cutoff": 0.25,
+    "bondi_scale": 0.9,
+    "cov_components": [
+      "bond",
+      "angle13",
+      "omega",
+      "chiral"
+    ],
+    "coefficients": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "ring_weight": 2.0,
+    "angle13": "one observation per center, neighbor and incident cut",
+    "omega": "sin(omega)^2",
+    "volume": "scalar triple product of unit N,C,CB directions"
+  },
+  "monitors": {
+    "interval": 200,
+    "noise": [
+      0.12,
+      0.48
+    ],
+    "pair_seed": 647021
+  },
+  "precision": "deterministic FP32",
+  "tf32": false,
+  "amp": false,
+  "A3": false,
+  "acceptance": {
+    "rmsd_A": 2.0,
+    "omega_deg": 5.0,
+    "ring_A": [
+      0.15,
+      0.2
+    ],
+    "flips": 0
+  },
+  "inputs": {
+    "p0": {
+      "CONFIG.json": "465960085acd0944555b5c4c681423d7f34bf3ea2f3b4262786fec40d17e5504",
+      "DATA_AUDIT.json": "91c722c3f0ca564f222d1a0f65de0a88c8149768cee90185ce703c6e87bf0ae5",
+      "CLEAVAGE_AUDIT.json": "df6d4d6b4ff6807d31baab38699e5c6e34ae960e608cf9f1637beec0c3d4cf11",
+      "OVERFIT_PROBE.json": "98d9da865935c918b6ef12b7d3929969413d9238463a94c45cfa815beaf81e57"
+    },
+    "p1_manifest": "881cce99f6bb7957740d7911710343bd7b1d7382648ad612b7a95458fa5e6caa",
+    "u1": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+    "p1_graph": "486f13a7b118c8a091a9d6ac168895fbddeb685eb0480ce25d03eb173903289d"
+  },
+  "graph_sha": "5874286a6d157d3001449e9863b2d61d8c24e2c31dc38c0e2851b1ef62b6f443",
+  "arms": {
+    "Bplus_NoInter": "Bplus",
+    "Bplus_Inter": "Bplus",
+    "C_Inter": "C"
+  },
+  "eval_steps": [
+    0,
+    600,
+    1200
+  ],
+  "cpu_sha": "80aeb5b300af43c4e8d7866146f4696c636ce84ade5b6ecf89c92cf9cd58ca79",
+  "alpha": 0.41924981834001884,
+  "spatial": {
+    "inter_fragments": 10,
+    "ligand_ligand_interactions": [
+      false,
+      true,
+      true
+    ],
+    "cutoff_fragment_interactions_A": 4.5,
+    "dimensional_scale": 2.7,
+    "internal_radius": 1.6666666666666665,
+    "cutoff_complex_interactions_A": 4.0,
+    "original_fragment_cutoff_A": -1,
+    "upstream_radial_rmax_A": 4.0,
+    "p2_radial_rmax_A": 4.5,
+    "exclude": "dummies, virtual, masked, same fragment, different batch, all covalent and existing directed pairs",
+    "normalization": "independent type 10 softmax + bias-free residual on existing SO(2) attention; independent RNG",
+    "projection": "8 radial net.6.weight tensors, sequential gradient test on discarded clone"
+  },
+  "calibration": {
+    "method": "P1 RMS ratio over 4 low-t pairs per arm. Common P1 weight held fixed to isolate edges and cuts.",
+    "times": [
+      0.12,
+      0.2
+    ],
+    "target": 0.25,
+    "seed": 650021,
+    "alpha": 0.41924981834001884,
+    "by_arm": {
+      "Bplus_NoInter": {
+        "rows": [
+          {
+            "pair": [
+              "A_B_pdb1uoq",
+              "A_B_pdb4bvg"
+            ],
+            "native": 42.1408576965332,
+            "cov": 30.778596878051758
+          },
+          {
+            "pair": [
+              "A_E_pdb6wmq",
+              "3ask"
+            ],
+            "native": 38.05756759643555,
+            "cov": 16.797086715698242
+          },
+          {
+            "pair": [
+              "3v7d",
+              "5gr9"
+            ],
+            "native": 41.33855438232422,
+            "cov": 18.176551818847656
+          },
+          {
+            "pair": [
+              "CP01",
+              "CP02"
+            ],
+            "native": 71.31623840332031,
+            "cov": 34.471778869628906
+          }
+        ],
+        "ratio": 0.2195729574098522,
+        "individual_alpha": 0.477346827320648
+      },
+      "Bplus_Inter": {
+        "rows": [
+          {
+            "pair": [
+              "A_B_pdb1uoq",
+              "A_B_pdb4bvg"
+            ],
+            "native": 42.14187240600586,
+            "cov": 30.780210494995117
+          },
+          {
+            "pair": [
+              "A_E_pdb6wmq",
+              "3ask"
+            ],
+            "native": 38.05918884277344,
+            "cov": 16.797740936279297
+          },
+          {
+            "pair": [
+              "3v7d",
+              "5gr9"
+            ],
+            "native": 41.33959197998047,
+            "cov": 18.1768798828125
+          },
+          {
+            "pair": [
+              "CP01",
+              "CP02"
+            ],
+            "native": 71.31900787353516,
+            "cov": 34.4742317199707
+          }
+        ],
+        "ratio": 0.21957747779454018,
+        "individual_alpha": 0.47733700030509635
+      },
+      "C_Inter": {
+        "rows": [
+          {
+            "pair": [
+              "A_B_pdb1uoq",
+              "A_B_pdb4bvg"
+            ],
+            "native": 71.321533203125,
+            "cov": 24.869415283203125
+          },
+          {
+            "pair": [
+              "A_E_pdb6wmq",
+              "3ask"
+            ],
+            "native": 23.49933433532715,
+            "cov": 50.17790985107422
+          },
+          {
+            "pair": [
+              "3v7d",
+              "5gr9"
+            ],
+            "native": 54.9009895324707,
+            "cov": 29.534393310546875
+          },
+          {
+            "pair": [
+              "CP01",
+              "CP02"
+            ],
+            "native": 69.5215835571289,
+            "cov": 37.491966247558594
+          }
+        ],
+        "ratio": 0.26564055054786884,
+        "individual_alpha": 0.39456496520894446
+      }
+    },
+    "pooled_ratio": 0.23917516386772664,
+    "pooled_alpha": 0.4382246588235648
+  }
+}
