@@ -1,0 +1,14 @@
+{
+  "physical": 0,
+  "uuid": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f",
+  "name": "NVIDIA A100-SXM4-80GB",
+  "free_MiB": 81154,
+  "pid": 667390,
+  "task": "p3_crossmodal_generalization_probe",
+  "torch": "2.11.0+cu128",
+  "runtime_uuid": "97064dc3-a6e1-49aa-a982-c64211930d9f",
+  "tf32": false,
+  "amp": false,
+  "deterministic": true,
+  "fp32_check": true
+}

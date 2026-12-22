@@ -1,0 +1,248 @@
+{
+  "arm": "Bplus_NoInter",
+  "checkpoint_sha256": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "ema_sha256": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+  "seed": 642031,
+  "split_sha": "53f9cf43f587279d900cd29e9eb596e6dfdb978b8f419fceddeef1695723ad5b",
+  "grid": {
+    "time": [
+      1.0,
+      0.8338629007339478,
+      0.6872278451919556,
+      0.5588772892951965,
+      0.4475938379764557,
+      0.3521597385406494,
+      0.2713574469089508,
+      0.20396937429904938,
+      0.14877785742282867,
+      0.10456542670726776,
+      0.07011441886425018,
+      0.044207245111465454,
+      0.025626329705119133,
+      0.013154088519513607,
+      0.00557292252779007,
+      0.001665246207267046,
+      0.00021346876746974885,
+      1.0000001937626735e-09
+    ],
+    "noise": [
+      0.10000000149011612,
+      0.08858131617307663,
+      0.07785466313362122,
+      0.06782006472349167,
+      0.058477506041526794,
+      0.04982699081301689,
+      0.04186851158738136,
+      0.03460207208991051,
+      0.02802767977118492,
+      0.022145329043269157,
+      0.016955019906163216,
+      0.012456747703254223,
+      0.008650518953800201,
+      0.005536332260817289,
+      0.0031141869258135557,
+      0.0013840830652043223,
+      0.0003460207663010806,
+      0.0
+    ]
+  },
+  "calibration": {
+    "pairs": [
+      {
+        "id": [
+          "A_C_pdb6zmp",
+          "B_C_pdb5lw1"
+        ],
+        "aa": [
+          4,
+          9
+        ],
+        "native": 36.68671417236328,
+        "cov": 20.323516845703125
+      },
+      {
+        "id": [
+          "A_D_pdb3d32",
+          "A_C_pdb3zip"
+        ],
+        "aa": [
+          12,
+          6
+        ],
+        "native": 86.15092468261719,
+        "cov": 22.066164016723633
+      },
+      {
+        "id": [
+          "A_C_pdb1a1n",
+          "A_D_pdb6lit"
+        ],
+        "aa": [
+          8,
+          10
+        ],
+        "native": 33.87873840332031,
+        "cov": 20.4206600189209
+      },
+      {
+        "id": [
+          "E_J_pdb2z4e",
+          "L_Q_pdb2ipu"
+        ],
+        "aa": [
+          5,
+          7
+        ],
+        "native": 50.06722640991211,
+        "cov": 15.754249572753906
+      },
+      {
+        "id": [
+          "A_C_pdb4mj6",
+          "S_B_pdb6uao"
+        ],
+        "aa": [
+          11,
+          6
+        ],
+        "native": 34.73809814453125,
+        "cov": 13.71489429473877
+      },
+      {
+        "id": [
+          "B_P_pdb7k28",
+          "A_B_pdb5q13"
+        ],
+        "aa": [
+          9,
+          10
+        ],
+        "native": 24.66958236694336,
+        "cov": 14.560467720031738
+      },
+      {
+        "id": [
+          "B_K_pdb6bgq",
+          "D_F_pdb7s8r"
+        ],
+        "aa": [
+          4,
+          9
+        ],
+        "native": 57.273223876953125,
+        "cov": 10.315855979919434
+      },
+      {
+        "id": [
+          "B_E_pdb4obh",
+          "A_C_pdb3gj9"
+        ],
+        "aa": [
+          10,
+          6
+        ],
+        "native": 43.18111801147461,
+        "cov": 27.293180465698242
+      }
+    ],
+    "t": [
+      0.12,
+      0.2
+    ],
+    "raw_rms_ratio": 0.3812037965643003,
+    "alpha": 0.6558171829692959,
+    "rms_ratio": 0.25
+  },
+  "backbone_tensors": 948,
+  "heads_trainable": 0,
+  "ligand_ligand_interactions": false,
+  "joint": {
+    "steps": 6000,
+    "microbatch": 2,
+    "order": [
+      "peptide",
+      "peptide",
+      "SM",
+      "SM"
+    ],
+    "loss_divisor": 4,
+    "sampling": "uniform with replacement per modality, seed=642031+step",
+    "lr": [
+      2e-05,
+      2e-06
+    ],
+    "optimizer": "AdamW",
+    "warmup": 500,
+    "cosine": 5500,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "ema": 0.995
+  },
+  "loss": {
+    "translation": 2.0,
+    "rotation": 0.5,
+    "t_max": 0.25,
+    "bondi": 0.98636325,
+    "bondi_scale": 0.9,
+    "cov": "P1 bond (2x ring), angle13, sin^2 omega, signed normalized volume with inversion penalty",
+    "gly_only": "empty chiral term contributes zero"
+  },
+  "fp32": true,
+  "tf32": false,
+  "amp": false,
+  "deterministic": true,
+  "official_access": false,
+  "A3": false,
+  "validation": {
+    "steps": [
+      0,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000
+    ],
+    "sm": "U1 validate, canonical 128, first 32 linear trajectories, mean",
+    "pep": "24 canonical B+ native loss, median 24 cubic trajectories",
+    "seed_pep": 722031,
+    "threshold": 1.05,
+    "selection": "steps 1000..6000, both SM ratios <=1.05 then lowest peptide median; earlier breaks ties",
+    "fallback": "minimum sum of positive SM ratio excess above 1, then peptide median and earlier step, diagnostic only"
+  },
+  "evaluation": {
+    "models": [
+      "U1",
+      "SigmaDock",
+      "P3_EMA"
+    ],
+    "grid": "17 steps M2_OPEN_BASE, no A3",
+    "seeds_peptide": [
+      642031,
+      742031,
+      842031
+    ],
+    "seeds_sm": [
+      14317,
+      28109,
+      46703
+    ],
+    "bootstrap": {
+      "draws": 2000,
+      "seed": 642011,
+      "unit": "complex or pocket",
+      "paired": true
+    },
+    "case_ids": [
+      "B_E_pdb2aw6",
+      "1bjr",
+      "CP01"
+    ],
+    "case_seed": 642031,
+    "case_choice": "First eligible in published list/archive order",
+    "protection": "SM hit2 >=95% of U1, median <=105% of U1. Also report percentage points.",
+    "primary": "median heavy-atom RMSD, no alignment; CPSea additionally all ring cuts below 0.20 A",
+    "robust": "paired 95% upper limit <0 for median RMSD, lower limit >0 for hit2, versus U1",
+    "key": "one draw resamples whole complexes including all three seeds, percentile CI"
+  }
+}

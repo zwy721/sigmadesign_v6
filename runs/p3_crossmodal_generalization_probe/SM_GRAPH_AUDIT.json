@@ -1,0 +1,231 @@
+{
+  "decision": "4a851e72ef3a3971f2bedf72be9cc743812775e9cfd95d18d6a4a46952d3a2f1",
+  "key": [
+    "OCCO",
+    false
+  ],
+  "fresh": {
+    "origin": {
+      "group": "fresh"
+    },
+    "cache": false,
+    "torsional_indices": [
+      0
+    ],
+    "slots": [
+      {
+        "slot": 288,
+        "nfrag": 6,
+        "mapping": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "first_rigid_max_A": 0.006850544173005346,
+        "first_rmsd_diff_A": 0.3607220925716167,
+        "isolated_rigid_max_A": 2.728948783392582e-06,
+        "isolated_rmsd_diff_A": 0.0
+      },
+      {
+        "slot": 292,
+        "nfrag": 6,
+        "mapping": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "first_rigid_max_A": 0.0029126978663520653,
+        "first_rmsd_diff_A": 0.05268911815282151,
+        "isolated_rigid_max_A": 2.9011329294448274e-06,
+        "isolated_rmsd_diff_A": 0.0
+      },
+      {
+        "slot": 296,
+        "nfrag": 6,
+        "mapping": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "first_rigid_max_A": 0.0071707725708107795,
+        "first_rmsd_diff_A": 0.010279671463294116,
+        "isolated_rigid_max_A": 3.4328107298975397e-06,
+        "isolated_rmsd_diff_A": 0.0
+      }
+    ]
+  },
+  "prefix": {
+    "origin": {
+      "group": "train",
+      "step": 71,
+      "index": 17231
+    },
+    "cache": true,
+    "torsional_indices": [
+      2
+    ],
+    "slots": [
+      {
+        "slot": 288,
+        "nfrag": 7,
+        "mapping": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          2,
+          4,
+          4,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_rigid_max_A": 1.960411409207552e-06,
+        "first_rmsd_diff_A": 0.3607220925716167,
+        "isolated_rigid_max_A": 2.728948783392582e-06,
+        "isolated_rmsd_diff_A": 0.0
+      },
+      {
+        "slot": 292,
+        "nfrag": 7,
+        "mapping": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          2,
+          4,
+          4,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_rigid_max_A": 4.445506704087165e-06,
+        "first_rmsd_diff_A": 0.05268911815282151,
+        "isolated_rigid_max_A": 2.9011329294448274e-06,
+        "isolated_rmsd_diff_A": 0.0
+      },
+      {
+        "slot": 296,
+        "nfrag": 7,
+        "mapping": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          3,
+          3,
+          2,
+          4,
+          4,
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          6
+        ],
+        "first_rigid_max_A": 4.355547562617801e-06,
+        "first_rmsd_diff_A": 0.010279671463294116,
+        "isolated_rigid_max_A": 3.4328107298975397e-06,
+        "isolated_rmsd_diff_A": 0.0
+      }
+    ]
+  },
+  "diagnosis": "The upstream cache uses canonical SMILES but any(set_of_bond_indices) is false for {0}.",
+  "isolation": "separate empty cache per model, canonical poses rebuilt in original order, all input digests pinned"
+}

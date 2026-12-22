@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "split_gate": true,
+  "official_access": false,
+  "training": {
+    "steps": 6000,
+    "validation_steps": [
+      0,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000
+    ],
+    "optimizer_tensors": 948,
+    "microbatches_per_step": 4,
+    "examples_per_modality": 24000,
+    "max_grad_before_clip": 8418.814453125,
+    "lr_first_peak_final": [
+      4e-08,
+      2e-05,
+      2e-06
+    ],
+    "finite": true,
+    "calibrated_ratio": 0.25,
+    "frozen_state_tensors": {
+      "linker": 98,
+      "editor": 36,
+      "bag": 103,
+      "deco": 11
+    },
+    "selected": 3000,
+    "diagnostic_only": false,
+    "checkpoint_sha256": "79399ebfc6042155e9ee6de6593798090fc5cd5a981e722238330cbf567bccd8"
+  },
+  "evaluation": {
+    "slots": 1071,
+    "unique_peptide_complexes": 89,
+    "pockets": 30,
+    "complete_pairing": true,
+    "bootstrap_rows": 418,
+    "bootstrap_samples": 2000,
+    "headline_intervals_recomputed": true,
+    "parity": {
+      "U1": {
+        "median": 1.218558591401317,
+        "hit2": 70,
+        "soft": 3,
+        "max_rmsd_delta": 0.0,
+        "world_sha_matches": 90
+      },
+      "SigmaDock": {
+        "median": 2.3403640345580436,
+        "hit2": 32,
+        "soft": 22,
+        "max_rmsd_delta": 0.0,
+        "world_sha_matches": 90
+      }
+    },
+    "cases": [
+      {
+        "path": "cases/B_E_pdb2aw6.sdf",
+        "sha256": "a8ab8a055f1eb296485f693e3091ec581f8d785606705d310f0f3436f94d01b7",
+        "max_A": 8.027068915165858e-07
+      },
+      {
+        "path": "cases/1bjr.sdf",
+        "sha256": "1be8e6e442670df1e1da9e02d725c7cceb69a4fecdaf9f055690ad8dbc067cee",
+        "max_A": 7.254529147827418e-07
+      },
+      {
+        "path": "cases/CP01.sdf",
+        "sha256": "2c18940008523092f97a95c6b48cff490f6ec5be2872686aa8729d8cb5f1f71c",
+        "max_A": 7.650767745978256e-07
+      }
+    ],
+    "mode1_input_digest": "6a03a2b321ddacf2bf6ea3573f40a4ac511e7936946a2be986ca5ca80655107b",
+    "mode1_graphs": 90
+  },
+  "stage_order": true,
+  "peak_GiB": 15.813308715820312,
+  "device_released": true,
+  "engineering_recoveries": [
+    {
+      "phase": "train",
+      "step": null,
+      "error": "NameError",
+      "detail": "NameError: name 'random' is not defined. Did you forget to import 'random'",
+      "resolution": "Imported random, then restarted calibration before any optimizer step."
+    },
+    {
+      "phase": "blind",
+      "step": null,
+      "error": "Stop",
+      "detail": "safety.Stop: SM sealed Mode 1 U1 288",
+      "resolution": "Separated the process-global torsion cache and replayed all slots. See SM_GRAPH_AUDIT.json."
+    },
+    {
+      "phase": "blind",
+      "step": null,
+      "error": "KeyError",
+      "detail": "KeyError: 'isolated_rigid_max_A'",
+      "resolution": "Deferred the CPU cache witness until the U1 trajectory archive was complete."
+    },
+    {
+      "phase": "blind",
+      "step": null,
+      "error": "Stop",
+      "detail": "safety.Stop: trailing spaces cases/B_E_pdb2aw6.sdf",
+      "resolution": "Normalized RDKit property line endings and rechecked topology and coordinates."
+    }
+  ]
+}

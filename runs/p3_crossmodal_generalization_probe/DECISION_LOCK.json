@@ -1,0 +1,38 @@
+{
+  "selected": {
+    "step": 3000,
+    "estimator": "EMA",
+    "sm": {
+      "pose": 1.606969811487943,
+      "trajectory": 3.68893563747406
+    },
+    "sm_ratios": {
+      "pose": 0.9698507306562012,
+      "trajectory": 1.0186135041485407
+    },
+    "pep": {
+      "pose": 2.294697920481364,
+      "median": 7.536711448345526,
+      "soft": 0.5416666666666666,
+      "omega": 8.09279379645161,
+      "flip": 0.0
+    },
+    "eligible": true,
+    "reason": "pass",
+    "sha256": "79399ebfc6042155e9ee6de6593798090fc5cd5a981e722238330cbf567bccd8"
+  },
+  "sha256": "79399ebfc6042155e9ee6de6593798090fc5cd5a981e722238330cbf567bccd8",
+  "config": "0c03bef385d89896867a6a6f8ecf0e88167777d9d2638cf4456f15bca381e77f",
+  "curves": "1939e7c1252218583031c51e022a11cca4642bfb0ccd7bff05fc0c480fa41c0f",
+  "weights": ".work/best_p3_crossmodal.pt",
+  "diagnostic_only": false,
+  "head_state_equal": 248,
+  "eligible": [
+    2000,
+    3000,
+    4000,
+    5000,
+    6000
+  ],
+  "before_blind": true
+}

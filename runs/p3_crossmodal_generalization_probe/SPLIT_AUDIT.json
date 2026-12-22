@@ -1,0 +1,431 @@
+{
+  "passed": true,
+  "hook_denials": 5,
+  "device": "CPU",
+  "official_access": false,
+  "source_hashes": {
+    "p0_peptide_feasibility_probe": "c05e1bfc7174bf549b8516e4ff63916828a53891a2647723364408152dfd5076",
+    "p1_peptide_coarse_covalent_probe": "881cce99f6bb7957740d7911710343bd7b1d7382648ad612b7a95458fa5e6caa",
+    "p2_peptide_interfrag_probe": "b7ba839e2bf12fe2ac10b4697db34f230d6942a39f76f03d56b1c9a28809043e",
+    "u1_unified_smallmol": "759b4e92e84008ee84389834999b168ac6f31ae7cc5bbded6d871ea06a3bab3d",
+    "best_unified.pt": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+    "CPSea_samples.tar.gz": "e1caed968c2cd2d651c1912751474e5a1ee2b03a1100a4e9eeefcbf332936297",
+    "bodies_bare_geom_union.pt": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05",
+    "core_static.npz": "a6772ac95667dfa4a4341c8d62b405d1b3cbe21d8a69d366493c748aee7ec499",
+    "pools.pt": "96e84afb9f7132dcdbf2950a48006bce7007d2ff2fd66bfbcfa453b2f47d07ed",
+    "cd_linker_bare.sqlite": "39e14d50dde38dc4e5f0b88389ea5892556ddff095e54489d8de9af7cc0d77df",
+    "cd_deco_clean.sqlite": "7b17a755da7f7e8715333a021eb96079891b03476454c31b808ceab1eead223a"
+  },
+  "raw_inputs_only_before_lock": "identity, eligibility, split, graph construction; no model or blind outcomes",
+  "sm": {
+    "kept": {
+      "test_dev": 30,
+      "val_select": 3821,
+      "train": 52925
+    },
+    "digests": {
+      "test_dev": "e6e19aadd6834a3593b40beb9d584d102bacc3eeb99c0236d281ee285b2628af",
+      "val_select": "a90d10da0f07210331e2fc11ba29cb5b15aaf8529900690cb6cce58b7673105a",
+      "train": "af949222990ed35a08a0b1ed13f7bdaa2d3ab9f7bb36f930487cbca6ac27756a"
+    },
+    "overlap": {
+      "train__val_select": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "train__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "val_select__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      }
+    },
+    "official_access": false,
+    "validation_digest": "12a607a59191df9f2265a98d1acefe5e86945166fa741f79257560bd0a876dd5"
+  },
+  "pep": {
+    "train": {
+      "raw": 4157,
+      "admitted": 2485,
+      "drops": {
+        "length": 1233,
+        "missing_heavy": 360,
+        "RDKit": 22,
+        "leakage": 14,
+        "cyclic_train": 40,
+        "atom_range": 3
+      },
+      "raw_roster_sha": "39ab624db47dd353ed50c78de28fe4bdb91abbe36e5cc7eb93927fb0bd32efd7"
+    },
+    "valid": {
+      "raw": 114,
+      "admitted": 41,
+      "drops": {
+        "length": 58,
+        "missing_heavy": 15
+      },
+      "raw_roster_sha": "5a5df5dcee1537f93475cfa2a67cad84103f9ae56bce34bba702c77cd03bbbd6"
+    },
+    "LNR_test": {
+      "raw": 93,
+      "admitted": 48,
+      "drops": {
+        "length": 33,
+        "missing_heavy": 6,
+        "incomplete_backbone": 5,
+        "RDKit": 1
+      },
+      "raw_roster_sha": "dabd065eead0fdfd279f22cc02cecb0fe552725b7a0d8bf0574e9663a9faf5b1"
+    },
+    "LNR_NCAA": {
+      "raw": 3,
+      "admitted": 3,
+      "drops": {},
+      "raw_roster_sha": "1d3f614d2620d8c636efb6da85ac34f021725bef09c0624d104cec159b1e3df9"
+    },
+    "CPSea": {
+      "raw": 100,
+      "admitted": 79,
+      "drops": {
+        "length": 21
+      },
+      "raw_roster_sha": "db92fb2413cac8dc664373d0e5a95889cd47686f4ad21a53a615a81a99eb32ae"
+    }
+  },
+  "train_key_hits_all_lengths": {
+    "sequence": 14,
+    "parent_sequence": 18,
+    "pdb": 4
+  },
+  "train_intersection_raw": {
+    "valid": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "LNR_test": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "LNR_NCAA": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "CPSea": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    }
+  },
+  "validation_intersection": {
+    "pep_val_heldout": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "LNR_test": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "LNR_NCAA": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "CPSea_zeroshot": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "CPSea_P0_P2": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    }
+  },
+  "heldout_shared_keys": {
+    "pep_val_heldout__LNR_test": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "pep_val_heldout__LNR_NCAA": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "pep_val_heldout__CPSea_zeroshot": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "LNR_test__LNR_NCAA": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "LNR_test__CPSea_zeroshot": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    },
+    "LNR_NCAA__CPSea_zeroshot": {
+      "pdb": 0,
+      "pocket": 0,
+      "sequence": 0,
+      "shape": 0,
+      "parent_sequence": 0
+    }
+  },
+  "pocket": "10 A whole residues, sorted heavy atom residue/name/element/coordinates; also pair distances at 0.01 A",
+  "sequence": "exact ordered P0 3-letter codes, plus parent equivalents for M3L, HYP and SEP",
+  "CPSea_id": "AF models have accessions, no four-character PDB IDs. Pocket and sequence checked for all 100.",
+  "CP07": "15 aa diagnostic only, omitted from primary 20",
+  "cp_intersection": 19,
+  "seed": 642031,
+  "validation_strata": [
+    {
+      "aa": [
+        4,
+        6
+      ],
+      "candidates": 8,
+      "n": 8
+    },
+    {
+      "aa": [
+        7,
+        9
+      ],
+      "candidates": 15,
+      "n": 8
+    },
+    {
+      "aa": [
+        10,
+        12
+      ],
+      "candidates": 12,
+      "n": 8
+    }
+  ],
+  "groups": {
+    "pep_val_select": [
+      "A_B_pdb8hly",
+      "A_C_pdb5gmi",
+      "C_G_pdb7ec3",
+      "A_B_pdb1uop",
+      "A_B_pdb1uoq",
+      "A_B_pdb3u8q",
+      "B_D_pdb6a0f",
+      "A_E_pdb1sdx",
+      "A_B_pdb6uyz",
+      "A_D_pdb7vfl",
+      "A_B_pdb3obq",
+      "A_B_pdb3obx",
+      "C_D_pdb6uyo",
+      "A_B_pdb5bwo",
+      "A_B_pdb2phk",
+      "B_D_pdb4f56",
+      "G_F_pdb5iqn",
+      "A_B_pdb7atr",
+      "H_L_pdb2bi6",
+      "C_D_pdb4wjq",
+      "A_B_pdb7a8u",
+      "A_B_pdb3x23",
+      "A_B_pdb6jxu",
+      "B_D_pdb6gp7"
+    ],
+    "pep_val_heldout": [
+      "B_E_pdb2aw6",
+      "B_C_pdb5gmj",
+      "A_D_pdb5gmj",
+      "A_B_pdb3iax",
+      "A_B_pdb3bfw",
+      "A_C_pdb4c5a",
+      "A_B_pdb4bvg",
+      "C_D_pdb6v7r",
+      "A_B_pdb6v7r",
+      "A_B_pdb6v7p",
+      "A_B_pdb2zpy",
+      "B_D_pdb4p7i",
+      "A_E_pdb6wms",
+      "B_F_pdb6wms",
+      "A_B_pdb1m4p",
+      "A_C_pdb4eje",
+      "E_A_pdb7z6f"
+    ],
+    "LNR_test": [
+      "1bjr",
+      "1d4t",
+      "1elr",
+      "1ky6",
+      "1ssc",
+      "1t4f",
+      "1t5z",
+      "1tj9",
+      "1xqy",
+      "2b1n",
+      "2fib",
+      "2qa9",
+      "2qos",
+      "2wv5",
+      "2x72",
+      "2z9i",
+      "3ayu",
+      "3cvl",
+      "3n2d",
+      "3n55",
+      "3n5u",
+      "3pkn",
+      "3r42",
+      "3rc4",
+      "3t6j",
+      "3ufm",
+      "3vxw",
+      "4bta",
+      "4cy3",
+      "4j86",
+      "4ka7",
+      "4piq",
+      "4w50",
+      "4x3h",
+      "4xal",
+      "4z2o",
+      "5fxc",
+      "5jiu",
+      "5n85",
+      "5njx",
+      "5onp",
+      "5vao",
+      "5wir",
+      "5y59",
+      "6e3d",
+      "6efk",
+      "6n3e",
+      "6sa8"
+    ],
+    "LNR_NCAA": [
+      "3ask",
+      "3v7d",
+      "5gr9"
+    ],
+    "CPSea_zeroshot": [
+      "CP01",
+      "CP02",
+      "CP03",
+      "CP04",
+      "CP05",
+      "CP06",
+      "CP08",
+      "CP09",
+      "CP10",
+      "CP11",
+      "CP13",
+      "CP14",
+      "CP15",
+      "CP16",
+      "CP20",
+      "CP21",
+      "CP25",
+      "CP26",
+      "CP27",
+      "CP28"
+    ],
+    "CPSea_P0_P2": [
+      "CP01",
+      "CP02",
+      "CP03",
+      "CP04",
+      "CP05",
+      "CP06",
+      "CP07",
+      "CP08",
+      "CP09",
+      "CP10",
+      "CP11",
+      "CP13",
+      "CP14",
+      "CP15",
+      "CP16",
+      "CP20",
+      "CP21",
+      "CP25",
+      "CP26",
+      "CP27"
+    ]
+  },
+  "group_counts": {
+    "train": 2485,
+    "pep_val_select": 24,
+    "pep_val_heldout": 17,
+    "LNR_test": 48,
+    "LNR_NCAA": 3,
+    "CPSea_zeroshot": 20,
+    "CPSea_P0_P2": 20
+  },
+  "train_id_digest": "3bc51a91c3c5c7f700b36ea2af3f84a45d5f2ef01cb1f45af0525709180a74d2",
+  "graph_digest": "d8205e2616d212ce86aee895548bf05c2b4b4454d50a0783436866a778d9e9a4",
+  "set_digest": "472f3d9b6ddd9da7d142a694fe7e24bbc256b6720e59ba3c31e00d129d15bfd5",
+  "max_roundtrip_A": 2.2681379784731474e-05,
+  "train_cyclic": 0,
+  "training_length_counts": {
+    "12": 203,
+    "11": 251,
+    "4": 129,
+    "8": 302,
+    "7": 201,
+    "5": 124,
+    "9": 715,
+    "10": 321,
+    "6": 239
+  },
+  "eval_cases": [
+    "B_E_pdb2aw6",
+    "1bjr",
+    "CP01"
+  ],
+  "case_rule": "First eligible in published list/archive order"
+}
