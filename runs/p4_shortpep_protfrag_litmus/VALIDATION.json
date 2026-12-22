@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "checkpoint_sha256": "75ad3f718bdfdba303bd8a882c645d9df8b831c299ef7ba8b268eba361d636e0",
+  "steps": 6000,
+  "slots": 984,
+  "ci_rows": 252,
+  "paired_intervals_rechecked": true,
+  "decision_locked": true,
+  "SM_baseline": {
+    "median": 1.218558591401317,
+    "hit2": 70,
+    "soft": 3,
+    "max_rmsd_delta": 0.0,
+    "world_sha_matches": 90
+  },
+  "split_audited": true,
+  "official_access": false,
+  "TF32_training": true,
+  "FP32_validation_and_replay": true,
+  "frozen_heads_equal": 248,
+  "optimizer_tensors": 948,
+  "case_export": [
+    {
+      "path": "cases/1elr.sdf",
+      "sha256": "7c98bfbaca6801d6f09234830e7bfe1b099b8a62ca2fca6b35594d71880f3d35",
+      "max_A": 7.613141114821293e-07
+    },
+    {
+      "path": "cases/1tj9.sdf",
+      "sha256": "5d88784032df5dc66b1b911964f3b1365ff131d1d6a1c409a4e57abd8cb2b654",
+      "max_A": 7.726106483985346e-07
+    },
+    {
+      "path": "cases/1xqy.sdf",
+      "sha256": "a7bb0e868254f544677080ee52470769d9861771cfe88000abc6c16b2f10e0f4",
+      "max_A": 7.042123768042426e-07
+    }
+  ],
+  "GPU_released": true,
+  "engineering_recoveries": []
+}

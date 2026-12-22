@@ -1,0 +1,72 @@
+{
+  "reference": "Wall clock between VALIDATED j and TRAIN j+1000. Includes prefetch waits and periodic saves. Does not include the next validation.",
+  "precision": {
+    "train": "TF32, fixed seeds, deterministic algorithms disabled, no AMP",
+    "val_and_eval": "strict deterministic FP32"
+  },
+  "P3": {
+    "windows_s": [
+      2765.0,
+      2773.0,
+      2551.0,
+      2775.0,
+      3033.0,
+      2719.0
+    ],
+    "training_s": 16616.0,
+    "update_ms": 2769.3333333333335,
+    "step0_validation_to_lock_s": 18154.0,
+    "final_replay_s": 3194.0,
+    "gate_to_release_elapsed_s": 26129.0,
+    "peak_train_GiB": 15.813308715820312
+  },
+  "P4": {
+    "windows_s": [
+      1008.0,
+      1016.0,
+      1022.0,
+      1014.0,
+      1022.0,
+      1015.0
+    ],
+    "training_s": 6097.0,
+    "update_ms": 1016.1666666666666,
+    "step0_validation_to_lock_s": 7671.0,
+    "final_replay_s": 1318.0,
+    "gate_to_release_elapsed_s": 9010.0,
+    "peak_train_GiB": 18.24515438079834
+  },
+  "speedup": 2.7252747252747254,
+  "training_with_validation_speedup": 2.366575413896493,
+  "update_only": {
+    "mean_ms": 999.3959038499743,
+    "p50_ms": 995.6685807555914,
+    "p95_ms": 1086.5893686190248
+  },
+  "data_wait": {
+    "mean_ms": 0.8111928502718608,
+    "p50_ms": 0.6274841725826263,
+    "p95_ms": 0.9720347821712495
+  },
+  "wait_fraction": 0.0008116831849589351,
+  "admission_cpu_s": 15.638994608074427,
+  "validation_s": [
+    223.00844688341022,
+    221.42030207812786,
+    224.2081749290228,
+    223.69759857282043,
+    221.27956972271204,
+    225.42289282754064,
+    224.605512868613
+  ],
+  "update_target_40min": false,
+  "targets_met_1h": false,
+  "slots": {
+    "fresh_sm": 180,
+    "archived_peptide": 333,
+    "fresh_peptide": 291,
+    "archived_sm": 180
+  },
+  "P3_caveat": "Gate-to-release elapsed includes its recovery gap. Compare only matched update windows and step 0 through selection.",
+  "telemetry": "Wall-clock DataLoader next() including pinning and IPC. This is not a direct GPU utilization measurement."
+}

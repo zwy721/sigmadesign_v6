@@ -1,0 +1,38 @@
+{
+  "selected": {
+    "step": 4000,
+    "sm": {
+      "pose": 1.633719062898308,
+      "trajectory": 3.792318180203438
+    },
+    "sm_ratios": {
+      "pose": 0.9859946437772746,
+      "trajectory": 1.0471601811487024
+    },
+    "pep": {
+      "pose": 2.1075924321224817,
+      "median": 4.382514695267352,
+      "hit2": 0.10526315789473684,
+      "soft": 0.23684210526315788,
+      "omega": 4.95527327399556,
+      "flip": 0.0051813471502590676
+    },
+    "eligible": true,
+    "FP32": true,
+    "estimator": "EMA",
+    "reason": "pass",
+    "sha256": "75ad3f718bdfdba303bd8a882c645d9df8b831c299ef7ba8b268eba361d636e0"
+  },
+  "eligible": [
+    1000,
+    3000,
+    4000
+  ],
+  "head_state_equal": 248,
+  "sha256": "75ad3f718bdfdba303bd8a882c645d9df8b831c299ef7ba8b268eba361d636e0",
+  "config": "2c19bb17e8984331e3cb0d94579f1900345659f229fbf26ec8e20079997e99c4",
+  "curves": "bb7961419cc6a9e9eddc7373dd4bb3b71fa38abb7d5f27e8ccf6830d0a620e96",
+  "diagnostic_only": false,
+  "weights": ".work/best_p4_shortpep.pt",
+  "before_blind": true
+}

@@ -1,0 +1,290 @@
+{
+  "checkpoint_sha256": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "ema_sha256": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+  "split_sha": "163c51fe202e76d0e89c18e158ca1a2b20acdf4b314dd9dd3c8531a32974ac2c",
+  "seed": 642041,
+  "grid": {
+    "time": [
+      1.0,
+      0.8338629007339478,
+      0.6872278451919556,
+      0.5588772892951965,
+      0.4475938379764557,
+      0.3521597385406494,
+      0.2713574469089508,
+      0.20396937429904938,
+      0.14877785742282867,
+      0.10456542670726776,
+      0.07011441886425018,
+      0.044207245111465454,
+      0.025626329705119133,
+      0.013154088519513607,
+      0.00557292252779007,
+      0.001665246207267046,
+      0.00021346876746974885,
+      1.0000001937626735e-09
+    ],
+    "noise": [
+      0.10000000149011612,
+      0.08858131617307663,
+      0.07785466313362122,
+      0.06782006472349167,
+      0.058477506041526794,
+      0.04982699081301689,
+      0.04186851158738136,
+      0.03460207208991051,
+      0.02802767977118492,
+      0.022145329043269157,
+      0.016955019906163216,
+      0.012456747703254223,
+      0.008650518953800201,
+      0.005536332260817289,
+      0.0031141869258135557,
+      0.0013840830652043223,
+      0.0003460207663010806,
+      0.0
+    ]
+  },
+  "backbone_tensors": 948,
+  "heads_trainable": 0,
+  "arm": "Bplus_NoInter",
+  "ligand_ligand_interactions": false,
+  "A3": false,
+  "official_access": false,
+  "training": {
+    "steps": 6000,
+    "optimizer": "AdamW",
+    "lr": [
+      3e-05,
+      3e-06
+    ],
+    "warmup": 400,
+    "cosine": 5600,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "ema": 0.995,
+    "micro": 4,
+    "order": [
+      "short_peptide",
+      "SM"
+    ],
+    "batch": 8,
+    "sampling": "uniform with replacement, independent groups, numpy seed 642041+step",
+    "workers": 4,
+    "pin_memory": true,
+    "persistent_workers": true,
+    "prefetch_factor": 3,
+    "TF32": true,
+    "deterministic": false,
+    "AMP": false
+  },
+  "loss": {
+    "native": [
+      2.0,
+      0.5
+    ],
+    "bondi": 0.98636325,
+    "threshold": 0.25,
+    "scale": 0.9,
+    "cov": [
+      "bond",
+      "angle13",
+      "omega",
+      "chiral"
+    ]
+  },
+  "calibration": {
+    "alpha": 0.6236256269449053,
+    "rms_ratio": 0.25,
+    "raw": 0.40088153725293657,
+    "t": [
+      0.12,
+      0.2,
+      0.12,
+      0.2
+    ],
+    "pairs": [
+      {
+        "keys": [
+          "B_D_pdb1ybo",
+          "pdb5yac_322_326",
+          "pdb4cwc_98_103",
+          "B_F_pdb7usq"
+        ],
+        "aa": [
+          4,
+          5,
+          6,
+          4
+        ],
+        "native": 38.740943908691406,
+        "cov": 19.51604652404785
+      },
+      {
+        "keys": [
+          "pdb6nfc_33_37",
+          "B_H_pdb5m5u",
+          "A_C_pdb8cn3",
+          "pdb8cx1_19_23"
+        ],
+        "aa": [
+          5,
+          6,
+          4,
+          5
+        ],
+        "native": 21.89364242553711,
+        "cov": 16.700069427490234
+      },
+      {
+        "keys": [
+          "A_B_pdb3rrb",
+          "A_D_pdb6ygc",
+          "pdb6nf5_96_100",
+          "pdb6cpj_18_23"
+        ],
+        "aa": [
+          6,
+          4,
+          5,
+          6
+        ],
+        "native": 74.99388122558594,
+        "cov": 18.089826583862305
+      },
+      {
+        "keys": [
+          "pdb7crb_525_528",
+          "pdb7crb_78_82",
+          "pdb3aae_77_82",
+          "A_B_pdb1obx"
+        ],
+        "aa": [
+          4,
+          5,
+          6,
+          4
+        ],
+        "native": 22.57688331604004,
+        "cov": 11.91502857208252
+      },
+      {
+        "keys": [
+          "pdb7n69_105_109",
+          "C_I_pdb5l0y",
+          "A_B_pdb3v4o",
+          "A_B_pdb7jmm"
+        ],
+        "aa": [
+          5,
+          6,
+          4,
+          5
+        ],
+        "native": 47.04030990600586,
+        "cov": 17.150081634521484
+      },
+      {
+        "keys": [
+          "pdb1xmw_6_11",
+          "A_E_pdb2opz",
+          "pdb8cvy_473_477",
+          "L_Q_pdb2r0z"
+        ],
+        "aa": [
+          6,
+          4,
+          5,
+          6
+        ],
+        "native": 24.17063331604004,
+        "cov": 25.56707191467285
+      },
+      {
+        "keys": [
+          "A_B_pdb3c89",
+          "pdb7eku_497_501",
+          "A_C_pdb7s4o",
+          "B_D_pdb1rmh"
+        ],
+        "aa": [
+          4,
+          5,
+          6,
+          4
+        ],
+        "native": 64.71770477294922,
+        "cov": 22.987852096557617
+      },
+      {
+        "keys": [
+          "pdb5x8r_87_91",
+          "pdb2gfb_100_105",
+          "C_G_pdb5e6o",
+          "pdb1wf5_51_55"
+        ],
+        "aa": [
+          5,
+          6,
+          4,
+          5
+        ],
+        "native": 46.8150749206543,
+        "cov": 13.173949241638184
+      }
+    ]
+  },
+  "validation": {
+    "steps": [
+      0,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000,
+      6000
+    ],
+    "SM": [
+      128,
+      32
+    ],
+    "short": 38,
+    "FP32": true,
+    "deterministic": true,
+    "selection": "Both SM ratios <=1.05, then minimum peptide median RMSD and earlier step",
+    "fallback": "P3 rule: minimum positive relative degradation sum on SM, diagnostic only"
+  },
+  "evaluation": {
+    "models": [
+      "SigmaDock",
+      "U1",
+      "P3_EMA",
+      "P4_EMA"
+    ],
+    "seeds": [
+      642031,
+      742031,
+      842031
+    ],
+    "sm_seeds": [
+      14317,
+      28109,
+      46703
+    ],
+    "case_ids": [
+      "1elr",
+      "1tj9",
+      "1xqy"
+    ],
+    "FP32": true,
+    "deterministic": true,
+    "bootstrap": [
+      2000,
+      642011
+    ],
+    "protection": "relative hit2 >=0.95 and median <=1.05 versus U1 plus both validation gates",
+    "route1": "median <=3 A and hit2 >=35%, paired CI better than P3 for both, SM retained",
+    "route2": "median >4 A or hit2 <20%, data-scale claim requires 10000 admissible ProtFrag examples",
+    "contingency": "intermediate or inadequate data scale: no causal attribution"
+  }
+}
