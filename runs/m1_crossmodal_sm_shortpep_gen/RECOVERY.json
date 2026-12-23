@@ -1,0 +1,55 @@
+[
+  {
+    "time": "2026-12-23T18:57:03.465661+08:00",
+    "reason": "session interrupted",
+    "released": [
+      {
+        "pid": 2676406,
+        "card": 3
+      }
+    ],
+    "resume_after": 11200,
+    "checkpoint": "ce7be58314bfe905a7ad3f19206b1749d9b2fdc31135502abef3d94a4a487e7b",
+    "joint_step": 8200
+  },
+  {
+    "time": "2026-12-23T21:55:26.000939+08:00",
+    "reason": "resume unfinished evaluation",
+    "released": []
+  },
+  {
+    "time": "2026-12-23T21:57:29.621801+08:00",
+    "phase": "evaluation",
+    "reason": "P0 probe/device/native shadowed U1 mechanics. Isolated U1 import order, preserved P0 native module for peptides and resumed all three shards. Unchanged checkpoint and completed A slots."
+  },
+  {
+    "time": "2026-12-23T21:57:29.786124+08:00",
+    "phase": "evaluation",
+    "reason": "In 3/10 SM cross pockets, prepared receptor PDB omitted five incomplete residues. Verified all retained serials, names and coordinates (<0.003 Å). Grouped omitted contiguous atoms by CA serial for full graph contacts, unchanged model inputs and Vina boxes. Verified ten pockets on CPU."
+  },
+  {
+    "time": "2026-12-23T22:08:43.738026+08:00",
+    "phase": "evaluation",
+    "reason": "Two running processes still had the initial full PDB equality check in memory and exited at cross-SM receptor lookup. Re-entered with the verified subset mapping to complete 15 remaining cross-pocket seed pairs. Kept all A, C, LNR, PepBench and CPSea journals."
+  },
+  {
+    "time": "2026-12-23T22:51:37.266985+08:00",
+    "reason": "resume unfinished evaluation",
+    "released": []
+  },
+  {
+    "time": "2026-12-23T22:52:17.026426+08:00",
+    "phase": "evaluation",
+    "reason": "GPU 2 acquired an unrelated CUDA process after M1 exclusive device check. Shard 0 voluntarily released the GPU before new trajectories. Resume with fresh UUID selection, preserving other workers and journals."
+  },
+  {
+    "time": "2026-12-23T22:53:16.472119+08:00",
+    "reason": "resume unfinished evaluation",
+    "released": []
+  },
+  {
+    "time": "2026-12-23T22:59:38.264605+08:00",
+    "phase": "evaluation",
+    "reason": "Meeko 0.7.1 auto-detection failed at 1tj9 A:61–A:91 (isolated Cys91). Assigned CYX to both with --set_template based on SG–SG distance 2.041 Å. Both atoms retained and checked, common receptor/box for native and all designs. No change to coordinates or scores of other receptors."
+  }
+]

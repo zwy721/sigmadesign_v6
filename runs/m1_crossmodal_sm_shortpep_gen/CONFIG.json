@@ -1,0 +1,305 @@
+{
+  "init": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "split": "7fa88b4883d4fa73bad1f74f0ad1ad083276fe4a4c28092c91a9bea333422b47",
+  "gate": "e5e03c2bc5396be3fe600585796dc124166e846b13afc7392ba869c9ff6b20bc",
+  "seed": 642061,
+  "backbone_tensors": 948,
+  "inter_fragments": false,
+  "global_attention": false,
+  "grid": {
+    "time": [
+      1.0,
+      0.8338629007339478,
+      0.6872278451919556,
+      0.5588772892951965,
+      0.4475938379764557,
+      0.3521597385406494,
+      0.2713574469089508,
+      0.20396937429904938,
+      0.14877785742282867,
+      0.10456542670726776,
+      0.07011441886425018,
+      0.044207245111465454,
+      0.025626329705119133,
+      0.013154088519513607,
+      0.00557292252779007,
+      0.001665246207267046,
+      0.00021346876746974885,
+      1.0000001937626735e-09
+    ],
+    "noise": [
+      0.10000000149011612,
+      0.08858131617307663,
+      0.07785466313362122,
+      0.06782006472349167,
+      0.058477506041526794,
+      0.04982699081301689,
+      0.04186851158738136,
+      0.03460207208991051,
+      0.02802767977118492,
+      0.022145329043269157,
+      0.016955019906163216,
+      0.012456747703254223,
+      0.008650518953800201,
+      0.005536332260817289,
+      0.0031141869258135557,
+      0.0013840830652043223,
+      0.0003460207663010806,
+      0.0
+    ]
+  },
+  "stage1": {
+    "steps": 3000,
+    "lr": [
+      0.0003,
+      0.0001
+    ],
+    "pep_edit": [
+      4,
+      4
+    ],
+    "pep_seq": [
+      4,
+      4
+    ],
+    "only": "two peptide heads"
+  },
+  "stage2": {
+    "steps": 10000,
+    "warmup": 500,
+    "backbone": [
+      2.5e-05,
+      2.5e-06
+    ],
+    "heads": [
+      0.00015,
+      1.5e-05
+    ],
+    "ema": 0.998,
+    "sm_pose": 4,
+    "sm_auxiliary": 8,
+    "rotate": [
+      "linker",
+      "editor",
+      "deco",
+      "bag"
+    ],
+    "pep_pose": 4,
+    "short_pose_prob": 0.7,
+    "short_PepBench_weight": 3,
+    "pep_edit": 4,
+    "pep_seq": 4,
+    "modal_weights": [
+      0.5,
+      0.5
+    ],
+    "aux_loss": {
+      "linker": 0.6,
+      "editor": 0.5,
+      "deco": 0.4,
+      "bag": 0.3,
+      "pep_edit": 0.5,
+      "pep_seq": 0.3
+    }
+  },
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "bondi": 0.98636325,
+  "calibration": {
+    "alpha": 0.5225447565397695,
+    "ratio": 0.25,
+    "raw": 0.47842791812795304,
+    "rows": [
+      {
+        "keys": [
+          "pdb6trm_30_35",
+          "B_D_pdb7pc8",
+          "pdb1nz8_2_5",
+          "pdb6zck_105_109"
+        ],
+        "native": 32.482139587402344,
+        "cov": 14.860321044921875,
+        "t": [
+          0.12,
+          0.2,
+          0.12,
+          0.2
+        ]
+      },
+      {
+        "keys": [
+          "pdb1i1c_136_141",
+          "D_H_pdb5eyz",
+          "pdb7vsw_80_85",
+          "B_C_pdb6cdm"
+        ],
+        "native": 26.381202697753906,
+        "cov": 20.823223114013672,
+        "t": [
+          0.2,
+          0.12,
+          0.2,
+          0.12
+        ]
+      },
+      {
+        "keys": [
+          "C_G_pdb5e6o",
+          "pdb8tp7_97_101",
+          "B_D_pdb1tw6",
+          "pdb5xjo_435_440"
+        ],
+        "native": 41.646278381347656,
+        "cov": 15.539210319519043,
+        "t": [
+          0.12,
+          0.2,
+          0.12,
+          0.2
+        ]
+      },
+      {
+        "keys": [
+          "B_A_pdb8fuc",
+          "D_H_pdb1r9n",
+          "B_C_pdb1ihj",
+          "pdb7dcr_304_309"
+        ],
+        "native": 42.63821029663086,
+        "cov": 12.728682518005371,
+        "t": [
+          0.2,
+          0.12,
+          0.2,
+          0.12
+        ]
+      },
+      {
+        "keys": [
+          "A_D_pdb1qsc",
+          "pdb5cd3_34_39",
+          "pdb7nyu_346_351",
+          "A_C_pdb6zmp"
+        ],
+        "native": 23.07685089111328,
+        "cov": 11.220250129699707,
+        "t": [
+          0.12,
+          0.2,
+          0.12,
+          0.2
+        ]
+      },
+      {
+        "keys": [
+          "pdb7pi2_77_82",
+          "pdb8fv1_112_116",
+          "pdb7qve_39_43",
+          "pdb2llf_0_4"
+        ],
+        "native": 30.399192810058594,
+        "cov": 20.125110626220703,
+        "t": [
+          0.2,
+          0.12,
+          0.2,
+          0.12
+        ]
+      },
+      {
+        "keys": [
+          "pdb7wdk_211_215",
+          "pdb7lab_78_83",
+          "pdb7r4r_32_36",
+          "A_B_pdb3qw6"
+        ],
+        "native": 28.289047241210938,
+        "cov": 13.550475120544434,
+        "t": [
+          0.12,
+          0.2,
+          0.12,
+          0.2
+        ]
+      },
+      {
+        "keys": [
+          "pdb2khn_80_85",
+          "pdb7nyu_346_351",
+          "pdb5jzh_164_169",
+          "S_B_pdb6uai"
+        ],
+        "native": 31.606718063354492,
+        "cov": 13.665136337280273,
+        "t": [
+          0.2,
+          0.12,
+          0.2,
+          0.12
+        ]
+      }
+    ]
+  },
+  "TF32": "training only",
+  "workers": 4,
+  "pinned": true,
+  "micro": 4,
+  "AMP": false,
+  "detach": [
+    "bag",
+    "pep_bag"
+  ],
+  "selection": {
+    "SM_max": 1.05,
+    "SM_head_ratio": "mean of three component ratios",
+    "pep_flip_max": 0.01,
+    "score": ".5 median / initial + .5 CE / warm",
+    "fallback": "least SM excess subject to flip <= 1%",
+    "rollback": "two consecutive max ratios above 1.15, at most twice"
+  },
+  "blind": {
+    "pep_seeds": [
+      642031,
+      742031,
+      842031
+    ],
+    "sm_seeds": [
+      14317,
+      28109,
+      46703
+    ],
+    "bootstrap": [
+      642011,
+      2000
+    ],
+    "vina": [
+      642014,
+      200,
+      0.375
+    ],
+    "sm_proposal": [
+      0.85,
+      0.9,
+      8,
+      25000
+    ],
+    "peptide_proposal": [
+      0.85,
+      0.9
+    ],
+    "inverse_design": [
+      0.7,
+      0.9
+    ],
+    "cross_length_SM": [
+      4,
+      5,
+      6
+    ],
+    "cross_arm": "panel 3 A3, most raw passes then fewest soft contacts then lower mean max-cut error",
+    "pocket_center": "mean of receptor pocket heavy atoms",
+    "pep_box_A": 42,
+    "train_sequences": 28211
+  }
+}

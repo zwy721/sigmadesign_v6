@@ -1,0 +1,56 @@
+{
+  "config": "04e236973c7b2ef39cc7759d19c2cee21901a34e704be7219b030ed8392da329",
+  "sha256": "3b276dcc0fdb624842f444d6129a38bc52172976cbd1cb5c93c45461e6df972c",
+  "winner": {
+    "step": 13000,
+    "joint_step": 10000,
+    "sm": {
+      "step": 13000,
+      "ema": true,
+      "threshold": 0.74,
+      "val_count": 128,
+      "trajectory_count": 32,
+      "pose": 1.6409139493480325,
+      "trajectory": 3.793470848351717,
+      "linker": 8.680582493543625,
+      "editor": 2.0666789151728153,
+      "deco": 0.5930904755368829,
+      "bag": 3.6201285533607006
+    },
+    "pep": {
+      "count": 38,
+      "median": 5.602012703114795,
+      "flips": 1,
+      "centers": 193,
+      "inv_ce": 2.588731573133046,
+      "aar": 0.1625615763546798,
+      "threshold": 0.32,
+      "soft": 0.3157894736842105,
+      "omega": 6.296397741067299,
+      "flip": 0.0051813471502590676
+    },
+    "ratios": {
+      "pose": 0.9903369403419979,
+      "trajectory": 1.0474971529747916,
+      "linker": 0.9987906570911159,
+      "editor": 0.9597400577037524,
+      "deco": 0.9677851792619535,
+      "heads": 0.9754386313522739
+    },
+    "sm_ok": true,
+    "flip_ok": true,
+    "bad": false,
+    "excess": 0,
+    "score": 0.87022233706161,
+    "eligible": true,
+    "path": "joint_10000_0.pt",
+    "sha256": "3b276dcc0fdb624842f444d6129a38bc52172976cbd1cb5c93c45461e6df972c"
+  },
+  "curves": "b9f3d84181683f7375b626efa5670eae88e3a78618a4b36c97b2efef6040b831",
+  "eligible": [
+    2000,
+    10000
+  ],
+  "SM_fallback": false,
+  "backbone_halvings": 0
+}

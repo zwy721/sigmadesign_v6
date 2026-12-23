@@ -1,0 +1,20 @@
+{
+  "checkpoint": "3b276dcc0fdb624842f444d6129a38bc52172976cbd1cb5c93c45461e6df972c",
+  "sha256": "29fae47c32526baac6533fdea2b902bebd09d4bf6d077dbbb57bcc26c1eea599",
+  "molecules": 384,
+  "small_slots": 300,
+  "criterion": "A3 raw pass count, negative soft pair count, negative mean maximum cut error",
+  "winner": "I",
+  "comparison": {
+    "I": [
+      6,
+      -7,
+      -0.234917196312143
+    ],
+    "II": [
+      5,
+      0,
+      -0.1836212117804313
+    ]
+  }
+}

@@ -1,0 +1,284 @@
+"""Paired, whole-pocket resampling on immutable per-slot results."""
+from blind_data import *
+from collections import defaultdict,Counter
+from scipy.stats import rankdata
+from rdkit.Chem import rdFingerprintGenerator
+from rdkit import DataStructs
+from itertools import combinations
+import csv,io,math
+from geometry import metrics
+import warnings
+
+BOOT=2000
+CI_SEED=642011
+def avg(values):
+    a=[float(x) for x in values if x is not None]
+    return float(np.mean(a)) if a else None
+
+def sum_ratio(rows,num,den):
+    n=sum(r[den] for r in rows)
+    return sum(r[num] for r in rows)/n if n else None
+
+def means(rows,names):
+    return {k:avg(r.get(k) for r in rows) for k in names.split()}
+
+def serial(path,items):
+    write(path,json.dumps(items,separators=(',',':'),ensure_ascii=False,allow_nan=False)+'\n')
+
+def key(r):
+    return r.get('pocket',r.get('id')),int(r['seed'])
+
+def paired(ci,panel,contrast,left,right,fields):
+    a,b=[{key(x):x for x in rows} for rows in (left,right)]
+    check(a.keys()==b.keys() and len(a)==len(left)==len(right),'pairing '+panel)
+    for expr in fields.split():
+        mode,_,field=expr.partition('/')
+        if not field:mode,field='mean',mode
+        groups=defaultdict(list)
+        def val(v):
+            if mode=='fraction':
+                u,n=field.split(':')
+                return [v[u],v[n]]
+            return v.get(field)
+        for k in sorted(a):
+            x,y=val(a[k]),val(b[k])
+            if x is not None and y is not None:groups[k[0]].append([x,y])
+        if not groups:continue
+        values=list(groups.values())
+        n=len(values)
+        maxsize=max(map(len,values))
+        arr=np.full((n,maxsize,2,2) if mode=='fraction' else (n,maxsize,2),np.nan)
+        for j,v in enumerate(values):arr[j,:len(v)]=v
+        def calc(z):
+            if mode=='fraction':
+                totals=np.nansum(z,axis=(1,2))
+                d=totals[:,:,0]/np.maximum(totals[:,:,1],1.)
+            elif mode=='median':d=np.nanmedian(z.reshape(len(z),-1,2),axis=1)
+            elif mode=='pass3':d=np.nanmax(z,axis=2).mean(1)
+            else:d=np.nanmean(z,axis=(1,2))
+            return d[:,0]-d[:,1]
+        point=float(calc(arr[None])[0])
+        idx=np.random.default_rng(CI_SEED).integers(n,size=(BOOT,n))
+        lo,hi=np.quantile(calc(arr[idx]),[.025,.975])
+        ci.append(dict(panel=panel,contrast=contrast,metric=expr,clusters=n,slots=sum(map(len,values)),delta=point,
+            lo95=float(lo) if n>1 else None,hi95=float(hi) if n>1 else None,draws=BOOT,seed=CI_SEED))
+
+def smstats(rows,mode1=False):
+    check(len(rows)==90 and len(set(map(key,rows)))==90,'SM denominator')
+    if mode1:
+        return dict(n=90,median=float(np.median([r['RMSD'] for r in rows])),
+                    **means(rows,'RMSD hit soft75 E85 Score'))
+    valid=[r for r in rows if r['success']]
+    byp=defaultdict(list)
+    gen=rdFingerprintGenerator.GetMorganGenerator(radius=2,fpSize=2048,includeChirality=False)
+    for r in valid:
+        m=Chem.MolFromSmiles(r['smiles'])
+        check(m is not None,'archived SMILES')
+        byp[r['pocket']].append(gen.GetFingerprint(m))
+    def div(fps):return avg(1-DataStructs.TanimotoSimilarity(u,v) for u,v in combinations(fps,2))
+    return dict(n=90,count=len(valid),pass3=len(byp)/30,diversity=div(sum(byp.values(),[])),
+        same_pocket_diversity=avg(div(v) for v in byp.values()),
+        **means(rows,'success strict'),**means(valid,'soft75 E85 Score Min Dock QED SA novel'),
+        nVina={k:sum(r.get(k) is not None for r in valid) for k in ['Score','Min','Dock']})
+
+def small(rows,ci,export):
+    archived=readrows(sealed(H,'METRICS.jsonl'))
+    result={}
+    for tag in ['A','NN','A3']:
+        name='A_U1' if tag=='A' else f'C_U1_{tag}_D2'
+        ref=[r for r in archived if r['group']==name]
+        cur=[r for r in rows if (r['panel']=='A' if tag=='A' else r['panel']=='C' and r['mode']==tag)]
+        check({(r['slot'],*key(r)) for r in cur}=={(r['slot'],*key(r)) for r in ref},'U1 slots')
+        result[tag]={name:smstats(bank,tag=='A') for name,bank in [('U1',ref),('M1',cur)]}
+        fields='RMSD median/RMSD hit soft75 E85 Score' if tag=='A' else 'success strict pass3/success soft75 E85 Score Min Dock QED SA novel'
+        paired(ci,'1A' if tag=='A' else '1C_'+tag,'M1-U1',cur,ref,fields)
+        for r in cur:export.append(dict(panel='1'+tag,**{k:v for k,v in r.items() if k not in ['file','panel','token']}))
+    a=result['A']['U1']
+    check(round(a['median'],3)==1.219 and round(a['hit']*90)==70 and round(a['soft75']*90)==3,'U1 parity')
+    return result
+
+def dstat(rows):
+    if not rows:return dict(n=0)
+    rms=np.array([x['rmsd'] for x in rows])
+    total=(rms**2).mean()
+    c2=np.mean([x['centroid']**2 for x in rows])
+    r2=np.mean([x['rotation2'] for x in rows])
+    f2=np.mean([x['fold']**2 for x in rows])
+    check(abs(c2+r2+f2-total)<1e-5,'squared decomposition')
+    return dict(n=len(rows),median=float(np.median(rms)),flip=sum_ratio(rows,'flips','centers'),
+        flips=sum(r['flips'] for r in rows),centers=sum(r['centers'] for r in rows),
+        orientation=float(np.sqrt(r2)),translation_fraction=float(c2/total),rotation_fraction=float(r2/total),
+        fold_fraction=float(f2/total),**means(rows,'rmsd hit2 hit4 soft E85 omega drift CN fold centroid cut ring ring_pass closure'))
+
+def dock(ci,export):
+    p5=read(sealed(P5,'EVAL_P5.json'))
+    check(p5['decision']==sha(sealed(P5,'DECISION_LOCK.json')),'P5 lock')
+    ref=[dict(zip(p5['columns'],q,strict=True)) for q in p5['rows']]
+    new=sum([read(W/f'dock_{j}.json') for j in range(3)],[])
+    table={}
+    for group,keys in panels().items():
+        cur=[r for r in new if r['id'] in keys]
+        check(set(map(key,cur))==set(itertools.product(keys,PEP_SEEDS)),'peptide coverage')
+        local=table[group]={'M1':dstat(cur)}
+        for k in keys:
+            x=load_pep(k)
+            for r in [z for z in cur if z['id']==k]:
+                y=np.array(read(W/'bench'/k/f"dock_{r['seed']}.json")['world'])
+                err=metrics(y,x.xyz,x.ix)
+                check(abs(err['rmsd_A']-r['rmsd'])<1e-6 and err['flips']==r['flips'],'M1 world QA')
+                export.append(dict(panel='2A',group=group,**r))
+        for label,arch in [('U1','U1'),('P4','P4_EMA'),('P5-A','A_PureNative'),('P5-B','B_GlobalSeqAttn')]:
+            other=[r for r in ref if r['arm']==arch and r['id'] in keys]
+            local[label]=dstat(other)
+            paired(ci,'2A_'+group,'M1-'+label,cur,other,
+              'rmsd median/rmsd hit2 hit4 soft E85 omega drift CN fold centroid cut ring ring_pass closure fraction/flips:centers')
+    return table
+
+def auc(y,s):
+    p=y.sum();n=len(y)-p
+    return float((rankdata(s)[y==1].sum()-p*(p+1)/2)/(p*n)) if p*n else None
+def inverse(threshold,ci,export):
+    meta=read(W/'chains.json')
+    freq=Counter(a for k in read(W/'sets.json')['train'] for a in meta[k]['seq'])
+    top=freq.most_common(1)[0][0]
+    out={}
+    for group,keys in panels().items():
+        if group=='CPSea' or not keys:continue
+        items=[read(W/'bench'/k/'inverse.json') for k in keys]
+        mut=[q for r in items for q in r['mutations']]
+        y=np.array([q['y'] for q in mut],int);s=np.array([q['risk'] for q in mut])
+        hit=(s>=threshold)
+        pairs=[]
+        for q in items:
+            seq=q['seq']
+            calc=lambda candidate:sum(i==j for i,j in zip(seq,candidate,strict=True))
+            a=dict(id=q['id'],seed=PEP_SEEDS[0],n=len(seq),greedy=calc(q['greedy']),
+                sampled=avg(calc(v) for v in q['sampled']),most=seq.count(top),random=.05*len(seq),
+                freq=sum(freq[t]/sum(freq.values()) for t in seq),nll=sum(q['nll']))
+            pairs.append(a);export.append(dict(panel='2B',group=group,**a))
+        n=sum(p['n'] for p in pairs)
+        out[group]=dict(n=n,complexes=len(items),**{k:sum_ratio(pairs,k,'n') for k in ('greedy','sampled','freq','most','random')},
+            top=top,perplexity=math.exp(sum_ratio(pairs,'nll','n')),threshold=threshold,mutation_N=len(y),positives=int(y.sum()),
+            auroc=auc(y,s),f1=float(2*(hit*y).sum()/(hit.sum()+y.sum())))
+        for label in ['freq','random','most']:
+            base=[dict(v,greedy=v[label],sampled=v[label]) for v in pairs]
+            paired(ci,'2B_'+group,'M1-'+label,pairs,base,'fraction/greedy:n fraction/sampled:n')
+    return out
+
+def generation_stats(rows):
+    per=defaultdict(list)
+    for r in rows:per[r['id']].append(r)
+    def distance(a,b):return np.mean([i!=j for i,j in zip(a['seq'],b['seq'],strict=True)])
+    n=len(rows)
+    check(all(len(g)==3 for g in per.values()),'three seeds required')
+    return dict(n=n,passes=sum(r['success'] for r in rows),assembled_count=sum(r['assembled'] for r in rows),
+        rama=sum_ratio(rows,'rama_allowed','rama_total'),flip=sum_ratio(rows,'flips','centers'),
+        flips=sum(r['flips'] for r in rows),centers=sum(r['centers'] for r in rows),
+        aar_micro=sum(r['aar']*r['length'] for r in rows)/sum(r['length'] for r in rows),
+        diversity=avg(distance(a,b) for g in per.values() for a,b in combinations(g,2)),
+        attempted=sum(r.get('attempted',False) for r in rows),accepted=sum(r.get('accepted',False) for r in rows),
+        available=sum(r.get('deltaScore') is not None and r.get('deltaMin') is not None for r in rows),
+        **means(rows,'valid connected cut assembled omega hard_prot hard_intra soft E85 center inside coverage receptor_fraction aar novel train_novel success Score Min NativeScore NativeMin deltaScore deltaMin IMPScore IMPMin'))
+
+def generation(rows,ci,export):
+    out={}
+    fields='success cut assembled omega hard_prot hard_intra soft E85 center inside coverage aar novel Score Min IMPMin IMPScore fraction/flips:centers fraction/rama_allowed:rama_total'
+    for group in ['LNR','PepBench']:
+        selected=[r for r in rows if r['group']==group]
+        if not selected:continue
+        by={}
+        for p,m in itertools.product(['I','II'],['NN','A3']):
+            v=by[p+'_'+m]=[r for r in selected if r['pipe']==p and r['mode']==m]
+            check(len(v)==3*len(panels()[group]),'panel3 slots')
+            for r in v:
+                export.append(dict(panel='3',**{k:x for k,x in r.items() if k not in ('file','tag')}))
+        for a,b in [('II_NN','I_NN'),('II_A3','I_A3'),('I_A3','I_NN'),('II_A3','II_NN')]:
+            paired(ci,'3_'+group,a+'-'+b,by[a],by[b],fields)
+        for name,v in by.items():
+            native=[dict(r,Score=r['NativeScore'],Min=r['NativeMin']) for r in v]
+            paired(ci,'3_'+group,name+'-native',v,native,'Score Min')
+        out[group]={label:generation_stats(v) for label,v in by.items()}
+    return out
+
+def write_case(group,index,sm,pep):
+    k=pep['id']
+    folder=W/'vina_pep'/k
+    f=R/'cases'/f'{group}_{index}.sdf'
+    f.parent.mkdir(exist_ok=True)
+    prot=f.with_suffix('.pdb')
+    txt=(folder/'reference.pdb').read_text()
+    write(prot,'\n'.join(l.rstrip() for l in txt.splitlines())+'\n')
+    cfg=read(folder/'score_plan.json')
+    coords=[]
+    with Chem.SDWriter(str(f)) as writer:
+        writer.SetForceV3000(True)
+        for kind,r in [('SM',sm),('PEP',pep)]:
+            mol=molecule(r['file'])
+            coords.append(mol.GetConformer().GetPositions().copy())
+            mol.SetProp('_Name',f"M1 {kind} {k} {pep['seed']}")
+            for label,item in dict(pocket=k,seed=r['seed'],frame='source world, raw, unaligned',receptor=prot.name,
+                    center=cfg['center'],box=cfg['size'],sequence=r.get('seq',''),pipeline=r.get('pipe','C'),
+                    pass_raw=r['success'],Score=r.get('Score'),Min=r.get('Min'),E85=r.get('E85')).items():
+                mol.SetProp(label,str(item))
+            writer.write(mol)
+    write(f,'\n'.join(v.rstrip() for v in f.read_text().splitlines())+'\n')
+    check_mols=list(Chem.SDMolSupplier(str(f),sanitize=False,removeHs=False))
+    err=max(float(np.linalg.norm(x-m.GetConformer().GetPositions(),axis=1).max()) for x,m in zip(coords,check_mols,strict=True))
+    check(err<1e-4,'SDF roundtrip')
+    return dict(pocket=k,seed=sm['seed'],file=str(f.relative_to(R)),protein=str(prot.relative_to(R)),max_error_A=err)
+
+def cross(rows,peptide,win,ci,export):
+    result={};examples=[]
+    a=list(dict.fromkeys(j['pocket'] for j in jobs()))[:10]
+    for group,keys,seeds in [('LNR',panels()['LNR'][:10],PEP_SEEDS),('SM',a,SM_SEEDS)]:
+        x={key(r):r for r in rows if r['pocket'] in keys and r['panel']!='A' and r['mode']=='A3'}
+        y={key(r):r for r in peptide if r['id'] in keys and r['mode']=='A3' and r['pipe']==win}
+        check(set(x)==set(y)==set(itertools.product(keys,seeds)),'panel 4 pairs')
+        used=set()
+        for k,sd in itertools.product(keys,seeds):
+            r=x[k,sd];q=y[k,sd]
+            if r['success'] and k not in used and len(used)<3:
+                used.add(k)
+                examples.append(write_case(group,len(used),r,q))
+            for mod,obj in [('SM',r),('pep',q)]:
+                export.append(dict(panel='4',group=group,pocket=k,seed=sd,modality=mod,success=obj['success'],
+                            soft=obj.get('soft',obj.get('soft75')),Score=obj.get('Score'),Min=obj.get('Min'),
+                            coverage=obj.get('coverage'),receptor_fraction=obj.get('receptor_fraction')))
+        check(len(used)==3,'fewer than three paired cases')
+        fields='coverage receptor_fraction Score Min'
+        common=[k for k in x if x[k]['success']]
+        entry=result[group]=dict(slots=30,paired_available=len(common),
+               SM=dict(pass_rate=avg(z['success'] for z in x.values()),soft=avg(z.get('soft75') for z in x.values()),
+                   **means(x.values(),fields)),
+               PEP=means(y.values(),fields+' success soft'),
+               SM_matched=means([x[k] for k in common],fields+' soft75'),
+               PEP_matched=means([y[k] for k in common],fields+' soft'))
+        paired(ci,'4_'+group,'peptide-SM',list(y.values()),[dict(r,soft=r.get('soft75')) for r in x.values()],fields+' soft')
+    return result,examples
+
+def main():
+    lock=locked()
+    sc=read('SCORING.json')
+    fixed(W/'scored.json',sc['rows'])
+    fixed(R/'GENERATION_LOCK.json',sc['generation_lock'])
+    win=read('GENERATION_LOCK.json')['winner']
+    data=read(W/'scored.json')
+    scores=data['sm'];pep=data['pep']
+    ci=[];rows=[]
+    a=small(scores,ci,rows)
+    b=dock(ci,rows)
+    c=inverse(lock['winner']['pep']['threshold'],ci,rows)
+    d=generation(pep,ci,rows)
+    e,examples=cross(scores,pep,win,ci,rows)
+    stats=dict(weight=lock['sha256'],selection=lock['winner'],SM_fallback=lock['SM_fallback'],small=a,docking=b,
+        inverse=c,generation=d,cross=e,case_files=examples,chosen_for_cross=win,
+        bootstrap=dict(n=BOOT,seed=CI_SEED,unit='whole complex with all seeds, both arms valid on conditional metrics'),
+        scoring=sc)
+    write('SUMMARY_M1.json',stats)
+    write('SLOTS_M1.jsonl',''.join(json.dumps(v,ensure_ascii=False,allow_nan=False,separators=(',',':'))+'\n' for v in rows))
+    buf=io.StringIO()
+    writer=csv.DictWriter(buf,fieldnames=ci[0],lineterminator='\n')
+    writer.writeheader();writer.writerows(ci)
+    write('PAIRED_CI.csv',buf.getvalue())
+    status('STATISTICS',rows=len(rows),comparisons=len(ci),cases=len(examples))
+if __name__=='__main__':guard(main)
