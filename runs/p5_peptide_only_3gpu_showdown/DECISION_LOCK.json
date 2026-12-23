@@ -1,0 +1,76 @@
+{
+  "config": "5492edf4b140c894c2d7106b814b45422bfabe9c76cdd3ec8395321815aa3317",
+  "curves": "4fa8dd9024a63d371c52421066f2929a7147fd90376a9a249fe79e2fd0a63463",
+  "winner": "B_GlobalSeqAttn",
+  "arms": {
+    "A_PureNative": {
+      "arm": "A_PureNative",
+      "selected": {
+        "arm": "A_PureNative",
+        "step": 16000,
+        "pose": 1.9930132826169331,
+        "median": 5.546758143663343,
+        "hit2": 0,
+        "soft": 0.4166666666666667,
+        "omega": 3.953385765292672,
+        "flip": 0.0,
+        "FP32": true,
+        "ema": true,
+        "time": 1797976111.1275957,
+        "sha256": "576c772899b53e069b26992e35012595d1d57258ce11dd780e14f428fe797f20"
+      },
+      "config": "5492edf4b140c894c2d7106b814b45422bfabe9c76cdd3ec8395321815aa3317",
+      "sha256": "576c772899b53e069b26992e35012595d1d57258ce11dd780e14f428fe797f20",
+      "file": "arm1/ema_16000.pt",
+      "frozen_head_states": 248,
+      "curves": "3f0b18fb0867ba5c657b99d42cee2ee4b23a338c89c9e3aed5c77b440f4b750a",
+      "before_blind": true
+    },
+    "B_GlobalSeqAttn": {
+      "arm": "B_GlobalSeqAttn",
+      "selected": {
+        "arm": "B_GlobalSeqAttn",
+        "step": 12000,
+        "pose": 1.8966890474160512,
+        "median": 4.964259363893914,
+        "hit2": 0.041666666666666664,
+        "soft": 0.4166666666666667,
+        "omega": 4.964538875044739,
+        "flip": 0.0,
+        "FP32": true,
+        "ema": true,
+        "time": 1797971298.7362587,
+        "sha256": "58a991071d84b836ebba957ed9646ecd0076d0203e1ba546aff4f66d0ca9f2f3"
+      },
+      "config": "5492edf4b140c894c2d7106b814b45422bfabe9c76cdd3ec8395321815aa3317",
+      "sha256": "58a991071d84b836ebba957ed9646ecd0076d0203e1ba546aff4f66d0ca9f2f3",
+      "file": "arm2/ema_12000.pt",
+      "frozen_head_states": 248,
+      "curves": "853f2ce00bf91415bbe9bbdc6f639788bf2b9a0ee8e585d1bdbeefd4d60a6f40",
+      "before_blind": true
+    },
+    "C_GlobalSeq_Pocket6A": {
+      "arm": "C_GlobalSeq_Pocket6A",
+      "selected": {
+        "arm": "C_GlobalSeq_Pocket6A",
+        "step": 16000,
+        "pose": 1.8690516849358876,
+        "median": 5.1651303849045895,
+        "hit2": 0.08333333333333333,
+        "soft": 0.375,
+        "omega": 4.105303065068569,
+        "flip": 0.0,
+        "FP32": true,
+        "ema": true,
+        "time": 1797982551.895783,
+        "sha256": "86274ec9ba578504c588efd6c86e4780d6d425b69fa69768bc264cd7fc5756c7"
+      },
+      "config": "5492edf4b140c894c2d7106b814b45422bfabe9c76cdd3ec8395321815aa3317",
+      "sha256": "86274ec9ba578504c588efd6c86e4780d6d425b69fa69768bc264cd7fc5756c7",
+      "file": "arm3/ema_16000.pt",
+      "frozen_head_states": 248,
+      "curves": "bf5e4e448ea0f54682fd395e25b17ab27de153103cf5db55c4f76c6f17639477",
+      "before_blind": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "selection": true,
+  "slots": 1902,
+  "paired_rows": 1232,
+  "checked_median_intervals": 52,
+  "world_geometry_recomputed": true,
+  "training_gpus": {
+    "A_PureNative": 5,
+    "B_GlobalSeqAttn": 6,
+    "C_GlobalSeq_Pocket6A": 7
+  },
+  "official_access": false,
+  "steps_per_arm": 16000,
+  "train_count": 28211,
+  "training_examples_per_arm": 128000,
+  "matched_stream_sha256": "87dda6439d5713240628ec3440a2e2b4d7fe52128c7ab7dcab0b1fd916d619b0",
+  "decision": "b8923eb11cb65dd2c74cce92f16db107f47df98bf36bb6db98a0a178a65786e7",
+  "gpu_locks_released": true
+}

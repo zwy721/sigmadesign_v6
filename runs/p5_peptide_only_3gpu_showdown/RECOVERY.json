@@ -1,0 +1,347 @@
+{
+  "memory": [
+    {
+      "stage": "reserve",
+      "arm": "A_PureNative",
+      "worst_exceeded": true,
+      "regular_peak_GiB": 30.131585597991943,
+      "micro": 8,
+      "accum": 1
+    },
+    {
+      "stage": "reserve",
+      "arm": "B_GlobalSeqAttn",
+      "worst_exceeded": true,
+      "regular_peak_GiB": 30.14802122116089,
+      "micro": 8,
+      "accum": 1
+    },
+    {
+      "arm": "C_GlobalSeq_Pocket6A",
+      "stage": "gate",
+      "label": "atoms",
+      "attempt": 0,
+      "micro": 8,
+      "TF32": false,
+      "oom": true,
+      "ids": [
+        "pdb7e1y_17_28",
+        "pdb7wjx_60_71",
+        "pdb7wjx_389_400",
+        "pdb1rh9_165_176",
+        "pdb8b4z_1076_1087",
+        "pdb8b4z_562_573",
+        "pdb6ubm_60_71",
+        "pdb7bjc_254_263"
+      ],
+      "peak_GiB": 78.47484827041626,
+      "graphs": [
+        {
+          "id": "pdb7e1y_17_28",
+          "N_prot": 1393,
+          "N_lig": 110,
+          "edges": 11094
+        },
+        {
+          "id": "pdb7wjx_60_71",
+          "N_prot": 1342,
+          "N_lig": 114,
+          "edges": 11230
+        },
+        {
+          "id": "pdb7wjx_389_400",
+          "N_prot": 1282,
+          "N_lig": 105,
+          "edges": 10880
+        },
+        {
+          "id": "pdb1rh9_165_176",
+          "N_prot": 1269,
+          "N_lig": 103,
+          "edges": 11082
+        },
+        {
+          "id": "pdb8b4z_1076_1087",
+          "N_prot": 1241,
+          "N_lig": 103,
+          "edges": 10610
+        },
+        {
+          "id": "pdb8b4z_562_573",
+          "N_prot": 1216,
+          "N_lig": 116,
+          "edges": 10252
+        },
+        {
+          "id": "pdb6ubm_60_71",
+          "N_prot": 1213,
+          "N_lig": 114,
+          "edges": 9652
+        },
+        {
+          "id": "pdb7bjc_254_263",
+          "N_prot": 1240,
+          "N_lig": 85,
+          "edges": 10516
+        }
+      ],
+      "retry_success_micro": 4
+    },
+    {
+      "arm": "C_GlobalSeq_Pocket6A",
+      "stage": "gate",
+      "label": "atoms",
+      "attempt": 1,
+      "micro": 8,
+      "TF32": true,
+      "oom": true,
+      "ids": [
+        "pdb7e1y_17_28",
+        "pdb7wjx_60_71",
+        "pdb7wjx_389_400",
+        "pdb1rh9_165_176",
+        "pdb8b4z_1076_1087",
+        "pdb8b4z_562_573",
+        "pdb6ubm_60_71",
+        "pdb7bjc_254_263"
+      ],
+      "peak_GiB": 78.59952402114868,
+      "graphs": [
+        {
+          "id": "pdb7e1y_17_28",
+          "N_prot": 1393,
+          "N_lig": 110,
+          "edges": 11094
+        },
+        {
+          "id": "pdb7wjx_60_71",
+          "N_prot": 1342,
+          "N_lig": 114,
+          "edges": 11230
+        },
+        {
+          "id": "pdb7wjx_389_400",
+          "N_prot": 1282,
+          "N_lig": 105,
+          "edges": 10880
+        },
+        {
+          "id": "pdb1rh9_165_176",
+          "N_prot": 1269,
+          "N_lig": 103,
+          "edges": 11082
+        },
+        {
+          "id": "pdb8b4z_1076_1087",
+          "N_prot": 1241,
+          "N_lig": 103,
+          "edges": 10610
+        },
+        {
+          "id": "pdb8b4z_562_573",
+          "N_prot": 1216,
+          "N_lig": 116,
+          "edges": 10252
+        },
+        {
+          "id": "pdb6ubm_60_71",
+          "N_prot": 1213,
+          "N_lig": 114,
+          "edges": 9652
+        },
+        {
+          "id": "pdb7bjc_254_263",
+          "N_prot": 1240,
+          "N_lig": 85,
+          "edges": 10516
+        }
+      ],
+      "retry_success_micro": 4
+    },
+    {
+      "arm": "C_GlobalSeq_Pocket6A",
+      "stage": "gate",
+      "label": "edges",
+      "attempt": 0,
+      "micro": 8,
+      "TF32": false,
+      "oom": true,
+      "ids": [
+        "pdb7mzw_148_159",
+        "pdb2jqx_415_426",
+        "pdb7wjx_60_71",
+        "pdb7m7j_366_377",
+        "pdb7e1y_17_28",
+        "pdb1rh9_165_176",
+        "pdb7wjx_389_400",
+        "pdb3al0_431_442"
+      ],
+      "peak_GiB": 77.82558679580688,
+      "graphs": [
+        {
+          "id": "pdb7mzw_148_159",
+          "N_prot": 1083,
+          "N_lig": 88,
+          "edges": 13572
+        },
+        {
+          "id": "pdb2jqx_415_426",
+          "N_prot": 1224,
+          "N_lig": 89,
+          "edges": 11724
+        },
+        {
+          "id": "pdb7wjx_60_71",
+          "N_prot": 1342,
+          "N_lig": 114,
+          "edges": 11230
+        },
+        {
+          "id": "pdb7m7j_366_377",
+          "N_prot": 1127,
+          "N_lig": 88,
+          "edges": 11152
+        },
+        {
+          "id": "pdb7e1y_17_28",
+          "N_prot": 1393,
+          "N_lig": 110,
+          "edges": 11094
+        },
+        {
+          "id": "pdb1rh9_165_176",
+          "N_prot": 1269,
+          "N_lig": 103,
+          "edges": 11082
+        },
+        {
+          "id": "pdb7wjx_389_400",
+          "N_prot": 1282,
+          "N_lig": 105,
+          "edges": 10880
+        },
+        {
+          "id": "pdb3al0_431_442",
+          "N_prot": 1127,
+          "N_lig": 92,
+          "edges": 10768
+        }
+      ],
+      "retry_success_micro": 4
+    },
+    {
+      "arm": "C_GlobalSeq_Pocket6A",
+      "stage": "gate",
+      "label": "edges",
+      "attempt": 1,
+      "micro": 8,
+      "TF32": true,
+      "oom": true,
+      "ids": [
+        "pdb7mzw_148_159",
+        "pdb2jqx_415_426",
+        "pdb7wjx_60_71",
+        "pdb7m7j_366_377",
+        "pdb7e1y_17_28",
+        "pdb1rh9_165_176",
+        "pdb7wjx_389_400",
+        "pdb3al0_431_442"
+      ],
+      "peak_GiB": 77.10865926742554,
+      "graphs": [
+        {
+          "id": "pdb7mzw_148_159",
+          "N_prot": 1083,
+          "N_lig": 88,
+          "edges": 13572
+        },
+        {
+          "id": "pdb2jqx_415_426",
+          "N_prot": 1224,
+          "N_lig": 89,
+          "edges": 11724
+        },
+        {
+          "id": "pdb7wjx_60_71",
+          "N_prot": 1342,
+          "N_lig": 114,
+          "edges": 11230
+        },
+        {
+          "id": "pdb7m7j_366_377",
+          "N_prot": 1127,
+          "N_lig": 88,
+          "edges": 11152
+        },
+        {
+          "id": "pdb7e1y_17_28",
+          "N_prot": 1393,
+          "N_lig": 110,
+          "edges": 11094
+        },
+        {
+          "id": "pdb1rh9_165_176",
+          "N_prot": 1269,
+          "N_lig": 103,
+          "edges": 11082
+        },
+        {
+          "id": "pdb7wjx_389_400",
+          "N_prot": 1282,
+          "N_lig": 105,
+          "edges": 10880
+        },
+        {
+          "id": "pdb3al0_431_442",
+          "N_prot": 1127,
+          "N_lig": 92,
+          "edges": 10768
+        }
+      ],
+      "retry_success_micro": 4
+    },
+    {
+      "stage": "reserve",
+      "arm": "C_GlobalSeq_Pocket6A",
+      "worst_exceeded": true,
+      "regular_peak_GiB": 36.9587926864624,
+      "micro": 8,
+      "accum": 1
+    }
+  ],
+  "process": [
+    {
+      "arm": "A_PureNative",
+      "phase": "train",
+      "device": 5,
+      "exit": -2,
+      "time": 1797956475.4997435,
+      "reason": "DataLoader AF_UNIX path too long before first optimizer step",
+      "action": "worker fd listener uses arm-relative socket under .work; 180 s loader timeout; resume step 0",
+      "interrupted_by_operator": true,
+      "original_log_sha": "e3f300ed2bdb627655cdc502e7310f3c99aef5cc7c04cad11adb175efbf0b6a7"
+    },
+    {
+      "arm": "B_GlobalSeqAttn",
+      "phase": "train",
+      "device": 6,
+      "exit": -2,
+      "time": 1797956475.5080218,
+      "reason": "DataLoader AF_UNIX path too long before first optimizer step",
+      "action": "worker fd listener uses arm-relative socket under .work; 180 s loader timeout; resume step 0",
+      "interrupted_by_operator": true,
+      "original_log_sha": "03492b92059eaef613263f64cf8808f4717f997447bd7efee12486afa543377c"
+    },
+    {
+      "arm": "C_GlobalSeq_Pocket6A",
+      "phase": "train",
+      "device": 7,
+      "exit": -2,
+      "time": 1797956475.5158844,
+      "reason": "DataLoader AF_UNIX path too long before first optimizer step",
+      "action": "worker fd listener uses arm-relative socket under .work; 180 s loader timeout; resume step 0",
+      "interrupted_by_operator": true,
+      "original_log_sha": "997609ea872d4f471411974ec203d6dae7bda765bc5eb5f036fc4abb6684bd14"
+    }
+  ]
+}

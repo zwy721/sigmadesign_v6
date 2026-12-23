@@ -1,0 +1,446 @@
+{
+  "split_sha": "6751b749cb7e8d55a89723a31ec1180d96e2c3167bb88693bb587f7ade22f54a",
+  "checkpoint": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "arms": {
+    "A_PureNative": {
+      "micro": 8,
+      "accum": 1,
+      "gate_sha": "0529a4ab0f32318d856ff02f096714c0d053f0ad0bddf101b578ff606dfc706e",
+      "cutoff_A": 4.0,
+      "env_radius": 1.4814814329147339,
+      "trainable": 948
+    },
+    "B_GlobalSeqAttn": {
+      "micro": 8,
+      "accum": 1,
+      "gate_sha": "fafc90ca5b285e44d2acbe8e0a492907d6c991ec1b7a9632535b58137d8c373e",
+      "cutoff_A": 4.0,
+      "env_radius": 1.4814814329147339,
+      "trainable": 1016
+    },
+    "C_GlobalSeq_Pocket6A": {
+      "micro": 8,
+      "accum": 1,
+      "gate_sha": "6490e3bf9055bb59df7bff4e7b59b32a2ba11e11a684b69636f3fc5cbaa4941f",
+      "cutoff_A": 6.0,
+      "env_radius": 2.222222328186035,
+      "trainable": 1017
+    }
+  },
+  "gpus": [
+    5,
+    6,
+    7
+  ],
+  "seed": 642051,
+  "training": {
+    "steps": 16000,
+    "peptide_fraction": 1,
+    "batch": 8,
+    "workers": 4,
+    "pin_memory": true,
+    "persistent_workers": true,
+    "prefetch_factor": 3,
+    "TF32": true,
+    "AMP": false,
+    "optimizer": "AdamW",
+    "lr": [
+      0.0001,
+      5e-06
+    ],
+    "warmup": 600,
+    "cosine": 15400,
+    "weight_decay": 0.01,
+    "clip": 1.0,
+    "EMA": 0.998,
+    "sampling": {
+      "groups": [
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "training_counts": [
+        {
+          "pepbench": 492,
+          "ProtFrag": 714
+        },
+        {
+          "pepbench": 1218,
+          "ProtFrag": 11279
+        },
+        {
+          "pepbench": 775,
+          "ProtFrag": 13733
+        }
+      ],
+      "observed": {
+        "1_pepbench": 10807,
+        "0_pepbench": 21543,
+        "1_ProtFrag": 33993,
+        "2_ProtFrag": 43752,
+        "0_ProtFrag": 10457,
+        "2_pepbench": 7448
+      },
+      "weights": [
+        0.25,
+        0.35,
+        0.4
+      ],
+      "source_weights": {
+        "pepbench": 3,
+        "ProtFrag": 1
+      },
+      "windows": "10/14/16 examples per 5 updates; seeded random order; weighted sampling with replacement",
+      "unique_drawn": 27095,
+      "digest": "87dda6439d5713240628ec3440a2e2b4d7fe52128c7ab7dcab0b1fd916d619b0"
+    },
+    "noise": "SEED5+step, whole batch SE(3) marginals, slot-keyed drop and axes",
+    "oom": "same slots and times, halve chunk to 1, reduce default after 5 attempts at a tier",
+    "memory": "Top8 atom and edge tests >68 GiB trigger 5 regular batches; use micro 4 if regular >62 including unspecified 62-65 band"
+  },
+  "backbone": {
+    "native": 948,
+    "heads_frozen": true,
+    "inter_fragments": false,
+    "scale": 2.7,
+    "globals_after": [
+      1,
+      3
+    ],
+    "layers": 2,
+    "heads": 4,
+    "dim": 128,
+    "role": [
+      "amide",
+      "CA",
+      "side",
+      "cap"
+    ],
+    "relative": [
+      -16,
+      16
+    ],
+    "distance": "24 RBF of real current fragment centroids in Angstrom",
+    "C": "6 A inter_complex edges and polynomial envelope; pretrained Bessel frequencies retained; chemistry + densities at 6/10 A + chain position"
+  },
+  "loss": {
+    "native": [
+      2.0,
+      0.5
+    ],
+    "bondi": 0.98636325,
+    "scale": 0.9,
+    "low_t": 0.25,
+    "cov": [
+      "bond",
+      "angle13",
+      "omega",
+      "chiral"
+    ]
+  },
+  "calibration": {
+    "batches": [
+      {
+        "keys": [
+          "I_A_pdb7tmx",
+          "A_D_pdb4usl",
+          "A_I_pdb1yth",
+          "A_G_pdb6pi7",
+          "A_C_pdb1i1f",
+          "pdb6hnn_123_130",
+          "pdb5fm1_431_438",
+          "pdb7z46_83_94"
+        ],
+        "aa": [
+          7,
+          6,
+          4,
+          5,
+          9,
+          8,
+          8,
+          12
+        ],
+        "native": 33.1344108581543,
+        "cov": 9.055194854736328,
+        "micro": 8
+      },
+      {
+        "keys": [
+          "pdb5zet_12_19",
+          "B_Z_pdb4d0t",
+          "K_H_pdb6y9p",
+          "pdb7k8w_114_121",
+          "pdb2krk_39_50",
+          "pdb7jti_5_14",
+          "pdb7xx8_53_57",
+          "pdb5exv_97_108"
+        ],
+        "aa": [
+          8,
+          6,
+          11,
+          8,
+          12,
+          10,
+          5,
+          12
+        ],
+        "native": 52.367889404296875,
+        "cov": 9.982698440551758,
+        "micro": 8
+      },
+      {
+        "keys": [
+          "A_B_pdb3tbh",
+          "pdb7umm_9_20",
+          "pdb7pau_99_103",
+          "pdb6cfw_357_368",
+          "A_B_pdb3upv",
+          "pdb6b40_325_334",
+          "pdb8a1e_68_77",
+          "pdb6w2d_460_467"
+        ],
+        "aa": [
+          5,
+          12,
+          5,
+          12,
+          7,
+          10,
+          10,
+          8
+        ],
+        "native": 24.814985275268555,
+        "cov": 12.91421890258789,
+        "micro": 8
+      },
+      {
+        "keys": [
+          "A_C_pdb1rmh",
+          "A_H_pdb5oxw",
+          "pdb2koy_89_96",
+          "A_B_pdb6dqu",
+          "pdb3jau_7_18",
+          "pdb6zvi_43_52",
+          "A_C_pdb7m60",
+          "pdb7nt5_61_67"
+        ],
+        "aa": [
+          4,
+          11,
+          8,
+          6,
+          12,
+          10,
+          8,
+          7
+        ],
+        "native": 17.86147117614746,
+        "cov": 14.911137580871582,
+        "micro": 8
+      },
+      {
+        "keys": [
+          "pdb2p0p_74_80",
+          "A_C_pdb1s8d",
+          "pdb7kcr_80_85",
+          "pdb1ow0_191_196",
+          "pdb5yio_74_81",
+          "pdb1wlm_29_39",
+          "pdb4bil_448_456",
+          "B_J_pdb5ksa"
+        ],
+        "aa": [
+          7,
+          9,
+          6,
+          6,
+          8,
+          11,
+          9,
+          11
+        ],
+        "native": 21.62047576904297,
+        "cov": 12.165419578552246,
+        "micro": 8
+      },
+      {
+        "keys": [
+          "pdb6q23_80_85",
+          "pdb6tz0_545_556",
+          "pdb7kux_0_9",
+          "pdb8f3e_173_180",
+          "pdb6e9y_153_164",
+          "pdb8asl_158_165",
+          "pdb8gs9_83_92",
+          "pdb8cjz_16_27"
+        ],
+        "aa": [
+          6,
+          12,
+          10,
+          8,
+          12,
+          8,
+          10,
+          12
+        ],
+        "native": 18.099016189575195,
+        "cov": 8.962974548339844,
+        "micro": 8
+      },
+      {
+        "keys": [
+          "pdb8huj_183_190",
+          "pdb7ysw_140_144",
+          "pdb3j1z_227_234",
+          "pdb7y1c_219_230",
+          "pdb7lxs_0_11",
+          "pdb2h6o_195_202",
+          "B_S_pdb1w9e",
+          "pdb7yim_506_517"
+        ],
+        "aa": [
+          8,
+          5,
+          8,
+          12,
+          12,
+          8,
+          5,
+          12
+        ],
+        "native": 25.257436752319336,
+        "cov": 9.524653434753418,
+        "micro": 8
+      },
+      {
+        "keys": [
+          "pdb2nbr_0_6",
+          "A_B_pdb7jn9",
+          "A_B_pdb3ru3",
+          "pdb2kd2_51_58",
+          "D_F_pdb5ymv",
+          "pdb8gsd_90_101",
+          "pdb7uz9_38_49",
+          "pdb6epe_613_624"
+        ],
+        "aa": [
+          7,
+          5,
+          6,
+          8,
+          9,
+          12,
+          12,
+          12
+        ],
+        "native": 23.91683578491211,
+        "cov": 12.036901473999023,
+        "micro": 8
+      }
+    ],
+    "alpha": 0.6399532378483869,
+    "raw_ratio": 0.39065354343785386,
+    "weighted_ratio": 0.25,
+    "seed": 732051,
+    "reference": "U1 native, pooled RMS of 8 gradients across the 948 backbone tensors",
+    "times": [
+      0.12,
+      0.2,
+      0.12,
+      0.2,
+      0.12,
+      0.2,
+      0.12,
+      0.2
+    ]
+  },
+  "validation": {
+    "steps": [
+      0,
+      2000,
+      4000,
+      6000,
+      8000,
+      10000,
+      12000,
+      14000,
+      16000
+    ],
+    "FP32": true,
+    "selection": "minimum of 8 trained EMA medians on the 24 P3 selectors; earlier step, then arm order"
+  },
+  "grid": {
+    "time": [
+      1.0,
+      0.8338629007339478,
+      0.6872278451919556,
+      0.5588772892951965,
+      0.4475938379764557,
+      0.3521597385406494,
+      0.2713574469089508,
+      0.20396937429904938,
+      0.14877785742282867,
+      0.10456542670726776,
+      0.07011441886425018,
+      0.044207245111465454,
+      0.025626329705119133,
+      0.013154088519513607,
+      0.00557292252779007,
+      0.001665246207267046,
+      0.00021346876746974885,
+      1.0000001937626735e-09
+    ],
+    "noise": [
+      0.10000000149011612,
+      0.08858131617307663,
+      0.07785466313362122,
+      0.06782006472349167,
+      0.058477506041526794,
+      0.04982699081301689,
+      0.04186851158738136,
+      0.03460207208991051,
+      0.02802767977118492,
+      0.022145329043269157,
+      0.016955019906163216,
+      0.012456747703254223,
+      0.008650518953800201,
+      0.005536332260817289,
+      0.0031141869258135557,
+      0.0013840830652043223,
+      0.0003460207663010806,
+      0.0
+    ]
+  },
+  "evaluation": {
+    "FP32": true,
+    "deterministic": true,
+    "A3": false,
+    "seed": [
+      642031,
+      742031,
+      842031
+    ],
+    "sensitivity": "32 cubic steps on LNR seed 642031 for validation winner only",
+    "bootstrap": [
+      2000,
+      642011
+    ],
+    "cases": [
+      "1elr",
+      "1ky6",
+      "1bjr"
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "arms": {
+    "A_PureNative": {
+      "start": 1797956224.534204,
+      "end": 1797976112.555855,
+      "validation_seconds": [
+        74.72313062101603,
+        73.8234795704484,
+        72.550338011235,
+        72.66465137153864,
+        72.93617793172598,
+        72.93264769390225,
+        72.98650507256389,
+        72.40145798400044,
+        72.76306425407529
+      ],
+      "peak_GiB": 43.92222261428833,
+      "update_seconds": 18870.749366577715,
+      "loader_wait_seconds": 2.1350496411323547,
+      "final_micro": 8,
+      "actual_micro": {
+        "8": 16000
+      },
+      "training_ms": 1179.4218354111072,
+      "load_ms": 0.13344060257077217,
+      "fitting_min": 331.4670275171598,
+      "replay_min": 24.25070296128591,
+      "counts": {
+        "fresh": 462,
+        "archive": 156,
+        "resumed": 0
+      },
+      "device": {
+        "gate": {
+          "physical": 5,
+          "uuid": "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 1719741,
+          "task": "p5_peptide_only_3gpu_showdown",
+          "arm": "A_PureNative",
+          "stage": "gate",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "e092afa9-a957-77a7-dd16-54c1a4718b36",
+          "selftest": true
+        },
+        "train": {
+          "physical": 5,
+          "uuid": "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 1727805,
+          "task": "p5_peptide_only_3gpu_showdown",
+          "arm": "A_PureNative",
+          "stage": "train",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "e092afa9-a957-77a7-dd16-54c1a4718b36",
+          "selftest": true
+        },
+        "replay": {
+          "physical": 5,
+          "uuid": "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 2288270,
+          "task": "p5_peptide_only_3gpu_showdown",
+          "arm": "A_PureNative",
+          "stage": "replay",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "e092afa9-a957-77a7-dd16-54c1a4718b36",
+          "selftest": true
+        }
+      }
+    },
+    "B_GlobalSeqAttn": {
+      "start": 1797956225.443289,
+      "end": 1797976236.7595768,
+      "validation_seconds": [
+        76.2452194839716,
+        74.62738624587655,
+        74.55771793425083,
+        73.89071883633733,
+        74.02186539024115,
+        74.02696269378066,
+        74.07629577070475,
+        73.60979850590229,
+        74.71748052537441
+      ],
+      "peak_GiB": 43.945072650909424,
+      "update_seconds": 18978.100416518748,
+      "loader_wait_seconds": 2.225469570606947,
+      "final_micro": 8,
+      "actual_micro": {
+        "8": 16000
+      },
+      "training_ms": 1186.1312760324217,
+      "load_ms": 0.13909184816293418,
+      "fitting_min": 333.5219381292661,
+      "replay_min": 20.134550193945568,
+      "counts": {
+        "fresh": 357,
+        "archive": 309,
+        "resumed": 0
+      },
+      "device": {
+        "gate": {
+          "physical": 6,
+          "uuid": "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 1719746,
+          "task": "p5_peptide_only_3gpu_showdown",
+          "arm": "B_GlobalSeqAttn",
+          "stage": "gate",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+          "selftest": true
+        },
+        "train": {
+          "physical": 6,
+          "uuid": "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 1727810,
+          "task": "p5_peptide_only_3gpu_showdown",
+          "arm": "B_GlobalSeqAttn",
+          "stage": "train",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+          "selftest": true
+        },
+        "replay": {
+          "physical": 6,
+          "uuid": "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 2288275,
+          "task": "p5_peptide_only_3gpu_showdown",
+          "arm": "B_GlobalSeqAttn",
+          "stage": "replay",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+          "selftest": true
+        }
+      }
+    },
+    "C_GlobalSeq_Pocket6A": {
+      "start": 1797956224.1944313,
+      "end": 1797982553.6005733,
+      "validation_seconds": [
+        89.64401415362954,
+        86.74015449732542,
+        88.04409788176417,
+        88.70881267637014,
+        86.53934030979872,
+        87.00861821696162,
+        86.38807029649615,
+        87.43215398862958,
+        86.98883759602904
+      ],
+      "peak_GiB": 56.293492794036865,
+      "update_seconds": 25193.42365469411,
+      "loader_wait_seconds": 1.9151462651789188,
+      "final_micro": 8,
+      "actual_micro": {
+        "8": 16000
+      },
+      "training_ms": 1574.5889784183819,
+      "load_ms": 0.11969664157368243,
+      "fitting_min": 438.82343569993975,
+      "replay_min": 18.490407578150432,
+      "counts": {
+        "fresh": 309,
+        "archive": 309,
+        "resumed": 0
+      },
+      "device": {
+        "gate": {
+          "physical": 7,
+          "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81127,
+          "pid": 1719753,
+          "task": "p5_peptide_only_3gpu_showdown",
+          "arm": "C_GlobalSeq_Pocket6A",
+          "stage": "gate",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "a791b56b-8def-77f2-626c-c2d790bcd96d",
+          "selftest": true
+        },
+        "train": {
+          "physical": 7,
+          "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81151,
+          "pid": 1727818,
+          "task": "p5_peptide_only_3gpu_showdown",
+          "arm": "C_GlobalSeq_Pocket6A",
+          "stage": "train",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "a791b56b-8def-77f2-626c-c2d790bcd96d",
+          "selftest": true
+        },
+        "replay": {
+          "physical": 7,
+          "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81151,
+          "pid": 2288282,
+          "task": "p5_peptide_only_3gpu_showdown",
+          "arm": "C_GlobalSeq_Pocket6A",
+          "stage": "replay",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "a791b56b-8def-77f2-626c-c2d790bcd96d",
+          "selftest": true
+        }
+      }
+    }
+  },
+  "cpu_s": 320.1490743160248,
+  "total_min": 471.0701325734456,
+  "training_wall_min": 438.82343569993975
+}
