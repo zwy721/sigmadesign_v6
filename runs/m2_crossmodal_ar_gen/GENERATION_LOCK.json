@@ -1,0 +1,14 @@
+{
+  "checkpoint": "3f266745bb2044b2f33617abe18ad3f041da0809978dcfd12676a4dc8e13bcb4",
+  "sha256": "7da0efb6c1747f378efdfb3295bbd5ad8cca0c6ab77449c87b559114660603a9",
+  "molecules": 372,
+  "small_slots": 300,
+  "criterion": "LNR geom-pocket passes, then prefer II, then A3Pep",
+  "winner": "II_NN",
+  "comparison": {
+    "I_NN": 42,
+    "I_A3Pep": 34,
+    "II_NN": 56,
+    "II_A3Pep": 48
+  }
+}

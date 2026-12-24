@@ -1,0 +1,22 @@
+[
+  {
+    "phase": "audit",
+    "reason": "CPU audit dict had integer length keys vs JSON string keys. Compared full canonical JSON; unchanged input digests. First tmux socket blocked in sandbox, moved to approved launcher."
+  },
+  {
+    "time": "2026-12-24T00:03:54.621796+08:00",
+    "reason": "Smoke stopped before DDP: renamed shadowed local bond endpoint variable b. All gates rerun, no training updates."
+  },
+  {
+    "time": "2026-12-24T00:06:08.577923+08:00",
+    "reason": "Meeko/Vina smoke passed 5/5, DDP preflight failed before optimizer due to zero-argument DDP dispatch. Pass the synchronized OOM status tensor to the final reduction. Rerun preflight."
+  },
+  {
+    "time": "2026-12-24T14:20:50.610778+08:00",
+    "reason": "U1 periodic evaluation callback expected its old exclusive DEVICE.json after 10 slots per shard. Bound local callback to per-shard physical UUID and shared headroom checks. 30 completed A slots retained."
+  },
+  {
+    "time": "2026-12-24T14:23:35.785741+08:00",
+    "reason": "U1 observe assumes >=1 ring token. For acyclic proposals call original placement with zero eligible sites and an empty prediction matrix. Keep final chemistry, clash, connectivity and strict gates intact. Resume cached main trajectories."
+  }
+]

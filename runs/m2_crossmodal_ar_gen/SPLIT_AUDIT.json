@@ -1,0 +1,155 @@
+{
+  "passed": true,
+  "official_access": false,
+  "sm": {
+    "kept": {
+      "test_dev": 30,
+      "val_select": 3821,
+      "train": 52925
+    },
+    "digests": {
+      "test_dev": "e6e19aadd6834a3593b40beb9d584d102bacc3eeb99c0236d281ee285b2628af",
+      "val_select": "a90d10da0f07210331e2fc11ba29cb5b15aaf8529900690cb6cce58b7673105a",
+      "train": "af949222990ed35a08a0b1ed13f7bdaa2d3ab9f7bb36f930487cbca6ac27756a"
+    },
+    "overlap": {
+      "train__val_select": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "train__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      },
+      "val_select__test_dev": {
+        "pocket": 0,
+        "parent": 0,
+        "identity": 0,
+        "inchi14": 0,
+        "scaffold": 0
+      }
+    },
+    "exclusion_digest": "c17f6a2f1d0695f166c7ca3efc0957c499d629584440dca022b67a2594b77411",
+    "geom_train": 137260,
+    "geom_digest": "5cd9f1ff4ee17e3ad467b0d6de9adfb9efc40c0aafae3a66c07945d44ebd7517",
+    "geom_excluded": 0,
+    "geom_source": "v6-2b train only, further filtered against val_select and test_dev scaffold + InChIKey14",
+    "official_access": false
+  },
+  "geom_digest": "5cd9f1ff4ee17e3ad467b0d6de9adfb9efc40c0aafae3a66c07945d44ebd7517",
+  "U1_SHA256": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "external_counts": {
+    "valid": 114,
+    "LNR_test": 93,
+    "LNR_NCAA": 3,
+    "CPSea": 100
+  },
+  "CPSea_id": "AF models have accessions, no four-character PDB IDs. Pocket and sequence checked for all 100.",
+  "before": {
+    "valid": {
+      "pdb": 0,
+      "sequence": 0,
+      "parent_sequence": 0,
+      "pocket": 0
+    },
+    "LNR_test": {
+      "pdb": 0,
+      "sequence": 0,
+      "parent_sequence": 0,
+      "pocket": 0
+    },
+    "LNR_NCAA": {
+      "pdb": 0,
+      "sequence": 0,
+      "parent_sequence": 0,
+      "pocket": 0
+    },
+    "CPSea": {
+      "pdb": 0,
+      "sequence": 0,
+      "parent_sequence": 0,
+      "pocket": 0
+    },
+    "P4_validation": {
+      "pdb": 30,
+      "sequence": 30,
+      "parent_sequence": 30,
+      "pocket": 30
+    }
+  },
+  "after": {
+    "valid": {
+      "pdb": 0,
+      "sequence": 0,
+      "parent_sequence": 0,
+      "pocket": 0
+    },
+    "LNR_test": {
+      "pdb": 0,
+      "sequence": 0,
+      "parent_sequence": 0,
+      "pocket": 0
+    },
+    "LNR_NCAA": {
+      "pdb": 0,
+      "sequence": 0,
+      "parent_sequence": 0,
+      "pocket": 0
+    },
+    "CPSea": {
+      "pdb": 0,
+      "sequence": 0,
+      "parent_sequence": 0,
+      "pocket": 0
+    },
+    "P4_validation": {
+      "pdb": 0,
+      "sequence": 0,
+      "parent_sequence": 0,
+      "pocket": 0
+    }
+  },
+  "nominal": 28211,
+  "val": 38,
+  "train": 27848,
+  "lengths": [
+    1176,
+    12332,
+    14340
+  ],
+  "novelty_bank": 28211,
+  "source": {
+    "pepbench": 2485,
+    "ProtFrag": 25363
+  },
+  "modified_parents": 0,
+  "rejected_by_length": {
+    "12": 100,
+    "10": 41,
+    "8": 125,
+    "9": 27,
+    "11": 27,
+    "5": 17,
+    "7": 13,
+    "6": 13
+  },
+  "rejected_sha": "508fe02f8693f1df2f8869517d750febeff62be338b7ab4479fbac78c90bcd23",
+  "smoke_sequences_excluded_from_LNR_test": [
+    "4fvd",
+    "4tjx",
+    "6a30",
+    "6cct",
+    "6hgt"
+  ],
+  "smoke_pockets": "P4 train only",
+  "registry": "283b9bb64e48c529ae1c62e744015a6f565c835b3d00282f8b8b75c0e876e914",
+  "graphs": "99009db55674077635cfcce824c5465adb05ed076ab9d6919ef2e4f92fb4319f",
+  "sets": "78f559cc58212f5ca3dc9ba8df6a97fe684e3b632842d0fa3583e6fc20479557",
+  "chains": "91c89aeb214bd45cbdb369c37d3b12a9ed6bca16a3b38cbfdaa94e2d7720623c"
+}

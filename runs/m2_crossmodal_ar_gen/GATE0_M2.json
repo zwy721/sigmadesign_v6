@@ -1,0 +1,802 @@
+{
+  "passed": true,
+  "split": "7fa88b4883d4fa73bad1f74f0ad1ad083276fe4a4c28092c91a9bea333422b47",
+  "init": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "tf32": false,
+  "AMP": false,
+  "full_mask": {
+    "cone_cross_AR_max": 0.0,
+    "residues": [
+      "Gly",
+      "Trp",
+      "Phe"
+    ],
+    "atoms": 608,
+    "equal": true,
+    "fields": [
+      "edge_attr",
+      "edge_entity",
+      "edge_index",
+      "frag_atom_idx",
+      "frag_counter",
+      "frag_idx_map",
+      "mask",
+      "node_entity",
+      "pocket_com",
+      "protein_embeddings",
+      "ref_pos",
+      "residue_types",
+      "x"
+    ]
+  },
+  "transforms": [
+    {
+      "id": "0",
+      "kind": "SM",
+      "step0": {
+        "forces": 0.0,
+        "scalars": 0.0,
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      },
+      "se3": [
+        {
+          "force": 8.940696716308594e-08,
+          "heads": {
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "force": 1.1920928955078125e-07,
+          "heads": {
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "force": 5.960464477539063e-08,
+          "heads": {
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "kind": "SM",
+      "step0": {
+        "forces": 0.0,
+        "scalars": 0.0,
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      },
+      "se3": [
+        {
+          "force": 1.7881393432617188e-07,
+          "heads": {
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "force": 2.384185791015625e-07,
+          "heads": {
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "force": 1.7881393432617188e-07,
+          "heads": {
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "kind": "SM",
+      "step0": {
+        "forces": 0.0,
+        "scalars": 0.0,
+        "link_edges": 0.0,
+        "link_ports": 0.0,
+        "ligand_only_edges": 0.0,
+        "ligand_only_ports": 0.0,
+        "critic": 0.0,
+        "editor": 0.0,
+        "editor_geometry": 0.0,
+        "deco_probes": 0.0,
+        "deco": 0.0,
+        "bag": 0.0
+      },
+      "se3": [
+        {
+          "force": 5.960464477539063e-08,
+          "heads": {
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "force": 5.960464477539063e-08,
+          "heads": {
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "force": 1.1920928955078125e-07,
+          "heads": {
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "A_B_pdb1j71",
+      "kind": "pep",
+      "se3": [
+        {
+          "force": 1.862645149230957e-09,
+          "heads": {
+            "critic": 0.0,
+            "aa_editor": 0.0,
+            "pep_bag": 0.0,
+            "contacts": 0.0,
+            "ar": 0.0
+          }
+        },
+        {
+          "force": 3.725290298461914e-09,
+          "heads": {
+            "critic": 0.0,
+            "aa_editor": 0.0,
+            "pep_bag": 0.0,
+            "contacts": 0.0,
+            "ar": 0.0
+          }
+        },
+        {
+          "force": 0.0,
+          "heads": {
+            "critic": 0.0,
+            "aa_editor": 0.0,
+            "pep_bag": 0.0,
+            "contacts": 0.0,
+            "ar": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "1_5_pdb1z7z",
+      "kind": "pep",
+      "se3": [
+        {
+          "force": 9.313225746154785e-10,
+          "heads": {
+            "critic": 0.0,
+            "aa_editor": 0.0,
+            "pep_bag": 0.0,
+            "contacts": 0.0,
+            "ar": 0.0
+          }
+        },
+        {
+          "force": 0.0,
+          "heads": {
+            "critic": 0.0,
+            "aa_editor": 0.0,
+            "pep_bag": 0.0,
+            "contacts": 0.0,
+            "ar": 0.0
+          }
+        },
+        {
+          "force": 1.4901161193847656e-08,
+          "heads": {
+            "critic": 0.0,
+            "aa_editor": 0.0,
+            "pep_bag": 0.0,
+            "contacts": 0.0,
+            "ar": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "A_B_pdb1abt",
+      "kind": "pep",
+      "se3": [
+        {
+          "force": 0.0,
+          "heads": {
+            "critic": 0.0,
+            "aa_editor": 0.0,
+            "pep_bag": 0.0,
+            "contacts": 0.0,
+            "ar": 0.0
+          }
+        },
+        {
+          "force": 0.0,
+          "heads": {
+            "critic": 0.0,
+            "aa_editor": 0.0,
+            "pep_bag": 0.0,
+            "contacts": 0.0,
+            "ar": 0.0
+          }
+        },
+        {
+          "force": 0.0,
+          "heads": {
+            "critic": 0.0,
+            "aa_editor": 0.0,
+            "pep_bag": 0.0,
+            "contacts": 0.0,
+            "ar": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "max_force": 2.384185791015625e-07,
+  "max_head": 0.0,
+  "devices": [
+    {
+      "physical": 5,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid": "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36",
+      "free_GiB": 78.838623046875,
+      "budget_GiB": 68.838623046875,
+      "reserve": 10,
+      "stress": {
+        "micro": 4,
+        "stage1": {
+          "pep_editor_head": {
+            "tensors": 77,
+            "nonzero": 77,
+            "norm": 38.05702590942383
+          },
+          "pep_bag_head": {
+            "tensors": 104,
+            "nonzero": 104,
+            "norm": 9.108772277832031
+          }
+        },
+        "stage2": {
+          "pep_editor_head": {
+            "tensors": 77,
+            "nonzero": 77,
+            "norm": 3.276461362838745
+          },
+          "pep_bag_head": {
+            "tensors": 104,
+            "nonzero": 104,
+            "norm": 0.5294407606124878
+          },
+          "backbone": {
+            "tensors": 948,
+            "nonzero": 876,
+            "norm": 20.876428604125977
+          },
+          "editor_head": {
+            "tensors": 34,
+            "nonzero": 34,
+            "norm": 1.1827600002288818
+          },
+          "linker_head": {
+            "tensors": 96,
+            "nonzero": 96,
+            "norm": 0.08908940106630325
+          },
+          "bag_head": {
+            "tensors": 103,
+            "nonzero": 103,
+            "norm": 0.3295125961303711
+          },
+          "deco_head": {
+            "tensors": 10,
+            "nonzero": 10,
+            "norm": 0.5986422300338745
+          }
+        },
+        "peak_GiB": 36.89505052566528,
+        "worst": [
+          "pdb7mzw_148_159",
+          "pdb2jqx_415_426",
+          "pdb7wjx_60_71",
+          "pdb7m7j_366_377"
+        ],
+        "SM_fragments": 10
+      },
+      "free_after_GiB": 77.733154296875
+    },
+    {
+      "physical": 6,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid": "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+      "free_GiB": 78.838623046875,
+      "budget_GiB": 68.838623046875,
+      "reserve": 10,
+      "stress": {
+        "micro": 4,
+        "stage1": {
+          "pep_editor_head": {
+            "tensors": 77,
+            "nonzero": 77,
+            "norm": 51.82609558105469
+          },
+          "pep_bag_head": {
+            "tensors": 104,
+            "nonzero": 104,
+            "norm": 8.773940086364746
+          }
+        },
+        "stage2": {
+          "pep_editor_head": {
+            "tensors": 77,
+            "nonzero": 77,
+            "norm": 3.276461362838745
+          },
+          "pep_bag_head": {
+            "tensors": 104,
+            "nonzero": 104,
+            "norm": 0.5294407606124878
+          },
+          "backbone": {
+            "tensors": 948,
+            "nonzero": 876,
+            "norm": 20.876428604125977
+          },
+          "editor_head": {
+            "tensors": 34,
+            "nonzero": 34,
+            "norm": 1.1827600002288818
+          },
+          "linker_head": {
+            "tensors": 96,
+            "nonzero": 96,
+            "norm": 0.08908940106630325
+          },
+          "bag_head": {
+            "tensors": 103,
+            "nonzero": 103,
+            "norm": 0.3295125961303711
+          },
+          "deco_head": {
+            "tensors": 10,
+            "nonzero": 10,
+            "norm": 0.5986422300338745
+          }
+        },
+        "peak_GiB": 36.903528690338135,
+        "worst": [
+          "pdb7mzw_148_159",
+          "pdb2jqx_415_426",
+          "pdb7wjx_60_71",
+          "pdb7m7j_366_377"
+        ],
+        "SM_fragments": 10
+      },
+      "free_after_GiB": 77.744873046875
+    },
+    {
+      "physical": 7,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+      "free_GiB": 78.838623046875,
+      "budget_GiB": 68.838623046875,
+      "reserve": 10,
+      "stress": {
+        "micro": 4,
+        "stage1": {
+          "pep_editor_head": {
+            "tensors": 77,
+            "nonzero": 77,
+            "norm": 39.52940368652344
+          },
+          "pep_bag_head": {
+            "tensors": 104,
+            "nonzero": 104,
+            "norm": 9.830235481262207
+          }
+        },
+        "stage2": {
+          "pep_editor_head": {
+            "tensors": 77,
+            "nonzero": 77,
+            "norm": 3.276461362838745
+          },
+          "pep_bag_head": {
+            "tensors": 104,
+            "nonzero": 104,
+            "norm": 0.5294407606124878
+          },
+          "backbone": {
+            "tensors": 948,
+            "nonzero": 876,
+            "norm": 20.876428604125977
+          },
+          "editor_head": {
+            "tensors": 34,
+            "nonzero": 34,
+            "norm": 1.1827600002288818
+          },
+          "linker_head": {
+            "tensors": 96,
+            "nonzero": 96,
+            "norm": 0.08908940106630325
+          },
+          "bag_head": {
+            "tensors": 103,
+            "nonzero": 103,
+            "norm": 0.3295125961303711
+          },
+          "deco_head": {
+            "tensors": 10,
+            "nonzero": 10,
+            "norm": 0.5986422300338745
+          }
+        },
+        "peak_GiB": 36.90495824813843,
+        "worst": [
+          "pdb7mzw_148_159",
+          "pdb2jqx_415_426",
+          "pdb7wjx_60_71",
+          "pdb7m7j_366_377"
+        ],
+        "SM_fragments": 10
+      },
+      "free_after_GiB": 77.746826171875
+    }
+  ],
+  "calibration": {
+    "alpha": 0.5225447565397695,
+    "ratio": 0.25,
+    "raw": 0.47842791812795304,
+    "rows": [
+      {
+        "keys": [
+          "pdb6trm_30_35",
+          "B_D_pdb7pc8",
+          "pdb1nz8_2_5",
+          "pdb6zck_105_109"
+        ],
+        "native": 32.482139587402344,
+        "cov": 14.860321044921875,
+        "t": [
+          0.12,
+          0.2,
+          0.12,
+          0.2
+        ]
+      },
+      {
+        "keys": [
+          "pdb1i1c_136_141",
+          "D_H_pdb5eyz",
+          "pdb7vsw_80_85",
+          "B_C_pdb6cdm"
+        ],
+        "native": 26.381202697753906,
+        "cov": 20.823223114013672,
+        "t": [
+          0.2,
+          0.12,
+          0.2,
+          0.12
+        ]
+      },
+      {
+        "keys": [
+          "C_G_pdb5e6o",
+          "pdb8tp7_97_101",
+          "B_D_pdb1tw6",
+          "pdb5xjo_435_440"
+        ],
+        "native": 41.646278381347656,
+        "cov": 15.539210319519043,
+        "t": [
+          0.12,
+          0.2,
+          0.12,
+          0.2
+        ]
+      },
+      {
+        "keys": [
+          "B_A_pdb8fuc",
+          "D_H_pdb1r9n",
+          "B_C_pdb1ihj",
+          "pdb7dcr_304_309"
+        ],
+        "native": 42.63821029663086,
+        "cov": 12.728682518005371,
+        "t": [
+          0.2,
+          0.12,
+          0.2,
+          0.12
+        ]
+      },
+      {
+        "keys": [
+          "A_D_pdb1qsc",
+          "pdb5cd3_34_39",
+          "pdb7nyu_346_351",
+          "A_C_pdb6zmp"
+        ],
+        "native": 23.07685089111328,
+        "cov": 11.220250129699707,
+        "t": [
+          0.12,
+          0.2,
+          0.12,
+          0.2
+        ]
+      },
+      {
+        "keys": [
+          "pdb7pi2_77_82",
+          "pdb8fv1_112_116",
+          "pdb7qve_39_43",
+          "pdb2llf_0_4"
+        ],
+        "native": 30.399192810058594,
+        "cov": 20.125110626220703,
+        "t": [
+          0.2,
+          0.12,
+          0.2,
+          0.12
+        ]
+      },
+      {
+        "keys": [
+          "pdb7wdk_211_215",
+          "pdb7lab_78_83",
+          "pdb7r4r_32_36",
+          "A_B_pdb3qw6"
+        ],
+        "native": 28.289047241210938,
+        "cov": 13.550475120544434,
+        "t": [
+          0.12,
+          0.2,
+          0.12,
+          0.2
+        ]
+      },
+      {
+        "keys": [
+          "pdb2khn_80_85",
+          "pdb7nyu_346_351",
+          "pdb5jzh_164_169",
+          "S_B_pdb6uai"
+        ],
+        "native": 31.606718063354492,
+        "cov": 13.665136337280273,
+        "t": [
+          0.2,
+          0.12,
+          0.2,
+          0.12
+        ]
+      }
+    ]
+  },
+  "stress": {
+    "micro": 4,
+    "stage1": {
+      "pep_editor_head": {
+        "tensors": 77,
+        "nonzero": 77,
+        "norm": 38.05702590942383
+      },
+      "pep_bag_head": {
+        "tensors": 104,
+        "nonzero": 104,
+        "norm": 9.108772277832031
+      }
+    },
+    "stage2": {
+      "pep_editor_head": {
+        "tensors": 77,
+        "nonzero": 77,
+        "norm": 3.276461362838745
+      },
+      "pep_bag_head": {
+        "tensors": 104,
+        "nonzero": 104,
+        "norm": 0.5294407606124878
+      },
+      "backbone": {
+        "tensors": 948,
+        "nonzero": 876,
+        "norm": 20.876428604125977
+      },
+      "editor_head": {
+        "tensors": 34,
+        "nonzero": 34,
+        "norm": 1.1827600002288818
+      },
+      "linker_head": {
+        "tensors": 96,
+        "nonzero": 96,
+        "norm": 0.08908940106630325
+      },
+      "bag_head": {
+        "tensors": 103,
+        "nonzero": 103,
+        "norm": 0.3295125961303711
+      },
+      "deco_head": {
+        "tensors": 10,
+        "nonzero": 10,
+        "norm": 0.5986422300338745
+      }
+    },
+    "peak_GiB": 36.89505052566528,
+    "worst": [
+      "pdb7mzw_148_159",
+      "pdb2jqx_415_426",
+      "pdb7wjx_60_71",
+      "pdb7m7j_366_377"
+    ],
+    "SM_fragments": 10
+  },
+  "smoke": [
+    {
+      "LNR_nonpanel": "4fvd",
+      "train_pocket": "pdb1x3d_86_90",
+      "length": 4,
+      "Score": -6.65,
+      "Min": -7.532,
+      "meeko": "0.7.1",
+      "vina": "1.2.5"
+    },
+    {
+      "LNR_nonpanel": "4tjx",
+      "train_pocket": "pdb2wzr_88_93",
+      "length": 4,
+      "Score": -6.338,
+      "Min": -6.687,
+      "meeko": "0.7.1",
+      "vina": "1.2.5"
+    },
+    {
+      "LNR_nonpanel": "6a30",
+      "train_pocket": "pdb7rwz_212_217",
+      "length": 6,
+      "Score": -6.435,
+      "Min": -7.79,
+      "meeko": "0.7.1",
+      "vina": "1.2.5"
+    },
+    {
+      "LNR_nonpanel": "6cct",
+      "train_pocket": "pdb7rwz_259_263",
+      "length": 4,
+      "Score": -5.183,
+      "Min": -5.717,
+      "meeko": "0.7.1",
+      "vina": "1.2.5"
+    },
+    {
+      "LNR_nonpanel": "6hgt",
+      "train_pocket": "pdb8e8y_248_253",
+      "length": 6,
+      "Score": -4.28,
+      "Min": -5.392,
+      "meeko": "0.7.1",
+      "vina": "1.2.5"
+    }
+  ],
+  "ddp": [
+    {
+      "step": 1,
+      "max_diff": 0.0,
+      "grad": 9.794611930847168
+    },
+    {
+      "step": 2,
+      "max_diff": 0.0,
+      "grad": 8.228409767150879
+    }
+  ]
+}
