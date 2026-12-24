@@ -1,0 +1,106 @@
+{
+  "base": "2ae62455bd88135a410740d7b9fad99d2866b943b54e5d5c7c31d49bd2a2e24b",
+  "before": {
+    "backbone": {
+      "tensors": 948,
+      "buffers_included": 2996,
+      "sha256": "ad7379af15597f33f60fb3a5227b90950cb15e89133092518a0fbf362923e19a"
+    },
+    "linker_head": {
+      "tensors": 96,
+      "buffers_included": 98,
+      "sha256": "90d641c5392e873a4b608f6a352d8ce8d04d9d329f83927a9355ad243efefb60"
+    },
+    "editor_head": {
+      "tensors": 34,
+      "buffers_included": 36,
+      "sha256": "4f6a1817f8a456ed68009821bded8919cbfc6df02775a811923dfb6d8690b27e"
+    },
+    "deco_head": {
+      "tensors": 10,
+      "buffers_included": 11,
+      "sha256": "5e3b4db9b0071c5239099a529df0841fb5e11b633eeccd3d6c24973bd17a3135"
+    },
+    "pep_bag_head": {
+      "tensors": 104,
+      "buffers_included": 104,
+      "sha256": "19de06008bacb2d536355edf0ac89025a21ab3805f0e3c2d0582c8b72319eb1e"
+    }
+  },
+  "after": {
+    "backbone": {
+      "tensors": 948,
+      "buffers_included": 2996,
+      "sha256": "ad7379af15597f33f60fb3a5227b90950cb15e89133092518a0fbf362923e19a"
+    },
+    "linker_head": {
+      "tensors": 96,
+      "buffers_included": 98,
+      "sha256": "90d641c5392e873a4b608f6a352d8ce8d04d9d329f83927a9355ad243efefb60"
+    },
+    "editor_head": {
+      "tensors": 34,
+      "buffers_included": 36,
+      "sha256": "4f6a1817f8a456ed68009821bded8919cbfc6df02775a811923dfb6d8690b27e"
+    },
+    "deco_head": {
+      "tensors": 10,
+      "buffers_included": 11,
+      "sha256": "5e3b4db9b0071c5239099a529df0841fb5e11b633eeccd3d6c24973bd17a3135"
+    },
+    "pep_bag_head": {
+      "tensors": 104,
+      "buffers_included": 104,
+      "sha256": "19de06008bacb2d536355edf0ac89025a21ab3805f0e3c2d0582c8b72319eb1e"
+    }
+  },
+  "device": {
+    "physical": 5,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "uuid": "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36",
+    "free_GiB": 53.98358154296875,
+    "budget_GiB": 43.98358154296875,
+    "reserve": 10
+  },
+  "steps": 2000,
+  "micro": 8,
+  "peak_GiB": 2.6142420768737793,
+  "native": {
+    "tag": "B_native",
+    "nll": 3.2557401778176427,
+    "target": 26.7421875,
+    "first": 24.5390625,
+    "first_ok": 0.9375,
+    "feasible": 1.0,
+    "generated": 24.484375,
+    "count": 128,
+    "abs_delta": 2.2578125,
+    "hash": "aa6e366740620da88845979b34585c80c6770aed1b21f26a87f3c58271c28a99"
+  },
+  "recal": {
+    "tag": "B_recal",
+    "nll": 3.2464640410616994,
+    "target": 26.7421875,
+    "first": 23.71875,
+    "first_ok": 0.9453125,
+    "feasible": 1.0,
+    "generated": 23.7421875,
+    "count": 128,
+    "abs_delta": 3.0,
+    "hash": "8fe6d2924fdba9fbc5c62c16745a7a9b5ade2cac3228c5050def0be840e7d20b"
+  },
+  "chosen": {
+    "tag": "B_native",
+    "nll": 3.2557401778176427,
+    "target": 26.7421875,
+    "first": 24.5390625,
+    "first_ok": 0.9375,
+    "feasible": 1.0,
+    "generated": 24.484375,
+    "count": 128,
+    "abs_delta": 2.2578125,
+    "hash": "aa6e366740620da88845979b34585c80c6770aed1b21f26a87f3c58271c28a99"
+  },
+  "condition": "first attempt feasibility >= 0.90 and NLL within 0.03, min |meanHeavy-target| then min NLL",
+  "recal_sha": "a1a19ea70d3698d437d266a0f84578d90300cb8475da5266bcebbc4b383f7421"
+}

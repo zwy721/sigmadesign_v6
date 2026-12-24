@@ -1,0 +1,154 @@
+{
+  "sha256": "d0d4b74c18d4e72a443ed847b9a1d2f4555c6ba5633a8f8c26b1f1aa64f01d03",
+  "init": "2ae62455bd88135a410740d7b9fad99d2866b943b54e5d5c7c31d49bd2a2e24b",
+  "config": "0609c8213e3d1498ca377500ef11418d1fbb8dc40e87c6bc674b511db840fa9a",
+  "curves": "c6d54f183b1348504a95eec159ce0b19c755ab185ae4cd3c733c43d91f226ac5",
+  "gate": "e7ab813878647537eaa7288c288e327bcefabf81c73e95ee366a4a9389a3ad1d",
+  "bag_file": "46e1ae91b100b59e50d06227a02c1a16ac247039ae770b849943e62718d34fb6",
+  "frozen_unchanged": true,
+  "winner": {
+    "sm": {
+      "threshold": 0.79,
+      "bag": "B_native"
+    },
+    "pep": {
+      "pepbench": {
+        "cases": 8,
+        "residues": 40,
+        "nll": 2.6658030271530153,
+        "greedy": 0.175,
+        "sampled": 0.1,
+        "auroc": 0.9014285714285715,
+        "f1": 0.6666666666666666
+      },
+      "ProtFrag": {
+        "cases": 30,
+        "residues": 163,
+        "nll": 2.312429591921941,
+        "greedy": 0.31901840490797545,
+        "sampled": 0.2147239263803681,
+        "auroc": 0.9504646282973622,
+        "f1": 0.8048780487804879
+      },
+      "order": "confidence",
+      "T": 1.1733647518913548,
+      "threshold": 0.66,
+      "all38": {
+        "cases": 38,
+        "residues": 203,
+        "nll": 2.3820598254650096,
+        "greedy": 0.29064039408866993,
+        "sampled": 0.1921182266009852,
+        "auroc": 0.9434700753071741,
+        "f1": 0.7835051546391752
+      },
+      "balanced": 2.4891163095374784
+    }
+  },
+  "step": 4500,
+  "options": [
+    {
+      "pepbench": {
+        "cases": 8,
+        "residues": 40,
+        "nll": 2.7417025327682496,
+        "greedy": 0.125,
+        "sampled": 0.025,
+        "auroc": 0.9014285714285715,
+        "f1": 0.6666666666666666
+      },
+      "ProtFrag": {
+        "cases": 30,
+        "residues": 163,
+        "nll": 2.3284029638840376,
+        "greedy": 0.27607361963190186,
+        "sampled": 0.24539877300613497,
+        "auroc": 0.9504646282973622,
+        "f1": 0.8048780487804879
+      },
+      "order": "NC",
+      "T": 1.1733647518913548,
+      "threshold": 0.66,
+      "all38": {
+        "cases": 38,
+        "residues": 203,
+        "nll": 2.409841302580434,
+        "greedy": 0.24630541871921183,
+        "sampled": 0.2019704433497537,
+        "auroc": 0.9434700753071741,
+        "f1": 0.7835051546391752
+      },
+      "balanced": 2.5350527483261436
+    },
+    {
+      "pepbench": {
+        "cases": 8,
+        "residues": 40,
+        "nll": 2.6658030271530153,
+        "greedy": 0.175,
+        "sampled": 0.1,
+        "auroc": 0.9014285714285715,
+        "f1": 0.6666666666666666
+      },
+      "ProtFrag": {
+        "cases": 30,
+        "residues": 163,
+        "nll": 2.312429591921941,
+        "greedy": 0.31901840490797545,
+        "sampled": 0.2147239263803681,
+        "auroc": 0.9504646282973622,
+        "f1": 0.8048780487804879
+      },
+      "order": "confidence",
+      "T": 1.1733647518913548,
+      "threshold": 0.66,
+      "all38": {
+        "cases": 38,
+        "residues": 203,
+        "nll": 2.3820598254650096,
+        "greedy": 0.29064039408866993,
+        "sampled": 0.1921182266009852,
+        "auroc": 0.9434700753071741,
+        "f1": 0.7835051546391752
+      },
+      "balanced": 2.4891163095374784
+    }
+  ],
+  "before_calibration": {
+    "pepbench": {
+      "cases": 8,
+      "residues": 40,
+      "nll": 2.767016077041626,
+      "greedy": 0.125,
+      "sampled": 0.125,
+      "auroc": 0.9014285714285715,
+      "f1": 0.6666666666666666
+    },
+    "ProtFrag": {
+      "cases": 30,
+      "residues": 163,
+      "nll": 2.3241221071020957,
+      "greedy": 0.27607361963190186,
+      "sampled": 0.2392638036809816,
+      "auroc": 0.9504646282973622,
+      "f1": 0.8048780487804879
+    },
+    "order": "NC",
+    "T": 1.0,
+    "threshold": 0.66,
+    "all38": {
+      "cases": 38,
+      "residues": 203,
+      "nll": 2.4113918548734317,
+      "greedy": 0.24630541871921183,
+      "sampled": 0.21674876847290642,
+      "auroc": 0.9434700753071741,
+      "f1": 0.7835051546391752
+    },
+    "balanced": 2.5455690920718608,
+    "temperature_fit": 1.1733647518913548
+  },
+  "editor_sha": "e9552eef4893e3abd026d23cc487d8f2444a7ffc030efd0be703fb97d518da3c",
+  "cross": "II_NN",
+  "Best3": "independent for II_NN and II_A3Pep. Blind geometry, risk, E85, cut, seed"
+}

@@ -1,0 +1,14 @@
+{
+  "checkpoint": "d0d4b74c18d4e72a443ed847b9a1d2f4555c6ba5633a8f8c26b1f1aa64f01d03",
+  "sha256": "b00e5b09ec4ffc4ac7ef428646b76411091e5722f66cc81bea683db324e5f1f7",
+  "molecules": 372,
+  "small_slots": 300,
+  "criterion": "fixed II_NN before blind",
+  "winner": "II_NN",
+  "comparison": {
+    "I_NN": 46,
+    "I_A3Pep": 31,
+    "II_NN": 53,
+    "II_A3Pep": 41
+  }
+}
