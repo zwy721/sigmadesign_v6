@@ -1,0 +1,2 @@
+# Preserve RDKit SDWriter bytes, including the space following each property header.
+cases/*.sdf -text whitespace=-blank-at-eol
