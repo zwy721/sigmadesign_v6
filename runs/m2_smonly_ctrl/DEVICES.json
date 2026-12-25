@@ -1,0 +1,24 @@
+{
+  "cards": [
+    {
+      "index": 5,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid": "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36",
+      "free_MiB": 81154
+    },
+    {
+      "index": 6,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid": "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+      "free_MiB": 81154
+    },
+    {
+      "index": 7,
+      "name": "NVIDIA A100-SXM4-80GB",
+      "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+      "free_MiB": 81151
+    }
+  ],
+  "train": "5,6,7",
+  "reserve_GiB": 11
+}

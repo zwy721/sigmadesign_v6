@@ -1,0 +1,37 @@
+{
+  "M25": {
+    "sources": {
+      "runs/m25_surgical_polish/.work/sm_A.json": "7ddef517e1b86e6eec71c5c63ed44d6bebce39ad01b8dc340b70a8a03c3b5d5f",
+      "runs/m25_surgical_polish/.work/sm_C.json": "9a3f4f558f70a4e1dc1a0e2265aafed48b3f8873085a139b7e69768f31fca9d5"
+    },
+    "A": {
+      "n": 90,
+      "max_abs": 0.0
+    },
+    "C": {
+      "n": 180,
+      "matched_world": 152,
+      "status_mismatches": 0
+    }
+  },
+  "U1": {
+    "sources": {
+      "runs/u1_unified_smallmol/DOCKING_ROWS.jsonl": "797b318a44975e239e097548c258433a72fdff3c52343ccd3ee6c8719d3577d5",
+      "runs/u1_unified_smallmol/TASKS.jsonl": "23a2404de5772c86ab18012d35cde061a4db3762ebf85e55f1bf7af7b73eeb36"
+    },
+    "A": {
+      "n": 90,
+      "max_abs": 0.0
+    },
+    "B": {
+      "n": 180,
+      "matched_world": 152,
+      "status_mismatches": 0
+    },
+    "C": {
+      "n": 180,
+      "matched_world": 146,
+      "status_mismatches": 0
+    }
+  }
+}

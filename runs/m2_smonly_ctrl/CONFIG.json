@@ -1,0 +1,65 @@
+{
+  "start": "runs/u1_unified_smallmol/best_unified.pt",
+  "sha256": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "stage1_sm_only_byte_match": 3244,
+  "storage_digest": "e67ffa3a80ff439e600aee366efcfadfa3ac7a9908291890886603e386ebf114",
+  "reference_config": "f9b91cefd93ad4c3ca049af35b40a23cc3ce9fc258f6ae9130833da07de9c208",
+  "seed": 642061,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "ema": 0.998,
+  "bb": 3.5e-05,
+  "heads": 0.00016,
+  "anchor": 5e-05,
+  "floor_fraction": 0.1,
+  "warmup": 500,
+  "steps": 14000,
+  "sm_pose": 6,
+  "sm_auxiliary": 8,
+  "rotate": [
+    "linker",
+    "editor",
+    "deco",
+    "bag"
+  ],
+  "sm_weight": 1.0,
+  "reference_sm_weight": 0.52,
+  "aux": {
+    "linker": 0.6,
+    "editor": 0.5,
+    "deco": 0.4,
+    "bag": 0.3
+  },
+  "detach": [
+    "bag"
+  ],
+  "bondi": 0.98636325,
+  "TF32": "training only",
+  "workers": 4,
+  "prefetch": 4,
+  "pinned": true,
+  "AMP": false,
+  "split": "d27c88d139b42a5c7d193b71b915fe7cb4a2aaece216a85e6a1d803568cce37f",
+  "selection": {
+    "max_ratio": 1.05,
+    "max_lost_hits": 1,
+    "score": "mean(pose_ratio,trajectory_ratio)",
+    "ties": [
+      "-hits",
+      "heads_ratio",
+      "-step"
+    ],
+    "fallback": "min excess first",
+    "rollback": [
+      1.15,
+      2,
+      2
+    ]
+  },
+  "dev14k_if_different": true,
+  "threshold": 0.81,
+  "locked_step": 10000,
+  "world": 3,
+  "micro": 8
+}

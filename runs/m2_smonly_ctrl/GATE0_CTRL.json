@@ -1,0 +1,17 @@
+{
+  "mode": "DDP",
+  "step": 2,
+  "task": "pose+editor",
+  "pose": 6,
+  "aux": 8,
+  "fp32": true,
+  "start": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "backbone_tensors": 948,
+  "loss": 1.6991984844207764,
+  "norm": 28.82697868347168,
+  "reference": "One GPU, global denominators, replay identical 2+2+2 and 3+3+2 random graph kernels to eliminate stochastic frame differences",
+  "single": 1.6991984844207764,
+  "grad_max_abs": 5.0067901611328125e-06,
+  "loss_abs": 0.0,
+  "passed": true
+}

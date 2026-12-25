@@ -1,0 +1,36 @@
+[
+  {
+    "log": "train_1798164176124285268.log",
+    "ids": "5,6,7",
+    "micro": 8,
+    "action": "SO3 boundaries on CPU. Applied the M2 set_device call per local rank, rerun gate"
+  },
+  {
+    "log": "train_1798164257185155097.log",
+    "ids": "5,6,7",
+    "micro": 8,
+    "action": "Exclude cross_entropy ignore_index -100 before indexing weights in deco global denominator. Replay from Step 0"
+  },
+  {
+    "kind": "dev_worker",
+    "codes": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "attempt": 0,
+    "action": "U1 per-call device check expected exclusive DEVICE.json. Recheck shared worker UUID against DEVICES.json and resume committed output files, 12 workers."
+  }
+]
