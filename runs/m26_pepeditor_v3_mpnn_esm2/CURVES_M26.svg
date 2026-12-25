@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img">
+<title>M2.6 · 38 例验证集 · 结构和受体表示消融</title>
+<rect width="1120" height="680" fill="#f6f8fb"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-size="13" fill="#20344c">
+<text x="35" y="43" font-size="22" font-weight="700">M2.6   /   短肽验证集   ·   500 步间隔，EMA 0.995</text>
+<text x="650" y="42" fill="#156aaf" font-size="15" font-weight="bold">V3a  结构  ·  3500</text>
+<text x="855" y="42" fill="#b4440b" font-size="15" font-weight="bold">V3b  结构 + ESM-2  ·  2000</text>
+<rect x="30" y="75" width="520" height="265" rx="14" fill="white" stroke="#d9e2ef"/>
+<text x="51" y="104" font-size="16" font-weight="600">两来源等权 NLL   ↓</text>
+<path d="M95.0,294.0h425" stroke="#e0e6ea"/>
+<text x="84" y="298.0" text-anchor="end">2.41</text>
+<path d="M95.0,254.25000000000006h425" stroke="#e0e6ea"/>
+<text x="84" y="258.25000000000006" text-anchor="end">2.51</text>
+<path d="M95.0,214.50000000000009h425" stroke="#e0e6ea"/>
+<text x="84" y="218.50000000000009" text-anchor="end">2.61</text>
+<path d="M95.0,174.74999999999994h425" stroke="#e0e6ea"/>
+<text x="84" y="178.74999999999994" text-anchor="end">2.71</text>
+<path d="M95.0,135.0h425" stroke="#e0e6ea"/>
+<text x="84" y="139.0" text-anchor="end">2.81</text>
+<text x="95.0" y="319" text-anchor="middle">500</text>
+<text x="180.0" y="319" text-anchor="middle">2000</text>
+<text x="293.33333333333337" y="319" text-anchor="middle">4000</text>
+<text x="406.6666666666667" y="319" text-anchor="middle">6000</text>
+<text x="520.0" y="319" text-anchor="middle">8000</text>
+<polyline points="95.00,189.13 123.33,225.80 151.67,243.66 180.00,267.91 208.33,259.32 236.67,260.93 265.00,280.75 293.33,267.41 321.67,256.03 350.00,258.12 378.33,259.44 406.67,262.45 435.00,245.64 463.33,244.91 491.67,240.45 520.00,246.29" stroke="#156aaf" fill="none" stroke-width="2.5"/>
+<circle cx="265.0" cy="280.75" r="5" fill="#156aaf" stroke="white" stroke-width="1.5"/>
+<polyline points="95.00,197.67 123.33,240.64 151.67,254.77 180.00,272.52 208.33,251.15 236.67,253.81 265.00,250.72 293.33,251.98 321.67,217.62 350.00,224.33 378.33,220.64 406.67,195.09 435.00,167.07 463.33,164.78 491.67,159.85 520.00,148.25" stroke="#b4440b" fill="none" stroke-width="2.5"/>
+<circle cx="180.0" cy="272.5185535574572" r="5" fill="#b4440b" stroke="white" stroke-width="1.5"/>
+<rect x="565" y="75" width="520" height="265" rx="14" fill="white" stroke="#d9e2ef"/>
+<text x="586" y="104" font-size="16" font-weight="600">贪心 AAR  (%)   ↑</text>
+<path d="M630.0,294.0h425" stroke="#e0e6ea"/>
+<text x="619" y="298.0" text-anchor="end">16.4</text>
+<path d="M630.0,254.25h425" stroke="#e0e6ea"/>
+<text x="619" y="258.25" text-anchor="end">20.4</text>
+<path d="M630.0,214.5h425" stroke="#e0e6ea"/>
+<text x="619" y="218.5" text-anchor="end">24.4</text>
+<path d="M630.0,174.75h425" stroke="#e0e6ea"/>
+<text x="619" y="178.75" text-anchor="end">28.4</text>
+<path d="M630.0,135.0h425" stroke="#e0e6ea"/>
+<text x="619" y="139.0" text-anchor="end">32.4</text>
+<text x="630.0" y="319" text-anchor="middle">500</text>
+<text x="715.0" y="319" text-anchor="middle">2000</text>
+<text x="828.3333333333334" y="319" text-anchor="middle">4000</text>
+<text x="941.6666666666667" y="319" text-anchor="middle">6000</text>
+<text x="1055.0" y="319" text-anchor="middle">8000</text>
+<polyline points="630.00,280.75 658.33,226.77 686.67,197.32 715.00,162.97 743.33,167.88 771.67,182.60 800.00,197.32 828.33,172.79 856.67,187.51 885.00,148.25 913.33,158.06 941.67,153.16 970.00,192.42 998.33,187.51 1026.67,202.23 1055.00,182.60" stroke="#156aaf" fill="none" stroke-width="2.5"/>
+<circle cx="800.0" cy="197.32407407407408" r="5" fill="#156aaf" stroke="white" stroke-width="1.5"/>
+<polyline points="630.00,270.94 658.33,202.23 686.67,197.32 715.00,197.32 743.33,177.69 771.67,167.88 800.00,197.32 828.33,197.32 856.67,216.95 885.00,231.68 913.33,231.68 941.67,226.77 970.00,251.31 998.33,241.49 1026.67,256.21 1055.00,251.31" stroke="#b4440b" fill="none" stroke-width="2.5"/>
+<circle cx="715.0" cy="197.32407407407408" r="5" fill="#b4440b" stroke="white" stroke-width="1.5"/>
+<rect x="30" y="360" width="520" height="265" rx="14" fill="white" stroke="#d9e2ef"/>
+<text x="51" y="389" font-size="16" font-weight="600">PepBench 8  /  NLL   ↓</text>
+<path d="M95.0,579.0h425" stroke="#e0e6ea"/>
+<text x="84" y="583.0" text-anchor="end">2.66</text>
+<path d="M95.0,539.25h425" stroke="#e0e6ea"/>
+<text x="84" y="543.25" text-anchor="end">2.77</text>
+<path d="M95.0,499.49999999999994h425" stroke="#e0e6ea"/>
+<text x="84" y="503.49999999999994" text-anchor="end">2.89</text>
+<path d="M95.0,459.75000000000006h425" stroke="#e0e6ea"/>
+<text x="84" y="463.75000000000006" text-anchor="end">3.00</text>
+<path d="M95.0,420.0h425" stroke="#e0e6ea"/>
+<text x="84" y="424.0" text-anchor="end">3.12</text>
+<text x="95.0" y="604" text-anchor="middle">500</text>
+<text x="180.0" y="604" text-anchor="middle">2000</text>
+<text x="293.33333333333337" y="604" text-anchor="middle">4000</text>
+<text x="406.6666666666667" y="604" text-anchor="middle">6000</text>
+<text x="520.0" y="604" text-anchor="middle">8000</text>
+<polyline points="95.00,509.60 123.33,537.39 151.67,538.63 180.00,559.67 208.33,540.98 236.67,534.30 265.00,562.66 293.33,544.43 321.67,528.71 350.00,528.45 378.33,533.57 406.67,541.63 435.00,528.69 463.33,530.89 491.67,523.69 520.00,536.37" stroke="#156aaf" fill="none" stroke-width="2.5"/>
+<circle cx="265.0" cy="562.6559389803348" r="5" fill="#156aaf" stroke="white" stroke-width="1.5"/>
+<polyline points="95.00,517.19 123.33,555.30 151.67,554.79 180.00,565.75 208.33,530.36 236.67,521.80 265.00,524.98 293.33,532.51 321.67,488.11 350.00,499.24 378.33,493.37 406.67,453.12 435.00,439.31 463.33,440.88 491.67,437.10 520.00,433.25" stroke="#b4440b" fill="none" stroke-width="2.5"/>
+<circle cx="180.0" cy="565.75" r="5" fill="#b4440b" stroke="white" stroke-width="1.5"/>
+<rect x="565" y="360" width="520" height="265" rx="14" fill="white" stroke="#d9e2ef"/>
+<text x="586" y="389" font-size="16" font-weight="600">ProtFrag 30  /  NLL   ↓</text>
+<path d="M630.0,579.0h425" stroke="#e0e6ea"/>
+<text x="619" y="583.0" text-anchor="end">2.15</text>
+<path d="M630.0,539.25h425" stroke="#e0e6ea"/>
+<text x="619" y="543.25" text-anchor="end">2.24</text>
+<path d="M630.0,499.5h425" stroke="#e0e6ea"/>
+<text x="619" y="503.5" text-anchor="end">2.34</text>
+<path d="M630.0,459.75h425" stroke="#e0e6ea"/>
+<text x="619" y="463.75" text-anchor="end">2.43</text>
+<path d="M630.0,420.0h425" stroke="#e0e6ea"/>
+<text x="619" y="424.0" text-anchor="end">2.52</text>
+<text x="630.0" y="604" text-anchor="middle">500</text>
+<text x="715.0" y="604" text-anchor="middle">2000</text>
+<text x="828.3333333333334" y="604" text-anchor="middle">4000</text>
+<text x="941.6666666666667" y="604" text-anchor="middle">6000</text>
+<text x="1055.0" y="604" text-anchor="middle">8000</text>
+<polyline points="630.00,433.25 658.33,478.13 686.67,515.26 715.00,541.66 743.33,546.26 771.67,558.04 800.00,565.75 828.33,559.49 856.67,554.38 885.00,559.22 913.33,555.73 941.67,552.23 970.00,531.90 998.33,527.60 1026.67,526.88 1055.00,523.78" stroke="#156aaf" fill="none" stroke-width="2.5"/>
+<circle cx="800.0" cy="565.7500000000001" r="5" fill="#156aaf" stroke="white" stroke-width="1.5"/>
+<polyline points="630.00,442.30 658.33,488.03 686.67,519.26 715.00,544.08 743.33,541.76 771.67,558.14 800.00,547.52 828.33,540.90 856.67,521.63 885.00,522.34 913.33,521.63 941.67,516.30 970.00,472.78 998.33,465.86 1026.67,459.88 1055.00,439.55" stroke="#b4440b" fill="none" stroke-width="2.5"/>
+<circle cx="715.0" cy="544.081476757125" r="5" fill="#b4440b" stroke="white" stroke-width="1.5"/>
+<text x="35" y="663" >横轴为更新步数。圆点标出各臂按未校准 N→C 均衡 NLL 选出的检查点。</text>
+</g></svg>

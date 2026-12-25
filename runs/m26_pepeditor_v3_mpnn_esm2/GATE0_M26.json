@@ -1,0 +1,887 @@
+{
+  "passed": true,
+  "base": "d0d4b74c18d4e72a443ed847b9a1d2f4555c6ba5633a8f8c26b1f1aa64f01d03",
+  "before": {
+    "V3a": {
+      "frozen": "cd558eae542788f7222b15d375e5c35b4ff6a80a643261bfcbf50c213df674cc",
+      "frozen_diff": 0.0,
+      "test_dev": [
+        {
+          "id": "707",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "id": "3486",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "id": "8679",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        }
+      ],
+      "SE3": [
+        {
+          "key": "A_B_pdb1j71",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1j71",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1j71",
+          "force": 1.862645149230957e-09,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 5.820766091346741e-11,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        }
+      ],
+      "stub": {
+        "identities": "GWF",
+        "max_diff": 0.0
+      },
+      "future": {
+        "sites": 15,
+        "max_diff": 0.0
+      },
+      "card": {
+        "physical": 0,
+        "name": "NVIDIA A100-SXM4-80GB",
+        "uuid": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f",
+        "free_GiB": 78.838623046875,
+        "budget_GiB": 68.838623046875,
+        "reserve": 10
+      },
+      "gradient": {
+        "tensors": 132,
+        "norm": 8.086874961853027,
+        "loss": 4.008578300476074,
+        "finite_nonzero": true
+      },
+      "reserved_peak_GiB": 13.970703125,
+      "micro": 8,
+      "parameters": 3116630
+    },
+    "V3b": {
+      "frozen": "cd558eae542788f7222b15d375e5c35b4ff6a80a643261bfcbf50c213df674cc",
+      "frozen_diff": 0.0,
+      "test_dev": [
+        {
+          "id": "707",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "id": "3486",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "id": "8679",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        }
+      ],
+      "SE3": [
+        {
+          "key": "A_B_pdb1j71",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1j71",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1j71",
+          "force": 1.862645149230957e-09,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 5.820766091346741e-11,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        }
+      ],
+      "stub": {
+        "identities": "GWF",
+        "max_diff": 0.0
+      },
+      "future": {
+        "sites": 15,
+        "max_diff": 0.0
+      },
+      "card": {
+        "physical": 1,
+        "name": "NVIDIA A100-SXM4-80GB",
+        "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+        "free_GiB": 78.838623046875,
+        "budget_GiB": 68.838623046875,
+        "reserve": 10
+      },
+      "gradient": {
+        "tensors": 137,
+        "norm": 8.087775230407715,
+        "loss": 4.00319230556488,
+        "finite_nonzero": true
+      },
+      "reserved_peak_GiB": 13.97265625,
+      "micro": 8,
+      "parameters": 3365334
+    }
+  },
+  "tensors": "c777f9b0208890d97cea29a648b04c693fc30de652f5661bfd64323e28f3220f",
+  "after": {
+    "V3a": {
+      "frozen": "cd558eae542788f7222b15d375e5c35b4ff6a80a643261bfcbf50c213df674cc",
+      "frozen_diff": 0.0,
+      "test_dev": [
+        {
+          "id": "707",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "id": "3486",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "id": "8679",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        }
+      ],
+      "SE3": [
+        {
+          "key": "A_B_pdb1j71",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1j71",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1j71",
+          "force": 1.862645149230957e-09,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 5.820766091346741e-11,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        }
+      ],
+      "stub": {
+        "identities": "GWF",
+        "max_diff": 0.0
+      },
+      "future": {
+        "sites": 15,
+        "max_diff": 0.0
+      }
+    },
+    "V3b": {
+      "frozen": "cd558eae542788f7222b15d375e5c35b4ff6a80a643261bfcbf50c213df674cc",
+      "frozen_diff": 0.0,
+      "test_dev": [
+        {
+          "id": "707",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "id": "3486",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        },
+        {
+          "id": "8679",
+          "errors": {
+            "forces": 0.0,
+            "scalars": 0.0,
+            "link_edges": 0.0,
+            "link_ports": 0.0,
+            "ligand_only_edges": 0.0,
+            "ligand_only_ports": 0.0,
+            "critic": 0.0,
+            "editor": 0.0,
+            "editor_geometry": 0.0,
+            "deco_probes": 0.0,
+            "deco": 0.0,
+            "bag": 0.0
+          }
+        }
+      ],
+      "SE3": [
+        {
+          "key": "A_B_pdb1j71",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1j71",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1j71",
+          "force": 1.862645149230957e-09,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "1_5_pdb1z7z",
+          "force": 5.820766091346741e-11,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        },
+        {
+          "key": "A_B_pdb1abt",
+          "force": 0.0,
+          "errors": {
+            "nodes": 0.0,
+            "distances": 0.0,
+            "frames": 0.0,
+            "side": 0.0,
+            "enc": 0.0,
+            "edges": 0.0,
+            "critic": 0.0,
+            "ar": 0.0,
+            "NC": 0.0,
+            "confidence": 0.0
+          }
+        }
+      ],
+      "stub": {
+        "identities": "GWF",
+        "max_diff": 0.0
+      },
+      "future": {
+        "sites": 15,
+        "max_diff": 0.0
+      }
+    }
+  }
+}

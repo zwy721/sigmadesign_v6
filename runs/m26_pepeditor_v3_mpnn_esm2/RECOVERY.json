@@ -1,0 +1,38 @@
+[
+  {
+    "time": "2026-12-24T22:30:16.956811+08:00",
+    "reason": "CPU comparison resolved P0/U1 geometry name collision through the explicit U1 module path",
+    "threshold_changes": false
+  },
+  {
+    "time": "2026-12-24T22:30:16.956837+08:00",
+    "reason": "After validation at step 500, duplicate nll logging keyword. Both trials resume at step 400 with unchanged seed flow. Provisional rows retained in ignored incident directory.",
+    "threshold_changes": false,
+    "verification": {
+      "A": {
+        "previous": 2.67498162355891,
+        "resumed": 2.674982723429159,
+        "delta": 1.0998702490994106e-06,
+        "same_stream": true,
+        "greedy_identical": true
+      },
+      "B": {
+        "previous": 2.6534953961343124,
+        "resumed": 2.653498655740469,
+        "delta": 3.259606156547079e-06,
+        "same_stream": true,
+        "greedy_identical": true
+      }
+    }
+  },
+  {
+    "time": "2026-12-25T00:35:53.073541+08:00",
+    "reason": "CPU Vina preflight missing import of the pinned worker root E. Import the existing score_pep constant and resume after generation seal.",
+    "rerun_gpu": false
+  },
+  {
+    "time": "2026-12-25T09:05:10.630548+08:00",
+    "reason": "Cross-panel reporting needed explicit imports for the archived pairing key and means. Resume CPU statistics from locked scored.json.",
+    "rerun_gpu": false
+  }
+]

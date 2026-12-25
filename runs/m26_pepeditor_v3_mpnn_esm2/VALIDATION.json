@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "slots": {
+    "2B": 186,
+    "3": 189,
+    "4": 120
+  },
+  "CI": 579,
+  "immutable": "cd558eae542788f7222b15d375e5c35b4ff6a80a643261bfcbf50c213df674cc",
+  "training_steps": 8000,
+  "matching_stream": true,
+  "test_dev_max_delta": 0.0,
+  "official_data_read": false,
+  "official_replay": false,
+  "checkpoint": "4ef5742e6db5cf8e64a780ea6a6fc1a6893b4dc61d3e677a4a7b7832f33ff34c",
+  "blind_after_lock": true,
+  "scoring_missing": 0,
+  "cases": 6,
+  "world_max_A": 8.119125759585215e-07
+}

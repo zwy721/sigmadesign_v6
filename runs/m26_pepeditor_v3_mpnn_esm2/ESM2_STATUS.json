@@ -1,0 +1,38 @@
+{
+  "model": "facebook/esm2_t33_650M_UR50D",
+  "revision": "08e4846e537177426273712802403f7ba8261b6c",
+  "weights": "a08adabb949fa67ad3c14b509d04fd60368b35007b0095e3358f81200c4f4db0",
+  "dim": 1280,
+  "device": {
+    "physical": 2,
+    "name": "NVIDIA A100-SXM4-80GB",
+    "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+    "free_GiB": 78.838623046875,
+    "budget_GiB": 68.838623046875,
+    "reserve": 10
+  },
+  "precision": "FP32 to FP16 storage",
+  "covered": 26959,
+  "coverage": 1.0,
+  "windows": 26959,
+  "residues": 1765371,
+  "receptor_only": true,
+  "cache_sha256": "26924058bd928a38976754d2828c099024e923c62c5883ca527f2d7add2894a6",
+  "seconds": 366.74601746723056,
+  "source": "Complete observed PDB receptor chains only. No peptide tokens, no gap filling. Median pocket index, additional windows as needed.",
+  "blind": {
+    "receptor_only": true,
+    "residues": 3034,
+    "covered": 48,
+    "windows": 48,
+    "coverage": 1.0,
+    "max_A": 4.127829967615071e-06,
+    "elapsed": 8.891714632511139,
+    "fallback": {
+      "CB": 239
+    },
+    "SM_cropped": 10,
+    "inputs": "87d84988f402814c7e6829bbc1d00f4fd35b1c68e93f1a46719e8750c38de8ee",
+    "decision": "5db304f86509d8cbac6a7ccc1573d4841ab952c5e61a303a2d7b930289d53fec"
+  }
+}

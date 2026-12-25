@@ -1,0 +1,7 @@
+.work/
+logs/
+__pycache__/
+*.pt
+*.ckpt
+*.pyc
+*.part

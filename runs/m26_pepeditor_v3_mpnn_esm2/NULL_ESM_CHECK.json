@@ -1,0 +1,59 @@
+{
+  "arm": "V3b",
+  "device": "cpu",
+  "inputs": 10,
+  "sha256": "d1be013d5646a6e455d087019c9aa694903e7461b4581e957ba368257bc06487",
+  "protocol": "Masked four-residue fixture, missing receptor embedding vs forced whole-example dropout. No generation or model selection.",
+  "results": [
+    {
+      "pocket": "1d5f0d801ca9d0935caf58cbdf9ea9015cc578f1ba8368b44f0e8deba44e1283",
+      "finite": true,
+      "max_abs": 0.0
+    },
+    {
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "finite": true,
+      "max_abs": 0.0
+    },
+    {
+      "pocket": "01d8925b3831f3aac53bf4c435cb0d486de5b4e863c27a6091f9658176a8bc1b",
+      "finite": true,
+      "max_abs": 0.0
+    },
+    {
+      "pocket": "a9e0f59cdd282760c14d38038aa4d3cce7fae46e5763d8dce8ebc0fb3ea1c0cb",
+      "finite": true,
+      "max_abs": 0.0
+    },
+    {
+      "pocket": "5effa7e8d7f2fea53f0a2251e677c39b22ac705582743eb28bc868e20dd5718e",
+      "finite": true,
+      "max_abs": 0.0
+    },
+    {
+      "pocket": "f9791955cd6dc0589e84994e9330512ef1e49fe67e74c38767605978537fcdff",
+      "finite": true,
+      "max_abs": 0.0
+    },
+    {
+      "pocket": "15de19e6957e3df3ae367f26db2138fe55dddfb3c5d318517faa0e0c3cc77680",
+      "finite": true,
+      "max_abs": 0.0
+    },
+    {
+      "pocket": "6c43cc9cdf86bae0dd96a49faa8e28ae4242495f1e1a34b8f9fdb6581b0c6355",
+      "finite": true,
+      "max_abs": 0.0
+    },
+    {
+      "pocket": "341d157b7e0828b4eeb67c64b626ec9db422a4e00b6baff56b9b2b7cbd487fdd",
+      "finite": true,
+      "max_abs": 0.0
+    },
+    {
+      "pocket": "f9a9b6c218c3c5613549d8745292e47fae9b86545193c46dca93751ffbc9e869",
+      "finite": true,
+      "max_abs": 0.0
+    }
+  ]
+}

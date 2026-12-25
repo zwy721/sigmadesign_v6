@@ -1,0 +1,16 @@
+{
+  "complexes": 27886,
+  "residues": 1765371,
+  "atoms": 14045640,
+  "max_abs_A": 6.081322749196261e-05,
+  "fallback": {
+    "CB": 110683
+  },
+  "full_chains": 26959,
+  "long_chains": 2,
+  "numbering_gaps": 256572,
+  "windows": 26959,
+  "seq": "0079b8e2f3b25ab61d008edef5f2b6aac3ad111cb9a5b4d895840799c1985bf6",
+  "files": "fbadfda916d9f7b82aea7f10dc4c4be7ca5067ba5c18f4365f640e0ffef10850",
+  "policy": "Complete observed PDB receptor chains only. No peptide tokens, no gap filling. Median pocket index, additional windows as needed."
+}
