@@ -1,0 +1,44 @@
+{
+ "passed": true,
+ "training": 0,
+ "complexes": 428,
+ "samples": 5136,
+ "preflight_sha": "f287e44900d09cc219e1bc10f87f34c19fbe389a39254c243889a84464a6acab",
+ "checks": 27,
+ "failed_samples": 12,
+ "matched_priors": true,
+ "strict_load": true,
+ "paired_tests": 15,
+ "paired_denominators": 428,
+ "model_sha": {
+  "SigmaDock_orig": "db15427ca349e6f1e5f894bff841112c7360384886aa472667d8011307cad382",
+  "M2.5_M2.6_Unified": "d0d4b74c18d4e72a443ed847b9a1d2f4555c6ba5633a8f8c26b1f1aa64f01d03",
+  "M2_SMOnly_Ctrl": "1f29f43a2c100af9a0d5069392d6238ece5fe643531696313c2ce2ed5394ea18",
+  "U1": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805"
+ },
+ "audit": {
+  "graphs_verified": 2135,
+  "ranks_recomputed": 5124,
+  "rmsds_recomputed": 5124,
+  "redock_replayed": 5144,
+  "preflight_poses_verified": 40,
+  "backbones": {
+   "parameter_tensors": 948,
+   "parameters": 14979441,
+   "strict_models": 4,
+   "fp32": true,
+   "m26_sha": "4ef5742e6db5cf8e64a780ea6a6fc1a6893b4dc61d3e677a4a7b7832f33ff34c",
+   "m25_m26_identical_state_entries": 2996
+  },
+  "csv_crosscheck": {
+   "arms": 8,
+   "paired_tests": 15,
+   "selection_flags": true,
+   "denominators": 428
+  }
+ },
+ "report_matches_csv": true,
+ "failed_ids": [
+  "7XPO_UPG"
+ ]
+}

@@ -1,0 +1,5 @@
+.work/
+*.pt
+*.sdf
+*.ckpt
+__pycache__/
