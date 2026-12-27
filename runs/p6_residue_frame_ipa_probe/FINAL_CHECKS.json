@@ -1,0 +1,247 @@
+{
+  "passed": true,
+  "decision": "f4b4e073cd764be85a923cc3fc37fd39b257b72afddcbaaa4025f2232f2c0d7d",
+  "winner": "P6_B_FrameIPA_Unfrozen",
+  "result": "No-Go",
+  "arms": {
+    "P6_A_FrameChain_Unfrozen": {
+      "devices": [
+        {
+          "physical": 1,
+          "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 558598,
+          "task": "p6_residue_frame_ipa_probe",
+          "arm": "P6_A_FrameChain_Unfrozen",
+          "stage": "gate",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "06a4507a-0d48-0422-520f-93143ce945a1",
+          "selftest": true
+        },
+        {
+          "physical": 1,
+          "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 560529,
+          "task": "p6_residue_frame_ipa_probe",
+          "arm": "P6_A_FrameChain_Unfrozen",
+          "stage": "train",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "06a4507a-0d48-0422-520f-93143ce945a1",
+          "selftest": true
+        },
+        {
+          "physical": 2,
+          "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 922900,
+          "task": "p6_residue_frame_ipa_probe",
+          "arm": "P6_A_FrameChain_Unfrozen",
+          "stage": "replay",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "543b3145-8f29-84a9-c3c6-ddfda4327da0",
+          "selftest": true
+        }
+      ],
+      "timing": {
+        "start": 1798347821.4539237,
+        "end": 1798358591.9403415,
+        "validation_seconds": [
+          53.45654418799677,
+          51.26596771900222,
+          51.63425919000292,
+          51.65264006399957,
+          52.52978131599957,
+          54.20824882500165,
+          50.86501384200528,
+          51.20272346600541,
+          51.29940486299893
+        ],
+        "peak_GiB": 28.14095163345337,
+        "update_seconds": 10146.093048310904,
+        "loader_wait_seconds": 2.1322955491777975,
+        "final_micro": 8,
+        "actual_micro": {
+          "8": 16000
+        }
+      },
+      "step": 16000,
+      "selected": "1137c11218bfe1fe07701cb7e0eaa27e761f32f0c8cb3d3884cc6dcf8c5e256d",
+      "blind": 309,
+      "training_steps": 16000,
+      "progress": "28a3fb7926f82a8e7bdfa5c613970921b5b8519a2c62bc46104df810d87e2634"
+    },
+    "P6_B_FrameIPA_Unfrozen": {
+      "devices": [
+        {
+          "physical": 2,
+          "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 558602,
+          "task": "p6_residue_frame_ipa_probe",
+          "arm": "P6_B_FrameIPA_Unfrozen",
+          "stage": "gate",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "543b3145-8f29-84a9-c3c6-ddfda4327da0",
+          "selftest": true
+        },
+        {
+          "physical": 2,
+          "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 560537,
+          "task": "p6_residue_frame_ipa_probe",
+          "arm": "P6_B_FrameIPA_Unfrozen",
+          "stage": "train",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "543b3145-8f29-84a9-c3c6-ddfda4327da0",
+          "selftest": true
+        },
+        {
+          "physical": 1,
+          "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 907776,
+          "task": "p6_residue_frame_ipa_probe",
+          "arm": "P6_B_FrameIPA_Unfrozen",
+          "stage": "replay",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "06a4507a-0d48-0422-520f-93143ce945a1",
+          "selftest": true
+        }
+      ],
+      "timing": {
+        "start": 1798347821.1644304,
+        "end": 1798358896.6683662,
+        "validation_seconds": [
+          55.888662281002325,
+          57.561023689995636,
+          53.46595541800343,
+          53.56429035399924,
+          55.16588782299368,
+          59.408257980998314,
+          55.899999401997775,
+          56.32113212499826,
+          53.80849700800172
+        ],
+        "peak_GiB": 28.180041790008545,
+        "update_seconds": 10412.502194072993,
+        "loader_wait_seconds": 2.087677471819916,
+        "final_micro": 8,
+        "actual_micro": {
+          "8": 16000
+        }
+      },
+      "step": 14000,
+      "selected": "4b498a4a8f10e9537212aa54b0a58ec8d615e3ac403ac889100e3af3eb6df2d3",
+      "blind": 618,
+      "training_steps": 16000,
+      "progress": "4befc5e1ab153e01c20224958197c8ddec0e87d678c6976ad9f0395e16fcbb61"
+    },
+    "P6_C_OrigFrozen_LoRA_IPA": {
+      "devices": [
+        {
+          "physical": 3,
+          "uuid": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 558607,
+          "task": "p6_residue_frame_ipa_probe",
+          "arm": "P6_C_OrigFrozen_LoRA_IPA",
+          "stage": "gate",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+          "selftest": true
+        },
+        {
+          "physical": 3,
+          "uuid": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 560547,
+          "task": "p6_residue_frame_ipa_probe",
+          "arm": "P6_C_OrigFrozen_LoRA_IPA",
+          "stage": "train",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+          "selftest": true
+        },
+        {
+          "physical": 2,
+          "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+          "name": "NVIDIA A100-SXM4-80GB",
+          "free_MiB": 81154,
+          "pid": 907780,
+          "task": "p6_residue_frame_ipa_probe",
+          "arm": "P6_C_OrigFrozen_LoRA_IPA",
+          "stage": "replay",
+          "torch": "2.11.0+cu128",
+          "runtime_uuid": "543b3145-8f29-84a9-c3c6-ddfda4327da0",
+          "selftest": true
+        }
+      ],
+      "timing": {
+        "start": 1798347821.2624888,
+        "end": 1798356645.5182536,
+        "validation_seconds": [
+          57.8570952279988,
+          55.65492450799502,
+          55.69394425799692,
+          55.295167780001066,
+          55.53062528100418,
+          55.77776207100396,
+          57.74066939000477,
+          58.69093517500005,
+          57.23817370300094
+        ],
+        "peak_GiB": 17.82090997695923,
+        "update_seconds": 8208.121355356096,
+        "loader_wait_seconds": 1.8725004158259253,
+        "final_micro": 8,
+        "actual_micro": {
+          "8": 16000
+        }
+      },
+      "step": 10000,
+      "selected": "5b2c2ffdaa6583f27e7731079cf00ea1a409f599cd22557c895df73ec01be9f6",
+      "blind": 309,
+      "training_steps": 16000,
+      "progress": "0d481f44313c70c9ca2266cce8962d25b37b3cdee2ce83d0324bcc946f7e51a9"
+    }
+  },
+  "train": 28211,
+  "validation": 24,
+  "blind_unique": 103,
+  "poses": 1545,
+  "summary": 45,
+  "ci": 840,
+  "P5_audit": "6751b749cb7e8d55a89723a31ec1180d96e2c3167bb88693bb587f7ade22f54a",
+  "stream": "87dda6439d5713240628ec3440a2e2b4d7fe52128c7ab7dcab0b1fd916d619b0",
+  "official_access": false,
+  "hook_denials": 5,
+  "blind_selection": "e3b3ce12558fbcbbc76ebe34563ef08fc0b891a82212de12375e168a1de8bd07",
+  "C_frozen": 948,
+  "seed": 642011,
+  "bootstrap": 2000,
+  "fit_sha": "a2bbf76bae79931eb90048da4d1fc7bb0b413d0a8bf4e9b33bbe9cc3e3bb9bd1",
+  "blind_sha": "911e17bacb52f9c234121a235dcf24b65ef2d2d9e9d6819acdaa090461ae8324",
+  "eligible_pairs": 90,
+  "bb_eligible": 85,
+  "bb_sha": "c2ac274f417277f9b49027a205c5b344e367464b3534f6748c069ef38da25942",
+  "postlock_sha": "ea714a45e0c5b0fda887cbefaef6349310a2ad20a82760b0fb2a0456acba335d",
+  "CA_flips": {
+    "B_GlobalSeqAttn": 4,
+    "P6_A_FrameChain_Unfrozen": 0,
+    "P6_B_FrameIPA_Unfrozen": 0,
+    "P6_C_OrigFrozen_LoRA_IPA": 0,
+    "P6_B_FrameIPA_Unfrozen_40": 0
+  },
+  "report": "1e89171c3f35f10e2740da4a27943cf52d2cbbca470a06af50fda6d808a81621",
+  "supplement_passed": true
+}

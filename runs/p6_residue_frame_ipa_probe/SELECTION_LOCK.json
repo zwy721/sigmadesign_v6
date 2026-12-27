@@ -1,0 +1,64 @@
+{
+  "config": "5d332f821a72ba9b1f95dbf55d0c96c2c1832a9420901bb1cb7fe3f31703ca4a",
+  "curves": "691bf79869fd834ac6a74223afdedfed2f5f5ba8c37ef50e678243fe832f034c",
+  "winner": "P6_B_FrameIPA_Unfrozen",
+  "arms": {
+    "P6_A_FrameChain_Unfrozen": {
+      "arm": "P6_A_FrameChain_Unfrozen",
+      "selected": {
+        "arm": "P6_A_FrameChain_Unfrozen",
+        "step": 16000,
+        "median": 4.023359241476761,
+        "hit2": 0.08333333333333333,
+        "FP32": true,
+        "ema": true,
+        "time": 1798358590.7610192,
+        "sha256": "1137c11218bfe1fe07701cb7e0eaa27e761f32f0c8cb3d3884cc6dcf8c5e256d"
+      },
+      "config": "5d332f821a72ba9b1f95dbf55d0c96c2c1832a9420901bb1cb7fe3f31703ca4a",
+      "sha256": "1137c11218bfe1fe07701cb7e0eaa27e761f32f0c8cb3d3884cc6dcf8c5e256d",
+      "file": "arm1/ema_16000.pt",
+      "frozen_verified": 0,
+      "curves": "5569872c9d27498ee12bfc2aef905637699772f87033e0f529e3058626a1cf2c",
+      "before_blind": true
+    },
+    "P6_B_FrameIPA_Unfrozen": {
+      "arm": "P6_B_FrameIPA_Unfrozen",
+      "selected": {
+        "arm": "P6_B_FrameIPA_Unfrozen",
+        "step": 14000,
+        "median": 3.94192203042026,
+        "hit2": 0.08333333333333333,
+        "FP32": true,
+        "ema": true,
+        "time": 1798357538.9386396,
+        "sha256": "4b498a4a8f10e9537212aa54b0a58ec8d615e3ac403ac889100e3af3eb6df2d3"
+      },
+      "config": "5d332f821a72ba9b1f95dbf55d0c96c2c1832a9420901bb1cb7fe3f31703ca4a",
+      "sha256": "4b498a4a8f10e9537212aa54b0a58ec8d615e3ac403ac889100e3af3eb6df2d3",
+      "file": "arm2/ema_14000.pt",
+      "frozen_verified": 0,
+      "curves": "5e21de4d3904f67f6a233f29a60f9988e97bb128acd8d9f10dfebbc17f42bfb9",
+      "before_blind": true
+    },
+    "P6_C_OrigFrozen_LoRA_IPA": {
+      "arm": "P6_C_OrigFrozen_LoRA_IPA",
+      "selected": {
+        "arm": "P6_C_OrigFrozen_LoRA_IPA",
+        "step": 10000,
+        "median": 7.025241648828311,
+        "hit2": 0,
+        "FP32": true,
+        "ema": true,
+        "time": 1798353316.2265346,
+        "sha256": "5b2c2ffdaa6583f27e7731079cf00ea1a409f599cd22557c895df73ec01be9f6"
+      },
+      "config": "5d332f821a72ba9b1f95dbf55d0c96c2c1832a9420901bb1cb7fe3f31703ca4a",
+      "sha256": "5b2c2ffdaa6583f27e7731079cf00ea1a409f599cd22557c895df73ec01be9f6",
+      "file": "arm3/ema_10000.pt",
+      "frozen_verified": 948,
+      "curves": "ccac9c81b72feaab1f085209e717f271f9be87030760a97cee7d738ced204d31",
+      "before_blind": true
+    }
+  }
+}
