@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "stats": [
+    {
+      "arm": "Base_A3",
+      "n": 10,
+      "time_s": 11.763288931104762,
+      "hard_slots": 0,
+      "main_hard": 1,
+      "W_hard": 0,
+      "steps": 251,
+      "applied": 0,
+      "max": {
+        "dT_bound_A": 0.09106631577014923,
+        "dR_bound_rad": 0.11759570986032486,
+        "peak_atom": 0,
+        "port_max": 0,
+        "intra_max": 0,
+        "pull_max": 0
+      }
+    },
+    {
+      "arm": "A3_IntraBound",
+      "n": 10,
+      "time_s": 11.829488962504547,
+      "hard_slots": 1,
+      "main_hard": 1,
+      "W_hard": 1,
+      "steps": 251,
+      "applied": 81,
+      "max": {
+        "dT_bound_A": 0.16285939514636993,
+        "dR_bound_rad": 0.11697138100862503,
+        "peak_atom": 1.2818470001220703,
+        "port_max": 0,
+        "intra_max": 0.9785462021827698,
+        "pull_max": 0.44034579396247864
+      }
+    },
+    {
+      "arm": "A3_SoftPort_Suffix",
+      "n": 10,
+      "time_s": 14.156086092702754,
+      "hard_slots": 0,
+      "main_hard": 1,
+      "W_hard": 0,
+      "steps": 251,
+      "applied": 81,
+      "max": {
+        "dT_bound_A": 0.17081210017204285,
+        "dR_bound_rad": 0.11185252666473389,
+        "peak_atom": 1.275066614151001,
+        "port_max": 0.5382004380226135,
+        "intra_max": 0.9785462021827698,
+        "pull_max": 0.44034579396247864
+      }
+    },
+    {
+      "arm": "A3_SoftPort_MidLow",
+      "n": 10,
+      "time_s": 16.645079458800318,
+      "hard_slots": 0,
+      "main_hard": 0,
+      "W_hard": 0,
+      "steps": 251,
+      "applied": 191,
+      "max": {
+        "dT_bound_A": 0.17440789937973022,
+        "dR_bound_rad": 0.11799801886081696,
+        "peak_atom": 1.3206462860107422,
+        "port_max": 0.5382004380226135,
+        "intra_max": 0.9785462021827698,
+        "pull_max": 0.44034579396247864
+      }
+    }
+  ],
+  "code": "0d4b4c8a78762b5efbc2cadda9640f71e5286b2fb95f7053b365d8e435f9f8a7",
+  "audit": "019e8f2999c3f77cfcdc7d6ead723dccccde2a9abbcda1d18c705098e2d33adf",
+  "roster": "fd7844cb240578435e8d096767999bfb91aded1bee06dd28db20005cffeb73e7",
+  "max_hard_slot_increment_pre": 2,
+  "max_hard_pairs_increment_per_branch_pre": 3,
+  "max_runtime_ratio_pre": 3,
+  "results": "8c39a7d6b5533f4c8f1e5376c27818839763b03ae379ec4e0c94c03e1b04ac43"
+}

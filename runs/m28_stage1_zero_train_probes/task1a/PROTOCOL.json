@@ -1,0 +1,93 @@
+{
+  "m27": "5c8821fe7fb89b92eb98d98ed2f2383a50758bf9b0ebfa56a806f4b5cbeb8ed7",
+  "ids": [
+    "6Z0R_Q4H",
+    "7C8Q_DSG",
+    "7EBG_J0L",
+    "7KQU_YOF",
+    "7OP9_06K",
+    "7RSV_7IQ",
+    "7THI_PGA",
+    "7UQ3_O2U",
+    "7YZU_DO7",
+    "8HO0_3ZI",
+    "5SB2_1K2",
+    "7AN5_RDH",
+    "7ELT_TYM",
+    "7LMO_NYO",
+    "7N4W_P4V",
+    "7POM_7VZ",
+    "7RC3_SAH",
+    "7XJN_NSD",
+    "8AUH_L9I",
+    "8SLG_G5A",
+    "5SD5_HWI",
+    "6YMS_OZH",
+    "7EPV_FDA",
+    "7L5F_XNG",
+    "7N03_ZRP",
+    "7PT3_3KK",
+    "7RH3_59O",
+    "7U0U_FK5",
+    "7UTW_NAI",
+    "8DP2_UMA"
+  ],
+  "groups": [
+    116,
+    139,
+    52
+  ],
+  "sha": "71e5c11d3f31574a99d52151f21d87bfd5de687baea477eb21ef374fe024357a",
+  "unified": "d0d4b74c18d4e72a443ed847b9a1d2f4555c6ba5633a8f8c26b1f1aa64f01d03",
+  "protocol": {
+    "steps": 40,
+    "points": 41,
+    "discretization": "edm",
+    "rho": 3,
+    "t_min": 0.005,
+    "noise_scale": 0.0,
+    "seed_base": 0,
+    "G0": [
+      5,
+      0.25,
+      0.5,
+      0.02
+    ],
+    "G1": [
+      5,
+      0,
+      0,
+      0
+    ],
+    "G2": [
+      10,
+      0,
+      0,
+      0
+    ],
+    "G3": [
+      10,
+      0.25,
+      0.5,
+      0.02
+    ],
+    "order": [
+      "cutoff",
+      "com",
+      "distance",
+      "protein_jitter"
+    ],
+    "graph_hetatm": false,
+    "pb_full_pdb": true,
+    "centering_matches_U1": false
+  },
+  "vinardo": "AutoDock Vina 23d1252-mod",
+  "vina_package": "1.2.6",
+  "binaries": {
+    "vina": "5ed67f8fc65ab0a89c75e1954f8ca5b0fd4e9c61a8d5109855ffb25e844a2b40",
+    "obabel": "cd49953a4a1d6820078b484121270ec2c33b6d5e674a4b98fb45cb6666d3a0e7"
+  },
+  "pb": "0.6.5",
+  "training": 0,
+  "hook": 6
+}

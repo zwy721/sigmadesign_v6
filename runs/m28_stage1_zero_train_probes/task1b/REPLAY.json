@@ -1,0 +1,902 @@
+[
+  {
+    "slot": 0,
+    "seed": 14317,
+    "archive_slot": 0,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "c6808975f5867ba0d5f10a733cf10ce4721e42aee9cca080bbba07b8bb4ab747",
+    "R1_byte_parity": true,
+    "R1_terminal": "13f21be89a66ea21aefb1cb04eb0e3043e835009217f1bbb041e127f270548a6"
+  },
+  {
+    "slot": 4,
+    "seed": 28109,
+    "archive_slot": 4,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "d3327448bfd5a2c156ebc1707c67df2d369d2e7e4b07376384472a83a80494c2",
+    "R1_byte_parity": true,
+    "R1_terminal": "7dd3c26c130a1f6aa9db85b4fe2d50263240d988e8e2b929aa8235706836f69a"
+  },
+  {
+    "slot": 8,
+    "seed": 46703,
+    "archive_slot": 8,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "8bb25f3d79d4c1e6647f104e389b9e5c837a18a50fff7988b7b280617aa8214a",
+    "R1_byte_parity": true,
+    "R1_terminal": "a871053fc3910459c217f4ecd36b480f5c98f9f0d73a7fe4fd35a374776a7324"
+  },
+  {
+    "slot": 12,
+    "seed": 14317,
+    "archive_slot": 12,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "de01abe1c307c790ea1f1c206e7f2f175b2c0e7b4b5fcc7f86a1bd9f81f5e28f",
+    "R1_byte_parity": true,
+    "R1_terminal": "8dd9b73629f92f3e33f62adb80e967073ae1b540423e27e321e65e8fcf9baccf"
+  },
+  {
+    "slot": 16,
+    "seed": 28109,
+    "archive_slot": 16,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "71a2fc9d208492f44c7679a342d044d134dde665cf7f4a3875e7c2c45d9c3572",
+    "R1_byte_parity": true,
+    "R1_terminal": "09fa9f6984ef3f0b3cc956868d7da6f242d675b74b9c7635d70953bcc055bc25"
+  },
+  {
+    "slot": 20,
+    "seed": 46703,
+    "archive_slot": 20,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "86b91176441ef007272d989ce7ca6482cd8f6b58ae8fcb848ce2134a2a78c232",
+    "R1_byte_parity": true,
+    "R1_terminal": "f667ddeca5522b699354be1a1e2aad78a109f73a3631113deadf7498d3fd9310"
+  },
+  {
+    "slot": 24,
+    "seed": 14317,
+    "archive_slot": 24,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "10a346c445844c8ed5f103517156731c862d41fe27136a9c5ec29b9c0b7e59dd",
+    "R1_byte_parity": true,
+    "R1_terminal": "86d8ffb8d356d83b12e704644e4428f047cbebb257bc928d14191ed6fb7d9f0a"
+  },
+  {
+    "slot": 28,
+    "seed": 28109,
+    "archive_slot": 28,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "7d32cf94681b712b72b8f92f19d23b9afbfc27bc1808e53eccfbbd38deb49cd0",
+    "R1_byte_parity": true,
+    "R1_terminal": "80563a29464fe09011e0edc1c24572778d295fa7534b7f22a367478903de86a6"
+  },
+  {
+    "slot": 32,
+    "seed": 46703,
+    "archive_slot": 32,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "20319c488de55921663c9fd3d2bcf2d1814a0cb05d88ebc5706df45f7a0d1946",
+    "R1_byte_parity": true,
+    "R1_terminal": "8daad6ac22d68ec06a5c263581987da06d56dd2c40d1928993ad3c230c606e5a"
+  },
+  {
+    "slot": 36,
+    "seed": 14317,
+    "archive_slot": 36,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "2659ffd9caca87039b5f1f859eb47d94a952cdfdbd91bf0f764f37ffaf0a5e66",
+    "R1_byte_parity": true,
+    "R1_terminal": "2e4020eb0e7408d0ba31b05fa2ca06ed9dc4eda0c1c464c850f0269528b037a7"
+  },
+  {
+    "slot": 40,
+    "seed": 28109,
+    "archive_slot": 40,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "724d5d00477a8b3fb229ae2c9627b69ed90a03883321fc0b72189355efe6dbc3",
+    "R1_byte_parity": true,
+    "R1_terminal": "78241ffbe16e1551a2c039653d49013b072fda664d2ac11be7c95b4841471859"
+  },
+  {
+    "slot": 44,
+    "seed": 46703,
+    "archive_slot": 44,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "2714839575049ec09b712bfe14982b0ba3ff1c8555490eee32b8850e333c6e98",
+    "R1_byte_parity": true,
+    "R1_terminal": "996626eb68aac66d1776906a7ff9aec572882b5d182ee62c00747fe31e4b9183"
+  },
+  {
+    "slot": 48,
+    "seed": 14317,
+    "archive_slot": 48,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "79c737328f13faf7a170bee20fed5a54962037ae1aca1c7ef9e73f1d04952c78",
+    "R1_byte_parity": true,
+    "R1_terminal": "9c22cf7ab37eba00292c29345f5eb78b40fb91fc06bda07beefda94286b0e5f6"
+  },
+  {
+    "slot": 52,
+    "seed": 28109,
+    "archive_slot": 52,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "31835cf635f144fb48a40df6481afb06e95aaf562c53f629840a324d07570f82",
+    "R1_byte_parity": true,
+    "R1_terminal": "d8ee06957bbdc6e2ceb2ad5723d38ae843030ada460370cd7cce38332ab01c54"
+  },
+  {
+    "slot": 56,
+    "seed": 46703,
+    "archive_slot": 56,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "b592d72cc48d8d55935b0f6a99a0de3cb389727c14a5fcf2eb0287da3bc63bcc",
+    "R1_byte_parity": true,
+    "R1_terminal": "971b36fc6aac7d127062b3c982efe35a6ba95e5e795e6a785751458ea6501c2a"
+  },
+  {
+    "slot": 60,
+    "seed": 14317,
+    "archive_slot": 60,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "810f7a9a8729c50d13be21b037f18868a187d906698ab26c8eadf61b84518c61",
+    "R1_byte_parity": true,
+    "R1_terminal": "4e881ef1c00e2ed15b923b5d406d08d322110347de63e8ca3190a207300b5748"
+  },
+  {
+    "slot": 64,
+    "seed": 28109,
+    "archive_slot": 64,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "e3fa796353b3d1d518a792a065955e86266a4866badf252002a783cb656c5cfc",
+    "R1_byte_parity": true,
+    "R1_terminal": "1c430cf90b9dec629177ef92f8b922ac89334cc894a46b38ae1c86015bd36574"
+  },
+  {
+    "slot": 68,
+    "seed": 46703,
+    "archive_slot": 68,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "1ff58a1a09624ac6ee7a17593d2e580c940afefea98fa72e90b47b1aa76931bb",
+    "R1_byte_parity": true,
+    "R1_terminal": "7084f94fdc2a313bf91e4fd23bd9466df43d2c828ca8f5b28bfc97cc11252e41"
+  },
+  {
+    "slot": 72,
+    "seed": 14317,
+    "archive_slot": 72,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "28205475ea0868e891207424a99977aa756c95ebb3629943ef9a55cb6cd44a8d",
+    "R1_byte_parity": true,
+    "R1_terminal": "0ebb1ac92c4e34d4719a046a62c18a171346fcfc3b5841a0a6ace006a9174c6d"
+  },
+  {
+    "slot": 76,
+    "seed": 28109,
+    "archive_slot": 76,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "3eb114b284c8c7e43db84cdc5bf8a241c73446a31981b774e5f23ee591777b1b",
+    "R1_byte_parity": true,
+    "R1_terminal": "525158450ad247f1813f5af7957dd4d8b0e9940e8a752a1002b3e2e3223a2f97"
+  },
+  {
+    "slot": 80,
+    "seed": 46703,
+    "archive_slot": 80,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "be320efaf0e9602104a46cd464167a849fc6020f6e39be3b0d5f7cdffd67d284",
+    "R1_byte_parity": true,
+    "R1_terminal": "0116030d48313012142e0341be609044bbd0351a5d0b43e401d61177bad4e502"
+  },
+  {
+    "slot": 84,
+    "seed": 14317,
+    "archive_slot": 84,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "ae27f9e28daf50862d1d7f4837ede14caafa3edfce69bfe0464a5ba47d90c323",
+    "R1_byte_parity": true,
+    "R1_terminal": "eace594b3e12e8ce5e863be732ff847450c621706965f8b7aecb88c3e3916be5"
+  },
+  {
+    "slot": 88,
+    "seed": 28109,
+    "archive_slot": 88,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "66cec1e50d24db9fca610f17ca451f64ef937a502350b33167ff1252a8edbdf8",
+    "R1_byte_parity": true,
+    "R1_terminal": "0a0539e16582d8935e3070f7ed6b30d966a81be2cc50e4240054afb0ba01f142"
+  },
+  {
+    "slot": 92,
+    "seed": 46703,
+    "archive_slot": 92,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "1bdc72f229884cf7103fd2affb837c8f26d1399f3dfef0b21a99fc1361fd528e",
+    "R1_byte_parity": true,
+    "R1_terminal": "c517f6d03abfa14aa567e196114480db383ded42b16781a656bba4af580c05d0"
+  },
+  {
+    "slot": 96,
+    "seed": 14317,
+    "archive_slot": 96,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "b5f46eab38e919ee445617f19aec87bc7eaf4e1b56bcb57ce9f3c3d394a43773",
+    "R1_byte_parity": true,
+    "R1_terminal": "df9eef76d3029c44b6d3ecaaecafffb7200e3c9d09f19f5005be9eb42b899321"
+  },
+  {
+    "slot": 100,
+    "seed": 28109,
+    "archive_slot": 100,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "e116b95b156a37de476cba946acbb1c2bf066a4f7ba2e519d4931d4e3965c90a",
+    "R1_byte_parity": true,
+    "R1_terminal": "66d831cdab6583f63171199de1e4b3f6475566eee82add12885a2cbd8143f568"
+  },
+  {
+    "slot": 104,
+    "seed": 46703,
+    "archive_slot": 104,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "f7e7a4963a2f67befee057c73078d3a5ceec0baffe54348462a80d5acfb44774",
+    "R1_byte_parity": true,
+    "R1_terminal": "31194c318583770d1917881d1f1884326a87e641b288bd9b8af04ba038b239a8"
+  },
+  {
+    "slot": 108,
+    "seed": 14317,
+    "archive_slot": 108,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "974a1d4072fc14b17084d9ab5d89b4e3d67e85b4adf495ae435d4aed3e4980bc",
+    "R1_byte_parity": true,
+    "R1_terminal": "56a632247a5eff489f557163046e2b1d647d169770ae5b7bfe0cf361a7320b91"
+  },
+  {
+    "slot": 112,
+    "seed": 28109,
+    "archive_slot": 112,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "d35d8e943440c82bfe4ebd0f9f748ad1cf7645b07f5a4b4c5fbd0445b3d26949",
+    "R1_byte_parity": true,
+    "R1_terminal": "c53e8ff60bf7e344babd6add6dc07dea77de07b3cf73245e3c3f2f84156db652"
+  },
+  {
+    "slot": 116,
+    "seed": 46703,
+    "archive_slot": 116,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "74080f9db7945bd421aae50e11e7f7b4ccd576e8998faedad3c3ee521807fcc1",
+    "R1_byte_parity": true,
+    "R1_terminal": "ef57ef2a9320c30401dd79eac384bdbb1f0e8b06c33288aa29dc6e8b18892669"
+  },
+  {
+    "slot": 120,
+    "seed": 14317,
+    "archive_slot": 120,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "e69bca7669397fb75f23d99a338f3498f4eb74ce51a7e257501f3f77e1c1cbed",
+    "R1_byte_parity": true,
+    "R1_terminal": "024e42f1940649577a8555fb8281ae7cd3692f8cff624e2aabb284a41493d2bb"
+  },
+  {
+    "slot": 124,
+    "seed": 28109,
+    "archive_slot": 124,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "feb319eb8d003fc58a2ac7606a3fb1c93de59ebc1d1d4cde9d4d9ad4332f580e",
+    "R1_byte_parity": true,
+    "R1_terminal": "ae48a12281a047ca787d157b2a14b6f05939e30a73efd7f9ae59c25c880b84e3"
+  },
+  {
+    "slot": 128,
+    "seed": 46703,
+    "archive_slot": 128,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "50bf2570d56d32e6f353e7e07e40f236e00d09e11de39e20e68ddf1e0a92ccb9",
+    "R1_byte_parity": true,
+    "R1_terminal": "797f45d30f71c236f60b943475b4f133444d7b69e697d23084d447c2647b5ddc"
+  },
+  {
+    "slot": 132,
+    "seed": 14317,
+    "archive_slot": 132,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "830ca0b88b1704d683e6e0617af0628de14408754e206c26a100ca9e729c2814",
+    "R1_byte_parity": true,
+    "R1_terminal": "c6adeaa71446c43a21cc9675135d6eb44564386cfacb7b115e78944568293f5b"
+  },
+  {
+    "slot": 136,
+    "seed": 28109,
+    "archive_slot": 136,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "f830a6e5109af2dd4ae1d294716159bb7250434cf2f8e4463cab81690ccfa8c1",
+    "R1_byte_parity": true,
+    "R1_terminal": "bffa0374ac8d7e57ffd9207588c276f3e834bcd049ae72a996adc5eed0e26c38"
+  },
+  {
+    "slot": 140,
+    "seed": 46703,
+    "archive_slot": 140,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "b21fef508b95d215d6358cd0a0a4c866c84b1f73e550ea1cfa4493d7d90e6e42",
+    "R1_byte_parity": true,
+    "R1_terminal": "cffc1b8795052762b2b3f8a3c480071506ce2c3355a4ef87060e9f76dd244289"
+  },
+  {
+    "slot": 144,
+    "seed": 14317,
+    "archive_slot": 144,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "7a1e85704664e94f2d1fc391beb26bd22c07aa8696043c4ce8627874d0352ee0",
+    "R1_byte_parity": true,
+    "R1_terminal": "ce9bf201274a1fca644b69eec249b96b00bdbd6291c55cbe51e52a86299f5f26"
+  },
+  {
+    "slot": 148,
+    "seed": 28109,
+    "archive_slot": 148,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "cb621378c2889d5232f92b1e5312a2c286ff6aac20558d0f0b8c76c8eef54c98",
+    "R1_byte_parity": true,
+    "R1_terminal": "a0fe6af3e876ae0b3074e229156d43102717d32d30792ec9d20c8d7293a0d4ef"
+  },
+  {
+    "slot": 152,
+    "seed": 46703,
+    "archive_slot": 152,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "7e819f61e608e0b8068c9a1d9f9ee62be387827a16e21c7b6865e74d5cfa8ca1",
+    "R1_byte_parity": true,
+    "R1_terminal": "8f1614302e36e4a05d7139abe719aa0aee76c6ef432b62828dcbdc64eed45d7c"
+  },
+  {
+    "slot": 156,
+    "seed": 14317,
+    "archive_slot": 156,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "fc47be1690c01d280897433f91ca1247be96649172a2ed166d2cfc3741206104",
+    "R1_byte_parity": true,
+    "R1_terminal": "24a90464142c2f6902ef19280d9ea30d202e7459d8965b64f2b6794efb1b03c8"
+  },
+  {
+    "slot": 160,
+    "seed": 28109,
+    "archive_slot": 160,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "c6b4c6d71684605dc3d647398c8cc82cf479a917e5dbf95683d1d9e94efc3592",
+    "R1_byte_parity": true,
+    "R1_terminal": "0e36d16c257498ca039046dee3e2ad29d7c310c83b252e39192ee65a1681f4c8"
+  },
+  {
+    "slot": 164,
+    "seed": 46703,
+    "archive_slot": 164,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "5bcc1fb06c725fb0cb586647be5ca4ab610f3679dacf32717e9825e7bf2f63ce",
+    "R1_byte_parity": true,
+    "R1_terminal": "4a9f81ad40be1beead619a581b5ec87951d901ebeaef6d12d6360622f3edd946"
+  },
+  {
+    "slot": 168,
+    "seed": 14317,
+    "archive_slot": 168,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "84a119fd3d0132b7acbcb04e33cd731e78e271b33d8d90982772928b08a5e9b2",
+    "R1_byte_parity": true,
+    "R1_terminal": "0656605e0b81a26a9d74e665377a54344aeb6619cd7fbc599e4ffdfd20113cb1"
+  },
+  {
+    "slot": 172,
+    "seed": 28109,
+    "archive_slot": 172,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "8a0d4166fbc3520c90ef4445d7bbb835ce8b2b9aa89f0d84522416d46b35caea",
+    "R1_byte_parity": true,
+    "R1_terminal": "b4fbba3f3fe7d1c3b62e1407db91428af97654d7b63025047a4d26843f7f1289"
+  },
+  {
+    "slot": 176,
+    "seed": 46703,
+    "archive_slot": 176,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "7cc5fa57bb5d60db4af537994a538fedaa26e8c6c0098dc99757821d25460ac1",
+    "R1_byte_parity": true,
+    "R1_terminal": "a9db9adb71bbbeb28b6f665e5e214ad36514ba464da4014ffd2fbee843d28f1b"
+  },
+  {
+    "slot": 180,
+    "seed": 14317,
+    "archive_slot": 180,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "e2198fe8b6f5285a271122aa707a882d87625597daa20b9559b1f96841fe29a4",
+    "R1_byte_parity": true,
+    "R1_terminal": "5ad3b0943638ce07d0da79163a545e1eda55ec4f09f1058e9a69facd075a8846"
+  },
+  {
+    "slot": 184,
+    "seed": 28109,
+    "archive_slot": 184,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "81781e6d30e469633b4db66afc34d878a59400b28621d88a507d5382296a21d6",
+    "R1_byte_parity": true,
+    "R1_terminal": "8771f53aa6ca02631ff52ce696de3a8e07545e1cbf0384e90e12f756f004e6aa"
+  },
+  {
+    "slot": 188,
+    "seed": 46703,
+    "archive_slot": 188,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "679b4cea9a80bb0b1b5f2db34b4e0c8745f37d97bb89a5578bfc94a1cd9d55b5",
+    "R1_byte_parity": true,
+    "R1_terminal": "cbde2539b3a30ba85cc77e2352c2f471943a0a678a872261ef8e77144dac9bbe"
+  },
+  {
+    "slot": 192,
+    "seed": 14317,
+    "archive_slot": 192,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "54d0c97659dad46c15a522a70dfe66271fd5c35b98c45f79ca901612d2695c1b",
+    "R1_byte_parity": true,
+    "R1_terminal": "336ad1dc33bd987dfa06bb3834122829c8b8a075ec7f0ef1e037cebd737c8ecc"
+  },
+  {
+    "slot": 196,
+    "seed": 28109,
+    "archive_slot": 196,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "baaae2a24bff8c42a9600fcb8adf5c303a7136480e3d2c72ed8d6d2ea16cfb94",
+    "R1_byte_parity": true,
+    "R1_terminal": "deba7e707f398a802cae79766484e6294c9ffc542e1b92b29ca75bb84252d8f8"
+  },
+  {
+    "slot": 200,
+    "seed": 46703,
+    "archive_slot": 200,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "7de147d98f2f339d7b4b9afec7b974952074f37f10bc8047a09070a746e262cd",
+    "R1_byte_parity": true,
+    "R1_terminal": "36484db33ba18bac9b40b819a4b7955509fb18a0bccb24902875edeea69a72c7"
+  },
+  {
+    "slot": 204,
+    "seed": 14317,
+    "archive_slot": 204,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "979f1f84e7dda23dd1df0547ac8ffb45c1cb1d6be9749953b9aacca184671ac5",
+    "R1_byte_parity": true,
+    "R1_terminal": "8890508f5eba811565edf2dd3b8c46461b2a8625ebc6ee07478dfdbb6536e112"
+  },
+  {
+    "slot": 208,
+    "seed": 28109,
+    "archive_slot": 208,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "c060a05f0531b9341b8eeb26702d1bf93de7ff2e3866f8bb24928728fb41d01c",
+    "R1_byte_parity": true,
+    "R1_terminal": "3822c35b5346f3a8cf997da43629f5eb18f39fac1c65d92ccc36debed1da100c"
+  },
+  {
+    "slot": 212,
+    "seed": 46703,
+    "archive_slot": 212,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "6c3c60c87ad21681a1bb034da19b0a758688cefa58600704615d201c80d30d9e",
+    "R1_byte_parity": true,
+    "R1_terminal": "66aad21ff708d5b6e273d321f5e39f3ab0ec052d5ac3bc12e78971cabdc07cca"
+  },
+  {
+    "slot": 216,
+    "seed": 14317,
+    "archive_slot": 216,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "79f6c045805fb8a1f995ee46fe346651f14b719427dc4191a6bd44657d5278ae",
+    "R1_byte_parity": true,
+    "R1_terminal": "043acbe950403c1091837d5e4ed72d100df0685fa4497e9e8d316a4168d31909"
+  },
+  {
+    "slot": 220,
+    "seed": 28109,
+    "archive_slot": 220,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "03e1992e1b28b0977a0ed4db028a917b8f8b27de89b129924385f65f6617e793",
+    "R1_byte_parity": true,
+    "R1_terminal": "a42871eb612ebe087fe9668d22499ae61a02458583a13d5c0c75330480163daa"
+  },
+  {
+    "slot": 224,
+    "seed": 46703,
+    "archive_slot": 224,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "f810c4073422d84759bf3924999097590e60575043e3dffab4d15581b5e03562",
+    "R1_byte_parity": true,
+    "R1_terminal": "a683c640fdf29049a2a790af988d66545e4849775723a2e99251fcb71c21dbfa"
+  },
+  {
+    "slot": 228,
+    "seed": 14317,
+    "archive_slot": 228,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "aa54088e66829dd3247aa3ed059b39d1884245bd3847d6bde0f13a9032bf22e4",
+    "R1_byte_parity": true,
+    "R1_terminal": "930fc2372dddde9ee11be010b0631b9b1690206712b280360d095f43be6b910a"
+  },
+  {
+    "slot": 232,
+    "seed": 28109,
+    "archive_slot": 232,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "5b7264aaf3354e1a784f21fdf3de29e152d615997a59bf514b2205fa9bf79570",
+    "R1_byte_parity": true,
+    "R1_terminal": "c0493c70c2472dfbeb935f17327013ba8bd04974e600e1e7099125af0d53a31c"
+  },
+  {
+    "slot": 236,
+    "seed": 46703,
+    "archive_slot": 236,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "83df7bd448c1e3a924d5d732883e89cb287bc88952dde9b2701ac89c3e3b8bc7",
+    "R1_byte_parity": true,
+    "R1_terminal": "880489699d174087630c111a9a3d872ce702cbe4d7aa294af4caabd815a0de3e"
+  },
+  {
+    "slot": 240,
+    "seed": 14317,
+    "archive_slot": 240,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "6e2b953aeb44958f3aaf3b1a3cf2792e1bfce89ad980b5d79d719edd04987860",
+    "R1_byte_parity": true,
+    "R1_terminal": "c050db4eeaf096075581137648bdd1f77335ad7b0aace4d20e028f559b868e07"
+  },
+  {
+    "slot": 244,
+    "seed": 28109,
+    "archive_slot": 244,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "33d19de81287f3d212b7d07eb5527210e33634d41e6170af5291b67db1241606",
+    "R1_byte_parity": true,
+    "R1_terminal": "cff6080ed4697a9cbf372602f2e97fecb213b5d9ba05e7ea62ca8415a1f9cfdb"
+  },
+  {
+    "slot": 248,
+    "seed": 46703,
+    "archive_slot": 248,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "05e264bac66b6c11c8b015ff24d8bc2baa5e9135b5d51342d1dea480b8f3f259",
+    "R1_byte_parity": true,
+    "R1_terminal": "ce35e842f5f64a7d14e12bafe6f061d3b0c24971f8280aa4da76713fec09b31d"
+  },
+  {
+    "slot": 252,
+    "seed": 14317,
+    "archive_slot": 252,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "e886d54100b5b8a20b94c8c7f85d19615e1d94304b22077f5efcb5ff3d06edf3",
+    "R1_byte_parity": true,
+    "R1_terminal": "d817e30c00b8f1f99f86df793aa961f50f0f5c07fbcefdfe884bbc088ee61587"
+  },
+  {
+    "slot": 256,
+    "seed": 28109,
+    "archive_slot": 256,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "095a399c78a847cb2bcd7e98907a1baec1dda219bab93b7585b821445aa8999c",
+    "R1_byte_parity": true,
+    "R1_terminal": "56525ab99c9b911aed48e272b792f49d950b353a5a20e38c694f48ca3f7ae88f"
+  },
+  {
+    "slot": 260,
+    "seed": 46703,
+    "archive_slot": 260,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "fdafb6ecb5d0fae3e867417d4d31e11d33a7e7152a0e7bc88dbbc8ee5c92fdfa",
+    "R1_byte_parity": true,
+    "R1_terminal": "c0250477cf69f0a809d7e1f5365367f731bbae2426855865b73aaf277713f9e9"
+  },
+  {
+    "slot": 264,
+    "seed": 14317,
+    "archive_slot": 264,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "d246967a5440f35bbebed32868699128d1a8998d3c7e78b0151cc017c29da8c8",
+    "R1_byte_parity": true,
+    "R1_terminal": "d23106d66ba2c1263fd6eb3a359c8c65d8ac430139b7c6f1208f71362078905a"
+  },
+  {
+    "slot": 268,
+    "seed": 28109,
+    "archive_slot": 268,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "963d2f390f4ba6d42e629691d9326b3d5b75d5537801469f950300f92f4010a4",
+    "R1_byte_parity": true,
+    "R1_terminal": "b4a0a48c52be3435183d45bb05942a28a920c5c67f066ebe2b921821c1d31a6a"
+  },
+  {
+    "slot": 272,
+    "seed": 46703,
+    "archive_slot": 272,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "5834b0942bef88adbfe872ff41e84862284eaa9df1c90b07a6e1317148dc06d0",
+    "R1_byte_parity": true,
+    "R1_terminal": "2265f17131bed4dfd777e6704b1758bc0f6982716fb37343286eba89d2fa2e0c"
+  },
+  {
+    "slot": 276,
+    "seed": 14317,
+    "archive_slot": 276,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "98588888b04f872a55324f202dc8cbbdd6a70ad9cf22b4e114b00048a0b4eb56",
+    "R1_byte_parity": true,
+    "R1_terminal": "8ef8653f8e4b6850fc49a3a07478dfd8b85fa8befd03f1671ab91b9118e0dc3e"
+  },
+  {
+    "slot": 280,
+    "seed": 28109,
+    "archive_slot": 280,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "1ae22fa5fd419ccd51aefd20058820017a110a3db5f5cb4d9501185e9c45434b",
+    "R1_byte_parity": true,
+    "R1_terminal": "5a7bd8080b932468c05fed5ca625f40c38c8b06d27d978f252dfd4c470a2a56c"
+  },
+  {
+    "slot": 284,
+    "seed": 46703,
+    "archive_slot": 284,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "4ec3640edd4f8999871fa3e573041de5da5b9a14b8ac64736544c177ce44f9aa",
+    "R1_byte_parity": true,
+    "R1_terminal": "0742c3616598ed56cb8d40b795a3b8c07337b5287e2a71d8799767ee4e73473e"
+  },
+  {
+    "slot": 288,
+    "seed": 14317,
+    "archive_slot": 288,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "a5758013f526c1c3f23a49a6323687b5056997d7e2951af1aed90b202313b408",
+    "R1_byte_parity": true,
+    "R1_terminal": "014aed169c63b3dec134acd56a4bc180f963080e9f475a341adce3c88ec92387"
+  },
+  {
+    "slot": 292,
+    "seed": 28109,
+    "archive_slot": 292,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "1cf0bca50bdaf253e03533c7823142f9899a6d06058806a3694be4cb0b1a7777",
+    "R1_byte_parity": true,
+    "R1_terminal": "45534c2171cecf9657c7902fd5c6f130b7602f6b31d422d4c1d6ef901da679a0"
+  },
+  {
+    "slot": 296,
+    "seed": 46703,
+    "archive_slot": 296,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "15d451ee3ccaa6ebc30c8992910e8a508af1e3f1e0f63224af74777e38994d7c",
+    "R1_byte_parity": true,
+    "R1_terminal": "9b7e6750c4d91690c6123e73cec7991f2f053e9ebc5ec8473b98666ff53b6444"
+  },
+  {
+    "slot": 300,
+    "seed": 14317,
+    "archive_slot": 300,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "b3c168dfe6106405f0394f3d7e10a6e474379c4317255e8b954235976c3709a2",
+    "R1_byte_parity": true,
+    "R1_terminal": "ebd237dacab6a147fd0427a77b3396cd2e65657a4442009b8316e31f3c8d4e63"
+  },
+  {
+    "slot": 304,
+    "seed": 28109,
+    "archive_slot": 304,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "eac0329c516b046518bb5b30806b8d48b7cf44cc2921eaa65a0880f6665976d4",
+    "R1_byte_parity": true,
+    "R1_terminal": "1be6c17c09ebb0c02e91dbffa077a00bb475598a1d8005b10de5f0ba8144ff0d"
+  },
+  {
+    "slot": 308,
+    "seed": 46703,
+    "archive_slot": 308,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "57062de2655a84f131d743acc834fff80962357eaf45c714ea8a8c4f6f60ea89",
+    "R1_byte_parity": true,
+    "R1_terminal": "b4d98d052bd99656354d8c4a5279ea2ba67cda3784306165a626626cae161175"
+  },
+  {
+    "slot": 312,
+    "seed": 14317,
+    "archive_slot": 312,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "0a8d798d55bcec2471d1c1a81b39f28655e3c608c29b55d5e8cbe102d325e5cc",
+    "R1_byte_parity": true,
+    "R1_terminal": "5e144ec0e6959c34e94306510d6b53080acea573d20bfd0e1c8400326a81acd6"
+  },
+  {
+    "slot": 316,
+    "seed": 28109,
+    "archive_slot": 316,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "b30e920306cf8e61adb07f4f5591c9b976b301d0c8e8612e734539e94056e918",
+    "R1_byte_parity": true,
+    "R1_terminal": "cf1eaebace0a593d575dbba3717023b99273f6444db43fe0768c56acece77887"
+  },
+  {
+    "slot": 320,
+    "seed": 46703,
+    "archive_slot": 320,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "c317b544d3a1fdeb93a18892c00666c1f5b102796f3710ab19b32d9606dfe49e",
+    "R1_byte_parity": true,
+    "R1_terminal": "294c9aa5247f43b5e0b1215c8af987b70171c39ef1c67c9291e870ddb7362c50"
+  },
+  {
+    "slot": 324,
+    "seed": 14317,
+    "archive_slot": 324,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "81a007b5c4fc0f23b713fa40782d97aff18606a1eeeff5042624b66880761c6f",
+    "R1_byte_parity": true,
+    "R1_terminal": "a292c568a90a7642b434da068ff675d222d6ce66b4cc408f022f64b3c1c4ab4a"
+  },
+  {
+    "slot": 328,
+    "seed": 28109,
+    "archive_slot": 328,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "300df6d63a79a060b3795a79aed3f090a3853ea33bca4c60181a950ae773d8b1",
+    "R1_byte_parity": true,
+    "R1_terminal": "ff9b20f6da71e6660afa07cb135b00f89063ae61b27e5a8519551467a94cacd0"
+  },
+  {
+    "slot": 332,
+    "seed": 46703,
+    "archive_slot": 332,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "35a74362715db3943673db3bc6773e93bac345813b62bda097e411017bac9203",
+    "R1_byte_parity": true,
+    "R1_terminal": "5c94353691b07810e7cede5b96da2e3527a32a63009de34db644b552b61f6e0c"
+  },
+  {
+    "slot": 336,
+    "seed": 14317,
+    "archive_slot": 336,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "46cc41b0f04a0b860746d030488f2bd4261859efdf536bbfbecb22c69ec55957",
+    "R1_byte_parity": true,
+    "R1_terminal": "cfac872df174a571a763fa32a021f7244d253aee189383d256c233f1d3b89a3c"
+  },
+  {
+    "slot": 340,
+    "seed": 28109,
+    "archive_slot": 340,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "ba15fcf432aef1aa081168540cd9fd23d4f5b8763624c23e850921558d5f8af1",
+    "R1_byte_parity": true,
+    "R1_terminal": "037f2ca92619d8c9948a9bb6304a93603f339e17668a3fd0e38c96862b1749d6"
+  },
+  {
+    "slot": 344,
+    "seed": 46703,
+    "archive_slot": 344,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "4a406e97fae664f5eae9ebda068f32e6f7b4d188bb8014916cb4bd2eaa54a595",
+    "R1_byte_parity": true,
+    "R1_terminal": "fc35772be8a7794be90c0027b0ee32a8b83857d1108d8665c7f859b1bb8ee079"
+  },
+  {
+    "slot": 348,
+    "seed": 14317,
+    "archive_slot": 348,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "6fb52241c2114e6a6546cb02c00a161e1ce711476afb67a30b752dd8ea3ca07a",
+    "R1_byte_parity": true,
+    "R1_terminal": "f2c9d24053f8251d8091f5311578e23ef167780e10c2ebbfc80e7c6f5f99e029"
+  },
+  {
+    "slot": 352,
+    "seed": 28109,
+    "archive_slot": 352,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "9564fa7b0937beba60cdd1851771823780a5f75ddb98cbfe5289b2ac9ebbbd80",
+    "R1_byte_parity": true,
+    "R1_terminal": "8c3b41d8f3a82e98b508eeef1f504c456b93fdc7a0e09a4486ff1ecb79c8ed49"
+  },
+  {
+    "slot": 356,
+    "seed": 46703,
+    "archive_slot": 356,
+    "historical_input_equal": false,
+    "archive_byte_parity": true,
+    "archive_terminal": "b8c304218e0d431ec0959ed3ffa16dae84009c075119b35b4a70c58bcc3c1217",
+    "R1_byte_parity": true,
+    "R1_terminal": "8c5b61638f3cdaf90de6d16bf75f727f231248282d52ae5918c28d6e40f1ff6d"
+  }
+]

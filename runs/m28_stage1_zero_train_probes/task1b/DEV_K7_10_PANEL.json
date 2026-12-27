@@ -1,0 +1,1866 @@
+{
+  "slots": [
+    {
+      "panel": "D2",
+      "pocket": "51843831c7203c33ed640b786abedc4f195416cac6e98a879519795a1cda1928",
+      "bag": [
+        1808,
+        246,
+        1687,
+        1014,
+        1014,
+        1686,
+        2
+      ],
+      "source": "val_select",
+      "id": "38622",
+      "pdb": "4jy0",
+      "identity": "cc1008bbb17702a72bfa33a7c5d3eb4744c899bb311a5d715cc82bbdb7ad0ba4",
+      "seed": 14317,
+      "slot": 0
+    },
+    {
+      "panel": "D2",
+      "pocket": "2302917581657610b1bbeea4ee3fcb7dcc52479147b143eddcc1188efb768dad",
+      "bag": [
+        45,
+        1,
+        1,
+        1,
+        150,
+        1585,
+        280,
+        1448
+      ],
+      "source": "val_select",
+      "id": "9435",
+      "pdb": "1zgi",
+      "identity": "9536072c7ffa6d4afa3cee3d6b6d82170ba9842dc8f552b416160021f585a422",
+      "seed": 14317,
+      "slot": 1
+    },
+    {
+      "panel": "D2",
+      "pocket": "4be2aa98c43bee2444e086595bcbc53e86e7f01c7a73ae33a1f4ecaf53c46b68",
+      "bag": [
+        338,
+        1,
+        1,
+        962,
+        1699,
+        1538,
+        1686,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "95831",
+      "pdb": "3o99",
+      "identity": "fccb402ce2d16f1298e3e0415f771c7d81fa81de13de74f77dc3851da7d32c5e",
+      "seed": 14317,
+      "slot": 2
+    },
+    {
+      "panel": "D2",
+      "pocket": "6236aaf4bb7c309286d8e8603fe78dbdd248b8bd0bd1ac68fa7396e4b692546c",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "23867",
+      "pdb": "1agm",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 14317,
+      "slot": 3
+    },
+    {
+      "panel": "D2",
+      "pocket": "34d7fb38a701fc00bd0a23c85e847c5c78101bbc75b5aaf23d1b4c9762110378",
+      "bag": [
+        1267,
+        993,
+        1815,
+        3,
+        522,
+        1013,
+        36
+      ],
+      "source": "val_select",
+      "id": "67683",
+      "pdb": "1v3x",
+      "identity": "00f04ab8afcca9d149e11e4103a460cf3be633cca72e17b77eda529fc7a6e133",
+      "seed": 14317,
+      "slot": 4
+    },
+    {
+      "panel": "D2",
+      "pocket": "2d8373c5c033035371a939c740fc04a4ac81719ad7cc132d28e4a25b1b53c0a2",
+      "bag": [
+        2071,
+        1383,
+        1383,
+        1209,
+        1209,
+        1686,
+        40,
+        40
+      ],
+      "source": "val_select",
+      "id": "81165",
+      "pdb": "2aa9",
+      "identity": "29fab5c12e4b237ab3a1c312eadb8b9b2e57eb3cbbcce14383550cd659f30a6d",
+      "seed": 14317,
+      "slot": 5
+    },
+    {
+      "panel": "D2",
+      "pocket": "0bde2c7f4b05b2f0191e3d28c197a605283a354187739bbd8967eeb8d7a07e6a",
+      "bag": [
+        56,
+        1,
+        3,
+        150,
+        1034,
+        1853,
+        1538,
+        1248,
+        36
+      ],
+      "source": "val_select",
+      "id": "79622",
+      "pdb": "5qc1",
+      "identity": "f2951f931e8393b892a11bc70e32f5464b07e1432dc74e9388af48181be0d737",
+      "seed": 14317,
+      "slot": 6
+    },
+    {
+      "panel": "D2",
+      "pocket": "9e7e01f20aaa80be98f2d8f01983364d31f391602048618894352f60ed401947",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "41414",
+      "pdb": "1kxh",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 14317,
+      "slot": 7
+    },
+    {
+      "panel": "D2",
+      "pocket": "29874521361803487af9c8427a5bb2a61a5059ba321b17bd0d61c78f711de919",
+      "bag": [
+        1056,
+        1,
+        1,
+        1209,
+        1209,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "2098",
+      "pdb": "5dp0",
+      "identity": "7ff543d04fd86421bd7dd90203310a1f2d1a8b1f5bd6afcc0b5cb59a271b0fdc",
+      "seed": 14317,
+      "slot": 8
+    },
+    {
+      "panel": "D2",
+      "pocket": "a8a8544a53279a71cd4d19065496726f81726e93b33fc0478d566999fbe59c79",
+      "bag": [
+        897,
+        1,
+        1,
+        1072,
+        1382,
+        1382,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "53682",
+      "pdb": "2cm7",
+      "identity": "b243f27a58d4c8f8ea07ea07d8accb22b9c651ff73ed600886180c33e213a393",
+      "seed": 14317,
+      "slot": 9
+    },
+    {
+      "panel": "D2",
+      "pocket": "87cf20126dcf4cc8428f78864aab5a4fa1714460a2816af4439be1ac7105e369",
+      "bag": [
+        1173,
+        2126,
+        1144,
+        1144,
+        399,
+        1209,
+        1433,
+        1013,
+        1013
+      ],
+      "source": "val_select",
+      "id": "818",
+      "pdb": "2qtr",
+      "identity": "98d78b230a90567f0b5dd09a26249bb2b42f11e3a6d66c70dc9a8442d57c746f",
+      "seed": 14317,
+      "slot": 10
+    },
+    {
+      "panel": "D2",
+      "pocket": "0d0216c104797caa602370d437952e3a80c51b5f36e9893eef0d88a4a4fd8533",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "77901",
+      "pdb": "1gai",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 14317,
+      "slot": 11
+    },
+    {
+      "panel": "D2",
+      "pocket": "3535de38544072401665155945273db9844f9cec4f18f17dc96bbca8100423c2",
+      "bag": [
+        1,
+        1656,
+        1098,
+        1209,
+        280,
+        1932,
+        36
+      ],
+      "source": "val_select",
+      "id": "34350",
+      "pdb": "5fhm",
+      "identity": "4d2392e48fff583c0d5c5ab9990f761ac9d2962de8aa865073a5406a742978dd",
+      "seed": 14317,
+      "slot": 12
+    },
+    {
+      "panel": "D2",
+      "pocket": "8ae9d82e726f4b26bd3e95d202df59f5839bae786c6ef4f7397ab29003304ab5",
+      "bag": [
+        45,
+        1,
+        1,
+        1,
+        150,
+        1585,
+        280,
+        1448
+      ],
+      "source": "val_select",
+      "id": "53531",
+      "pdb": "2bdy",
+      "identity": "9536072c7ffa6d4afa3cee3d6b6d82170ba9842dc8f552b416160021f585a422",
+      "seed": 14317,
+      "slot": 13
+    },
+    {
+      "panel": "D2",
+      "pocket": "74f40ec61960c547643f67d227e401d20acbf80e04748a51ac88e3ddec3cddfc",
+      "bag": [
+        1817,
+        1,
+        1,
+        962,
+        1382,
+        1538,
+        1686,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "34551",
+      "pdb": "3sa7",
+      "identity": "665de7ce8e7bdba839b339f9096fa46db8933daeb7639345bf97cd527653e4b5",
+      "seed": 14317,
+      "slot": 14
+    },
+    {
+      "panel": "D2",
+      "pocket": "6ea7bb16f0d73cc09a9e43de08aadc91b4aa470f90ee447542f45ec9e134cb11",
+      "bag": [
+        1,
+        1,
+        652,
+        1073,
+        150,
+        1538,
+        1013,
+        1013,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "44739",
+      "pdb": "4gja",
+      "identity": "63bc44213386d4e990b888b96bc92a9d4a0a28e378dd6a4b82e622e1e1e178f7",
+      "seed": 14317,
+      "slot": 15
+    },
+    {
+      "panel": "D2",
+      "pocket": "de8d0586ae65f609652db513c1447705f3d633b2acbcdb00a78f4fa3f7c6605a",
+      "bag": [
+        1524,
+        1,
+        1357,
+        687,
+        1382,
+        1686,
+        2
+      ],
+      "source": "val_select",
+      "id": "11681",
+      "pdb": "1uml",
+      "identity": "ad100e5221c9da97305d9429b345af01fd7e019bee573eb57b8857caa9680c33",
+      "seed": 14317,
+      "slot": 16
+    },
+    {
+      "panel": "D2",
+      "pocket": "696513cba13a19a1cea91304f5e4df407eb3eb8a42cea7a82a2b935cb61adc22",
+      "bag": [
+        5,
+        1,
+        1,
+        1014,
+        1463,
+        522,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "9838",
+      "pdb": "4ode",
+      "identity": "a9d82ebb7e5ca0d0e3e3e5a4d3fe50cbe7cd07d6c7a4d666c33bd6d6e1048fba",
+      "seed": 14317,
+      "slot": 17
+    },
+    {
+      "panel": "D2",
+      "pocket": "f29e53652f79c0fe439acc32dba86f4ddadf5421201fdf2d54680478f3256814",
+      "bag": [
+        1,
+        1,
+        1,
+        1,
+        2102,
+        1209,
+        1686,
+        280,
+        2055
+      ],
+      "source": "val_select",
+      "id": "83523",
+      "pdb": "1rdt",
+      "identity": "b34c6c03a969e758f3518161707e02763e059a7763ea770427586c63cf92a276",
+      "seed": 14317,
+      "slot": 18
+    },
+    {
+      "panel": "D2",
+      "pocket": "84949ea19aa63b36ecef4d7ad52ea02f0f26fe22e659c4369bcded5ef94ff2a7",
+      "bag": [
+        1,
+        1,
+        652,
+        1073,
+        150,
+        1538,
+        1013,
+        1013,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "39999",
+      "pdb": "3q3t",
+      "identity": "63bc44213386d4e990b888b96bc92a9d4a0a28e378dd6a4b82e622e1e1e178f7",
+      "seed": 14317,
+      "slot": 19
+    },
+    {
+      "panel": "D2",
+      "pocket": "9b9bd99a3872ee743c3648323b38e17713ef16bbf1fa890f3003b574a7c738f6",
+      "bag": [
+        1173,
+        1,
+        1144,
+        1209,
+        280,
+        1433,
+        1013
+      ],
+      "source": "val_select",
+      "id": "81861",
+      "pdb": "1eiy",
+      "identity": "19d7c77a826a62923df43b52f103a96ce32a444d941ec84dd0c2f29fcbecc3a7",
+      "seed": 14317,
+      "slot": 20
+    },
+    {
+      "panel": "D2",
+      "pocket": "ccb4d10225751ce75e9d00ff9d472afde562d6d48c04a79f35e9896263eb923e",
+      "bag": [
+        5,
+        1,
+        1,
+        1014,
+        1463,
+        522,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "12646",
+      "pdb": "4oq3",
+      "identity": "a9d82ebb7e5ca0d0e3e3e5a4d3fe50cbe7cd07d6c7a4d666c33bd6d6e1048fba",
+      "seed": 14317,
+      "slot": 21
+    },
+    {
+      "panel": "D2",
+      "pocket": "d6893a326ec016a721d44c9ca18f45e0559516e7746170a472adb9dee36aa36c",
+      "bag": [
+        1,
+        1,
+        1231,
+        1571,
+        1585,
+        1538,
+        2,
+        2,
+        37
+      ],
+      "source": "val_select",
+      "id": "43401",
+      "pdb": "4fw7",
+      "identity": "0598d556cfb614e396308d4445e82a5ca4e485bcccc491405fcba919db2d970f",
+      "seed": 14317,
+      "slot": 22
+    },
+    {
+      "panel": "D2",
+      "pocket": "e857031e09d6195c0bab52b2d5e827e4fe01491f874ba01eee1fe02bc1be83a3",
+      "bag": [
+        1,
+        1,
+        652,
+        1073,
+        150,
+        1538,
+        1013,
+        1013,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "66383",
+      "pdb": "2g1n",
+      "identity": "63bc44213386d4e990b888b96bc92a9d4a0a28e378dd6a4b82e622e1e1e178f7",
+      "seed": 14317,
+      "slot": 23
+    },
+    {
+      "panel": "D2",
+      "pocket": "e3715b390396fb40cc01eadce57a24cfd94d384366f239221bae409912553176",
+      "bag": [
+        1269,
+        1,
+        1144,
+        1014,
+        1699,
+        1686,
+        2
+      ],
+      "source": "val_select",
+      "id": "51841",
+      "pdb": "3bgb",
+      "identity": "ab4db5b3a8951606354e79111c5a70fa0b50e462e36f6786a2cea15d2e333e5f",
+      "seed": 14317,
+      "slot": 24
+    },
+    {
+      "panel": "D2",
+      "pocket": "16371aaecbdec4b467ead31670eeb83706ecce5a69ae05fa4afd5bbe3b368901",
+      "bag": [
+        1,
+        1,
+        1,
+        1,
+        1108,
+        1209,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "73960",
+      "pdb": "2nnq",
+      "identity": "d334bfeebb1aa92114ad47a4030c0b50596d32507b9089d6078e158fd3a946e8",
+      "seed": 14317,
+      "slot": 25
+    },
+    {
+      "panel": "D2",
+      "pocket": "c9cae91a899b4bca8331fc8e5efdba4a3a2672137e55c587d46d29bfeffdc1cd",
+      "bag": [
+        1817,
+        1,
+        1475,
+        1209,
+        1209,
+        1382,
+        1686,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "3374",
+      "pdb": "4ajj",
+      "identity": "7b71461ca72674a42133dafabcbd2bb4368f4fe9ea6b418ff0eecbc5c567d02e",
+      "seed": 14317,
+      "slot": 26
+    },
+    {
+      "panel": "D2",
+      "pocket": "11eeb167aded0383abbec0473c461742e7a2e540f075e733e61b4724a2889a6b",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "21760",
+      "pdb": "1gah",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 14317,
+      "slot": 27
+    },
+    {
+      "panel": "D2",
+      "pocket": "a2a978fd0387f25ac565879d43266ffc3a0d0d41eda393183e13803fddd605e9",
+      "bag": [
+        1079,
+        1267,
+        3,
+        280,
+        1448,
+        36,
+        37
+      ],
+      "source": "val_select",
+      "id": "77225",
+      "pdb": "1f0t",
+      "identity": "cdd5a46c7b6e31af8c9248f4f35f1ef52c7bb2bba98c0fdbb93dc8488ce3b182",
+      "seed": 14317,
+      "slot": 28
+    },
+    {
+      "panel": "D2",
+      "pocket": "fd6133bf4901ae9f2ad88d1f1f9b6b75c68d0d828280391d2b66c2fa6fd49437",
+      "bag": [
+        1,
+        1,
+        1687,
+        150,
+        1382,
+        1686,
+        1686,
+        1448
+      ],
+      "source": "val_select",
+      "id": "24500",
+      "pdb": "1owd",
+      "identity": "687b562b8e04b75fa4e43962c538f0b17d3a6c972ae9b01ef9031065b12bc55a",
+      "seed": 14317,
+      "slot": 29
+    },
+    {
+      "panel": "D2",
+      "pocket": "51843831c7203c33ed640b786abedc4f195416cac6e98a879519795a1cda1928",
+      "bag": [
+        1808,
+        246,
+        1687,
+        1014,
+        1014,
+        1686,
+        2
+      ],
+      "source": "val_select",
+      "id": "38622",
+      "pdb": "4jy0",
+      "identity": "cc1008bbb17702a72bfa33a7c5d3eb4744c899bb311a5d715cc82bbdb7ad0ba4",
+      "seed": 28109,
+      "slot": 30
+    },
+    {
+      "panel": "D2",
+      "pocket": "2302917581657610b1bbeea4ee3fcb7dcc52479147b143eddcc1188efb768dad",
+      "bag": [
+        45,
+        1,
+        1,
+        1,
+        150,
+        1585,
+        280,
+        1448
+      ],
+      "source": "val_select",
+      "id": "9435",
+      "pdb": "1zgi",
+      "identity": "9536072c7ffa6d4afa3cee3d6b6d82170ba9842dc8f552b416160021f585a422",
+      "seed": 28109,
+      "slot": 31
+    },
+    {
+      "panel": "D2",
+      "pocket": "4be2aa98c43bee2444e086595bcbc53e86e7f01c7a73ae33a1f4ecaf53c46b68",
+      "bag": [
+        338,
+        1,
+        1,
+        962,
+        1699,
+        1538,
+        1686,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "95831",
+      "pdb": "3o99",
+      "identity": "fccb402ce2d16f1298e3e0415f771c7d81fa81de13de74f77dc3851da7d32c5e",
+      "seed": 28109,
+      "slot": 32
+    },
+    {
+      "panel": "D2",
+      "pocket": "6236aaf4bb7c309286d8e8603fe78dbdd248b8bd0bd1ac68fa7396e4b692546c",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "23867",
+      "pdb": "1agm",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 28109,
+      "slot": 33
+    },
+    {
+      "panel": "D2",
+      "pocket": "34d7fb38a701fc00bd0a23c85e847c5c78101bbc75b5aaf23d1b4c9762110378",
+      "bag": [
+        1267,
+        993,
+        1815,
+        3,
+        522,
+        1013,
+        36
+      ],
+      "source": "val_select",
+      "id": "67683",
+      "pdb": "1v3x",
+      "identity": "00f04ab8afcca9d149e11e4103a460cf3be633cca72e17b77eda529fc7a6e133",
+      "seed": 28109,
+      "slot": 34
+    },
+    {
+      "panel": "D2",
+      "pocket": "2d8373c5c033035371a939c740fc04a4ac81719ad7cc132d28e4a25b1b53c0a2",
+      "bag": [
+        2071,
+        1383,
+        1383,
+        1209,
+        1209,
+        1686,
+        40,
+        40
+      ],
+      "source": "val_select",
+      "id": "81165",
+      "pdb": "2aa9",
+      "identity": "29fab5c12e4b237ab3a1c312eadb8b9b2e57eb3cbbcce14383550cd659f30a6d",
+      "seed": 28109,
+      "slot": 35
+    },
+    {
+      "panel": "D2",
+      "pocket": "0bde2c7f4b05b2f0191e3d28c197a605283a354187739bbd8967eeb8d7a07e6a",
+      "bag": [
+        56,
+        1,
+        3,
+        150,
+        1034,
+        1853,
+        1538,
+        1248,
+        36
+      ],
+      "source": "val_select",
+      "id": "79622",
+      "pdb": "5qc1",
+      "identity": "f2951f931e8393b892a11bc70e32f5464b07e1432dc74e9388af48181be0d737",
+      "seed": 28109,
+      "slot": 36
+    },
+    {
+      "panel": "D2",
+      "pocket": "9e7e01f20aaa80be98f2d8f01983364d31f391602048618894352f60ed401947",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "41414",
+      "pdb": "1kxh",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 28109,
+      "slot": 37
+    },
+    {
+      "panel": "D2",
+      "pocket": "29874521361803487af9c8427a5bb2a61a5059ba321b17bd0d61c78f711de919",
+      "bag": [
+        1056,
+        1,
+        1,
+        1209,
+        1209,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "2098",
+      "pdb": "5dp0",
+      "identity": "7ff543d04fd86421bd7dd90203310a1f2d1a8b1f5bd6afcc0b5cb59a271b0fdc",
+      "seed": 28109,
+      "slot": 38
+    },
+    {
+      "panel": "D2",
+      "pocket": "a8a8544a53279a71cd4d19065496726f81726e93b33fc0478d566999fbe59c79",
+      "bag": [
+        897,
+        1,
+        1,
+        1072,
+        1382,
+        1382,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "53682",
+      "pdb": "2cm7",
+      "identity": "b243f27a58d4c8f8ea07ea07d8accb22b9c651ff73ed600886180c33e213a393",
+      "seed": 28109,
+      "slot": 39
+    },
+    {
+      "panel": "D2",
+      "pocket": "87cf20126dcf4cc8428f78864aab5a4fa1714460a2816af4439be1ac7105e369",
+      "bag": [
+        1173,
+        2126,
+        1144,
+        1144,
+        399,
+        1209,
+        1433,
+        1013,
+        1013
+      ],
+      "source": "val_select",
+      "id": "818",
+      "pdb": "2qtr",
+      "identity": "98d78b230a90567f0b5dd09a26249bb2b42f11e3a6d66c70dc9a8442d57c746f",
+      "seed": 28109,
+      "slot": 40
+    },
+    {
+      "panel": "D2",
+      "pocket": "0d0216c104797caa602370d437952e3a80c51b5f36e9893eef0d88a4a4fd8533",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "77901",
+      "pdb": "1gai",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 28109,
+      "slot": 41
+    },
+    {
+      "panel": "D2",
+      "pocket": "3535de38544072401665155945273db9844f9cec4f18f17dc96bbca8100423c2",
+      "bag": [
+        1,
+        1656,
+        1098,
+        1209,
+        280,
+        1932,
+        36
+      ],
+      "source": "val_select",
+      "id": "34350",
+      "pdb": "5fhm",
+      "identity": "4d2392e48fff583c0d5c5ab9990f761ac9d2962de8aa865073a5406a742978dd",
+      "seed": 28109,
+      "slot": 42
+    },
+    {
+      "panel": "D2",
+      "pocket": "8ae9d82e726f4b26bd3e95d202df59f5839bae786c6ef4f7397ab29003304ab5",
+      "bag": [
+        45,
+        1,
+        1,
+        1,
+        150,
+        1585,
+        280,
+        1448
+      ],
+      "source": "val_select",
+      "id": "53531",
+      "pdb": "2bdy",
+      "identity": "9536072c7ffa6d4afa3cee3d6b6d82170ba9842dc8f552b416160021f585a422",
+      "seed": 28109,
+      "slot": 43
+    },
+    {
+      "panel": "D2",
+      "pocket": "74f40ec61960c547643f67d227e401d20acbf80e04748a51ac88e3ddec3cddfc",
+      "bag": [
+        1817,
+        1,
+        1,
+        962,
+        1382,
+        1538,
+        1686,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "34551",
+      "pdb": "3sa7",
+      "identity": "665de7ce8e7bdba839b339f9096fa46db8933daeb7639345bf97cd527653e4b5",
+      "seed": 28109,
+      "slot": 44
+    },
+    {
+      "panel": "D2",
+      "pocket": "6ea7bb16f0d73cc09a9e43de08aadc91b4aa470f90ee447542f45ec9e134cb11",
+      "bag": [
+        1,
+        1,
+        652,
+        1073,
+        150,
+        1538,
+        1013,
+        1013,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "44739",
+      "pdb": "4gja",
+      "identity": "63bc44213386d4e990b888b96bc92a9d4a0a28e378dd6a4b82e622e1e1e178f7",
+      "seed": 28109,
+      "slot": 45
+    },
+    {
+      "panel": "D2",
+      "pocket": "de8d0586ae65f609652db513c1447705f3d633b2acbcdb00a78f4fa3f7c6605a",
+      "bag": [
+        1524,
+        1,
+        1357,
+        687,
+        1382,
+        1686,
+        2
+      ],
+      "source": "val_select",
+      "id": "11681",
+      "pdb": "1uml",
+      "identity": "ad100e5221c9da97305d9429b345af01fd7e019bee573eb57b8857caa9680c33",
+      "seed": 28109,
+      "slot": 46
+    },
+    {
+      "panel": "D2",
+      "pocket": "696513cba13a19a1cea91304f5e4df407eb3eb8a42cea7a82a2b935cb61adc22",
+      "bag": [
+        5,
+        1,
+        1,
+        1014,
+        1463,
+        522,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "9838",
+      "pdb": "4ode",
+      "identity": "a9d82ebb7e5ca0d0e3e3e5a4d3fe50cbe7cd07d6c7a4d666c33bd6d6e1048fba",
+      "seed": 28109,
+      "slot": 47
+    },
+    {
+      "panel": "D2",
+      "pocket": "f29e53652f79c0fe439acc32dba86f4ddadf5421201fdf2d54680478f3256814",
+      "bag": [
+        1,
+        1,
+        1,
+        1,
+        2102,
+        1209,
+        1686,
+        280,
+        2055
+      ],
+      "source": "val_select",
+      "id": "83523",
+      "pdb": "1rdt",
+      "identity": "b34c6c03a969e758f3518161707e02763e059a7763ea770427586c63cf92a276",
+      "seed": 28109,
+      "slot": 48
+    },
+    {
+      "panel": "D2",
+      "pocket": "84949ea19aa63b36ecef4d7ad52ea02f0f26fe22e659c4369bcded5ef94ff2a7",
+      "bag": [
+        1,
+        1,
+        652,
+        1073,
+        150,
+        1538,
+        1013,
+        1013,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "39999",
+      "pdb": "3q3t",
+      "identity": "63bc44213386d4e990b888b96bc92a9d4a0a28e378dd6a4b82e622e1e1e178f7",
+      "seed": 28109,
+      "slot": 49
+    },
+    {
+      "panel": "D2",
+      "pocket": "9b9bd99a3872ee743c3648323b38e17713ef16bbf1fa890f3003b574a7c738f6",
+      "bag": [
+        1173,
+        1,
+        1144,
+        1209,
+        280,
+        1433,
+        1013
+      ],
+      "source": "val_select",
+      "id": "81861",
+      "pdb": "1eiy",
+      "identity": "19d7c77a826a62923df43b52f103a96ce32a444d941ec84dd0c2f29fcbecc3a7",
+      "seed": 28109,
+      "slot": 50
+    },
+    {
+      "panel": "D2",
+      "pocket": "ccb4d10225751ce75e9d00ff9d472afde562d6d48c04a79f35e9896263eb923e",
+      "bag": [
+        5,
+        1,
+        1,
+        1014,
+        1463,
+        522,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "12646",
+      "pdb": "4oq3",
+      "identity": "a9d82ebb7e5ca0d0e3e3e5a4d3fe50cbe7cd07d6c7a4d666c33bd6d6e1048fba",
+      "seed": 28109,
+      "slot": 51
+    },
+    {
+      "panel": "D2",
+      "pocket": "d6893a326ec016a721d44c9ca18f45e0559516e7746170a472adb9dee36aa36c",
+      "bag": [
+        1,
+        1,
+        1231,
+        1571,
+        1585,
+        1538,
+        2,
+        2,
+        37
+      ],
+      "source": "val_select",
+      "id": "43401",
+      "pdb": "4fw7",
+      "identity": "0598d556cfb614e396308d4445e82a5ca4e485bcccc491405fcba919db2d970f",
+      "seed": 28109,
+      "slot": 52
+    },
+    {
+      "panel": "D2",
+      "pocket": "e857031e09d6195c0bab52b2d5e827e4fe01491f874ba01eee1fe02bc1be83a3",
+      "bag": [
+        1,
+        1,
+        652,
+        1073,
+        150,
+        1538,
+        1013,
+        1013,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "66383",
+      "pdb": "2g1n",
+      "identity": "63bc44213386d4e990b888b96bc92a9d4a0a28e378dd6a4b82e622e1e1e178f7",
+      "seed": 28109,
+      "slot": 53
+    },
+    {
+      "panel": "D2",
+      "pocket": "e3715b390396fb40cc01eadce57a24cfd94d384366f239221bae409912553176",
+      "bag": [
+        1269,
+        1,
+        1144,
+        1014,
+        1699,
+        1686,
+        2
+      ],
+      "source": "val_select",
+      "id": "51841",
+      "pdb": "3bgb",
+      "identity": "ab4db5b3a8951606354e79111c5a70fa0b50e462e36f6786a2cea15d2e333e5f",
+      "seed": 28109,
+      "slot": 54
+    },
+    {
+      "panel": "D2",
+      "pocket": "16371aaecbdec4b467ead31670eeb83706ecce5a69ae05fa4afd5bbe3b368901",
+      "bag": [
+        1,
+        1,
+        1,
+        1,
+        1108,
+        1209,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "73960",
+      "pdb": "2nnq",
+      "identity": "d334bfeebb1aa92114ad47a4030c0b50596d32507b9089d6078e158fd3a946e8",
+      "seed": 28109,
+      "slot": 55
+    },
+    {
+      "panel": "D2",
+      "pocket": "c9cae91a899b4bca8331fc8e5efdba4a3a2672137e55c587d46d29bfeffdc1cd",
+      "bag": [
+        1817,
+        1,
+        1475,
+        1209,
+        1209,
+        1382,
+        1686,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "3374",
+      "pdb": "4ajj",
+      "identity": "7b71461ca72674a42133dafabcbd2bb4368f4fe9ea6b418ff0eecbc5c567d02e",
+      "seed": 28109,
+      "slot": 56
+    },
+    {
+      "panel": "D2",
+      "pocket": "11eeb167aded0383abbec0473c461742e7a2e540f075e733e61b4724a2889a6b",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "21760",
+      "pdb": "1gah",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 28109,
+      "slot": 57
+    },
+    {
+      "panel": "D2",
+      "pocket": "a2a978fd0387f25ac565879d43266ffc3a0d0d41eda393183e13803fddd605e9",
+      "bag": [
+        1079,
+        1267,
+        3,
+        280,
+        1448,
+        36,
+        37
+      ],
+      "source": "val_select",
+      "id": "77225",
+      "pdb": "1f0t",
+      "identity": "cdd5a46c7b6e31af8c9248f4f35f1ef52c7bb2bba98c0fdbb93dc8488ce3b182",
+      "seed": 28109,
+      "slot": 58
+    },
+    {
+      "panel": "D2",
+      "pocket": "fd6133bf4901ae9f2ad88d1f1f9b6b75c68d0d828280391d2b66c2fa6fd49437",
+      "bag": [
+        1,
+        1,
+        1687,
+        150,
+        1382,
+        1686,
+        1686,
+        1448
+      ],
+      "source": "val_select",
+      "id": "24500",
+      "pdb": "1owd",
+      "identity": "687b562b8e04b75fa4e43962c538f0b17d3a6c972ae9b01ef9031065b12bc55a",
+      "seed": 28109,
+      "slot": 59
+    },
+    {
+      "panel": "D2",
+      "pocket": "51843831c7203c33ed640b786abedc4f195416cac6e98a879519795a1cda1928",
+      "bag": [
+        1808,
+        246,
+        1687,
+        1014,
+        1014,
+        1686,
+        2
+      ],
+      "source": "val_select",
+      "id": "38622",
+      "pdb": "4jy0",
+      "identity": "cc1008bbb17702a72bfa33a7c5d3eb4744c899bb311a5d715cc82bbdb7ad0ba4",
+      "seed": 46703,
+      "slot": 60
+    },
+    {
+      "panel": "D2",
+      "pocket": "2302917581657610b1bbeea4ee3fcb7dcc52479147b143eddcc1188efb768dad",
+      "bag": [
+        45,
+        1,
+        1,
+        1,
+        150,
+        1585,
+        280,
+        1448
+      ],
+      "source": "val_select",
+      "id": "9435",
+      "pdb": "1zgi",
+      "identity": "9536072c7ffa6d4afa3cee3d6b6d82170ba9842dc8f552b416160021f585a422",
+      "seed": 46703,
+      "slot": 61
+    },
+    {
+      "panel": "D2",
+      "pocket": "4be2aa98c43bee2444e086595bcbc53e86e7f01c7a73ae33a1f4ecaf53c46b68",
+      "bag": [
+        338,
+        1,
+        1,
+        962,
+        1699,
+        1538,
+        1686,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "95831",
+      "pdb": "3o99",
+      "identity": "fccb402ce2d16f1298e3e0415f771c7d81fa81de13de74f77dc3851da7d32c5e",
+      "seed": 46703,
+      "slot": 62
+    },
+    {
+      "panel": "D2",
+      "pocket": "6236aaf4bb7c309286d8e8603fe78dbdd248b8bd0bd1ac68fa7396e4b692546c",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "23867",
+      "pdb": "1agm",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 46703,
+      "slot": 63
+    },
+    {
+      "panel": "D2",
+      "pocket": "34d7fb38a701fc00bd0a23c85e847c5c78101bbc75b5aaf23d1b4c9762110378",
+      "bag": [
+        1267,
+        993,
+        1815,
+        3,
+        522,
+        1013,
+        36
+      ],
+      "source": "val_select",
+      "id": "67683",
+      "pdb": "1v3x",
+      "identity": "00f04ab8afcca9d149e11e4103a460cf3be633cca72e17b77eda529fc7a6e133",
+      "seed": 46703,
+      "slot": 64
+    },
+    {
+      "panel": "D2",
+      "pocket": "2d8373c5c033035371a939c740fc04a4ac81719ad7cc132d28e4a25b1b53c0a2",
+      "bag": [
+        2071,
+        1383,
+        1383,
+        1209,
+        1209,
+        1686,
+        40,
+        40
+      ],
+      "source": "val_select",
+      "id": "81165",
+      "pdb": "2aa9",
+      "identity": "29fab5c12e4b237ab3a1c312eadb8b9b2e57eb3cbbcce14383550cd659f30a6d",
+      "seed": 46703,
+      "slot": 65
+    },
+    {
+      "panel": "D2",
+      "pocket": "0bde2c7f4b05b2f0191e3d28c197a605283a354187739bbd8967eeb8d7a07e6a",
+      "bag": [
+        56,
+        1,
+        3,
+        150,
+        1034,
+        1853,
+        1538,
+        1248,
+        36
+      ],
+      "source": "val_select",
+      "id": "79622",
+      "pdb": "5qc1",
+      "identity": "f2951f931e8393b892a11bc70e32f5464b07e1432dc74e9388af48181be0d737",
+      "seed": 46703,
+      "slot": 66
+    },
+    {
+      "panel": "D2",
+      "pocket": "9e7e01f20aaa80be98f2d8f01983364d31f391602048618894352f60ed401947",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "41414",
+      "pdb": "1kxh",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 46703,
+      "slot": 67
+    },
+    {
+      "panel": "D2",
+      "pocket": "29874521361803487af9c8427a5bb2a61a5059ba321b17bd0d61c78f711de919",
+      "bag": [
+        1056,
+        1,
+        1,
+        1209,
+        1209,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "2098",
+      "pdb": "5dp0",
+      "identity": "7ff543d04fd86421bd7dd90203310a1f2d1a8b1f5bd6afcc0b5cb59a271b0fdc",
+      "seed": 46703,
+      "slot": 68
+    },
+    {
+      "panel": "D2",
+      "pocket": "a8a8544a53279a71cd4d19065496726f81726e93b33fc0478d566999fbe59c79",
+      "bag": [
+        897,
+        1,
+        1,
+        1072,
+        1382,
+        1382,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "53682",
+      "pdb": "2cm7",
+      "identity": "b243f27a58d4c8f8ea07ea07d8accb22b9c651ff73ed600886180c33e213a393",
+      "seed": 46703,
+      "slot": 69
+    },
+    {
+      "panel": "D2",
+      "pocket": "87cf20126dcf4cc8428f78864aab5a4fa1714460a2816af4439be1ac7105e369",
+      "bag": [
+        1173,
+        2126,
+        1144,
+        1144,
+        399,
+        1209,
+        1433,
+        1013,
+        1013
+      ],
+      "source": "val_select",
+      "id": "818",
+      "pdb": "2qtr",
+      "identity": "98d78b230a90567f0b5dd09a26249bb2b42f11e3a6d66c70dc9a8442d57c746f",
+      "seed": 46703,
+      "slot": 70
+    },
+    {
+      "panel": "D2",
+      "pocket": "0d0216c104797caa602370d437952e3a80c51b5f36e9893eef0d88a4a4fd8533",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "77901",
+      "pdb": "1gai",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 46703,
+      "slot": 71
+    },
+    {
+      "panel": "D2",
+      "pocket": "3535de38544072401665155945273db9844f9cec4f18f17dc96bbca8100423c2",
+      "bag": [
+        1,
+        1656,
+        1098,
+        1209,
+        280,
+        1932,
+        36
+      ],
+      "source": "val_select",
+      "id": "34350",
+      "pdb": "5fhm",
+      "identity": "4d2392e48fff583c0d5c5ab9990f761ac9d2962de8aa865073a5406a742978dd",
+      "seed": 46703,
+      "slot": 72
+    },
+    {
+      "panel": "D2",
+      "pocket": "8ae9d82e726f4b26bd3e95d202df59f5839bae786c6ef4f7397ab29003304ab5",
+      "bag": [
+        45,
+        1,
+        1,
+        1,
+        150,
+        1585,
+        280,
+        1448
+      ],
+      "source": "val_select",
+      "id": "53531",
+      "pdb": "2bdy",
+      "identity": "9536072c7ffa6d4afa3cee3d6b6d82170ba9842dc8f552b416160021f585a422",
+      "seed": 46703,
+      "slot": 73
+    },
+    {
+      "panel": "D2",
+      "pocket": "74f40ec61960c547643f67d227e401d20acbf80e04748a51ac88e3ddec3cddfc",
+      "bag": [
+        1817,
+        1,
+        1,
+        962,
+        1382,
+        1538,
+        1686,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "34551",
+      "pdb": "3sa7",
+      "identity": "665de7ce8e7bdba839b339f9096fa46db8933daeb7639345bf97cd527653e4b5",
+      "seed": 46703,
+      "slot": 74
+    },
+    {
+      "panel": "D2",
+      "pocket": "6ea7bb16f0d73cc09a9e43de08aadc91b4aa470f90ee447542f45ec9e134cb11",
+      "bag": [
+        1,
+        1,
+        652,
+        1073,
+        150,
+        1538,
+        1013,
+        1013,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "44739",
+      "pdb": "4gja",
+      "identity": "63bc44213386d4e990b888b96bc92a9d4a0a28e378dd6a4b82e622e1e1e178f7",
+      "seed": 46703,
+      "slot": 75
+    },
+    {
+      "panel": "D2",
+      "pocket": "de8d0586ae65f609652db513c1447705f3d633b2acbcdb00a78f4fa3f7c6605a",
+      "bag": [
+        1524,
+        1,
+        1357,
+        687,
+        1382,
+        1686,
+        2
+      ],
+      "source": "val_select",
+      "id": "11681",
+      "pdb": "1uml",
+      "identity": "ad100e5221c9da97305d9429b345af01fd7e019bee573eb57b8857caa9680c33",
+      "seed": 46703,
+      "slot": 76
+    },
+    {
+      "panel": "D2",
+      "pocket": "696513cba13a19a1cea91304f5e4df407eb3eb8a42cea7a82a2b935cb61adc22",
+      "bag": [
+        5,
+        1,
+        1,
+        1014,
+        1463,
+        522,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "9838",
+      "pdb": "4ode",
+      "identity": "a9d82ebb7e5ca0d0e3e3e5a4d3fe50cbe7cd07d6c7a4d666c33bd6d6e1048fba",
+      "seed": 46703,
+      "slot": 77
+    },
+    {
+      "panel": "D2",
+      "pocket": "f29e53652f79c0fe439acc32dba86f4ddadf5421201fdf2d54680478f3256814",
+      "bag": [
+        1,
+        1,
+        1,
+        1,
+        2102,
+        1209,
+        1686,
+        280,
+        2055
+      ],
+      "source": "val_select",
+      "id": "83523",
+      "pdb": "1rdt",
+      "identity": "b34c6c03a969e758f3518161707e02763e059a7763ea770427586c63cf92a276",
+      "seed": 46703,
+      "slot": 78
+    },
+    {
+      "panel": "D2",
+      "pocket": "84949ea19aa63b36ecef4d7ad52ea02f0f26fe22e659c4369bcded5ef94ff2a7",
+      "bag": [
+        1,
+        1,
+        652,
+        1073,
+        150,
+        1538,
+        1013,
+        1013,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "39999",
+      "pdb": "3q3t",
+      "identity": "63bc44213386d4e990b888b96bc92a9d4a0a28e378dd6a4b82e622e1e1e178f7",
+      "seed": 46703,
+      "slot": 79
+    },
+    {
+      "panel": "D2",
+      "pocket": "9b9bd99a3872ee743c3648323b38e17713ef16bbf1fa890f3003b574a7c738f6",
+      "bag": [
+        1173,
+        1,
+        1144,
+        1209,
+        280,
+        1433,
+        1013
+      ],
+      "source": "val_select",
+      "id": "81861",
+      "pdb": "1eiy",
+      "identity": "19d7c77a826a62923df43b52f103a96ce32a444d941ec84dd0c2f29fcbecc3a7",
+      "seed": 46703,
+      "slot": 80
+    },
+    {
+      "panel": "D2",
+      "pocket": "ccb4d10225751ce75e9d00ff9d472afde562d6d48c04a79f35e9896263eb923e",
+      "bag": [
+        5,
+        1,
+        1,
+        1014,
+        1463,
+        522,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "12646",
+      "pdb": "4oq3",
+      "identity": "a9d82ebb7e5ca0d0e3e3e5a4d3fe50cbe7cd07d6c7a4d666c33bd6d6e1048fba",
+      "seed": 46703,
+      "slot": 81
+    },
+    {
+      "panel": "D2",
+      "pocket": "d6893a326ec016a721d44c9ca18f45e0559516e7746170a472adb9dee36aa36c",
+      "bag": [
+        1,
+        1,
+        1231,
+        1571,
+        1585,
+        1538,
+        2,
+        2,
+        37
+      ],
+      "source": "val_select",
+      "id": "43401",
+      "pdb": "4fw7",
+      "identity": "0598d556cfb614e396308d4445e82a5ca4e485bcccc491405fcba919db2d970f",
+      "seed": 46703,
+      "slot": 82
+    },
+    {
+      "panel": "D2",
+      "pocket": "e857031e09d6195c0bab52b2d5e827e4fe01491f874ba01eee1fe02bc1be83a3",
+      "bag": [
+        1,
+        1,
+        652,
+        1073,
+        150,
+        1538,
+        1013,
+        1013,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "66383",
+      "pdb": "2g1n",
+      "identity": "63bc44213386d4e990b888b96bc92a9d4a0a28e378dd6a4b82e622e1e1e178f7",
+      "seed": 46703,
+      "slot": 83
+    },
+    {
+      "panel": "D2",
+      "pocket": "e3715b390396fb40cc01eadce57a24cfd94d384366f239221bae409912553176",
+      "bag": [
+        1269,
+        1,
+        1144,
+        1014,
+        1699,
+        1686,
+        2
+      ],
+      "source": "val_select",
+      "id": "51841",
+      "pdb": "3bgb",
+      "identity": "ab4db5b3a8951606354e79111c5a70fa0b50e462e36f6786a2cea15d2e333e5f",
+      "seed": 46703,
+      "slot": 84
+    },
+    {
+      "panel": "D2",
+      "pocket": "16371aaecbdec4b467ead31670eeb83706ecce5a69ae05fa4afd5bbe3b368901",
+      "bag": [
+        1,
+        1,
+        1,
+        1,
+        1108,
+        1209,
+        1013,
+        2
+      ],
+      "source": "val_select",
+      "id": "73960",
+      "pdb": "2nnq",
+      "identity": "d334bfeebb1aa92114ad47a4030c0b50596d32507b9089d6078e158fd3a946e8",
+      "seed": 46703,
+      "slot": 85
+    },
+    {
+      "panel": "D2",
+      "pocket": "c9cae91a899b4bca8331fc8e5efdba4a3a2672137e55c587d46d29bfeffdc1cd",
+      "bag": [
+        1817,
+        1,
+        1475,
+        1209,
+        1209,
+        1382,
+        1686,
+        2,
+        2
+      ],
+      "source": "val_select",
+      "id": "3374",
+      "pdb": "4ajj",
+      "identity": "7b71461ca72674a42133dafabcbd2bb4368f4fe9ea6b418ff0eecbc5c567d02e",
+      "seed": 46703,
+      "slot": 86
+    },
+    {
+      "panel": "D2",
+      "pocket": "11eeb167aded0383abbec0473c461742e7a2e540f075e733e61b4724a2889a6b",
+      "bag": [
+        1210,
+        1210,
+        1210,
+        2071,
+        1013,
+        1013,
+        1013,
+        37,
+        37,
+        38
+      ],
+      "source": "val_select",
+      "id": "21760",
+      "pdb": "1gah",
+      "identity": "ae6c2499582a686cb83453b13121122274c9c5360abb18388fb2a597357f3457",
+      "seed": 46703,
+      "slot": 87
+    },
+    {
+      "panel": "D2",
+      "pocket": "a2a978fd0387f25ac565879d43266ffc3a0d0d41eda393183e13803fddd605e9",
+      "bag": [
+        1079,
+        1267,
+        3,
+        280,
+        1448,
+        36,
+        37
+      ],
+      "source": "val_select",
+      "id": "77225",
+      "pdb": "1f0t",
+      "identity": "cdd5a46c7b6e31af8c9248f4f35f1ef52c7bb2bba98c0fdbb93dc8488ce3b182",
+      "seed": 46703,
+      "slot": 88
+    },
+    {
+      "panel": "D2",
+      "pocket": "fd6133bf4901ae9f2ad88d1f1f9b6b75c68d0d828280391d2b66c2fa6fd49437",
+      "bag": [
+        1,
+        1,
+        1687,
+        150,
+        1382,
+        1686,
+        1686,
+        1448
+      ],
+      "source": "val_select",
+      "id": "24500",
+      "pdb": "1owd",
+      "identity": "687b562b8e04b75fa4e43962c538f0b17d3a6c972ae9b01ef9031065b12bc55a",
+      "seed": 46703,
+      "slot": 89
+    }
+  ],
+  "sha256": "795a62146d36392e1993a871c421414f3f975f0c10c57cdf60dd5211d66dd2be",
+  "source": "cd_linker_bare.sqlite",
+  "real": 90,
+  "layout_rejected": [
+    {
+      "id": "3681",
+      "k": 9,
+      "total": 295337
+    },
+    {
+      "id": "86726",
+      "k": 9,
+      "total": 275595
+    }
+  ],
+  "generated": 0,
+  "eligible_rows": 606,
+  "k_counts": {
+    "7": 24,
+    "8": 24,
+    "9": 21,
+    "10": 21
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "passed": true,
+  "streams": {
+    "D1": {
+      "records": 90,
+      "matched_arms": 6,
+      "stream_sha256": "7f96849b4f0e56e62a62ec6797b4646820272931042aa4c8c9109175d3bb00e0",
+      "steps_including_shared": 11970,
+      "steps": {
+        "0": 1989,
+        "1": 1989,
+        "2": 1989,
+        "3": 2025,
+        "4": 1989,
+        "5": 1989
+      },
+      "active": {
+        "1": 459,
+        "2": 459,
+        "3": 1485,
+        "4": 459,
+        "5": 459
+      },
+      "max_dT_A": 0.19044718146324158,
+      "max_dR_rad": 0.11977577209472656
+    },
+    "D2": {
+      "records": 90,
+      "matched_arms": 6,
+      "stream_sha256": "2105192324ff8095426ecadd7ab93ae179ea7311a6247eafbe0b4fd4fdf54aae",
+      "steps_including_shared": 13716,
+      "steps": {
+        "0": 2286,
+        "1": 2286,
+        "2": 2286,
+        "3": 2286,
+        "4": 2286,
+        "5": 2286
+      },
+      "active": {
+        "3": 1746,
+        "1": 756,
+        "2": 756,
+        "4": 756,
+        "5": 756
+      },
+      "max_dT_A": 0.19735592603683472,
+      "max_dR_rad": 0.11993584036827087
+    }
+  },
+  "guards": 6,
+  "devices": [
+    {
+      "stage": "a_zero_1_0",
+      "pid": 1014598,
+      "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+      "physical": 1,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "a_zero_1_1",
+      "pid": 1014596,
+      "uuid": "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+      "physical": 6,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "a_zero_1_2",
+      "pid": 1014599,
+      "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+      "physical": 1,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "a_zero_1_3",
+      "pid": 1014597,
+      "uuid": "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+      "physical": 6,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "a_pool_1_0",
+      "pid": 1017040,
+      "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+      "physical": 1,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "a_pool_1_1",
+      "pid": 1017038,
+      "uuid": "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+      "physical": 6,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "a_pool_1_2",
+      "pid": 1017041,
+      "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+      "physical": 1,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "a_pool_1_3",
+      "pid": 1017039,
+      "uuid": "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+      "physical": 6,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "diag_0",
+      "pid": 1021807,
+      "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+      "physical": 2,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "diag_1",
+      "pid": 1021806,
+      "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+      "physical": 7,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "pre_0",
+      "pid": 1025076,
+      "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+      "physical": 2,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "pre_1",
+      "pid": 1025074,
+      "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+      "physical": 7,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "pre_2",
+      "pid": 1025077,
+      "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+      "physical": 2,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "pre_3",
+      "pid": 1025075,
+      "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+      "physical": 7,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "full_0",
+      "pid": 1027980,
+      "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+      "physical": 2,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "full_1",
+      "pid": 1027983,
+      "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+      "physical": 7,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "full_2",
+      "pid": 1027981,
+      "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+      "physical": 2,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "full_3",
+      "pid": 1027984,
+      "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+      "physical": 7,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "full_4",
+      "pid": 1027982,
+      "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+      "physical": 2,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "full_5",
+      "pid": 1035807,
+      "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+      "physical": 1,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    },
+    {
+      "stage": "full_5",
+      "pid": 1027985,
+      "uuid": "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d",
+      "physical": 7,
+      "torch": "2.11.0+cu128",
+      "training_steps": 0,
+      "FP32": true,
+      "TF32": false,
+      "deterministic": true
+    }
+  ],
+  "same_input_history": 90,
+  "R1_independent": 90,
+  "history_identical_to_R1": 0,
+  "inputs_differ": true,
+  "training": 0
+}

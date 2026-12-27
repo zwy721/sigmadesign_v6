@@ -1,0 +1,13 @@
+{
+  "B1_default": "M2_OPEN_BASE 17 steps + Base_A3 W suffix + D2 decoration",
+  "promote_A3_Plus": false,
+  "exploratory_only": ["Boundary_only", "A3_SoftPort_Suffix with protect_base"],
+  "D1_primary_joint_n": [63,64,63,64],
+  "D2_primary_joint_n": [22,17,20,17],
+  "D2_softport_direction_corrected": 6,
+  "D2_corrected_also_joint": 1,
+  "A_vinardo_pb5_joint_n": 17,
+  "A_oracle_joint_n": 21,
+  "A_orig_joint_n": 19,
+  "stage2_training_started": false
+}

@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "stats": [
+    {
+      "arm": "Base_A3",
+      "n": 180,
+      "time_s": 12.508531534700483,
+      "hard_slots": 9,
+      "main_hard": 24,
+      "W_hard": 10,
+      "steps": 4275,
+      "applied": 0,
+      "max": {
+        "dT_bound_A": 0.1441677212715149,
+        "dR_bound_rad": 0.11939338594675064,
+        "peak_atom": 0,
+        "port_max": 0,
+        "intra_max": 0,
+        "pull_max": 0
+      }
+    },
+    {
+      "arm": "A3_IntraBound",
+      "n": 180,
+      "time_s": 12.641551888015965,
+      "hard_slots": 11,
+      "main_hard": 24,
+      "W_hard": 13,
+      "steps": 4275,
+      "applied": 1215,
+      "max": {
+        "dT_bound_A": 0.19655810296535492,
+        "dR_bound_rad": 0.11951135843992233,
+        "peak_atom": 1.409442663192749,
+        "port_max": 0,
+        "intra_max": 0.9785462617874146,
+        "pull_max": 0.44034579396247864
+      }
+    },
+    {
+      "arm": "A3_SoftPort_Suffix",
+      "n": 180,
+      "time_s": 14.81268858125008,
+      "hard_slots": 9,
+      "main_hard": 24,
+      "W_hard": 17,
+      "steps": 4275,
+      "applied": 1215,
+      "max": {
+        "dT_bound_A": 0.1898377537727356,
+        "dR_bound_rad": 0.11924588680267334,
+        "peak_atom": 1.513724446296692,
+        "port_max": 0.5382004380226135,
+        "intra_max": 0.9785462617874146,
+        "pull_max": 0.44034579396247864
+      }
+    },
+    {
+      "arm": "A3_SoftPort_MidLow",
+      "n": 180,
+      "time_s": 18.47635974678924,
+      "hard_slots": 10,
+      "main_hard": 24,
+      "W_hard": 14,
+      "steps": 4311,
+      "applied": 3231,
+      "max": {
+        "dT_bound_A": 0.19735592603683472,
+        "dR_bound_rad": 0.11993584036827087,
+        "peak_atom": 1.465988039970398,
+        "port_max": 0.5382004380226135,
+        "intra_max": 0.9785462617874146,
+        "pull_max": 0.44034579396247864
+      }
+    },
+    {
+      "arm": "Intra_only",
+      "n": 180,
+      "time_s": 12.70444507453285,
+      "hard_slots": 11,
+      "main_hard": 24,
+      "W_hard": 13,
+      "steps": 4275,
+      "applied": 1215,
+      "max": {
+        "dT_bound_A": 0.1441677212715149,
+        "dR_bound_rad": 0.11951135843992233,
+        "peak_atom": 1.409442663192749,
+        "port_max": 0,
+        "intra_max": 0.9785462617874146,
+        "pull_max": 0
+      }
+    },
+    {
+      "arm": "Boundary_only",
+      "n": 180,
+      "time_s": 12.667613024155111,
+      "hard_slots": 9,
+      "main_hard": 24,
+      "W_hard": 10,
+      "steps": 4275,
+      "applied": 1215,
+      "max": {
+        "dT_bound_A": 0.19285693764686584,
+        "dR_bound_rad": 0.11939338594675064,
+        "peak_atom": 0.7293100953102112,
+        "port_max": 0,
+        "intra_max": 0,
+        "pull_max": 0.44034579396247864
+      }
+    }
+  ],
+  "code": "0d4b4c8a78762b5efbc2cadda9640f71e5286b2fb95f7053b365d8e435f9f8a7",
+  "audit": "019e8f2999c3f77cfcdc7d6ead723dccccde2a9abbcda1d18c705098e2d33adf",
+  "roster": "fd7844cb240578435e8d096767999bfb91aded1bee06dd28db20005cffeb73e7",
+  "max_hard_slot_increment_pre": 2,
+  "max_hard_pairs_increment_per_branch_pre": 3,
+  "max_runtime_ratio_pre": 3,
+  "results": "70ff39ebe6b99ed40a33b835a4c0eb6852e291e792bdf2f18b6bfec0bbdfca16"
+}
