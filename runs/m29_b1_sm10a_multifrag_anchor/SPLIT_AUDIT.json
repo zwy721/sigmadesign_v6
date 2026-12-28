@@ -1,0 +1,198 @@
+{
+  "passed": true,
+  "overlap": {
+    "train__V1": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "train__VAL_FULL_K7": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "train__crystal30": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "train__PB428": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "train__CD_dev": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "V1__VAL_FULL_K7": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "V1__crystal30": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "V1__PB428": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "V1__CD_dev": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "VAL_FULL_K7__crystal30": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "VAL_FULL_K7__PB428": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "VAL_FULL_K7__CD_dev": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "crystal30__PB428": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "crystal30__CD_dev": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "PB428__CD_dev": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    }
+  },
+  "full_pool": {
+    "CD": {
+      "1-3": 9962,
+      "4-6": 14861,
+      "7-10": 2957,
+      "11+": 4
+    },
+    "PDBBind": {
+      "1-3": 1141,
+      "4-6": 1871,
+      "7-10": 629,
+      "11+": 140
+    }
+  },
+  "full_n": 31565,
+  "bare_n": 27784,
+  "v1_available": 3443,
+  "exclusion_digest": "c17f6a2f1d0695f166c7ca3efc0957c499d629584440dca022b67a2594b77411",
+  "Official100_hook": 6,
+  "official_access": false,
+  "official_proof": "Sealed train PDB4 subset (both IDs), inherited CD pocket SHA subset, new crystal pockets on certified receptors only. 96 connectivity deny list. No direct Official files.",
+  "original_U1_overlap": {
+    "PB428": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 23
+    },
+    "val_select": {
+      "pdb4": 2245,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "test_dev": {
+      "pdb4": 46,
+      "pocket": 0,
+      "inchi14": 0
+    }
+  },
+  "geom_digest": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+  "rows_sha": "55484e458ebced9d5dff33b95fc45fe1a003889bc7b694c3e632a633e55b48ca",
+  "rejections": [
+    [
+      "excluded_identity",
+      120
+    ],
+    [
+      "ValueError:invalid_pocket",
+      8
+    ],
+    [
+      "inchi_unavailable",
+      5
+    ],
+    [
+      "invalid_ligand",
+      4
+    ],
+    [
+      "KeyError:('A', 64)",
+      2
+    ],
+    [
+      "KeyError:('A', 44)",
+      1
+    ],
+    [
+      "KeyError:('A', 20)",
+      1
+    ],
+    [
+      "KeyError:('A', 18)",
+      1
+    ],
+    [
+      "KeyError:('A', 248)",
+      1
+    ],
+    [
+      "KeyError:('A', 632)",
+      1
+    ],
+    [
+      "KeyError:('B', 478)",
+      1
+    ],
+    [
+      "KeyError:('A', 195)",
+      1
+    ],
+    [
+      "KeyError:('A', 176)",
+      1
+    ],
+    [
+      "KeyError:('A', 146)",
+      1
+    ]
+  ],
+  "candidate_counts": {
+    "1-3": 11103,
+    "4-6": 16779,
+    "7-10": 3624,
+    "11+": 144
+  },
+  "PDBBind_uncertified_or_heldout": 15429,
+  "validation": {
+    "1-3": 0,
+    "4-6": 16,
+    "7-10": 16,
+    "11+": 0
+  },
+  "crystal_n": 30,
+  "holdouts_vs_U1": {
+    "pdb4": 0,
+    "pocket": 0,
+    "inchi14": 0
+  },
+  "canonical_replay": true
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "train_n": 27784,
+  "unique_connectivity": 3606,
+  "overlap": {
+    "val_select": 0,
+    "test_dev": 0,
+    "growth": 0,
+    "val_full": 0,
+    "PB428": 0,
+    "seal": 0
+  },
+  "keys_sha": "14423d198678a69fae3458212972e494b214254c03984be27322ea8259060bbd",
+  "method": "RDKit InChIKey14 of U1 reconstructed training core, queried against held-out full ligand identities"
+}

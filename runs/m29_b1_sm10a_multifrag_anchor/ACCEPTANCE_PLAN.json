@@ -1,0 +1,48 @@
+{
+  "selector": "Require both V1 ratios <= 1.05. Minimize equal-weight mean of V2 median and V3 mean free-fragment RMSD, earliest tie.",
+  "D1": {
+    "slots": 90,
+    "baseline_success": 75,
+    "baseline_joint": 63,
+    "min_joint": 63,
+    "conditional_target_pct": 90
+  },
+  "D2": {
+    "slots": 90,
+    "baseline_success": 36,
+    "baseline_joint": 22,
+    "min_joint": 32,
+    "stretch_joint": 36
+  },
+  "paired": {
+    "repetitions": 2000,
+    "seed": 642011,
+    "resampling": "paired pocket blocks, all three seeds retained",
+    "interval": "percentile 95%, D2 joint delta lower bound > 0"
+  },
+  "crystal_docking": {
+    "n": 30,
+    "draws": 20,
+    "protocol": "m28 G2, Vinardo-PB5",
+    "min_joint": 19
+  },
+  "growth": [
+    "all eligible test_dev, k>=4, report source",
+    "30 independent PDBBind crystals with k>=4"
+  ],
+  "decision": "All required panels and checks complete, D1 minimum, D2 minimum and positive paired lower bound, crystal docking minimum. No automatic unsealing.",
+  "blind": [
+    "D1 Base_A3 + D2",
+    "D2 Base_A3 + D2",
+    "D2 soft anchors",
+    "growth CD",
+    "growth crystal",
+    "PB308-30 10A B1 and protein-centered U1"
+  ],
+  "baseline_sha": {
+    "task1b/SLOTS.csv": "a89f4a597a539e400f2027b0b470a7abd7ac968a6a7b05c18c44900f3dbf8a2f",
+    "task1b/SCORING_PROTOCOL.json": "1627abdb3f373833554c54af71ba75eec301ebc888e582a6c0f1dfd5c7150dac",
+    "task1a/PROTOCOL.json": "66d9187f010f19245ebcf51440ee018f8fa44546fb55cdbde5aca08cf8d990f9",
+    "task1a/PB308_M25_10A_PER_COMPLEX.csv": "c3548091accf5b3f090c6f8a96bde15ec8fd8f8dcbed6fd266678de27861dc52"
+  }
+}

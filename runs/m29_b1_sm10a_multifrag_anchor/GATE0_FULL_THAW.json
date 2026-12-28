@@ -1,0 +1,73 @@
+{
+  "passed": false,
+  "stage": "all_trainable_tensor_gradients",
+  "steps": 0,
+  "workers": [
+    {
+      "rank": 0,
+      "gpu": 1,
+      "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+      "pid": 1272532,
+      "gradient_sha256": "ecec9ba0003aff97b2d764c803ebcf0bad0288ed872be05b8a41c7b05fc61393",
+      "tensors": 1192,
+      "zero": 72,
+      "force_delta": 0.0,
+      "scalar_delta": 0.0,
+      "losses": {
+        "pose": 2.915949583053589,
+        "linker": 6.2065815925598145,
+        "editor": 0.6446312069892883,
+        "deco": 0.3854125738143921,
+        "bag": 0.5824805498123169
+      }
+    },
+    {
+      "rank": 1,
+      "gpu": 2,
+      "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+      "pid": 1272533,
+      "gradient_sha256": "d959e6ddd0f1765dbc1cb40ec0ce0866bf3c8ab04d4835861981c24bd851380c",
+      "tensors": 1192,
+      "zero": 72,
+      "force_delta": 0.0,
+      "scalar_delta": 0.0,
+      "losses": {
+        "pose": 3.2288615703582764,
+        "linker": 6.2065815925598145,
+        "editor": 0.6446312069892883,
+        "deco": 0.3854125738143921,
+        "bag": 0.5824805498123169
+      }
+    },
+    {
+      "rank": 2,
+      "gpu": 6,
+      "uuid": "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+      "pid": 1272534,
+      "gradient_sha256": "36f722e3fa29048b345eb8255bdf39e2e595dfc5f5c7fa362774d6b2e51526a5",
+      "tensors": 1192,
+      "zero": 72,
+      "force_delta": 0.0,
+      "scalar_delta": 0.0,
+      "losses": {
+        "pose": 2.6140036582946777,
+        "linker": 6.2065815925598145,
+        "editor": 0.6446312069892883,
+        "deco": 0.3854125738143921,
+        "bag": 0.5824805498123169
+      }
+    }
+  ],
+  "source": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "split": "63b5b33b91e75319aceccfeda4106062152717095d900b3ee894140815089558",
+  "code": "6bc393a166f08487cf2ff3511b7441e890bdeca645de14c8a7286ec858b6fb2a",
+  "pending": [
+    "SE3 after update",
+    "BF16",
+    "k=10 stress",
+    "training",
+    "validation",
+    "selection",
+    "blind evaluation"
+  ]
+}

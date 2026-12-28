@@ -1,0 +1,12 @@
+{
+  "PDBbind_v2020_other_PL.tar.gz": {
+    "sha": "00f12ea202d59f3753368ea56314e6c9460e353ff4616781f94f7bbf3ec782cf",
+    "files": 42381,
+    "manifest": "78e354674f24de64ff2ada07b7c24ddcb767d8924f631c81b022f7171ba89cf4"
+  },
+  "PDBbind_v2020_refined.tar.gz": {
+    "sha": "403bd2612a7f40f67aa3b5c8c99285995320c67dc5f55507ff536f4832107e7e",
+    "files": 15948,
+    "manifest": "0e767e7d4335e849e44c9cb39ec27795d499281677240eb82d8a78ae048b58d2"
+  }
+}

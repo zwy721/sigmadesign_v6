@@ -1,0 +1,33 @@
+{
+  "sources": [
+    "/data2/zhouwanyao/crossdocked_pocket10",
+    "/data2/zhouwanyao/crossdocker_pocket10.tar.gz",
+    "/data2/zhouwanyao/geom_crossdocked_20261022",
+    "/data2/zhouwanyao/pdbbind",
+    "/data2/zhouwanyao/geom_crossdocked_20261022/raw/pdbbind_v2020_ligands",
+    "/data2/zhouwanyao/geom_crossdocked_20261022/raw/pdbbind_v2020_ligands_historical_compatible",
+    "/data2/zhouwanyao/geom_crossdocked_20261022/raw/posebusters_8278563",
+    "/data2/zhouwanyao/pdbbind/CASF-2016.tar.gz",
+    "/data2/zhouwanyao/pdbbind/PDBbind_v2020_other_PL.tar.gz",
+    "/data2/zhouwanyao/pdbbind/PDBbind_v2020_refined.tar.gz",
+    "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/cd_deco_clean.sqlite",
+    "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/cd_linker_bare.sqlite",
+    "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/geom_deco.sqlite",
+    "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/geom_linker.sqlite"
+  ],
+  "train_pairs": 100000,
+  "PDBBind_records": 19443,
+  "PB428": {
+    "pdb": 428,
+    "keys": 424,
+    "blacklist_sha256": "14aa410eb97fd9e5f7df6baf63c21baa56f9f9e46a44def88dcb466e3dbcbf79"
+  },
+  "hook_tests": 6,
+  "Official100_read": false,
+  "development_pose_sources": {
+    "docked": 21,
+    "min": 9
+  },
+  "PDBBind_policy": "Only PDB4s certified by the sealed receptor audit. Exclude deny.json connectivity. Archive protein and full ligand, no pre-cropped pocket.",
+  "input_lock_sha": "0d0e0718711b3b30160530e5b5cf3a1c35c4e4261a68952982790a3166b975f8"
+}

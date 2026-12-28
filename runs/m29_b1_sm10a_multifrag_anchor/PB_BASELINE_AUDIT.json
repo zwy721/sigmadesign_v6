@@ -1,0 +1,46 @@
+{
+  "total": 176,
+  "decision": "60bddefe4556c4fd61776f40dbfb96856df00ede956e612fa0f5ed812fab9e8e",
+  "code": "2eedbf18cec428cc92ddc0b05b50511cb30abbd2e70026bcb27f940f6350911a",
+  "results": "9e11b866b1d989df3c4556498cb0846a479ca15e654b87880f76898b1f4a98f0",
+  "missing": [
+    {
+      "panel": "D1",
+      "slot": 16,
+      "pocket": "20b7cce5788db35d92f0e024f45c08cd851294b60170a9488a896a48e5b502be",
+      "seed": 28109,
+      "success": 1,
+      "source": "a313d2c223bcf4411be553ea84180fb7eaf5ce11f199549d81d6bd7cb78e52cd",
+      "tests": {
+        "mol_pred_loaded": 1,
+        "mol_cond_loaded": 1,
+        "sanitization": 1,
+        "inchi_convertible": 1,
+        "all_atoms_connected": 1,
+        "no_radicals": 1,
+        "bond_lengths": 1,
+        "bond_angles": 1,
+        "internal_steric_clash": 1,
+        "aromatic_ring_flatness": 1,
+        "non-aromatic_ring_non-flatness": 1,
+        "double_bond_flatness": 1,
+        "internal_energy": null,
+        "protein-ligand_maximum_distance": 1,
+        "minimum_distance_to_protein": 1,
+        "minimum_distance_to_organic_cofactors": 1,
+        "minimum_distance_to_inorganic_cofactors": 1,
+        "minimum_distance_to_waters": 1,
+        "volume_overlap_with_protein": 1,
+        "volume_overlap_with_organic_cofactors": 1,
+        "volume_overlap_with_inorganic_cofactors": 1,
+        "volume_overlap_with_waters": 1
+      },
+      "legacy": 1,
+      "strict": 0,
+      "missing": [
+        "internal_energy"
+      ]
+    }
+  ],
+  "changed": 1
+}

@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "decision": "No-Go",
+  "requirements": {
+    "D1_joint": true,
+    "D2_joint": false,
+    "D2_paired": false,
+    "PB30": true
+  },
+  "official_access": false,
+  "official_unsealed": false,
+  "official_evidence": "Sealed train PDB4 subset (both IDs), inherited CD pocket SHA subset, new crystal pockets on certified receptors only. 96 connectivity deny list. No direct Official files.",
+  "inherited_U1": {
+    "PB428": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 23
+    },
+    "val_select": {
+      "pdb4": 2245,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "test_dev": {
+      "pdb4": 46,
+      "pocket": 0,
+      "inchi14": 0
+    }
+  },
+  "runtime": {
+    "train": [
+      "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+      "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+      "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d"
+    ],
+    "crystal_": [
+      "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+      "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+      "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d"
+    ],
+    "develop_": [
+      "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+      "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+      "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d"
+    ]
+  },
+  "step": 5000,
+  "ema": "54f41cb0440a887d4b448662bbdba89d1f27c1d7a09d0206e21d6132522ea54e",
+  "steps": 6000,
+  "selection_sha": "60bddefe4556c4fd61776f40dbfb96856df00ede956e612fa0f5ed812fab9e8e",
+  "validation_steps": [
+    0,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000
+  ],
+  "growth_eligible": 45,
+  "cd_slots": 270,
+  "pb_checks": [
+    "mol_pred_loaded",
+    "mol_cond_loaded",
+    "sanitization",
+    "inchi_convertible",
+    "all_atoms_connected",
+    "no_radicals",
+    "bond_lengths",
+    "bond_angles",
+    "internal_steric_clash",
+    "aromatic_ring_flatness",
+    "non-aromatic_ring_non-flatness",
+    "double_bond_flatness",
+    "internal_energy",
+    "protein-ligand_maximum_distance",
+    "minimum_distance_to_protein",
+    "minimum_distance_to_organic_cofactors",
+    "minimum_distance_to_inorganic_cofactors",
+    "minimum_distance_to_waters",
+    "volume_overlap_with_protein",
+    "volume_overlap_with_organic_cofactors",
+    "volume_overlap_with_inorganic_cofactors",
+    "volume_overlap_with_waters"
+  ],
+  "redocking": 1200,
+  "redocking_sha256": "e2be11ef1484e47deade913fad2ac88e94718ef1380a83221e9dccfb40b64f85",
+  "minimum_recorded_free_GiB": 47.475341796875,
+  "baseline_sha": {
+    "task1b/SLOTS.csv": "a89f4a597a539e400f2027b0b470a7abd7ac968a6a7b05c18c44900f3dbf8a2f",
+    "task1b/SCORING_PROTOCOL.json": "1627abdb3f373833554c54af71ba75eec301ebc888e582a6c0f1dfd5c7150dac",
+    "task1a/PROTOCOL.json": "66d9187f010f19245ebcf51440ee018f8fa44546fb55cdbde5aca08cf8d990f9",
+    "task1a/PB308_M25_10A_PER_COMPLEX.csv": "c3548091accf5b3f090c6f8a96bde15ec8fd8f8dcbed6fd266678de27861dc52"
+  },
+  "vina_status_sha": "5b997ef9ae116ae7273f58c78451c64533ac6009bd03d7c8ce3cb17db032c3cb",
+  "vina_measured": 299,
+  "vina_unavailable": [
+    "3zju"
+  ],
+  "dock22_policy": "22/22 observed and true",
+  "legacy_dock22_sha": "291d89a5528feaa8b9019ad2d2ed253011432e35321f7305b570a5cb062daf31",
+  "missing_checks": 1,
+  "baseline_missing_checks": 1,
+  "strict_M25_joint": {
+    "D1": 62,
+    "D2": 22
+  },
+  "baseline_recomputed": 176,
+  "recomputed": 300,
+  "PB_missing_audit": "b5d0ce0eee57a5166296025cbac3ffb8b721ddc2bd74ac71974151faa4e4650a",
+  "baseline_audit": "4821035ec0107ac8d27bfaadd7810926fc03871ff773d440e2682b16bde24d7e"
+}

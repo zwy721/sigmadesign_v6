@@ -1,0 +1,7 @@
+{
+  "source": "4b5df249e35aeacb17fba76bf39752f231f227b42455063d1c328759f37b985f",
+  "canonical": "fc6d7b69519c434bcec04f8cac5d1b896fdf44b5e7162b92a130a254fe7bb765",
+  "n": 31650,
+  "changed": 2210,
+  "method": "clear fragment torsion cache per ligand, seed by molecule hash, freeze cut bond indices, require binary replay for every row"
+}

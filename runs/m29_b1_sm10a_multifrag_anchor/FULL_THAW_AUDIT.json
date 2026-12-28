@@ -1,0 +1,165 @@
+{
+  "source_sha": "e96faa8f7d40b94584d65eec23cfaf49902949590874c5ad6eaefab41cafb805",
+  "train_steps": 0,
+  "workers": 3,
+  "tensors": 1192,
+  "nonzero": 1120,
+  "all_trainable_nonzero": false,
+  "zero_tensors": 72,
+  "zero_elements": 902657,
+  "counts": {
+    "inter_fragments_off": 40,
+    "scalar_bias_not_l1": 1,
+    "non_ligand_force_targets": 30,
+    "order_2_not_l1": 1
+  },
+  "zero": [
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.0.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.1.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.3.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.4.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.6.weight",
+    "denoiser.model.force_block.proj.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.0.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.1.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.3.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.4.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.6.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.6.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.0.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.1.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.3.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.4.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.6.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.6.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.7.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.7.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.7.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.7.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.7.net.6.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.8.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.8.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.8.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.8.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.8.net.6.weight",
+    "denoiser.model.force_block.so2_conv_2.so2_m_conv.1.fc.weight"
+  ],
+  "shape_digest": "bd3ca944827b7550363fd000ff5b5b7a089c9db5e15bb1cd90887aedfce14b2c",
+  "evidence": [
+    "oracle.py:239-254 and net/model.py:278-280, cutoff_fragment_interactions=-1",
+    "net/transformer_block.py:327, chem/processing.py:215-246, diff/denoiser.py:_compute_forces",
+    "net/so2_ops.py:194-215, m=2 requires l>=2 and rotation preserves degree",
+    "net/so3.py:SO3_LinearV2.forward adds bias only to l=0. net/model.py:718-721 selects l=1"
+  ],
+  "parity": [
+    {
+      "cold": [
+        0.0,
+        0.0
+      ],
+      "repeat": [
+        0.0,
+        0.0
+      ],
+      "anchor": [
+        0.0,
+        0.0
+      ],
+      "thaw": [
+        0.0,
+        0.0
+      ],
+      "u1_frozen_vs_trainable": [
+        1.1920928955078125e-06,
+        4.76837158203125e-07
+      ]
+    },
+    {
+      "cold": [
+        0.0,
+        0.0
+      ],
+      "repeat": [
+        0.0,
+        0.0
+      ],
+      "anchor": [
+        0.0,
+        0.0
+      ],
+      "thaw": [
+        0.0,
+        0.0
+      ],
+      "u1_frozen_vs_trainable": [
+        1.1920928955078125e-06,
+        4.76837158203125e-07
+      ]
+    },
+    {
+      "cold": [
+        0.0,
+        0.0
+      ],
+      "repeat": [
+        0.0,
+        0.0
+      ],
+      "anchor": [
+        0.0,
+        0.0
+      ],
+      "thaw": [
+        0.0,
+        0.0
+      ],
+      "u1_frozen_vs_trainable": [
+        1.1920928955078125e-06,
+        4.76837158203125e-07
+      ]
+    }
+  ]
+}

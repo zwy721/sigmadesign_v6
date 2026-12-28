@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "PB428": 428,
+  "sha": "9f0226ec07b0a6608d6e7381376d278f1aa2c9929fc0fee802398f61a43bb4c7",
+  "overlap": {
+    "train": 0,
+    "val_select": 0,
+    "test_dev": 0,
+    "full": 0,
+    "val_full": 0,
+    "growth": 0
+  },
+  "method": "SHA256 protein file and 10 A whole-residue crop"
+}

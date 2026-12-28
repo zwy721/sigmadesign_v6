@@ -1,0 +1,17 @@
+{
+  "total": 300,
+  "scored": 299,
+  "pdb": "3zju",
+  "cohort": "Growth_crystal",
+  "reason": "PDBQT parsing error: Atom type B is not a valid AutoDock type",
+  "sha256": "642bf424a8230e2917b0304dc4f693f7eb2cd663a35f752a0fbe04895a53e508",
+  "script": "c85a918244bcefad7034d5cb6a7cb175b3cd9463bff40f60f636ff57ac4544c2",
+  "hashes": {
+    "raw.sdf": "0ba55dd45589472eb8f0d95edc24343e22d442d615f1aafe05a2fcc0d06c7a48",
+    "mol.sdf": "a6edd37577db3d89bf7b874eb7b06297146b42a977dfbe7d406e3ddf6caa3ec1",
+    "mol.pdbqt": "6b937dc74e2c7bf29132a14f4ace2958e0864e9bf7be7391377ea0548ae25233",
+    "receptor.pdbqt": "775d4e235dffd65ce64e0cccb1ae4589b04966306f0d81432a69f674ae55dfb7",
+    "score_plan.json": "6e3896a66fa5b7703f36fd8c160683d6f8f887a5f22030b2ea802f6142b7974a",
+    "run.log": "f28d4518d1fafe9bde05dc781cefb419181dcaf65f4890ca2e6b6ce0ed4b0092"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "total": 300,
+  "decision": "60bddefe4556c4fd61776f40dbfb96856df00ede956e612fa0f5ed812fab9e8e",
+  "code": "f19f3a248d9b5de899d265fdbeca98fdff87142cc9f2e346d29fc82acfa2e0be",
+  "results": "c27c605a619dcad9da3d0c1bf9af549467ec590c89813875032472039236b3e8",
+  "missing": [
+    {
+      "key": "40d99fc6f5c99d740c39e70d037ec297c9090747bfd5186e0511f2d4b4fcf9f3",
+      "source": "e1bf8fab8828e0fa9cda60ea5ccda820adc3f6d01595b0a0f09892144714315d",
+      "receptor": "61531cd9ae41b9ea45d0719eeca9c1029c2653c25f00276c14619def7c9f53e4",
+      "tests": {
+        "mol_pred_loaded": 1,
+        "mol_cond_loaded": 1,
+        "sanitization": 1,
+        "inchi_convertible": 1,
+        "all_atoms_connected": 1,
+        "no_radicals": 1,
+        "bond_lengths": 1,
+        "bond_angles": 1,
+        "internal_steric_clash": 1,
+        "aromatic_ring_flatness": 1,
+        "non-aromatic_ring_non-flatness": 1,
+        "double_bond_flatness": 1,
+        "internal_energy": null,
+        "protein-ligand_maximum_distance": 1,
+        "minimum_distance_to_protein": 1,
+        "minimum_distance_to_organic_cofactors": 1,
+        "minimum_distance_to_inorganic_cofactors": 1,
+        "minimum_distance_to_waters": 1,
+        "volume_overlap_with_protein": 1,
+        "volume_overlap_with_organic_cofactors": 1,
+        "volume_overlap_with_inorganic_cofactors": 1,
+        "volume_overlap_with_waters": 1
+      },
+      "missing": [
+        "internal_energy"
+      ],
+      "legacy": 1,
+      "strict": 0
+    }
+  ],
+  "changed": 1,
+  "policy": "For strict dock22 all 22 tests must be observed and true. Report the m28 bool cast in parallel."
+}

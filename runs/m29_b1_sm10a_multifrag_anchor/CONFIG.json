@@ -1,0 +1,213 @@
+{
+  "devices": [
+    "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+    "GPU-0bf3263e-edc5-ad26-8c2c-1dd23cdee771",
+    "GPU-a791b56b-8def-77f2-626c-c2d790bcd96d"
+  ],
+  "frozen": [
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.0.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.1.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.3.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.4.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.6.weight",
+    "denoiser.model.force_block.proj.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.0.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.1.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.3.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.4.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.6.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.2.net.6.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.0.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.1.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.3.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.4.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.6.bias",
+    "denoiser.model.force_block.so2_conv_1.rad_func.6.net.6.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.7.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.7.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.7.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.7.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.7.net.6.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.8.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.8.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.8.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.8.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.8.net.6.weight",
+    "denoiser.model.force_block.so2_conv_2.so2_m_conv.1.fc.weight"
+  ],
+  "trainable": 1120,
+  "steps": 6000,
+  "warmup": 300,
+  "bb": 5.5e-05,
+  "heads_anchor": 0.00024,
+  "ema": 0.996,
+  "decay": 0.01,
+  "clip": 1.0,
+  "floor": 0.1,
+  "calibration": {
+    "times": [
+      0.12,
+      0.2
+    ],
+    "rows": [
+      {
+        "index": 0,
+        "k": [
+          7,
+          7
+        ],
+        "rms": [
+          0.009174029342830181,
+          0.0066027469001710415,
+          0.0004570314195007086
+        ]
+      },
+      {
+        "index": 1,
+        "k": [
+          8,
+          7
+        ],
+        "rms": [
+          0.013690706342458725,
+          0.0070627061650156975,
+          0.0005348102422431111
+        ]
+      },
+      {
+        "index": 2,
+        "k": [
+          7,
+          8
+        ],
+        "rms": [
+          0.008999617770314217,
+          0.00876453798264265,
+          0.0024170626420527697
+        ]
+      },
+      {
+        "index": 3,
+        "k": [
+          7,
+          7
+        ],
+        "rms": [
+          0.00843061599880457,
+          0.006261609029024839,
+          0.0004981733509339392
+        ]
+      },
+      {
+        "index": 4,
+        "k": [
+          7,
+          7
+        ],
+        "rms": [
+          0.014248503372073174,
+          0.005931261461228132,
+          9.274731564801186e-05
+        ]
+      },
+      {
+        "index": 5,
+        "k": [
+          7,
+          8
+        ],
+        "rms": [
+          0.010476842522621155,
+          0.006033747922629118,
+          0.0003571232664398849
+        ]
+      },
+      {
+        "index": 6,
+        "k": [
+          7,
+          8
+        ],
+        "rms": [
+          0.011640431359410286,
+          0.012999371625483036,
+          0.00046265104901976883
+        ]
+      },
+      {
+        "index": 7,
+        "k": [
+          7,
+          8
+        ],
+        "rms": [
+          0.02463473565876484,
+          0.004958942532539368,
+          0.0006598982727155089
+        ]
+      }
+    ],
+    "seam": 0.3530162722365904,
+    "bondi": 1.4164358910614399
+  },
+  "bf16": false,
+  "n": 8,
+  "interval": 1000,
+  "weights": {
+    "linker": 0.6,
+    "editor": 0.5,
+    "deco": 0.4,
+    "bag": 0.3
+  },
+  "p_anchor": 0.3,
+  "pocket_A": 10,
+  "jitter_A": 0.75,
+  "split_sha": "bfa22d8c00e44513d183dbfa4db940858ce1ced72f5b11b6e59cedc8be968fda",
+  "input_sha": "0d0e0718711b3b30160530e5b5cf3a1c35c4e4261a68952982790a3166b975f8",
+  "selection": "V1 pose and trajectory <= 1.05 x U1, minimize .5 V2 median RMSD + .5 V3 mean free RMSD, earliest tie, no fallback",
+  "code": "a432b212889b9e2452b4044dcc929145cc288b215cafbf153a49d968f546770c",
+  "seed": 642061
+}

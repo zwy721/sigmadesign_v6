@@ -1,0 +1,228 @@
+{
+  "script": "c8a07c66c48e20b8ac8b31ace908b2051fa998971ea33456c23279711985dc6d",
+  "decision": "60bddefe4556c4fd61776f40dbfb96856df00ede956e612fa0f5ed812fab9e8e",
+  "rows": [
+    {
+      "i": 0,
+      "pdb": "4avi",
+      "pocket": "b9fe613de9417d56627d455331e307d0174c84b7cde3da751c4fb3d4b9a2431a",
+      "receptor": "76d0a857b3027d22671802a4ec67435ca79f3debe55033b90a179c48fd727857",
+      "cyx": {
+        "template": "A:3,44=CYX",
+        "sg_A": 2.0551403844993166
+      }
+    },
+    {
+      "i": 1,
+      "pdb": "5tln",
+      "pocket": "a9d1915e5bad15c045bcd59048ee5d4d40fe2207198f65cdf7ec40e3a390c953",
+      "receptor": "6a873aa8fd85cf2cd7c50ce105506adc8141866abbd6fbf6b252fa4ae3931fe4",
+      "cyx": null
+    },
+    {
+      "i": 2,
+      "pdb": "5mnr",
+      "pocket": "d6b8c830702ee9da93446a8cabe8aa46e79ebf41674ccfa75be7811b5792253e",
+      "receptor": "c8d7acbff37bc1ef86efdb2191bada216d105cb7ec13994213ad22683498ad4a",
+      "cyx": null
+    },
+    {
+      "i": 3,
+      "pdb": "2glm",
+      "pocket": "c3a0b70c9c020809822140904154ab4db962967bf6cc70ba78349bd8d1084896",
+      "receptor": "502f13d89113a7f90b80e0da46d014bea8b79016fabdc64ddee70a6553fda5ca",
+      "cyx": null
+    },
+    {
+      "i": 4,
+      "pdb": "5lrg",
+      "pocket": "324e67650dc719d86b468a27bb08153084039cad01cdc4739329b178ec2a2b32",
+      "receptor": "7cb2646997ac3c184c3dac1437623305045a6edb8f2f9515dbffc476f63fa0dc",
+      "cyx": null
+    },
+    {
+      "i": 5,
+      "pdb": "1eei",
+      "pocket": "59fe14651a3bc8e80892159937d0170b39e2492c49660a31ae0fcd9719a21ff8",
+      "receptor": "b743309fb3e86ac1efbe10159fcaae93acbc839d3264337a45915ef2c3276fae",
+      "cyx": {
+        "template": "D:9,86=CYX",
+        "sg_A": 2.0298031924302413
+      }
+    },
+    {
+      "i": 6,
+      "pdb": "5lzh",
+      "pocket": "712355aa8b4f2eff7f81f51fcc90981379f0c6a73ddd1bbab1b061ee330ef603",
+      "receptor": "c875e4033baec3e0808e13bcc0b68d2cd91d624eb1ed0ecdd7ef106e3125537c",
+      "cyx": null
+    },
+    {
+      "i": 7,
+      "pdb": "3pkc",
+      "pocket": "62b4731945fca49ae27f003309b55b712235a55db1a8067a7a77c910f4ff9cac",
+      "receptor": "8132c6fa9be7824f2355cb8aad7677771be11febc97d0fad53db8b0fab63889f",
+      "cyx": null
+    },
+    {
+      "i": 8,
+      "pdb": "2aie",
+      "pocket": "e61a308f2dde0cdc95ede988cda29c08a99aa54867432672271af03cb5210645",
+      "receptor": "aabfd4df32e288ff17884b4d3390885919e8f63e9438bef7700cb5708b09d067",
+      "cyx": null
+    },
+    {
+      "i": 9,
+      "pdb": "3zju",
+      "pocket": "a6425ca8057833a1df42b1c2915f86555d5399da4d25d452391314eef5215225",
+      "receptor": "775d4e235dffd65ce64e0cccb1ae4589b04966306f0d81432a69f674ae55dfb7",
+      "cyx": null
+    },
+    {
+      "i": 10,
+      "pdb": "4gny",
+      "pocket": "dfc8a42164bc24e7e180e8b0e93025e8463ece2ce07b169feab5397f16de760b",
+      "receptor": "4827dbbd01cb5a381f8c83ba07d3a7c67cd6feea3f5cd12359b2a8cb6d2f0dee",
+      "cyx": null
+    },
+    {
+      "i": 11,
+      "pdb": "3sw8",
+      "pocket": "fb4bc47f84d5bf614c693f902144900de2e0618a1f6f00e39e043bdc4d394987",
+      "receptor": "c569b16f2fe0d65a6fc3ab111a59808fa4bef40748d8206eade54d97e69d7c38",
+      "cyx": null
+    },
+    {
+      "i": 12,
+      "pdb": "4g90",
+      "pocket": "857f34bfaf25ffcb39de3a19b714643f4e29e581dced58d3ad4cc4dfa72047c6",
+      "receptor": "5d8da0615acc957855bd3e012bc7dd4225014c16161272baa0f37ab8e8af2e2d",
+      "cyx": {
+        "template": "A:65,72=CYX",
+        "sg_A": 2.026127340519343
+      }
+    },
+    {
+      "i": 13,
+      "pdb": "3r0i",
+      "pocket": "c9bad4c6781d5bd0d3cd05e804fa77dfc50bb85ce11596d9219a37a82f211a13",
+      "receptor": "efd771c70454861d8551d00799f58462f590267ce4defbf9d7bb48a4ca284325",
+      "cyx": null
+    },
+    {
+      "i": 14,
+      "pdb": "3nx7",
+      "pocket": "e5cbf1ecdc97bc62e9e296b442ba0f0009f5d65bcf1d178501ebb7bd25ecdeda",
+      "receptor": "e21e98d724921785668465ae88aeaa91cce04215a3f33534d2819fa0faa97717",
+      "cyx": null
+    },
+    {
+      "i": 15,
+      "pdb": "4c70",
+      "pocket": "27d59e600d197a40e902dc48fd6d4cd2cef539a11e1f77e8f823d2ac2458d22d",
+      "receptor": "8c2b1483cd088305dcbed4d19914352854a35becfb3af1f6897fae948eac4dcc",
+      "cyx": null
+    },
+    {
+      "i": 16,
+      "pdb": "2cex",
+      "pocket": "e69d9246a398272ecb983d7a31cc442beeae34aa9dd3724130e9d399153442e9",
+      "receptor": "0a00046d1dea4123b3a7b39be47c50975a22a374b758ddfc149a13b4394d6a90",
+      "cyx": null
+    },
+    {
+      "i": 17,
+      "pdb": "3pd4",
+      "pocket": "9e80a481ab11439ffa16402818637d4c5c1438e1aa3ba72c794dbb8a5459d085",
+      "receptor": "ac5fdf6aeb019c4d7e982b9016e77bab8a2fbeb1cbed783cb7d3d62e03cd89b4",
+      "cyx": null
+    },
+    {
+      "i": 18,
+      "pdb": "1w4p",
+      "pocket": "8616bf2591a70660dd89866911bc552b07385728bb39ac51038a44796ba97917",
+      "receptor": "f77994bdc9d5bb88dcba548f53b311072bc1a0285cc5ecbd6a5e82ad71282558",
+      "cyx": null
+    },
+    {
+      "i": 19,
+      "pdb": "5hh6",
+      "pocket": "1f7dc15b471a6d8b267a31609ace383aae60549ce344c1dc7105f4ab5632b27b",
+      "receptor": "a29eca2dbc61197a429df20e1832abdae59e5898fe125fe0748b732bc105fe4b",
+      "cyx": null
+    },
+    {
+      "i": 20,
+      "pdb": "2glp",
+      "pocket": "73d90a931e7cbb65f9001b646de0c462a18cadd2c7a491649fba67a67305462d",
+      "receptor": "c2f92836299a47ea0dd058fe99b7e97302402fdf37a5404dadff28caa56da0e0",
+      "cyx": null
+    },
+    {
+      "i": 21,
+      "pdb": "2g78",
+      "pocket": "adbbf98fa73e3eab4b963be044202f94b89b0986e2bde43f64756d483f553b82",
+      "receptor": "a4e995c6f79026600671b01f178f50725dbfc007ed845a5e17e460b65e127baa",
+      "cyx": null
+    },
+    {
+      "i": 22,
+      "pdb": "4g8y",
+      "pocket": "ca5dc2b1e29fd24fa2547e9f382964fd65a1a3a0cc118d9d441e9d57f241f730",
+      "receptor": "09e812b2ee6a0477e7288142a55e9b368f735de660ba0f64e05bdc53ef5da1c5",
+      "cyx": {
+        "template": "A:65,72=CYX",
+        "sg_A": 2.0288136927771383
+      }
+    },
+    {
+      "i": 23,
+      "pdb": "5lwd",
+      "pocket": "60434a5aeee752db5893365eb3b37868e18a7087fac13d755c33d161d333232b",
+      "receptor": "0b8fa97c2278124f1569313d5b5fb034b4cb85f4707bbeb302abc5c8ce8fb696",
+      "cyx": null
+    },
+    {
+      "i": 24,
+      "pdb": "1zp5",
+      "pocket": "a81df8e133dad7db1f2a00c8de846e0a1f8da0f2e1a4f8cc0786b599dfb3628d",
+      "receptor": "12c4c0dbb66a8fdacc3957a5271e9e2dce0c3407784621ba0c539eac3a0eb13e",
+      "cyx": null
+    },
+    {
+      "i": 25,
+      "pdb": "4zyy",
+      "pocket": "1d137fd2a822e40ce54184159b8fd979171e3cad4cb70792003a6bb32efd2450",
+      "receptor": "b3cd04612d71b9edf748854d3eca3db71fb833db752c3425f18532e7cd886528",
+      "cyx": null
+    },
+    {
+      "i": 26,
+      "pdb": "3dpf",
+      "pocket": "738e72f35f260a40cf58fccbbc44eb03af9de7e24c31dbfcd3c39d2c3e13b3e6",
+      "receptor": "4dc19d9170d4830faef4d3aa555b23a9f49b7dfbbfb774981ff0a166256587b9",
+      "cyx": null
+    },
+    {
+      "i": 27,
+      "pdb": "4je7",
+      "pocket": "668df57d0b526d759eefde2e855fd28c7edcae5a06bfe10aaa5c4fb6d00d0d65",
+      "receptor": "dfa7b469d7a578fea707c23c38f3795d0772ce21d16a941f0f68f19d850674ae",
+      "cyx": null
+    },
+    {
+      "i": 28,
+      "pdb": "1uym",
+      "pocket": "031167e3264be3e14a3fbfc86712020308ebeaacf154e2542dca3134507e7cb1",
+      "receptor": "59b4a2cd28a96065cb0dae2d036539c87c0eba2289499cb031f45db2acd8cab0",
+      "cyx": null
+    },
+    {
+      "i": 29,
+      "pdb": "2v2v",
+      "pocket": "a7bd480aa54a86477b22a197a7244e85be134e8a5152d65f4dbb5851a65d44cc",
+      "receptor": "75c6d1c4ab8606ecf6b548343d854001bfbeb152daf1d66a7b203cfcbec3a7a4",
+      "cyx": null
+    }
+  ]
+}
