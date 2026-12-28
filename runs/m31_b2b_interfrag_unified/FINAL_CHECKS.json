@@ -5,21 +5,25 @@
   "developed_slots": 0,
   "validation_run": false,
   "checkpoint": null,
-  "gate_sha": "7a54d244fc13e5d05218c84ee027d7eb8d0a6a8a3a43e217bb6774a2eb212c86",
-  "config_sha": "c9706f141f21b3dba6f25e413ede8b9cbc668f439fa1e51bd2e1c917fb190805",
+  "gate_sha": "3ae41f94fa16e6fcc28ab887bbef243e9c060fb66bc14e2ee515eaaf2808202c",
+  "config_sha": "ef1985fe33a593088f5025839568b5f430e561178dee2ea31c6cd94fe50c08d9",
   "frozen_sha": "8cfd417cb01aa2b335c9653155be3720dfe77bba9ae206caea83abdea951f1d3",
   "gpu_uuid": "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
   "official_access": false,
   "full_PB308_access": false,
   "canaries": 6,
-  "reason": "full_cut SO(3) after optimizer probe",
+  "reason": "noisy raw SO(3) force and scalar errors exceed 1e-4 for both cut modes",
   "unrun": [
-    "zero_cut equivariance",
     "memory",
     "throughput",
     "training",
     "validation",
     "paired acceptance",
     "seal decision"
-  ]
+  ],
+  "gate0_passed": false,
+  "raw_passed": false,
+  "production_passed": true,
+  "route": null,
+  "baseline_controls_sha": "41a8971d47eff652f555f184d90deabf0349b18569206960a6e5086f19419ad7"
 }

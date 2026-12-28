@@ -26,7 +26,7 @@ def instantiate(m,x,dev):
     batch=Batch.from_data_list([x.graph.clone()]).to(dev)
     p,t,r,n=d._get_initial_states(batch)
     g=d._update_batch(batch,p,p)
-    return view(g,[x])[0],t,r
+    return view(g,[x],d)[0],t,r
 
 @torch.no_grad()
 def parity(off,on,src,dev,large):
@@ -163,33 +163,7 @@ def wake(m,src,params,large,dev,frozen):
     check(fingerprint(m.state_dict())==frozen,'frozen SHA')
     return log
 
-@torch.no_grad()
-def equiv(m,src,r,dev):
-    out=[]
-    for zero in (False,True):
-        x=src.example(r,None)
-        if zero:hide(x,range(len(x.cuts)))
-        g,_,_=instantiate(m,x,dev)
-        rng=np.random.default_rng(642701+int(zero))
-        q=torch.tensor(Rotation.random(random_state=rng).as_matrix(),device=dev)
-        shift=torch.tensor(rng.uniform(-.5,.5,3),device=dev)
-        # A nonzero translation of the system including the pocket centre.
-        def test(b):
-            seed_everything(642031)
-            f,h=m(b,g.pos_t.new_tensor([.12]))
-            finite(f,h)
-            return f,h,m.backbone.inter.n
-        a,b,n=test(g.clone())
-        z=g.clone()
-        for k in ('ref_pos','pos_0','pos_t'):z[k]=(z[k].double()@q+shift*(2.7 if k=='ref_pos' else 1.)).float()
-        z.pocket_com=(z.pocket_com.double()@q+2.7*shift).float()
-        y,h,n1=test(z)
-        errs=[float((a@q.float()-y).abs().max()),float((b-h).abs().max())]
-        out.append(dict(zero=zero,n=n,n_rot=n1,force=errs[0],h=errs[1]))
-        print('EQUIV',out[-1],flush=True)
-        STATE['equivariance']=out
-        check(n==n1 and n>0 and max(errs)<1e-4,'equivariance')
-    return out
+import equivalence31 as eq
 
 def calibrate(m,src,params,large):
     rows=[]
@@ -233,13 +207,19 @@ def run():
     check(len(heavy)==16,'stress pool')
     section('PARITY',uuid=CARD,start=W_SHA,rows=ROWS,canaries=boundary_tests(),trainable=list(params),numel=sum(p.numel() for p in params.values()))
     comparisons,maximum=parity(off,m,src,dev,heavy[0])
-    del off
+    zero=load(dev)
+    enable(zero);zero.eval()
     section('CALIBRATION',parity=comparisons,max_branch_message=maximum)
     coef=calibrate(m,src,params,large)
     section('WAKE',calibration=coef)
     wake(m,src,params,heavy[0],dev,frozen)
     section('EQUIVARIANCE',frozen_changed=0)
-    equiv(m,src,heavy[0],dev)
+    x=src.example(heavy[0],None)
+    check(heavy[0]['sha']==read('GEOMETRY_AUDIT.json')['input_sha'],'original failing input')
+    attributed=eq.attribute(off,zero,m,instantiate(m,x,dev)[0])
+    section('NOISY_AND_PRODUCTION',equivariance_attribution=attributed)
+    del off,zero
+    eq.strict(m,x,dev,STATE)
     section('STRESS')
     precision(True)
     opt=torch.optim.AdamW(params.values(),lr=.0003,weight_decay=.01)

@@ -1,6 +1,6 @@
 {
   "passed": false,
-  "stage": "EQUIVARIANCE",
+  "stage": "NOISY_AND_PRODUCTION",
   "training_steps": 0,
   "new_constant_buffers": {
     "denoiser.model.distance_encoders.inter_fragments.bessel_fn.prefactor": "992c5e1af63a7eef0bcd30437f14c812f7c5c4d086be5a35b41880de45d3ff3f",
@@ -95,9 +95,9 @@
       "dummies": 8,
       "frame_max": 0.0,
       "losses": [
-        70.55923461914062,
-        19.530277252197266,
-        0.5265946984291077
+        63.70404052734375,
+        17.832735061645508,
+        0.5831507444381714
       ]
     },
     {
@@ -112,9 +112,9 @@
       "dummies": 0,
       "frame_max": 0.0,
       "losses": [
-        71.41114807128906,
-        21.20577049255371,
-        0.3734213411808014
+        71.5673828125,
+        19.98735237121582,
+        0.33637380599975586
       ]
     },
     {
@@ -168,9 +168,9 @@
         1.53526769897827e-05
       ],
       [
-        0.004663506567352247,
-        0.021008023086883574,
-        0.0027414784564077812
+        0.005129556347898981,
+        0.02622433508854394,
+        0.002396740792969329
       ],
       [
         0.0004392133938620172,
@@ -178,9 +178,9 @@
         1.7007966747274866e-05
       ],
       [
-        0.0022541123156663762,
-        0.003576246314498961,
-        0.00022574725374595921
+        0.0038972080324365128,
+        0.003862880130705841,
+        0.0005856434669435036
       ],
       [
         0.0005354123552494322,
@@ -188,9 +188,9 @@
         1.1063267666042914e-05
       ],
       [
-        0.010878202250348669,
-        0.01605172796340121,
-        0.0006845501889576396
+        0.016375452600965144,
+        0.046985531076047755,
+        0.0031825401716097305
       ],
       [
         0.00044239615502879347,
@@ -198,17 +198,17 @@
         9.037938850966313e-06
       ],
       [
-        0.005348080562332464,
-        0.009639060022040218,
-        0.000500489911847743
+        0.00515540797171001,
+        0.00947240683741388,
+        0.00065752905596585
       ]
     ],
     "times": [
       0.12,
       0.2
     ],
-    "seam": 0.09311785081463025,
-    "bondi": 0.45892803151497735,
+    "seam": 0.06702704928677156,
+    "bondi": 0.44990107660536927,
     "at": "zero projections, 41 tensors"
   },
   "wake": [
@@ -218,97 +218,218 @@
       "denoiser.model.edge_degree_embedding.rad_func.10.net.1.weight": 0.0,
       "denoiser.model.edge_degree_embedding.rad_func.10.net.3.weight": 0.0,
       "denoiser.model.edge_degree_embedding.rad_func.10.net.4.weight": 0.0,
-      "denoiser.model.edge_degree_embedding.rad_func.10.net.6.weight": 11.717320442199707,
+      "denoiser.model.edge_degree_embedding.rad_func.10.net.6.weight": 10.214378356933594,
       "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.0.weight": 0.0,
       "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.1.weight": 0.0,
       "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.3.weight": 0.0,
       "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.4.weight": 0.0,
-      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.6.weight": 0.2441554069519043,
+      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.6.weight": 0.21459859609603882,
       "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.0.weight": 0.0,
       "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.1.weight": 0.0,
       "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.3.weight": 0.0,
       "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.4.weight": 0.0,
-      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.6.weight": 0.2687181532382965,
+      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.6.weight": 0.2299891710281372,
       "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.0.weight": 0.0,
       "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.1.weight": 0.0,
       "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.3.weight": 0.0,
       "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.4.weight": 0.0,
-      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.6.weight": 0.289492666721344,
+      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.6.weight": 0.23990146815776825,
       "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.0.weight": 0.0,
       "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.1.weight": 0.0,
       "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.3.weight": 0.0,
       "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.4.weight": 0.0,
-      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.6.weight": 0.2203342467546463,
+      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.6.weight": 0.19362546503543854,
       "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.0.weight": 0.0,
       "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.1.weight": 0.0,
       "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.3.weight": 0.0,
       "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.4.weight": 0.0,
-      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.6.weight": 0.3703256845474243,
+      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.6.weight": 0.31739410758018494,
       "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.0.weight": 0.0,
       "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.1.weight": 0.0,
       "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.3.weight": 0.0,
       "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.4.weight": 0.0,
-      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.6.weight": 0.2812252342700958,
+      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.6.weight": 0.2378002554178238,
       "denoiser.model.force_block.so2_conv_1.rad_func.10.net.0.weight": 0.0,
       "denoiser.model.force_block.so2_conv_1.rad_func.10.net.1.weight": 0.0,
       "denoiser.model.force_block.so2_conv_1.rad_func.10.net.3.weight": 0.0,
       "denoiser.model.force_block.so2_conv_1.rad_func.10.net.4.weight": 0.0,
-      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.6.weight": 1.1563657522201538
+      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.6.weight": 1.0567846298217773
     },
     {
-      "denoiser.model.distance_encoders.inter_fragments.bessel_fn.bessel_weights": 0.009960614144802094,
-      "denoiser.model.edge_degree_embedding.rad_func.10.net.0.weight": 9.77617359161377,
-      "denoiser.model.edge_degree_embedding.rad_func.10.net.1.weight": 1.04556405544281,
-      "denoiser.model.edge_degree_embedding.rad_func.10.net.3.weight": 5.131353378295898,
-      "denoiser.model.edge_degree_embedding.rad_func.10.net.4.weight": 0.7737568020820618,
-      "denoiser.model.edge_degree_embedding.rad_func.10.net.6.weight": 11.59499740600586,
-      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.0.weight": 0.20033042132854462,
-      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.1.weight": 0.026608264073729515,
-      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.3.weight": 0.15140634775161743,
-      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.4.weight": 0.025379803031682968,
-      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.6.weight": 0.24202503263950348,
-      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.0.weight": 0.28894931077957153,
-      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.1.weight": 0.04757943004369736,
-      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.3.weight": 0.1719430685043335,
-      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.4.weight": 0.03192037716507912,
-      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.6.weight": 0.26583945751190186,
-      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.0.weight": 0.27654388546943665,
-      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.1.weight": 0.04279310628771782,
-      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.3.weight": 0.20219376683235168,
-      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.4.weight": 0.03421521186828613,
-      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.6.weight": 0.2859022319316864,
-      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.0.weight": 0.2622462213039398,
-      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.1.weight": 0.0273997001349926,
-      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.3.weight": 0.15653716027736664,
-      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.4.weight": 0.024987492710351944,
-      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.6.weight": 0.2171332687139511,
-      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.0.weight": 0.45376765727996826,
-      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.1.weight": 0.05440478026866913,
-      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.3.weight": 0.2837736904621124,
-      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.4.weight": 0.03478390350937843,
-      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.6.weight": 0.36422112584114075,
-      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.0.weight": 0.2927795648574829,
-      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.1.weight": 0.03398330882191658,
-      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.3.weight": 0.212580144405365,
-      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.4.weight": 0.024050362408161163,
-      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.6.weight": 0.27688515186309814,
-      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.0.weight": 0.8146873116493225,
-      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.1.weight": 0.09808626025915146,
-      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.3.weight": 0.495239794254303,
-      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.4.weight": 0.07238393276929855,
-      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.6.weight": 1.137657880783081
+      "denoiser.model.distance_encoders.inter_fragments.bessel_fn.bessel_weights": 0.008122116327285767,
+      "denoiser.model.edge_degree_embedding.rad_func.10.net.0.weight": 8.049659729003906,
+      "denoiser.model.edge_degree_embedding.rad_func.10.net.1.weight": 0.8741369247436523,
+      "denoiser.model.edge_degree_embedding.rad_func.10.net.3.weight": 4.233005523681641,
+      "denoiser.model.edge_degree_embedding.rad_func.10.net.4.weight": 0.6810541749000549,
+      "denoiser.model.edge_degree_embedding.rad_func.10.net.6.weight": 10.076923370361328,
+      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.0.weight": 0.16132420301437378,
+      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.1.weight": 0.0233262088149786,
+      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.3.weight": 0.12366949021816254,
+      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.4.weight": 0.02244844101369381,
+      "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.6.weight": 0.21121267974376678,
+      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.0.weight": 0.22784282267093658,
+      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.1.weight": 0.03952111676335335,
+      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.3.weight": 0.13855186104774475,
+      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.4.weight": 0.027923138812184334,
+      "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.6.weight": 0.2264663428068161,
+      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.0.weight": 0.21100148558616638,
+      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.1.weight": 0.03502437472343445,
+      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.3.weight": 0.16079604625701904,
+      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.4.weight": 0.029034629464149475,
+      "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.6.weight": 0.23657526075839996,
+      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.0.weight": 0.21153505146503448,
+      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.1.weight": 0.023570546880364418,
+      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.3.weight": 0.12807431817054749,
+      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.4.weight": 0.02198888175189495,
+      "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.6.weight": 0.19042888283729553,
+      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.0.weight": 0.37553420662879944,
+      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.1.weight": 0.04565286263823509,
+      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.3.weight": 0.23302322626113892,
+      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.4.weight": 0.030317386612296104,
+      "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.6.weight": 0.3121825158596039,
+      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.0.weight": 0.23974254727363586,
+      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.1.weight": 0.028542250394821167,
+      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.3.weight": 0.17316600680351257,
+      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.4.weight": 0.02058594673871994,
+      "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.6.weight": 0.23451925814151764,
+      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.0.weight": 0.7241629958152771,
+      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.1.weight": 0.08755561709403992,
+      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.3.weight": 0.4395594298839569,
+      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.4.weight": 0.06586077809333801,
+      "denoiser.model.force_block.so2_conv_1.rad_func.10.net.6.weight": 1.0418202877044678
     }
   ],
   "frozen_changed": 0,
+  "equivariance_attribution": {
+    "seed": 642701,
+    "model_seed": 642031,
+    "pose": "full_cut pos_t == pos_0",
+    "edges": {
+      "total": 10220,
+      "n": 462,
+      "minimum": 0.0,
+      "le_1e4": 72,
+      "active_le_1e4": 60
+    },
+    "off": {
+      "force": 0.2904815077781677,
+      "h": 0.09030091762542725
+    },
+    "on_zero": {
+      "force": 0.2904815077781677,
+      "h": 0.09030091762542725
+    },
+    "on_woke": {
+      "force": 0.2905557453632355,
+      "h": 0.09033182263374329
+    },
+    "zero_minus_off": {
+      "force": 0.0,
+      "h": 0.0
+    },
+    "woke_minus_off": {
+      "force": 0.0003619302297011018,
+      "h": 0.00021475553512573242
+    }
+  },
   "equivariance": [
     {
-      "zero": false,
-      "n": 462,
-      "n_rot": 462,
-      "force": 0.2905151844024658,
-      "h": 0.09031838178634644
+      "mode": "full_cut",
+      "noise_seed": 642411,
+      "t": 0.12,
+      "rotation_seed": 642701,
+      "original": {
+        "total": 10384,
+        "n": 484,
+        "minimum": 0.012813270092010498,
+        "le_1e4": 0,
+        "active_le_1e4": 0
+      },
+      "rotated": {
+        "total": 10384,
+        "n": 484,
+        "minimum": 0.012813269160687923,
+        "le_1e4": 0,
+        "active_le_1e4": 0
+      },
+      "raw": {
+        "force": 0.020618081092834473,
+        "h": 0.0145111083984375,
+        "n": 484,
+        "n_rot": 484
+      },
+      "raw_pass": false,
+      "production": [
+        {
+          "force": 0.0,
+          "h": 0.0,
+          "n": 484,
+          "n_rot": 484
+        },
+        {
+          "force": 5.960464477539063e-08,
+          "h": 0.0,
+          "n": 484,
+          "n_rot": 484
+        },
+        {
+          "force": 7.450580596923828e-09,
+          "h": 0.0,
+          "n": 484,
+          "n_rot": 484
+        }
+      ],
+      "production_pass": true
+    },
+    {
+      "mode": "zero_cut",
+      "noise_seed": 642411,
+      "t": 0.12,
+      "rotation_seed": 642702,
+      "original": {
+        "total": 10166,
+        "n": 502,
+        "minimum": 0.15278281271457672,
+        "le_1e4": 0,
+        "active_le_1e4": 0
+      },
+      "rotated": {
+        "total": 10166,
+        "n": 502,
+        "minimum": 0.15278273820877075,
+        "le_1e4": 0,
+        "active_le_1e4": 0
+      },
+      "raw": {
+        "force": 0.04126131534576416,
+        "h": 0.01039615273475647,
+        "n": 502,
+        "n_rot": 502
+      },
+      "raw_pass": false,
+      "production": [
+        {
+          "force": 1.1920928955078125e-07,
+          "h": 0.0,
+          "n": 502,
+          "n_rot": 502
+        },
+        {
+          "force": 2.3283064365386963e-10,
+          "h": 0.0,
+          "n": 502,
+          "n_rot": 502
+        },
+        {
+          "force": 1.862645149230957e-09,
+          "h": 0.0,
+          "n": 502,
+          "n_rot": 502
+        }
+      ],
+      "production_pass": true
     }
   ],
-  "reason": "equivariance",
+  "reason": "equivariance full_cut",
   "error": "Stop"
 }

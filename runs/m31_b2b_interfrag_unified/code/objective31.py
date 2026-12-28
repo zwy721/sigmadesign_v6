@@ -9,7 +9,13 @@ def hide(x,ids):
     check(not x.anchor.any(),'hidden anchors')
     return x
 
-def view(batch,examples):
+@lru_cache(None)
+def atom_masses(device,dtype):
+    from rdkit import Chem
+    pt=Chem.GetPeriodicTable()
+    return torch.tensor([12.]+[pt.GetAtomicWeight(i) for i in range(1,119)],device=device,dtype=dtype)
+
+def view(batch,examples,d):
     # The reference skeleton stays outside the network and only indexes rigid mechanics.
     hidden=[]
     offset=0
@@ -43,12 +49,21 @@ def view(batch,examples):
     z.node_entity[z.edge_index[:,z.edge_entity==3].flatten()]=1
     z.frag_counter=z.frag_idx_map
     z.frag_atom_idx=torch.arange(len(ids),device=ids.device)-z.ptr[z.batch]
-    # Recenter virtual nodes in affected fragments on visible atoms only.
-    affected=((z.batch[:,None]==batch.batch[a])&((z.frag_idx_map[:,None]==f[a])|(z.frag_idx_map[:,None]==f[b]))).any(1)
-    vid=torch.where((z.node_entity==3)&affected)[0]
-    take=(z.batch[vid,None]==z.batch)&(z.frag_idx_map[vid,None]==z.frag_idx_map)&(z.node_entity<3)&z.mask
+    # Ring centers are distinct even within one rigid fragment. Only a virtual
+    # center linked to a removed dummy loses mass. Recompute it from its own
+    # remaining ligand_v2a neighbors and refresh local interactions afterwards.
+    changed=(typ==1)&(batch.node_entity[i]==3)&drop[j]
+    vid=rev[i[changed]].unique()
+    l,r=z.edge_index
+    sel=(z.edge_entity==1)&(z.node_entity[l]==3)&(z.node_entity[r]<3)&z.mask[r]
+    l,r=l[sel],r[sel]
+    take=(vid[:,None]==l)
+    check(take.any(1).all(),'empty virtual center')
+    weights=atom_masses(ids.device,z.pos_t.dtype)[z.x[r,0].long()]*take
+    weights=weights/weights.sum(1,keepdim=True)
     for k in ('pos_t','pos_0','ref_pos'):
-        z[k][vid]=torch.stack([z[k][w].mean(0) for w in take]) if len(vid) else z[k][vid]
+        z[k][vid]=(weights.double()@z[k][r].double()).to(z[k])
+    z=d._update_batch(z,z.pos_0,z.pos_t)
     return z,ids
 @contextlib.contextmanager
 def filtered(d,examples):
@@ -56,7 +71,7 @@ def filtered(d,examples):
         yield;return
     orig=d._compute_forces
     def forces(batch,t,**kw):
-        z,ids=view(batch,examples)
+        z,ids=view(batch,examples,d)
         y,ix=orig(z,t,**kw)
         return y,ids[ix]
     with patch.object(d,'_compute_forces',forces):yield

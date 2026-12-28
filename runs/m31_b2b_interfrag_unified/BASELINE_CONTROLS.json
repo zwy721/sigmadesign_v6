@@ -1,0 +1,76 @@
+{
+  "source": "independent pre-fix B-1 only, full_cut bypasses hidden-center updates",
+  "diagnostic_sha": "49dedc38f6065883514fa2caaac6f303264bf9095b0543173013b4b0c723d1ae",
+  "input_sha": "fce23e13608f3498605193517e39a58b199f3ec172be600c6af1aab3cafd1ff0",
+  "noise_seed": 642411,
+  "rotation_seed": 642701,
+  "model_seed": 642031,
+  "clean_B1": {
+    "force": 0.2904815077781677,
+    "h": 0.09030091762542725
+  },
+  "clean_controls": {
+    "fallback_only_count": 60,
+    "fallback_only": {
+      "force": 0.015694618225097656,
+      "h": 0.0205996036529541
+    },
+    "all_axes_count": 9740,
+    "all_axes": {
+      "force": 0.01100921630859375,
+      "h": 0.017703652381896973
+    }
+  },
+  "t": 0.12,
+  "noisy_B1": {
+    "force": 0.020693600177764893,
+    "h": 0.014532327651977539
+  },
+  "noisy_controls": {
+    "fallback_only_count": 0,
+    "fallback_only": {
+      "force": 0.020693600177764893,
+      "h": 0.014532327651977539
+    },
+    "all_axes_count": 9882,
+    "all_axes": {
+      "force": 0.02042829990386963,
+      "h": 0.0128464475274086
+    }
+  },
+  "edges": {
+    "total": 10384,
+    "n": 484,
+    "minimum": 0.012813270092010498,
+    "le_1e4": 0,
+    "active_le_1e4": 0
+  },
+  "superseded_zero_cut_short_edges": [
+    {
+      "edge": 2,
+      "nodes": [
+        885,
+        886
+      ],
+      "entities": [
+        3,
+        3
+      ],
+      "fragment": 2,
+      "visible_real": 11
+    },
+    {
+      "edge": 2,
+      "nodes": [
+        886,
+        885
+      ],
+      "entities": [
+        3,
+        3
+      ],
+      "fragment": 2,
+      "visible_real": 11
+    }
+  ]
+}

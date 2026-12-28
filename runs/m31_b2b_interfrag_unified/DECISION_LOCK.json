@@ -2,7 +2,7 @@
   "eligible": false,
   "selected": null,
   "decision": "STOP_GATE0_EQUIVARIANCE",
-  "gate": "7a54d244fc13e5d05218c84ee027d7eb8d0a6a8a3a43e217bb6774a2eb212c86",
+  "gate": "3ae41f94fa16e6fcc28ab887bbef243e9c060fb66bc14e2ee515eaaf2808202c",
   "guard": "stop before training",
   "baseline_retained": "B-1 ema_5000",
   "seal_authorized": false

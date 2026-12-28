@@ -33,11 +33,11 @@ git fetch --depth=8 --filter=blob:none --no-tags origin main
 git checkout -q -B main origin/main
 git pull --rebase origin main
 test -z "$(git status --porcelain)"
-if git cat-file -e "origin/main:$dir/ARTIFACTS.sha256" 2>/dev/null; then
-    git show "origin/main:$dir/ARTIFACTS.sha256" | cmp - "$R/ARTIFACTS.sha256"
-else
-    test -z "$(git ls-tree --name-only origin/main -- "$dir")"
-    mkdir -p "$dir"
+old=7f589b6b8227f0bcfa2a9d7532d858486a88146a
+if ! cmp -s "$dir/ARTIFACTS.sha256" "$R/ARTIFACTS.sha256"; then
+    test "$(git log -1 --format=%H origin/main -- "$dir")" = "$old"
+    test "$(sha256sum "$dir/ARTIFACTS.sha256" | cut -d' ' -f1)" = "d5f1bb1d95c4fdad5d94e62c1b07accec342015f769080194664e09c03c7ad0a"
+    (cd "$dir" && sha256sum --quiet -c ARTIFACTS.sha256)
     while read -r hash file; do
         [[ "$hash" =~ ^[a-f0-9]{64}$ ]]
         [[ "$file" != /* && "$file" != *..* && "$file" != *.pt && "$file" != .work/* && "$file" != logs/* ]]
@@ -54,13 +54,13 @@ else
     git check-ignore -q -- "$dir/.work/example.bin"
     git diff --cached --name-only | awk -v dir="$dir/" 'index($0,dir)!=1 {bad=1} END {exit bad || !NR}'
     git diff --cached --check
-    git commit -q -m "Record B-2b Gate-0 equivariance failure and stopped run"
+    git commit -q -m "Recheck B-2b noisy and production equivariance and preserve distinct ring centers"
     for i in 1 2 3 4 5; do
         git pull --rebase origin main
         test -z "$(git status --porcelain)"
         test "$(git rev-list --count origin/main..HEAD)" = 1
         git diff --name-only origin/main HEAD | awk -v dir="$dir/" 'index($0,dir)!=1 {bad=1} END {exit bad || !NR}'
-        test "$(git diff --name-only origin/main HEAD | wc -l)" -eq "$(($(wc -l < "$R/ARTIFACTS.sha256")+1))"
+        test "$(git ls-files -- "$dir" | wc -l)" -eq "$(($(wc -l < "$R/ARTIFACTS.sha256")+1))"
         if git push origin HEAD:refs/heads/main; then break; fi
         git fetch --no-tags origin main
         if git merge-base --is-ancestor HEAD origin/main; then break; fi
