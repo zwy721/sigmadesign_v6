@@ -1,0 +1,126 @@
+{
+  "passed": true,
+  "source": "authorized M30 rebuild, geom_linker train k<=10, no new CD rows",
+  "train_overlap": {
+    "val_select": {
+      "inchi14": 0,
+      "pdb4": 0,
+      "pocket": 0
+    },
+    "test_dev": {
+      "inchi14": 0,
+      "pdb4": 0,
+      "pocket": 0
+    },
+    "PB428": {
+      "inchi14": 0,
+      "pdb4": 0,
+      "pocket": 0
+    },
+    "D2": {
+      "inchi14": 0,
+      "pdb4": 0,
+      "pocket": 0
+    },
+    "seal": {
+      "inchi14": 0
+    }
+  },
+  "inherited_geom_digest": "cf1cbb66a638b4860a516671fb74850e6ccf787fe6c4c8d29e9c04efe880bd05",
+  "inherited_count": 0,
+  "inherited_intersection": {
+    "val_select": 0,
+    "test_dev": 0,
+    "PB428": 0,
+    "D2": 0,
+    "seal": 0
+  },
+  "geom_input": 137048,
+  "geom_admitted": 137038,
+  "geom_before": {
+    "val_select": 0,
+    "test_dev": 0,
+    "PB428": 9,
+    "D2": 0,
+    "seal": 0
+  },
+  "geom_after": {
+    "val_select": 0,
+    "test_dev": 0,
+    "PB428": 0,
+    "D2": 0,
+    "seal": 0
+  },
+  "excluded": [
+    {
+      "id": 3351,
+      "reason": [
+        "PB428"
+      ]
+    },
+    {
+      "id": 13643,
+      "reason": [
+        "PB428"
+      ]
+    },
+    {
+      "id": 17377,
+      "reason": [
+        "PB428"
+      ]
+    },
+    {
+      "id": 95719,
+      "reason": [
+        "PB428"
+      ]
+    },
+    {
+      "id": 98838,
+      "reason": [
+        "PB428"
+      ]
+    },
+    {
+      "id": 150796,
+      "reason": [
+        "PB428"
+      ]
+    },
+    {
+      "id": 195304,
+      "reason": [
+        "PB428"
+      ]
+    },
+    {
+      "id": 195310,
+      "reason": [
+        "PB428"
+      ]
+    },
+    {
+      "id": 195949,
+      "reason": [
+        "PB428"
+      ]
+    },
+    {
+      "id": 237106,
+      "reason": [
+        "PB428"
+      ]
+    }
+  ],
+  "canaries": 6,
+  "extra_seal_probes": 3,
+  "official_access": false,
+  "deny_key_count": 96,
+  "PB428_keys": 424,
+  "geom_digest": "0a23d6ac80b30ff3f72e33325f4d23ae0df7d08d4777ccdbd4252425324da2ed",
+  "geom_sha": "eebeee0a3415f4177a1bf3365309fdc9c8d548ef0ce88b0305879a13c07299d2",
+  "rows_sha": "55484e458ebced9d5dff33b95fc45fe1a003889bc7b694c3e632a633e55b48ca",
+  "VL1": "c70beb7c92ae9b3a63dfbda2cd49b28d99e7992d257d935e59aadae46f6151e3",
+  "VL2": "53cac791a1b46fa1ca2f26de6b9a2ca2bb379e6cc8fcf914478052fd70118f81"
+}

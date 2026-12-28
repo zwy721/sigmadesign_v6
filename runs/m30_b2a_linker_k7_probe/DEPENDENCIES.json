@@ -1,0 +1,6 @@
+{
+  "/home/zhouwanyao/dock/sigmadesign_v5/experiments/2026-12/11/crossdocked2020_30000/runs/data/train/official.sqlite": "d610bb9bf02b75557a829de5aabcdd3e89ec014e1e73818d5137ab1daa4ed37a",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/v6_1_decoration/additional_pockets.sqlite": "cd222c8511de6593345e60f8b36eb12016863014af1ab77fdeab4d3a6cb6c873",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/v6_4a_pocket_proposer/core_static.npz": "a6772ac95667dfa4a4341c8d62b405d1b3cbe21d8a69d366493c748aee7ec499",
+  "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/bodies_bare_geom_union.pt": "86a75d0b604c85e72787d279bf96d62d602cdf92655a019c27e58d6577b70b05"
+}

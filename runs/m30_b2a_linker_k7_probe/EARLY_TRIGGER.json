@@ -1,0 +1,10 @@
+{
+  "lock": "eb138800ead921ef4c8fa4445f33e9fe92beb8df00d6d831de6b0cd4b5f42d51",
+  "strict_joint": {
+    "D1_B2a": 71,
+    "D2_B2a": 24,
+    "D2_B2a_earlylock": 26
+  },
+  "delta": 2,
+  "triggered": false
+}

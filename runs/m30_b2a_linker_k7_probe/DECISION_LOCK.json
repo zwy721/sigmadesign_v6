@@ -1,0 +1,21 @@
+{
+  "eligible": true,
+  "step": 500,
+  "file": "ema_500.pt",
+  "sha256": "10d460987cb1bb7922d0a46489ed7a665a0c09d900900eebf6c678baa0e3a79f",
+  "training": "8e9146aad3770a40e7a39c78aec3a7d77c4c998c360ff5cfc7fc503224a05452",
+  "config": "e36c82a13916276fb51bd773fe487eb098fc6b2f2a287fd98aa58c9bf97a9520",
+  "vl1_max": 8.832319462001324,
+  "curve_sha256": "dd2b7517b1a4195e2603634b4f580560f3ca2aae4b6127d9a1e9937b32fc0066",
+  "nonlinker_manifest_sha256": "b7ffb89c35571832adbe0c8fd49879ae8ee5376724073abe113a1eede3882faa",
+  "nonlinker_count": 3147,
+  "selection": {
+    "VL1_max_ratio": 1.02,
+    "VL2_primary": "linker_loss",
+    "tie_lt": 0.001,
+    "tie_by": [
+      "edge_f1_desc",
+      "step_asc"
+    ]
+  }
+}

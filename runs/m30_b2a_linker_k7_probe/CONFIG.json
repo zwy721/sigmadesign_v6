@@ -1,0 +1,76 @@
+{
+  "physical": 4,
+  "CUDA_VISIBLE_DEVICES": "4",
+  "gpu_uuid": "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+  "starting_sha256": "54f41cb0440a887d4b448662bbdba89d1f27c1d7a09d0206e21d6132522ea54e",
+  "split_sha": "8abb80439944d946f8d2979f7e57bb792acf41ffc72d9274f020bdf04d9f5a9c",
+  "budget": 4000,
+  "batch": 16,
+  "per_batch": {
+    "CD": 12,
+    "GEOM": 4
+  },
+  "capacity_GiB": 35,
+  "training_minutes_max": 100,
+  "original_training_minutes": 45,
+  "authorized_change": true,
+  "cpu_prefetch_workers": 3,
+  "mix": [
+    0.75,
+    0.25
+  ],
+  "fragment_weights": [
+    1.0,
+    1.5,
+    4.0
+  ],
+  "validation_interval": 500,
+  "ema": 0.995,
+  "optimizer": "AdamW",
+  "lr": 0.00015,
+  "warmup": 200,
+  "lr_final": 1.5e-05,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "training": "TF32",
+  "validation": "FP32 deterministic",
+  "times": {
+    "refresh": 0.5,
+    "log_low": 0.3,
+    "uniform_high": 0.2,
+    "grid": [
+      1.0,
+      0.6872278451919556,
+      0.4475938379764557,
+      0.2713574469089508,
+      0.14877785742282867,
+      0.07011441886425018,
+      0.025626329705119133,
+      0.00557292252779007,
+      0.00021346876746974885
+    ],
+    "jitter": 0.15
+  },
+  "negative_topk_weight": 0.5,
+  "selection": {
+    "VL1_max_ratio": 1.02,
+    "VL2_primary": "linker_loss",
+    "tie_lt": 0.001,
+    "tie_by": [
+      "edge_f1_desc",
+      "step_asc"
+    ]
+  },
+  "decisions": {
+    "D1_min": 69,
+    "conditional_min": 0.88,
+    "Go_D2": 32,
+    "lower_gt": 0,
+    "partial_range": [
+      27,
+      31
+    ],
+    "bad_direction_max": 21,
+    "early_delta": 3
+  }
+}

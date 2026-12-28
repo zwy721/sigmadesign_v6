@@ -1,0 +1,18 @@
+{
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/.work/ema_5000.pt": "54f41cb0440a887d4b448662bbdba89d1f27c1d7a09d0206e21d6132522ea54e",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/.work/rows.json": "55484e458ebced9d5dff33b95fc45fe1a003889bc7b694c3e632a633e55b48ca",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/DECISION_LOCK.json": "60bddefe4556c4fd61776f40dbfb96856df00ede956e612fa0f5ed812fab9e8e",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/SPLIT_AUDIT.json": "bfa22d8c00e44513d183dbfa4db940858ce1ced72f5b11b6e59cedc8be968fda",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/DATA_INVENTORY.json": "667b1b29ee62583c1d21f72265af8cbddd0a9f33a6a11cdd1072a7ff66e10bea",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/BARE_AUDIT.json": "2492769fc76a6be1c2c37e470205769cb009e3c5c0165371d2dc09cede03df28",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/code/safety.py": "dc0c65ad83e8fc552f7d3ff0a68f92209e1118d9d84c64b2652f109e74059bad",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/code/b1.py": "4663a134873eba1b9b13b1b06f3996b3571c4f649a1dd2be0278035d860f8f4a",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/code/validation.py": "f324ce8efc670285871cdc43f220319a7d23659696ff38105e053272f133b0d3",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/code/pool.py": "0923360306c3ee5ccc964c3abd911aab976d645411c78261970f38ab7ebac38d",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/.work/pb.json": "14aa410eb97fd9e5f7df6baf63c21baa56f9f9e46a44def88dcb466e3dbcbf79",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/v6_4a_pocket_proposer/tmp/deny.json": "f961986a2f85b70fa7a5d0bb9d3583bbe786ee56311832908fcab7620d5d21b5",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m28_stage1_zero_train_probes/task1b/ASSETS.json": "fd7844cb240578435e8d096767999bfb91aded1bee06dd28db20005cffeb73e7",
+  "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/cd_linker_bare.sqlite": "39e14d50dde38dc4e5f0b88389ea5892556ddff095e54489d8de9af7cc0d77df",
+  "/data2/zhouwanyao/cache/sigmadesign_v6/v6_2b_geom_cache/geom_linker.sqlite": "1997d7878ae25e67be603fcdfeec5e01d32df39937d7a9902c6fee2e29948adb",
+  "/home/zhouwanyao/dock/sigmadesign_v6/runs/m29_b1_sm10a_multifrag_anchor/.work/geom.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+}

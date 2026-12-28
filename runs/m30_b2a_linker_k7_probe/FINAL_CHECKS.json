@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "decision": "No-Go_LinkerOnly_Ceiling",
+  "gate_sha": "fc6923cdc17ebabc0249c9fb5900f45a004863c6b7195af7dff36ed824c2ecb8",
+  "selection": "eb138800ead921ef4c8fa4445f33e9fe92beb8df00d6d831de6b0cd4b5f42d51",
+  "split": "8abb80439944d946f8d2979f7e57bb792acf41ffc72d9274f020bdf04d9f5a9c",
+  "device": "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+  "canaries": 6,
+  "official_access": false,
+  "weights": {
+    "nonlinker_tensors": 3147,
+    "changed": 0,
+    "baseline_digest": "65a78b647702da7445d078f96bc45fdb0e92503762115caad3e439cddc3d6dd2",
+    "selected_digest": "65a78b647702da7445d078f96bc45fdb0e92503762115caad3e439cddc3d6dd2",
+    "per_tensor_file_sha256": "b7ffb89c35571832adbe0c8fd49879ae8ee5376724073abe113a1eede3882faa",
+    "start_sha256": "54f41cb0440a887d4b448662bbdba89d1f27c1d7a09d0206e21d6132522ea54e",
+    "selected_sha256": "10d460987cb1bb7922d0a46489ed7a665a0c09d900900eebf6c678baa0e3a79f"
+  },
+  "PB_policy": "PoseBusters 0.6.5 dock all 22 observed and true",
+  "vina": "1.2.5 seed 642014",
+  "paired": {
+    "seed": 642011,
+    "repetitions": 2000
+  },
+  "strict_joint": {
+    "D1_M25": 62,
+    "D2_M25": 22,
+    "D1_B1": 71,
+    "D2_B1": 23,
+    "D1_B2a": 71,
+    "D2_B2a": 24,
+    "D2_B2a_earlylock": 26
+  },
+  "earlylock": {
+    "lock": "eb138800ead921ef4c8fa4445f33e9fe92beb8df00d6d831de6b0cd4b5f42d51",
+    "strict_joint": {
+      "D1_B2a": 71,
+      "D2_B2a": 24,
+      "D2_B2a_earlylock": 26
+    },
+    "delta": 2,
+    "triggered": false
+  },
+  "generated": 270,
+  "guard_D1_passed": true,
+  "D2_B2a_minus_B1": {
+    "comparison": "D2_B2a_minus_D2_B1",
+    "metric": "joint",
+    "units": "pp",
+    "before": 25.555556,
+    "after": 26.666667,
+    "delta": 1.111111,
+    "lo": -7.777778,
+    "hi": 10.0,
+    "n0": 90,
+    "n1": 90,
+    "draws": 2000,
+    "seed": 642011,
+    "increased_count": 11,
+    "decreased_count": 10
+  },
+  "earlylock_minus_default": {
+    "comparison": "D2_B2a_earlylock_minus_D2_B2a",
+    "metric": "joint",
+    "units": "pp",
+    "before": 26.666667,
+    "after": 28.888889,
+    "delta": 2.222222,
+    "lo": -3.333333,
+    "hi": 8.888889,
+    "n0": 90,
+    "n1": 90,
+    "draws": 2000,
+    "seed": 642011,
+    "increased_count": 4,
+    "decreased_count": 2
+  },
+  "training_seconds": 3405.2653680186195,
+  "scored_slots": {
+    "D1_B2a": 87,
+    "D2_B2a": 79,
+    "D2_B2a_earlylock": 87
+  },
+  "missing_pb_slots": {
+    "D1_B2a": 1,
+    "D2_B2a": 0,
+    "D2_B2a_earlylock": 0
+  }
+}

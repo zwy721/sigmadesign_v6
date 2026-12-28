@@ -1,0 +1,24 @@
+{
+  "step10_to_terminal": {
+    "0": {
+      "n": 77,
+      "base": 23,
+      "early": 21,
+      "gained": 0,
+      "lost": 2
+    },
+    "1": {
+      "n": 13,
+      "base": 1,
+      "early": 5,
+      "gained": 4,
+      "lost": 0
+    }
+  },
+  "changes": {
+    "change_10_12": 9,
+    "change_12_14": 3,
+    "change_14_16": 3,
+    "change_16_17": 0
+  }
+}

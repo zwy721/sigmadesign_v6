@@ -1,0 +1,17 @@
+{
+  "gate": "fc6923cdc17ebabc0249c9fb5900f45a004863c6b7195af7dff36ed824c2ecb8",
+  "code": "64c7403ca9a094000aaf002ae60bcd6711fa034238cae517583862dcce2b9ec5",
+  "vl2_seed": "842031 + 1000 * refresh + batch_start",
+  "vl2_batch": 8,
+  "vl2_times": [
+    0.4475938379764557,
+    0.2713574469089508,
+    0.14877785742282867,
+    0.07011441886425018,
+    0.00557292252779007
+  ],
+  "port_dir_acc": "pooled predicted endpoints cosine >= 0.35",
+  "forest_floor": -4.59511985,
+  "training_steps": 4000,
+  "checkpoint_interval": 50
+}
