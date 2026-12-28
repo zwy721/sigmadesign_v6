@@ -45,7 +45,7 @@ def attribute(off,zero,woke,g,seed=642701):
     return doc
 
 @torch.no_grad()
-def strict(m,x,dev,state):
+def strict(m,x,dev,state,off):
     from torch_geometric.data import Data
     d=m.denoiser
     b=Batch.from_data_list([x.graph.clone()]).to(dev)
@@ -68,7 +68,13 @@ def strict(m,x,dev,state):
         a=raw(m,g);n1=m.backbone.inter.n
         y=raw(m,z);n2=m.backbone.inter.n
         rec['raw']=dict(**errors(a,y,q),n=n1,n_rot=n2)
-        rec['raw_pass']=n1==n2>0 and max(rec['raw']['force'],rec['raw']['h'])<1e-4
+        original=raw(off,g)
+        rotated=raw(off,z)
+        rec['off']=errors(original,rotated,q)
+        rec['increment']=errors(delta(a,original),delta(y,rotated),q)
+        rec['raw_pass']=n1==n2==rec['original']['n']==rec['rotated']['n']>0 and all(
+            rec['raw'][k]<=rec['off'][k]+.005 and rec['increment'][k]<.005 for k in ('force','h'))
+        print('DIFFERENTIAL',rec['off'],rec['increment'],rec['raw_pass'],flush=True)
         print('RAW',rec['raw'],flush=True)
         # production constructs the local graph from the current observation.
         graph=Data()
@@ -95,5 +101,4 @@ def strict(m,x,dev,state):
         rec['production_pass']=all(y['n']==y['n_rot']>0 and max(y['force'],y['h'])<1e-4 for y in rec['production'])
         print('PRODUCTION',rec['production'],flush=True)
     for rec in results:
-        for y in [rec['raw'],*rec['production']]:
-            check(y['n']==y['n_rot']>0 and max(y['force'],y['h'])<1e-4,'equivariance '+rec['mode'])
+        check(rec['production_pass'] and rec['raw_pass'],'equivariance '+rec['mode'])

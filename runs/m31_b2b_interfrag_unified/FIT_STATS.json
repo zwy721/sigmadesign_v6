@@ -1,0 +1,15 @@
+{
+  "steps": 4000,
+  "seconds": 13160.75475527576,
+  "pose": 64000,
+  "linker": 32000,
+  "modes": [
+    32343,
+    15672,
+    15985
+  ],
+  "frozen_changed": 0,
+  "initial_replicas": 2,
+  "serial_from": 1501,
+  "logical_shards": 2
+}

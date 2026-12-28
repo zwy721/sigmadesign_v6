@@ -1,4 +1,5 @@
 from base31 import *
+import sync31
 from inter31 import enable
 from b1 import pin_states,geom32,predicted_xyz,penalties,contextlib
 import copy
@@ -117,7 +118,7 @@ def times(j,ts):
     t=np.choose(component,[jitter,np.exp(rng.uniform(np.log(.0002),np.log(.25),16)),rng.uniform(.25,1.,16)])
     return t,component
 def reg(m,src,examples,j,ts):
-    t=times(j,ts)[0][:len(examples)]
+    t=times(j,ts)[0][:8][RANK::WORLD]
     obs,edges=zip(*(src.linker(x,*noisy(m,x,tt)) for x,tt in zip(examples,t,strict=True)))
     obs,_,h=m.production(obs)
     return link_loss(m.linker_head(obs,h,edges),obs,edges)
@@ -150,19 +151,21 @@ def train_mode(m):
     m.denoiser.train()
 def step(m,src,j,ts,params,opt,coef,batch):
     ex,links=batch
+    ex,links=ex[RANK::WORLD],links[RANK::WORLD]
     opt.zero_grad(set_to_none=True)
     train_mode(m)
-    seed_everything(642120+j)
+    seed_everything(642120+j+RANK*100000)
     vals=[]
     for i in range(0,len(ex),4):
         a,b,c=pose_loss(m,ex[i:i+4])
-        loss=(a+b*coef['seam']+c*coef['bondi'])/4
+        loss=(a+b*coef['seam']+c*coef['bondi'])*(WORLD/4)
         vals.append(loss.detach())
         if loss.requires_grad:loss.backward()
     m.eval()
     extra=reg(m,src,links,j,ts)
     if extra.requires_grad:(extra*.25).backward()
     check(all(p.grad is None for k,p in m.named_parameters() if not target(k)),'frozen grad')
+    sync31.average(params)
     norm=torch.nn.utils.clip_grad_norm_(list(params.values()),1.,error_if_nonfinite=True)
     finite(*vals,extra,norm)
     opt.step()

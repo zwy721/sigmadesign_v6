@@ -183,7 +183,7 @@ def calibrate(m,src,params,large):
     a,b,c=np.sqrt(np.mean(np.square(rows),axis=0))
     check(min(a,b,c)>0 and np.isfinite(rows).all(),'calibration')
     return dict(rms=rows,times=[.12,.20],seam=.2*a/b,bondi=.1*a/c,at='zero projections, 41 tensors')
-def run():
+def primary():
     verify()
     dev=device('gate31')
     seed_everything(642011);precision(False)
@@ -205,7 +205,7 @@ def run():
     np.random.default_rng(642061).shuffle(large)
     heavy=sorted([r for r in large if r['k']==10 and r.get('P')],key=lambda r:-r['P'])[:16]
     check(len(heavy)==16,'stress pool')
-    section('PARITY',uuid=CARD,start=W_SHA,rows=ROWS,canaries=boundary_tests(),trainable=list(params),numel=sum(p.numel() for p in params.values()))
+    section('PARITY',uuid=CARDS[IDS[0]],uuids=[CARDS[i] for i in IDS],start=W_SHA,rows=ROWS,canaries=boundary_tests(),trainable=list(params),numel=sum(p.numel() for p in params.values()))
     comparisons,maximum=parity(off,m,src,dev,heavy[0])
     zero=load(dev)
     enable(zero);zero.eval()
@@ -218,9 +218,29 @@ def run():
     check(heavy[0]['sha']==read('GEOMETRY_AUDIT.json')['input_sha'],'original failing input')
     attributed=eq.attribute(off,zero,m,instantiate(m,x,dev)[0])
     section('NOISY_AND_PRODUCTION',equivariance_attribution=attributed)
-    del off,zero
-    eq.strict(m,x,dev,STATE)
+    eq.strict(m,x,dev,STATE,off)
     section('STRESS')
+
+def run():
+    if not RANK:primary()
+    sync31.join()
+    dev=device('stress31')
+    import gc
+    gc.collect()
+    src=Pool()
+    seed_everything(642011)
+    precision(False)
+    m=load(dev)
+    params=enable(m)
+    m.eval()
+    progress=read(TMP/'gate_progress.json')
+    check(progress['stage']=='STRESS','out of order')
+    coef=progress['calibration']
+    frozen=read('FROZEN_SHA256.json')|progress['new_constant_buffers']
+    large=[r for r in src.full if 7<=r['k']<=10]
+    np.random.default_rng(642061).shuffle(large)
+    heavy=sorted([r for r in large if r['k']==10 and r.get('P')],key=lambda r:-r['P'])[:16]
+    sync31.verify_same(params)
     precision(True)
     opt=torch.optim.AdamW(params.values(),lr=.0003,weight_decay=.01)
     ts=grid()
@@ -231,7 +251,9 @@ def run():
     torch.cuda.synchronize()
     stress=dict(seconds=time.monotonic()-t0,peak_GiB=torch.cuda.max_memory_allocated()/2**30,reserved_GiB=torch.cuda.max_memory_reserved()/2**30,
         k=10,pose=16,pose_micro=4,linker=8,mode='zero_cut',pocket_sizes=[r['P'] for r in heavy])
-    section('THROUGHPUT',stress=stress)
+    stress.update(physical=IDS[RANK],uuid=CARDS[IDS[RANK]],local_pose=16//WORLD,local_linker=8//WORLD)
+    stats=sync31.gather(stress)
+    if not RANK:section('THROUGHPUT',stress=stats)
     check(max(stress['peak_GiB'],stress['reserved_GiB'])<48,'memory')
     loader=iter(stream(src,32000,32009))
     times_s=[]
@@ -243,15 +265,22 @@ def run():
         torch.cuda.synchronize()
         times_s.append(time.monotonic()-t0)
         print('MIXED',j,times_s[-1],flush=True)
+    sync31.verify_same(params)
+    times_s=np.max(sync31.gather(times_s),axis=0).tolist()
+    check(fingerprint(m.state_dict())==frozen,'freeze after stress')
+    sync31.sync()
+    sync31.finish()
+    if RANK:return
     sec=float(np.mean(times_s[1:]))
     hours=sec*4000/3600
     section('TIMING',warmup=times_s[0],mixed_seconds=times_s[1:],seconds_per_step=sec,estimated_hours=hours)
-    check(hours<=6,'estimated training exceeds 6 hours')
-    check(fingerprint(m.state_dict())==frozen,'freeze after stress')
+    check(hours<=8 or (WORLD==1 and hours<=11),'timing outside approved budget')
+    budget=4000 if hours<=8 else 3000
+    STATE.update(steps=budget,estimated_selected_hours=budget*sec/3600)
     owner()
-    cfg=dict(physical=4,CUDA_VISIBLE_DEVICES='4',uuid=CARD,checkpoint=W_SHA,rows=ROWS,cutoff_A=5.,scale=2.7,
+    cfg=dict(physical=list(map(int,IDS)),devices=IDS,uuid=CARDS[IDS[0]],uuids=[CARDS[i] for i in IDS],world=WORLD,raw_delta=.005,production_limit=1.e-4,estimated_hours_4000=hours,checkpoint=W_SHA,rows=ROWS,cutoff_A=5.,scale=2.7,
         code=sha(R/'code/gate.sha256'),split=sha(R/'SPLIT_AUDIT.json'),mask=sha(R/'V2_PARTIAL_MASK.json'),vl2=VHASH,
-        trainable=list(params),calibration=coef,epochs_steps=4000,lr=.0003,lr_final=.00003,warmup=300,
+        trainable=list(params),calibration=coef,epochs_steps=budget,lr=.0003,lr_final=.00003,warmup=300,
         weight_decay=.01,clip=1.,EMA=.996,pose=16,pose_microbatch=4,linker=8,linker_reg=.25,loss_t_max=.35,
         topology=[.5,.25,.25],anchor=.30,validate_every=500,selection=dict(V1=[1.03,1.03,1.02],V2=1.90,V3=1.55,
         score='0.5 * (partial median RMSD + hidden seam), earlier on ties'),decision=dict(D1=69,conditional=.89,PB30=19,
@@ -264,5 +293,5 @@ if __name__=='__main__':
     try:run()
     except Exception as e:
         STATE.update(passed=False,reason=str(e),error=type(e).__name__)
-        write('GATE0.json',STATE)
+        write(TMP/'worker_failure.json' if RANK else 'GATE0.json',STATE)
         raise

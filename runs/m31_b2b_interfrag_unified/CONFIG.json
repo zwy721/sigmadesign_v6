@@ -1,13 +1,72 @@
 {
-  "physical": 4,
-  "gpu_uuid": "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
-  "CUDA_VISIBLE_DEVICES": "4",
+  "physical": [
+    4,
+    5
+  ],
+  "devices": [
+    "4",
+    "5"
+  ],
+  "uuid": "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+  "uuids": [
+    "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+    "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36"
+  ],
+  "world": 2,
+  "raw_delta": 0.005,
+  "production_limit": 0.0001,
+  "estimated_hours_4000": 1.838550839444603,
   "checkpoint": "54f41cb0440a887d4b448662bbdba89d1f27c1d7a09d0206e21d6132522ea54e",
-  "rows_sha": "55484e458ebced9d5dff33b95fc45fe1a003889bc7b694c3e632a633e55b48ca",
-  "status": "stopped in Gate-0",
-  "gate_code": "8cf4d65522a3585e92de6f90e439c53aec188962c35df030b34557a2a59b3b85",
+  "rows": "55484e458ebced9d5dff33b95fc45fe1a003889bc7b694c3e632a633e55b48ca",
   "cutoff_A": 5.0,
   "scale": 2.7,
+  "code": "88036f6109e464c5f08032b724b1cb6f6d49b4bf0713975cce9eda2177b6f939",
+  "split": "87c02bedd5435a6da579daf3dd9b0d175882cbff113155ed539ff55d265e6c34",
+  "mask": "b7b6e7d9ea39c3fcfe4c1a801a6826bb40572f79ccf67a9a8fc77a36501c1c81",
+  "vl2": "53cac791a1b46fa1ca2f26de6b9a2ca2bb379e6cc8fcf914478052fd70118f81",
+  "trainable": [
+    "denoiser.model.distance_encoders.inter_fragments.bessel_fn.bessel_weights",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.0.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.1.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.3.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.4.weight",
+    "denoiser.model.edge_degree_embedding.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.0.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.1.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.2.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.3.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.4.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.blocks.5.ga.so2_conv_1.rad_func.10.net.6.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.0.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.1.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.3.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.4.weight",
+    "denoiser.model.force_block.so2_conv_1.rad_func.10.net.6.weight"
+  ],
   "calibration": {
     "rms": [
       [
@@ -59,42 +118,47 @@
     "bondi": 0.44990107660536927,
     "at": "zero projections, 41 tensors"
   },
-  "target_parameters": 557632,
-  "planned_steps": 4000,
-  "executed_steps": 0,
-  "max_training_hours": 6,
-  "pose": 16,
-  "linker": 8,
-  "pose_microbatch": 4,
-  "linker_reg": 0.25,
-  "ema": 0.996,
+  "epochs_steps": 4000,
   "lr": 0.0003,
-  "clip": 1.0,
+  "lr_final": 3e-05,
   "warmup": 300,
-  "masks": "b7b6e7d9ea39c3fcfe4c1a801a6826bb40572f79ccf67a9a8fc77a36501c1c81",
-  "vl2": "53cac791a1b46fa1ca2f26de6b9a2ca2bb379e6cc8fcf914478052fd70118f81",
-  "split": "87c02bedd5435a6da579daf3dd9b0d175882cbff113155ed539ff55d265e6c34",
-  "precision": "FP32",
-  "equivariance": {
-    "t": 0.12,
-    "noise": 642411,
-    "rotations": [
-      642701,
-      642702
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "EMA": 0.996,
+  "pose": 16,
+  "pose_microbatch": 4,
+  "linker": 8,
+  "linker_reg": 0.25,
+  "loss_t_max": 0.35,
+  "topology": [
+    0.5,
+    0.25,
+    0.25
+  ],
+  "anchor": 0.3,
+  "validate_every": 500,
+  "selection": {
+    "V1": [
+      1.03,
+      1.03,
+      1.02
     ],
-    "production_rotations": [
-      [
-        642801,
-        642802,
-        642803
-      ],
-      [
-        642811,
-        642812,
-        642813
-      ]
-    ],
-    "strict_max": 0.0001,
-    "minimum_length_exclusive": 0.0001
+    "V2": 1.9,
+    "V3": 1.55,
+    "score": "0.5 * (partial median RMSD + hidden seam), earlier on ties"
+  },
+  "decision": {
+    "D1": 69,
+    "conditional": 0.89,
+    "PB30": 19,
+    "Growth_CD": 14,
+    "Growth_crystal": 22,
+    "D2": 30,
+    "D2_alt": 28,
+    "CI_lower_gt": 0,
+    "bootstrap": [
+      2000,
+      642011
+    ]
   }
 }

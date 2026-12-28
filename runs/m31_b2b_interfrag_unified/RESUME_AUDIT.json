@@ -1,0 +1,22 @@
+{
+  "reason": "foreign compute PID appeared on physical GPU 4 after acquisition",
+  "unchanged_config": "508ba2ed5f841f56b3ed9a68c1359dbe4d40ea75ff25d2403a82af3da481b99c",
+  "unchanged_steps": 4000,
+  "logical_shards": 2,
+  "original_devices": [
+    "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+    "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36"
+  ],
+  "serial": [
+    {
+      "step": 1500,
+      "uuid": "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36",
+      "code": "9b2a793a311abeff6d8cdfe04b8edc0f826a93b03e7a99a865ac3d78f11eb159",
+      "state": {
+        "step": 1500,
+        "file": "state_0.pt",
+        "sha256": "7da6c58746e11457c517a6cb966024c9f5a808453cbefbbc832736b58453db86"
+      }
+    }
+  ]
+}

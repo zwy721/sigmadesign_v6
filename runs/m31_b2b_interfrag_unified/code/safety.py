@@ -66,7 +66,7 @@ def boundary(event, args,resolved=False):
         change=event not in ('open','os.listdir','os.scandir','sqlite3.connect') or (
             event=='open' and isinstance(args[2],int) and args[2] & (os.O_WRONLY|os.O_RDWR|os.O_CREAT|os.O_TRUNC))
         if change and p.startswith((str(V6.parent)+'/', '/data2/')):
-            check(p.startswith((str(R)+'/',str(LOCKS)+'/gpu_4.lock',str(LOCKS)+'/gpu_GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb.lock')) or p==str(LOCKS),'protected write '+p)
+            check(p.startswith((str(R)+'/',str(LOCKS)+'/gpu_5.lock',str(LOCKS)+'/gpu_GPU-e092afa9-a957-77a7-dd16-54c1a4718b36.lock',str(LOCKS)+'/gpu_4.lock',str(LOCKS)+'/gpu_GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb.lock')) or p==str(LOCKS),'protected write '+p)
 sys.addaudithook(boundary)
 # No import of the historical dataset builder.
 prep=ModuleType('sigmadesign6.prepare')

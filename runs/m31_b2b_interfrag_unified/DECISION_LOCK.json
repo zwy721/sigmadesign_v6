@@ -1,9 +1,21 @@
 {
   "eligible": false,
-  "selected": null,
-  "decision": "STOP_GATE0_EQUIVARIANCE",
-  "gate": "3ae41f94fa16e6fcc28ab887bbef243e9c060fb66bc14e2ee515eaaf2808202c",
-  "guard": "stop before training",
-  "baseline_retained": "B-1 ema_5000",
-  "seal_authorized": false
+  "validation": "a5da46ae7206dad3b9112184c76a665e457fe088a5a8d1b8b80db77b332a487a",
+  "training": "ad9625a83af00e018d5a03ea2c64a3d07567ac09cd50a78e2e87fc10315cb44f",
+  "config": "508ba2ed5f841f56b3ed9a68c1359dbe4d40ea75ff25d2403a82af3da481b99c",
+  "selection": {
+    "V1": [
+      1.03,
+      1.03,
+      1.02
+    ],
+    "V2": 1.9,
+    "V3": 1.55,
+    "score": "0.5 * (partial median RMSD + hidden seam), earlier on ties"
+  },
+  "frozen": "8cfd417cb01aa2b335c9653155be3720dfe77bba9ae206caea83abdea951f1d3",
+  "frozen_changed": 0,
+  "step": null,
+  "decision": "Fallback_Seal_B1",
+  "reason": "No eligible EMA"
 }

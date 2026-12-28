@@ -1,0 +1,20 @@
+{
+  "gate": "3877d788275ffb895bf0a89488b1e7c8139bd028b6fbde56295aa4464031936a",
+  "code": "e090fb10ba4d7a749374794324c431bddfcce846957cc5bff3a1e9b79d0d9714",
+  "world": 2,
+  "steps": 4000,
+  "vl2_seed": "842031+1000*k+i",
+  "checkpoint_interval": 25,
+  "validation_interval": 500,
+  "gradient_reduction": "all_reduce mean then clip",
+  "selection": {
+    "V1": [
+      1.03,
+      1.03,
+      1.02
+    ],
+    "V2": 1.9,
+    "V3": 1.55,
+    "score": "0.5 * (partial median RMSD + hidden seam), earlier on ties"
+  }
+}

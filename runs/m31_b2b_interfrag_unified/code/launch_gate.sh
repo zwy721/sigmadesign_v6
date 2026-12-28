@@ -2,4 +2,4 @@
 set -euo pipefail
 test "$#" -eq 0
 source "$(dirname "$0")/env.sh"
-tmux new-session -d -s m31_gate4 -c "$R" 'bash code/gate.sh >>logs/gate4.log 2>&1'
+tmux new-session -d -s m31_gate -c "$R" 'bash code/gate.sh >>logs/gate.log 2>&1'

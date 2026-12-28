@@ -4,7 +4,7 @@ set -euo pipefail
 source "$(dirname "$0")/env.sh"
 test ! -e STOP.json
 test -s FINAL_CHECKS.json
-"$PY" -B -c 'import json,sys;v=json.load(open("FINAL_CHECKS.json"));sys.exit(v["passed"] is not False or v["decision"]!="STOP_GATE0_EQUIVARIANCE" or v["training_steps"]!=0)'
+"$PY" -B -c 'import json,sys;v=json.load(open("FINAL_CHECKS.json"));sys.exit(v["passed"] is not True or v["decision"] not in ("Go_Seal_B2b","Fallback_Seal_B1") or v["training_steps"] not in (3000,4000))'
 test -s REPORT_B2B_INTERFRAG_ZH.md
 test -s ARTIFACTS.sha256
 sha256sum --quiet -c ARTIFACTS.sha256
@@ -33,11 +33,13 @@ git fetch --depth=8 --filter=blob:none --no-tags origin main
 git checkout -q -B main origin/main
 git pull --rebase origin main
 test -z "$(git status --porcelain)"
-old=7f589b6b8227f0bcfa2a9d7532d858486a88146a
+old=85b22f9ea8b086762277a1d536e60e0c94d5aec5
 if ! cmp -s "$dir/ARTIFACTS.sha256" "$R/ARTIFACTS.sha256"; then
     test "$(git log -1 --format=%H origin/main -- "$dir")" = "$old"
-    test "$(sha256sum "$dir/ARTIFACTS.sha256" | cut -d' ' -f1)" = "d5f1bb1d95c4fdad5d94e62c1b07accec342015f769080194664e09c03c7ad0a"
+    test "$(sha256sum "$dir/ARTIFACTS.sha256" | cut -d' ' -f1)" = "29bc98ff1bcb7d00e7a80228ecbc3a67017351292c4dc121d29a2e0bafa03ff3"
     (cd "$dir" && sha256sum --quiet -c ARTIFACTS.sha256)
+    # Retire only the superseded failure-only entrypoints in the sparse checkout.
+    git rm -q --sparse -- "$dir/code/"{diagnose31.py,diagnostic.sha256,diagnostic.sh,launch_diagnostic.sh,stop31.py}
     while read -r hash file; do
         [[ "$hash" =~ ^[a-f0-9]{64}$ ]]
         [[ "$file" != /* && "$file" != *..* && "$file" != *.pt && "$file" != .work/* && "$file" != logs/* ]]
@@ -54,7 +56,7 @@ if ! cmp -s "$dir/ARTIFACTS.sha256" "$R/ARTIFACTS.sha256"; then
     git check-ignore -q -- "$dir/.work/example.bin"
     git diff --cached --name-only | awk -v dir="$dir/" 'index($0,dir)!=1 {bad=1} END {exit bad || !NR}'
     git diff --cached --check
-    git commit -q -m "Recheck B-2b noisy and production equivariance and preserve distinct ring centers"
+    git commit -q -m "Complete B-2b differential gate, frozen-backbone training and preregistered decision"
     for i in 1 2 3 4 5; do
         git pull --rebase origin main
         test -z "$(git status --porcelain)"

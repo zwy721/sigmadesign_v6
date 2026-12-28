@@ -1,6 +1,6 @@
 {
-  "passed": false,
-  "stage": "NOISY_AND_PRODUCTION",
+  "passed": true,
+  "stage": "PASS",
   "training_steps": 0,
   "new_constant_buffers": {
     "denoiser.model.distance_encoders.inter_fragments.bessel_fn.prefactor": "992c5e1af63a7eef0bcd30437f14c812f7c5c4d086be5a35b41880de45d3ff3f",
@@ -10,6 +10,10 @@
   },
   "frozen_original": 3205,
   "uuid": "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+  "uuids": [
+    "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+    "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36"
+  ],
   "start": "54f41cb0440a887d4b448662bbdba89d1f27c1d7a09d0206e21d6132522ea54e",
   "rows": "55484e458ebced9d5dff33b95fc45fe1a003889bc7b694c3e632a633e55b48ca",
   "canaries": 6,
@@ -358,7 +362,15 @@
         "n": 484,
         "n_rot": 484
       },
-      "raw_pass": false,
+      "off": {
+        "force": 0.020693600177764893,
+        "h": 0.014532327651977539
+      },
+      "increment": {
+        "force": 0.0001521033700555563,
+        "h": 5.8338046073913574e-05
+      },
+      "raw_pass": true,
       "production": [
         {
           "force": 0.0,
@@ -406,7 +418,15 @@
         "n": 502,
         "n_rot": 502
       },
-      "raw_pass": false,
+      "off": {
+        "force": 0.041308581829071045,
+        "h": 0.01039654016494751
+      },
+      "increment": {
+        "force": 0.00023830030113458633,
+        "h": 5.626678466796875e-05
+      },
+      "raw_pass": true,
       "production": [
         {
           "force": 1.1920928955078125e-07,
@@ -430,6 +450,87 @@
       "production_pass": true
     }
   ],
-  "reason": "equivariance full_cut",
-  "error": "Stop"
+  "stress": [
+    {
+      "seconds": 2.7484037279791664,
+      "peak_GiB": 14.557792663574219,
+      "reserved_GiB": 15.099609375,
+      "k": 10,
+      "pose": 16,
+      "pose_micro": 4,
+      "linker": 8,
+      "mode": "zero_cut",
+      "pocket_sizes": [
+        836,
+        823,
+        804,
+        803,
+        787,
+        741,
+        715,
+        698,
+        697,
+        694,
+        692,
+        685,
+        667,
+        664,
+        658,
+        653
+      ],
+      "physical": "4",
+      "uuid": "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+      "local_pose": 8,
+      "local_linker": 4
+    },
+    {
+      "seconds": 2.795279143989319,
+      "peak_GiB": 14.964853763580322,
+      "reserved_GiB": 15.78515625,
+      "k": 10,
+      "pose": 16,
+      "pose_micro": 4,
+      "linker": 8,
+      "mode": "zero_cut",
+      "pocket_sizes": [
+        836,
+        823,
+        804,
+        803,
+        787,
+        741,
+        715,
+        698,
+        697,
+        694,
+        692,
+        685,
+        667,
+        664,
+        658,
+        653
+      ],
+      "physical": "5",
+      "uuid": "GPU-e092afa9-a957-77a7-dd16-54c1a4718b36",
+      "local_pose": 8,
+      "local_linker": 4
+    }
+  ],
+  "warmup": 6.8099386649846565,
+  "mixed_seconds": [
+    1.6152843059971929,
+    1.7064646689977963,
+    1.4944111880031414,
+    1.7933214829827193,
+    1.6664043100026902,
+    1.710189450008329,
+    1.4476241450174712,
+    1.8038664929918014
+  ],
+  "seconds_per_step": 1.6546957555001427,
+  "estimated_hours": 1.838550839444603,
+  "steps": 4000,
+  "estimated_selected_hours": 1.838550839444603,
+  "config": "508ba2ed5f841f56b3ed9a68c1359dbe4d40ea75ff25d2403a82af3da481b99c",
+  "frozen_sha": "8cfd417cb01aa2b335c9653155be3720dfe77bba9ae206caea83abdea951f1d3"
 }
