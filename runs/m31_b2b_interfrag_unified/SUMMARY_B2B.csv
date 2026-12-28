@@ -1,0 +1,8 @@
+gate,path,edges,rotated_edges,force_max,scalar_max,passed
+parity,pose_loss/full_cut,462,,0.0,0.0,True
+parity,pose_loss/partial_cut,472,,0.0,0.0,True
+parity,pose_loss/zero_cut,480,,0.0,0.0,True
+parity,PB30_G2,468,,0.0,0.0,True
+parity,Sampler.predict,420,,0.0,0.0,True
+parity,Sampler.forces,416,,0.0,0.0,True
+equivariance,full_cut,462,462,0.2905151844024658,0.09031838178634644,False

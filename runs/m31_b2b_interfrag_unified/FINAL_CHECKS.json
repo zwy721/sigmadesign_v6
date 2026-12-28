@@ -1,0 +1,25 @@
+{
+  "passed": false,
+  "decision": "STOP_GATE0_EQUIVARIANCE",
+  "training_steps": 0,
+  "developed_slots": 0,
+  "validation_run": false,
+  "checkpoint": null,
+  "gate_sha": "7a54d244fc13e5d05218c84ee027d7eb8d0a6a8a3a43e217bb6774a2eb212c86",
+  "config_sha": "c9706f141f21b3dba6f25e413ede8b9cbc668f439fa1e51bd2e1c917fb190805",
+  "frozen_sha": "8cfd417cb01aa2b335c9653155be3720dfe77bba9ae206caea83abdea951f1d3",
+  "gpu_uuid": "GPU-3a00b74a-9865-9d79-6e45-554eee70f6bb",
+  "official_access": false,
+  "full_PB308_access": false,
+  "canaries": 6,
+  "reason": "full_cut SO(3) after optimizer probe",
+  "unrun": [
+    "zero_cut equivariance",
+    "memory",
+    "throughput",
+    "training",
+    "validation",
+    "paired acceptance",
+    "seal decision"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "passed": true,
+  "canaries": 6,
+  "official_access": false,
+  "PB30_only": true,
+  "counts": {
+    "train": 27784,
+    "val_select": 3443,
+    "test_dev": 30,
+    "full": 31565,
+    "val_full": 32,
+    "growth": 30
+  },
+  "overlap": {
+    "train__V1": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "train__VAL_FULL_K7": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "train__crystal30": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "train__PB428": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "train__CD_dev": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "V1__VAL_FULL_K7": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "V1__crystal30": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "V1__PB428": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "V1__CD_dev": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "VAL_FULL_K7__crystal30": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "VAL_FULL_K7__PB428": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "VAL_FULL_K7__CD_dev": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "crystal30__PB428": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "crystal30__CD_dev": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    },
+    "PB428__CD_dev": {
+      "pdb4": 0,
+      "pocket": 0,
+      "inchi14": 0
+    }
+  },
+  "bare": {
+    "val_select": 0,
+    "test_dev": 0,
+    "growth": 0,
+    "val_full": 0,
+    "PB428": 0,
+    "seal": 0
+  },
+  "rows_sha": "55484e458ebced9d5dff33b95fc45fe1a003889bc7b694c3e632a633e55b48ca",
+  "validation_excludes_test_dev": true,
+  "gate_only": "D2 input and PB30 input with no accuracy computation"
+}
