@@ -1,0 +1,10 @@
+.work/
+logs/
+__pycache__/
+*.pt
+*.rdmol
+*.pyc
+*.sdf
+*.bin
+*.pdbqt
+*.pdb
