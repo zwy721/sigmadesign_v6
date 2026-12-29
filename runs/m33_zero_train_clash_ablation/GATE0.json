@@ -1,0 +1,77 @@
+{
+  "canaries": 6,
+  "training_steps": 0,
+  "reselection": false,
+  "fp32": true,
+  "autocast": false,
+  "tf32": false,
+  "deterministic": true,
+  "b1_sha256": "54f41cb0440a887d4b448662bbdba89d1f27c1d7a09d0206e21d6132522ea54e",
+  "m31_sha256": "fdd267865c854053b85bac2d458d2eb5c8cb8bb2286d9907f1fed3692b31bc93",
+  "frozen_original": 3205,
+  "frozen_changed": 0,
+  "frozen_manifest": "abadec0c4af493c1278f873e04db89c6ea885f0d987b25e0c8a5bfb73f5e08f4",
+  "new_constant_buffers": {
+    "denoiser.model.distance_encoders.inter_fragments.bessel_fn.r_max": "3430d5bb3f43bf0bd09d99b7041aee89084229d3e7a7ff5a85b5bf21137d4e12",
+    "denoiser.model.distance_encoders.inter_fragments.bessel_fn.prefactor": "992c5e1af63a7eef0bcd30437f14c812f7c5c4d086be5a35b41880de45d3ff3f",
+    "denoiser.model.distance_encoders.inter_fragments.cutoff_fn.p": "dc765660b06ee03dd16fd7ca5b957e8c805161ac2c4af28c5a100ab2ab432ca1",
+    "denoiser.model.distance_encoders.inter_fragments.cutoff_fn.r_max": "3430d5bb3f43bf0bd09d99b7041aee89084229d3e7a7ff5a85b5bf21137d4e12"
+  },
+  "pocket_payloads_verified": 60,
+  "panels": {
+    "DEV90_STANDARD.json": "ec0bb5ec5334b5d86533efd666d9f8af763f0e91f15fae05414ceebbc83e74b5",
+    "DEV_K7_10_PANEL.json": "d5df7fcd22ce5cbb1ac9e6be8fafb9e974859f7a3910d2d740077da3c5f362cf"
+  },
+  "slots": 180,
+  "inputs": {
+    "runs/m28_stage1_zero_train_probes/task1b/ASSETS.json": "fd7844cb240578435e8d096767999bfb91aded1bee06dd28db20005cffeb73e7",
+    "runs/m28_stage1_zero_train_probes/task1b/SLOTS.csv": "a89f4a597a539e400f2027b0b470a7abd7ac968a6a7b05c18c44900f3dbf8a2f",
+    "runs/m29_b1_sm10a_multifrag_anchor/SLOTS_B1.csv": "a89bd5facea9cc6edf5e6df8b41dc9b25b1e2eb2ca6b76432bc1eba71f4ff47c",
+    "runs/m28_stage1_zero_train_probes/task1b/BOXES.json": "2111af69c695fcaadf6f8a7899298c0df77940d0e4b6ebca6d605dce68beae5f",
+    "runs/m28_stage1_zero_train_probes/task1b/SCORING_PROTOCOL.json": "1627abdb3f373833554c54af71ba75eec301ebc888e582a6c0f1dfd5c7150dac",
+    "runs/m31_b2b_interfrag_unified/FROZEN_SHA256.json": "8cfd417cb01aa2b335c9653155be3720dfe77bba9ae206caea83abdea951f1d3",
+    "runs/m31_b2b_interfrag_unified/code/inter31.py": "3a668456b75c1b5f5b8664f112c37eff135a727737452a3d9dab21bc9cd5730e",
+    "runs/m29_b1_sm10a_multifrag_anchor/code/b1.py": "4663a134873eba1b9b13b1b06f3996b3571c4f649a1dd2be0278035d860f8f4a",
+    "runs/m25_surgical_polish/code/empty_sites.py": "56a9c1a3ff17aa6ffd3c2aeb30d4e1b9af3b8681c1958a4b569e6dd1bce485b5",
+    "runs/u1_unified_smallmol/code/sampler.py": "90e36ea260b5fca7bc38ca1600e5798a1ea3140bd856ab681da55fa5f4206b38",
+    "runs/u1_unified_smallmol/code/geometry.py": "7bc6871a717e15ca9bcda8548fae71445b914c271af61e943690ba6b09cc71f1",
+    "runs/v6_6a_prot_soft_repulsion/code/force6.py": "7ab52eb0bad3e57419d297078f7b68c90a2591c62c9acc8e213ef1ffea16898f"
+  },
+  "physical": 0,
+  "uuid": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f",
+  "workers_per_gpu": 3,
+  "replay": {
+    "initial": 180,
+    "main_terminal": 180,
+    "terminal": 180,
+    "world_or_matching_absence": 180,
+    "world_hashes": 172,
+    "disconnected_without_output": 8,
+    "shared_probs_and_pose": 180,
+    "prior_and_terminal_digest": "8d90d638ae648ce705a9360d550913690aa476ae1441a2e40f3ad04a5ab5bacf",
+    "baseline_counts": {
+      "D1": [
+        78,
+        71
+      ],
+      "D2": [
+        36,
+        23
+      ]
+    },
+    "step_rng_verified": 4248
+  },
+  "off_D2_slot0": {
+    "passed": true,
+    "initial": "14c7b85574b5a5936c9ebde183f8c4d9d571aff5fcdc5e06cf4c71f707dfe8e4",
+    "main_terminal": "4c496ddedd7f75297f03e2977948d89552050e4bdcdb0eef837b5485931979bc",
+    "trace": "013f149470b241e47cf5ee055f082168ab7ab60d0cc5ed3ca82cb7c17aec674e",
+    "main_rng": "922a4a119497cdf3caab56c45da30bbb383c00c3561d99a487f23a71f503b993",
+    "suffix_trace": "69cbc3e7c053c6fc049cb93f29274ab67b0b4ff4067fbfebd0c91e5a22c6f7d2",
+    "suffix_rng": "3e8ac97c2df6d88b06b269a7e0889918f8d731587176ebb3ae829e4d56d713ee",
+    "terminal": "54f1f41b0869345bc74cecc7d9a667b126984cc7403eb2f2f4b3c2005244d045",
+    "world_sha256": "93b6f3b2c855f0a597b757183c70b6650e31f340d935d6a8ed2ce802187d6750",
+    "probs_sha256": "5000f67e8de8ee1fdeef841a85ff3f6120163e76ec10fcf5734f13c9ecd6214b"
+  },
+  "passed": true
+}

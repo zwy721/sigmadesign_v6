@@ -1,0 +1,195 @@
+{
+  "passed": true,
+  "slots": 720,
+  "training_steps": 0,
+  "reselection": false,
+  "canaries": 6,
+  "frozen_changed": 0,
+  "gate0": "66fa9e3f433f7ae8348dcb8ba379f9c08d45aa56d8e969a1183972c5a4f28069",
+  "replayed": {
+    "D1": [
+      78,
+      71
+    ],
+    "D2": [
+      36,
+      23
+    ]
+  },
+  "replay_all_test_and_energy_differences": {},
+  "unique_pocket_world": 480,
+  "scored_keys_sha256": "833596f96f2b03d2c20f3493a76bfd802f4e1d65036e365fc2e2b93ff2c82159",
+  "external": {
+    "seed": 642014,
+    "Vina": "1.2.5",
+    "Meeko": "0.7.1",
+    "exhaustiveness": 8,
+    "min_steps": 200,
+    "spacing": 0.375,
+    "boxes": "2111af69c695fcaadf6f8a7899298c0df77940d0e4b6ebca6d605dce68beae5f",
+    "PB": "0.6.5 dock",
+    "tests": [
+      "mol_pred_loaded",
+      "mol_cond_loaded",
+      "sanitization",
+      "inchi_convertible",
+      "all_atoms_connected",
+      "no_radicals",
+      "bond_lengths",
+      "bond_angles",
+      "internal_steric_clash",
+      "aromatic_ring_flatness",
+      "non-aromatic_ring_non-flatness",
+      "double_bond_flatness",
+      "internal_energy",
+      "protein-ligand_maximum_distance",
+      "minimum_distance_to_protein",
+      "minimum_distance_to_organic_cofactors",
+      "minimum_distance_to_inorganic_cofactors",
+      "minimum_distance_to_waters",
+      "volume_overlap_with_protein",
+      "volume_overlap_with_organic_cofactors",
+      "volume_overlap_with_inorganic_cofactors",
+      "volume_overlap_with_waters"
+    ],
+    "workers": 56,
+    "cpu_schedule": "32 primary + up to 24 keyed backfill"
+  },
+  "force_maxima": {
+    "dT_bound_A": 0.19157861173152924,
+    "dR_bound_rad": 0.11996112763881683,
+    "residual": 2.6415435172566504e-07,
+    "intra_max": 0.9785457849502563,
+    "peak_over_cap": 1.445384010018712
+  },
+  "arms": [
+    {
+      "arm": 0,
+      "slots": 180,
+      "W": 132,
+      "main_reused": true,
+      "suffix_shared": false,
+      "native_rng_steps_verified": 4248,
+      "inter_active_forces": 0,
+      "rejected_trials": {
+        "new_intra_hop3_gate": 0,
+        "new_intra_hop4_gate": 0,
+        "new_protein_gate": 1
+      },
+      "no_output": 8,
+      "with_molecule_missing_checks": 1,
+      "complete_molecules": 172,
+      "energy_n": {
+        "Score": 172,
+        "Min": 172,
+        "Dock": 172
+      }
+    },
+    {
+      "arm": 1,
+      "slots": 180,
+      "W": 132,
+      "main_reused": true,
+      "suffix_shared": true,
+      "native_rng_steps_verified": 4248,
+      "inter_active_forces": 0,
+      "rejected_trials": {
+        "new_intra_hop3_gate": 10,
+        "new_intra_hop4_gate": 35,
+        "new_protein_gate": 6
+      },
+      "no_output": 8,
+      "with_molecule_missing_checks": 1,
+      "complete_molecules": 172,
+      "energy_n": {
+        "Score": 172,
+        "Min": 172,
+        "Dock": 172
+      }
+    },
+    {
+      "arm": 2,
+      "slots": 180,
+      "W": 146,
+      "main_reused": true,
+      "suffix_shared": false,
+      "native_rng_steps_verified": 4374,
+      "inter_active_forces": 0,
+      "rejected_trials": {
+        "new_intra_hop3_gate": 11,
+        "new_intra_hop4_gate": 31,
+        "new_protein_gate": 6
+      },
+      "no_output": 8,
+      "with_molecule_missing_checks": 1,
+      "complete_molecules": 172,
+      "energy_n": {
+        "Score": 172,
+        "Min": 172,
+        "Dock": 172
+      }
+    },
+    {
+      "arm": 3,
+      "slots": 180,
+      "W": 149,
+      "main_reused": false,
+      "suffix_shared": false,
+      "native_rng_steps_verified": 4401,
+      "inter_active_forces": 1980,
+      "rejected_trials": {
+        "new_intra_hop3_gate": 3,
+        "new_intra_hop4_gate": 31,
+        "new_protein_gate": 6
+      },
+      "no_output": 9,
+      "with_molecule_missing_checks": 1,
+      "complete_molecules": 171,
+      "energy_n": {
+        "Score": 171,
+        "Min": 171,
+        "Dock": 171
+      }
+    }
+  ],
+  "bootstrap": {
+    "pockets": 30,
+    "seeds_per_pocket": 3,
+    "repetitions": 2000,
+    "seed": 642011,
+    "comparisons": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "method": "paired percentile; resample sorted pockets with replacement"
+  },
+  "bare_regressions_A2_vs_A0": 0,
+  "protected_native_rescues": 2,
+  "final_world_geometry": {
+    "tolerance_A": 1e-05,
+    "remaining_added_clash_slots_arms_1_to_3": 0
+  },
+  "n_rows": {
+    "SUMMARY_M33": 8,
+    "PB22_PER_CHECK_M33": 176,
+    "PAIRED_CI_M33": 440
+  }
+}
