@@ -1,0 +1,156 @@
+{
+  "training_steps": 0,
+  "reselection": false,
+  "canaries": 6,
+  "threshold": 0.79,
+  "seed_list": [
+    14317,
+    28109,
+    46703
+  ],
+  "b1": "54f41cb0440a887d4b448662bbdba89d1f27c1d7a09d0206e21d6132522ea54e",
+  "m25": "d0d4b74c18d4e72a443ed847b9a1d2f4555c6ba5633a8f8c26b1f1aa64f01d03",
+  "projected_sha": "b89222885fadad0a58746dbc82c1ad8e3f058913774bfc4641e68a19f778ef87",
+  "panels_sha256": [
+    "ec0bb5ec5334b5d86533efd666d9f8af763f0e91f15fae05414ceebbc83e74b5",
+    "d5df7fcd22ce5cbb1ac9e6be8fafb9e974859f7a3910d2d740077da3c5f362cf"
+  ],
+  "panel_fields": [
+    "slot",
+    "pocket",
+    "seed"
+  ],
+  "R1_bag_decoded": false,
+  "pockets": 30,
+  "slots": 90,
+  "rescue_test_sha": "0fb6e3b8cbcfc8bd587808a27fb4b49414caeb1ebdb8720c4f657338c78dc21b",
+  "pocket_payloads": "0813e00839778de4ad595f7c8952b80741290f1fbf1c1a8620d7e3d375a05e10",
+  "deterministic": true,
+  "precision": "FP32",
+  "tf32": false,
+  "autocast": false,
+  "dependencies": {
+    "runs/m28_stage1_zero_train_probes/task1b/ASSETS.json": "fd7844cb240578435e8d096767999bfb91aded1bee06dd28db20005cffeb73e7",
+    "runs/m28_stage1_zero_train_probes/task1b/BOXES.json": "2111af69c695fcaadf6f8a7899298c0df77940d0e4b6ebca6d605dce68beae5f",
+    "runs/m28_stage1_zero_train_probes/task1b/SCORING_PROTOCOL.json": "1627abdb3f373833554c54af71ba75eec301ebc888e582a6c0f1dfd5c7150dac",
+    "runs/m29_b1_sm10a_multifrag_anchor/code/b1.py": "4663a134873eba1b9b13b1b06f3996b3571c4f649a1dd2be0278035d860f8f4a",
+    "runs/m25_surgical_polish/code/empty_sites.py": "56a9c1a3ff17aa6ffd3c2aeb30d4e1b9af3b8681c1958a4b569e6dd1bce485b5",
+    "runs/u1_unified_smallmol/code/sampler.py": "90e36ea260b5fca7bc38ca1600e5798a1ea3140bd856ab681da55fa5f4206b38",
+    "runs/u1_unified_smallmol/code/geometry.py": "7bc6871a717e15ca9bcda8548fae71445b914c271af61e943690ba6b09cc71f1",
+    "runs/v6_6a_prot_soft_repulsion/code/force6.py": "7ab52eb0bad3e57419d297078f7b68c90a2591c62c9acc8e213ef1ffea16898f",
+    "runs/m25_surgical_polish/code/model_m2.py": "e9da0115f54f9b4a3a8da673d523a419b11e8de10f1322fbd7e403afb6b0b489",
+    "runs/m25_surgical_polish/code/cone.py": "2eaf3822abd4a60483ad655dc2f6e0849bb2cb903f2add178d2eaed22c8dbb98",
+    "runs/u1_unified_smallmol/code/dataset.py": "6d05c589b0dd9cf5f1467ef117a7625d5a9c3ebedc7a9e96e26e299f4818030a",
+    "runs/u1_unified_smallmol/code/unified_model.py": "9269b041c343ff7dffa3fc7d5f70245ef96253a5764bee10fd7ac2bee5679515",
+    "runs/v6_4a_pocket_proposer/core_static.npz": "a6772ac95667dfa4a4341c8d62b405d1b3cbe21d8a69d366493c748aee7ec499",
+    "runs/m28_stage1_zero_train_probes/task1b/REPLAY.json": "60fb7237b665c88b96f8717065660778ac269cad1d9bba287d4f5600dc847301",
+    "runs/m33_zero_train_clash_ablation/code/mechanisms.py": "fa15080f7872b45d64f12140721ac14994a1c79e3d750c0b3a940d1000856f5a"
+  },
+  "models": {
+    "0": {
+      "parameters": 22603353,
+      "backbone_parameters": 14979441,
+      "non_bag_tensors": 3322,
+      "non_bag_changed": 0,
+      "non_bag_digest": "93e808f67e27922b0ec94c563bd88bc700edbfc0a068eaf5d78b46035d158e03",
+      "bag_tensors": 103,
+      "bag_changed": 0,
+      "anchor_zero": false,
+      "bag_digest": "9e6fcd73f403da0532f1dc0b7221ebd17c97cc5b300e09cd03edc6e126b72156"
+    },
+    "1": {
+      "parameters": 19384484,
+      "backbone_parameters": 14979697,
+      "non_bag_tensors": 3142,
+      "non_bag_changed": 0,
+      "non_bag_digest": "35c2706c4897ad7ec751a35ff5fa1f5dda825440fc5c9ea3e8faaecdd8c54dee",
+      "bag_tensors": 103,
+      "bag_changed": 0,
+      "anchor_zero": true,
+      "bag_digest": "2c9cc2839e12fbd637fd7e09d4ea56ef73f2eee728cf16a263b907a43f389bb4"
+    },
+    "3": {
+      "parameters": 19384484,
+      "backbone_parameters": 14979697,
+      "non_bag_tensors": 3142,
+      "non_bag_changed": 0,
+      "non_bag_digest": "35c2706c4897ad7ec751a35ff5fa1f5dda825440fc5c9ea3e8faaecdd8c54dee",
+      "bag_tensors": 103,
+      "bag_changed": 103,
+      "anchor_zero": true,
+      "bag_digest": "9e6fcd73f403da0532f1dc0b7221ebd17c97cc5b300e09cd03edc6e126b72156"
+    }
+  },
+  "physical": 2,
+  "uuid": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+  "workers": 3,
+  "passed": true,
+  "historical_proposals": 90,
+  "history_sha256": "9a3f4f558f70a4e1dc1a0e2265aafed48b3f8873085a139b7e69768f31fca9d5",
+  "proposals_sha": "1e3a045ff9416e460c50aa75f2dd92f7213383e0e6ecf0a52a07c2bdb827c183",
+  "rescue": {
+    "slot": 30,
+    "origin": "D2",
+    "passed": true,
+    "rewind": false,
+    "reused_main": false,
+    "main": {
+      "hash": "015da4315098aadb0efa38d4e7f63e37305b550e6f97c5ffb924b4833a5710aa",
+      "steps": 17,
+      "terminal": "321f18f13fda6d1cae15d9382eadd6fb0cbc42c6093b59cf927145e9899aed4a",
+      "initial": "68aee6f41a502e3a5f37216fbc874e24c5e8f449cb8e90875529b973a7966ecd",
+      "peak_over_cap": 0,
+      "dT_bound_A": 0.0,
+      "dR_bound_rad": 0.0,
+      "residual": 0
+    },
+    "w": {
+      "hash": "f6e38bd0882efbb35fa627f9f60074748a38fe1b381732a463acb1f7e126e49b",
+      "steps": 9,
+      "terminal": "7c6057c40b914cb8129467209e799d0893395e4879813834b82cc8e315122c5f",
+      "initial": "321f18f13fda6d1cae15d9382eadd6fb0cbc42c6093b59cf927145e9899aed4a",
+      "peak_over_cap": 0,
+      "dT_bound_A": 0.05716530233621597,
+      "dR_bound_rad": 0.07416631281375885,
+      "residual": 0
+    },
+    "kind": "native",
+    "raw_success": 0,
+    "eligible": 1,
+    "raw_risk": {
+      "pairs_prot_rvdw78": 0,
+      "pairs_hop3_rvdw75": 2,
+      "pairs_hop4_rvdw80": 3,
+      "clash_pairs": 5,
+      "E90_prot": 0.136374831199646,
+      "E76_hop3": 0.0641152560710907,
+      "E82_hop4": 0.92484450340271,
+      "E_total": 1.1253345906734467
+    },
+    "w_risk": {
+      "pairs_prot_rvdw78": 0,
+      "pairs_hop3_rvdw75": 2,
+      "pairs_hop4_rvdw80": 3,
+      "clash_pairs": 5,
+      "E90_prot": 0.04545271396636963,
+      "E76_hop3": 0.11270913481712341,
+      "E82_hop4": 0.2751755118370056,
+      "E_total": 0.43333736062049866
+    },
+    "w_success": 1,
+    "selected": "M2_OPEN_W1_UNCOND",
+    "why": "rescued",
+    "bare_success": 1,
+    "selected_risk": {
+      "pairs_prot_rvdw78": 0,
+      "pairs_hop3_rvdw75": 2,
+      "pairs_hop4_rvdw80": 3,
+      "clash_pairs": 5,
+      "E90_prot": 0.04545271396636963,
+      "E76_hop3": 0.11270913481712341,
+      "E82_hop4": 0.2751755118370056,
+      "E_total": 0.43333736062049866
+    },
+    "success": 1
+  }
+}

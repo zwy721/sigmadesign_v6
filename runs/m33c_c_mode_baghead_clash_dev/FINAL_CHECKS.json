@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "training_steps": 0,
+  "reselection": false,
+  "deterministic": true,
+  "fp32": true,
+  "canaries": 6,
+  "gate0_sha256": "9b2dbca6dba0a7eb1842f6ad8363bbd30f5f6bacc62fb89bdb9665e512f01524",
+  "slot220_recheck": {
+    "C0": {
+      "agree": 22,
+      "missing": "internal_energy",
+      "sdf_sha256": "00e12e89f42e4155c1547705269e0a62dd7df5ebfcfa3e90ef41befb2744b6f7"
+    },
+    "C4": {
+      "agree": 22,
+      "missing": "internal_energy",
+      "sdf_sha256": "52a8f4b4867ba858a1a2442448c1616e015aed86e94311c3316fbd5685101d33"
+    }
+  },
+  "C0_historical_proposals": 90,
+  "C0_terminal_and_output_parity": 90,
+  "slots": 450,
+  "unique_pocket_world": 398,
+  "key_sha256": "5e702639460431490cbb3cb63403552c37ac11be389a20cb77c4587c96bbb3c9",
+  "external": {
+    "seed": 642014,
+    "Vina": "1.2.5",
+    "Meeko": "0.7.1",
+    "exhaustiveness": 8,
+    "min_steps": 200,
+    "spacing": 0.375,
+    "boxes": "2111af69c695fcaadf6f8a7899298c0df77940d0e4b6ebca6d605dce68beae5f",
+    "PB": "0.6.5 dock",
+    "tests": [
+      "mol_pred_loaded",
+      "mol_cond_loaded",
+      "sanitization",
+      "inchi_convertible",
+      "all_atoms_connected",
+      "no_radicals",
+      "bond_lengths",
+      "bond_angles",
+      "internal_steric_clash",
+      "aromatic_ring_flatness",
+      "non-aromatic_ring_non-flatness",
+      "double_bond_flatness",
+      "internal_energy",
+      "protein-ligand_maximum_distance",
+      "minimum_distance_to_protein",
+      "minimum_distance_to_organic_cofactors",
+      "minimum_distance_to_inorganic_cofactors",
+      "minimum_distance_to_waters",
+      "volume_overlap_with_protein",
+      "volume_overlap_with_organic_cofactors",
+      "volume_overlap_with_inorganic_cofactors",
+      "volume_overlap_with_waters"
+    ],
+    "workers": 32
+  },
+  "novelty": {
+    "training_sha256": "aff161d6a2e6d2eee593f8e0b038af7dc4c6668fd13418db3f151876a089698c",
+    "rows": 52925,
+    "molecules": 5116,
+    "scaffolds": 3987,
+    "policy": "M25 train only, achiral InChIKey14 and SHA256(nonstereo Murcko including empty)"
+  },
+  "bootstrap": {
+    "seed": 642011,
+    "repetitions": 2000,
+    "pockets": 30,
+    "unit": "sorted pocket with all seeds",
+    "pairs": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        2
+      ]
+    ]
+  },
+  "hook_calls": [
+    {
+      "1": 3054,
+      "3": 1365
+    },
+    {
+      "1": 3333,
+      "3": 1480
+    },
+    {
+      "1": 3088,
+      "3": 1453
+    }
+  ],
+  "C3_local_export": {
+    "file": "C3_B1_M25BagHead.pt",
+    "sha256": "22dff50a08ce16e706880c73acb7e6b72614cb8bdcddb7dca8763319897d7a8b",
+    "strict_reload": true,
+    "parameters": 19384484,
+    "backbone_parameters": 14979697,
+    "non_bag_tensors": 3142,
+    "non_bag_changed": 0,
+    "non_bag_digest": "35c2706c4897ad7ec751a35ff5fa1f5dda825440fc5c9ea3e8faaecdd8c54dee",
+    "bag_tensors": 103,
+    "bag_changed": 103,
+    "anchor_zero": true,
+    "bag_digest": "9e6fcd73f403da0532f1dc0b7221ebd17c97cc5b300e09cd03edc6e126b72156"
+  },
+  "C2_main_reused": 90,
+  "C4_unchanged_full_branch_reuse": 1,
+  "C4_from_C0": 90,
+  "C3_changed_outside_bag": 0,
+  "remaining_added_clash_slots": 0,
+  "route_counts": {
+    "C0": {
+      "common_native_W": 56,
+      "common_split_W": 0,
+      "edit_native_W": 13,
+      "edit_split_W": 0,
+      "edit_ineligible": 0,
+      "editor_attempt": 13,
+      "editor_accepted": 9,
+      "rollback_clash_veto": 0
+    },
+    "C1": {
+      "common_native_W": 56,
+      "common_split_W": 0,
+      "edit_native_W": 14,
+      "edit_split_W": 0,
+      "edit_ineligible": 0,
+      "editor_attempt": 14,
+      "editor_accepted": 11,
+      "rollback_clash_veto": 0
+    },
+    "C2": {
+      "common_native_W": 11,
+      "common_split_W": 62,
+      "edit_native_W": 2,
+      "edit_split_W": 11,
+      "edit_ineligible": 0,
+      "editor_attempt": 13,
+      "editor_accepted": 9,
+      "rollback_clash_veto": 1
+    },
+    "C3": {
+      "common_native_W": 43,
+      "common_split_W": 37,
+      "edit_native_W": 7,
+      "edit_split_W": 7,
+      "edit_ineligible": 0,
+      "editor_attempt": 14,
+      "editor_accepted": 7,
+      "rollback_clash_veto": 0
+    },
+    "C4": {
+      "common_native_W": 19,
+      "common_split_W": 50,
+      "edit_native_W": 2,
+      "edit_split_W": 4,
+      "edit_ineligible": 0,
+      "editor_attempt": 6,
+      "editor_accepted": 4,
+      "rollback_clash_veto": 0
+    }
+  },
+  "max_bounds": {
+    "residual": 9.996002603429588e-08,
+    "dT_bound_A": 0.16883859038352966,
+    "dR_bound_rad": 0.11985383182764053,
+    "peak_over_cap": 1.131146694214876
+  },
+  "n_rows": {
+    "SUMMARY_M33C": 5,
+    "PB22_PER_CHECK_M33C": 110,
+    "PAIRED_CI_M33C": 608
+  }
+}
