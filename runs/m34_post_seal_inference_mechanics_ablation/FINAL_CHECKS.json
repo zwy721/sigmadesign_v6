@@ -1,0 +1,240 @@
+{
+  "title": "Post-Seal Zero-Training Inference Mechanics Ablation",
+  "training_steps": 0,
+  "tuning": 0,
+  "reselection": 0,
+  "precision": "FP32",
+  "tf32": false,
+  "autocast": false,
+  "deterministic": true,
+  "checkpoint": "54f41cb0440a887d4b448662bbdba89d1f27c1d7a09d0206e21d6132522ea54e",
+  "protected_commit": "3c6e0779b5c3ee4b1139f1159ffd10a7fdfdcfa8",
+  "passed": true,
+  "dependencies": {
+    "m32_v2_b1_official_seal": "ffce35ec85c0d0a89356ca7e941c9532f2769cc851b3b9c43fc7cfba0b7901b2",
+    "m33c_c_mode_baghead_clash_dev": "ac4440f21e4817a7b786f68f8432d96e17dda1a364adbacce6001aa712c3973e",
+    "m33b_zero_train_docking_ablation": "e9a768054355406338a9819a71811ba8a61d17ba003a6c8fea6f0dbc89234ffb",
+    "m29_b1_sm10a_multifrag_anchor": "7ca90c9d0c0a15671dbb4f33a51af29691c1e497822ee38a60b73fa101888ae4",
+    "m33_zero_train_clash_ablation": "b5eec32be092607e26dafc5ac2d37b997f2270096e0f7335e3f5858c197729ec"
+  },
+  "gate": "3dddb6c243e646c9d5d2a249675aff32efcde05f23460871aef631cad22e814f",
+  "devices": "5fc46f230e27df5f988dd5aae36394ff3c71e1eb21419c039befbaf32535cd85",
+  "part_a": {
+    "worker_seconds": 12151.516475194367,
+    "common_split": 1031,
+    "dT_bound_A": 0.19652312994003296,
+    "dR_bound_rad": 0.11999063193798065,
+    "residual": 9.064022776783531e-08,
+    "peak_over_cap": 1.1543579691641976,
+    "common_native": 406,
+    "common_none": 538,
+    "edit_native": 46,
+    "edit_split": 209,
+    "pb22_missing_rechecks": 21,
+    "repeat_differences": 0,
+    "Vina_missing_nonfinite Meeko charge": 1,
+    "common_ineligible": 25,
+    "edit_ineligible": 5,
+    "Vina_missing_NA24": 20,
+    "new_slots": 2000,
+    "remaining_added_clash_slots": 0,
+    "passed": true
+  },
+  "part_b": {
+    "worker_seconds": 29578.26390923775,
+    "max_perm_error": 0.0008660254037885737,
+    "serialized_identity_matches": 24560,
+    "InChIKey_matches": 24560,
+    "autobox_even_voxel_retries": 1,
+    "min_initial_A": 5.079277708621371,
+    "evaluation_job_seconds": 37556.72557684517,
+    "raw_candidates": 24560,
+    "raw_full27": 15040,
+    "raw_top1": 963,
+    "raw_hits": 11606,
+    "raw_fresh": 9230,
+    "raw_archive": 6140,
+    "raw_top1_missing": 0,
+    "raw_hit_missing": 0,
+    "energy_differences": 0,
+    "p5_differences": 0,
+    "min_candidates": 24560,
+    "min_full27": 11994,
+    "min_top1": 953,
+    "min_hits": 11700,
+    "min_fresh": 11994,
+    "min_archive": 0,
+    "min_top1_missing": 0,
+    "min_hit_missing": 0,
+    "paired_priors": 12280,
+    "delta_T_A": 0.11999882012605667,
+    "delta_COM_A": 0.11999885737895966,
+    "omega_rad": 0.059999410063028336,
+    "intra_residual": 2.1180374460527673e-05,
+    "active_steps": 25,
+    "identity_recovery": 4,
+    "recovered_top1": 0,
+    "passed": true,
+    "methods_per_track": 14,
+    "selected_per_track": 4298,
+    "exact_oracle": "symmetry RMSD for all; complete redock for every hit and selected pose; cached B1 raw 0-19 verified",
+    "wall_seconds_seal_to_last_eval": 22971.064702033997,
+    "controls": {
+      "p5_diff": 0,
+      "energy_diff": 0,
+      "n": 307,
+      "same_seed": 307,
+      "joint": 189,
+      "mono_seed_changes": 14,
+      "orig_joint": 228
+    },
+    "stationary": {
+      "pairs": 12280,
+      "minimum_A": 1.3035536783818047,
+      "below_2A": 7,
+      "median_A": 6.541592766201387,
+      "digest": "97b5f22953fcee69ed08c6b90e0e52148d06669e8e8cb3a8156b12b4ee441bdb"
+    },
+    "seal_digest": "d4d66a3027d0f10d5d940032ab6eae7f98fbacb631bcb6a297f2fef4d29043fc",
+    "fp32_pinv_fallback": {
+      "events": [
+        {
+          "keys": [
+            [
+              "7KZ9_XN7",
+              1
+            ],
+            [
+              "7KZ9_XN7",
+              2
+            ],
+            [
+              "7KZ9_XN7",
+              3
+            ],
+            [
+              "7KZ9_XN7",
+              4
+            ],
+            [
+              "7KZ9_XN7",
+              5
+            ],
+            [
+              "7KZ9_XN7",
+              6
+            ],
+            [
+              "7KZ9_XN7",
+              7
+            ],
+            [
+              "7KZ9_XN7",
+              8
+            ],
+            [
+              "7KZ9_XN7",
+              9
+            ],
+            [
+              "7KZ9_XN7",
+              10
+            ],
+            [
+              "7KZ9_XN7",
+              11
+            ],
+            [
+              "7KZ9_XN7",
+              12
+            ],
+            [
+              "7KZ9_XN7",
+              13
+            ],
+            [
+              "7KZ9_XN7",
+              14
+            ],
+            [
+              "7KZ9_XN7",
+              15
+            ],
+            [
+              "7KZ9_XN7",
+              16
+            ],
+            [
+              "7KZ9_XN7",
+              17
+            ],
+            [
+              "7KZ9_XN7",
+              18
+            ],
+            [
+              "7KZ9_XN7",
+              19
+            ]
+          ],
+          "step": 1,
+          "t": 0.3272595703601837,
+          "indices": [
+            61
+          ],
+          "rtol": 1e-05,
+          "dtype": "float32",
+          "hermitian": true
+        }
+      ],
+      "affected_matrices": 1
+    },
+    "identity_recovery_audit": [
+      {
+        "id": "7KB1_WBJ",
+        "arm": "repel",
+        "seed": 15,
+        "method": "stereo double bond root",
+        "failed_sha": "82424d71428e243422e51d83eeace424db308694492ccc0bbce7506764445151",
+        "failed_key": "ILCWREDNKMRIGC-UHFFFAOYSA-N",
+        "original_input": "6562c699f67dc2d190a90a7663409f54e259f943bf43048b9c7af870f249fc90"
+      },
+      {
+        "id": "7ZXV_45D",
+        "arm": "repel",
+        "seed": 39,
+        "method": "stereocentre root",
+        "failed_sha": "0d03f68d36b276db506fe143a184be5823cb0e938894fca1062c584b7bcdab07",
+        "failed_key": "FDSDTBUPSURDBL-SFUANDFKSA-N",
+        "original_input": "6794513bfe7f4804bf6578e00172e13c0d24e10e9805359059d74d749ef2f8f2",
+        "local_input_energy": 119.523
+      },
+      {
+        "id": "8A1H_DLZ",
+        "arm": "repel",
+        "seed": 19,
+        "method": "stereocentre root",
+        "failed_sha": "9789cbd7c8440c733d396bd41991286d4f77dbb1516e15012827f975bd80147a",
+        "failed_key": "SXDXRJZUAJBNFL-XKSSXDPKSA-N",
+        "original_input": "8fd419f70098079cc5d9b266254bc44e680ef974d5e2877288d147c8180510b3",
+        "local_input_energy": -6.481
+      },
+      {
+        "id": "8G6P_API",
+        "arm": "repel",
+        "seed": 6,
+        "method": "restore original SDF precision for local input",
+        "failed_sha": "d3f83c34a87edec4a1b97803d7a7c4cc6314473080a6708b887cd368ca758ae5",
+        "failed_key": "GMKMEZVLHJARHF-ROLXFIACSA-N",
+        "original_input": "a53aa5c8bd54f9fe35f8ff475df7b9670caab75e37d09c096980ed719e368535",
+        "local_input_energy": -1.347
+      }
+    ]
+  },
+  "PB": "0.6.5",
+  "bootstrap": {
+    "seed": 642011,
+    "n": 2000
+  },
+  "elapsed_wall_seconds": 72250.70690536499
+}

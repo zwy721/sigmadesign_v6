@@ -1,0 +1,450 @@
+{
+  "title": "Post-Seal Zero-Training Inference Mechanics Ablation",
+  "training_steps": 0,
+  "tuning": 0,
+  "reselection": 0,
+  "precision": "FP32",
+  "tf32": false,
+  "autocast": false,
+  "deterministic": true,
+  "checkpoint": "54f41cb0440a887d4b448662bbdba89d1f27c1d7a09d0206e21d6132522ea54e",
+  "protected_commit": "3c6e0779b5c3ee4b1139f1159ffd10a7fdfdcfa8",
+  "leases": [
+    {
+      "cards": {
+        "1": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+        "2": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+        "3": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff"
+      },
+      "start": 1798641375.9739661
+    },
+    {
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f",
+        "1": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+        "2": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+        "3": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff"
+      },
+      "start": 1798641397.0541828
+    },
+    {
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f",
+        "1": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+        "2": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+        "3": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff"
+      },
+      "start": 1798641444.4869466
+    },
+    {
+      "cards": {
+        "2": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+        "3": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff"
+      },
+      "start": 1798641496.9291139
+    },
+    {
+      "cards": {
+        "2": "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0",
+        "3": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff"
+      },
+      "start": 1798643265.6972098
+    },
+    {
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798686901.5423968
+    },
+    {
+      "child": 1069812,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798703214.9639814,
+      "end": 1798703242.723441,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1069821,
+      "cards": {
+        "3": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff"
+      },
+      "start": 1798703215.4337611,
+      "end": 1798713381.559229,
+      "returncode": 0,
+      "reason": "exit"
+    },
+    {
+      "child": 1071196,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798703280.2365537,
+      "end": 1798703302.2060282,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1072534,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798703339.8873208,
+      "end": 1798703350.9783206,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1073171,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798703372.6247993,
+      "end": 1798703399.9507122,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1076881,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798703538.0917394,
+      "end": 1798704029.3761692,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1089994,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798704035.2623327,
+      "end": 1798704051.780736,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1090643,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798704063.060596,
+      "end": 1798704117.8231702,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1092133,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798704134.1994464,
+      "end": 1798704145.2522001,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1092787,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798704161.6714683,
+      "end": 1798704194.358067,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1093685,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798704205.415576,
+      "end": 1798704216.5676925,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1095489,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798704292.2336326,
+      "end": 1798704303.1988573,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1096146,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798704319.7264855,
+      "end": 1798706875.13908,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1162613,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798706886.1529584,
+      "end": 1798706929.8133028,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1164034,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798706940.9983635,
+      "end": 1798706963.2558832,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1165215,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798706974.4527194,
+      "end": 1798706996.322543,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1168443,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798707061.73104,
+      "end": 1798707067.0203266,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1170358,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798707106.0864725,
+      "end": 1798707111.3451667,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1174106,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798707192.3325212,
+      "end": 1798707197.6586928,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1175073,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798707214.5557723,
+      "end": 1798707867.1326988,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1193461,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798707915.4332392,
+      "end": 1798707937.4726212,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1195739,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798707985.8344347,
+      "end": 1798707991.1839237,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1196519,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798708012.9305036,
+      "end": 1798708018.212045,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1197469,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798708039.852045,
+      "end": 1798708045.1538253,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1199948,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798708130.2646837,
+      "end": 1798708135.553382,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1201058,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798708173.186164,
+      "end": 1798708178.5307221,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1206560,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798708385.9233327,
+      "end": 1798708391.2456207,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1229434,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798708964.9040105,
+      "end": 1798708970.253221,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1231597,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798709019.6035056,
+      "end": 1798709024.9139838,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1232091,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798709030.6947408,
+      "end": 1798709036.0099607,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1232468,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798709041.7496908,
+      "end": 1798709047.047239,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1236342,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798709132.8712177,
+      "end": 1798709143.9808886,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1238687,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798709208.0816143,
+      "end": 1798709213.4111648,
+      "returncode": -15,
+      "reason": "yielded to external process"
+    },
+    {
+      "child": 1274488,
+      "cards": {
+        "0": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f"
+      },
+      "start": 1798710550.3891091,
+      "end": 1798713417.7726076,
+      "returncode": 0,
+      "reason": "exit"
+    }
+  ],
+  "extra": [
+    {
+      "pid": 3400486,
+      "physical": 0,
+      "uuid": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f",
+      "start": 1798642572.5262084,
+      "end": 1798642572.5274262,
+      "returncode": -15
+    },
+    {
+      "pid": 3442351,
+      "physical": 0,
+      "uuid": "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f",
+      "start": 1798644017.3854969,
+      "end": 1798644771.4577672,
+      "returncode": -15
+    },
+    {
+      "pid": 3442364,
+      "physical": 1,
+      "uuid": "GPU-06a4507a-0d48-0422-520f-93143ce945a1",
+      "start": 1798644017.8193324,
+      "end": 1798644771.0949337,
+      "returncode": 1
+    },
+    {
+      "pid": 511085,
+      "physical": 3,
+      "uuid": "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff",
+      "start": 1798687062.0644658,
+      "end": 1798691761.9992707,
+      "returncode": -15
+    }
+  ],
+  "completed_batches_by_uuid": {
+    "gate": {
+      "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0": 11,
+      "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff": 11
+    },
+    "cd": {
+      "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0": 1005,
+      "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff": 995
+    },
+    "pb": {
+      "GPU-97064dc3-a6e1-49aa-a982-c64211930d9f": 265,
+      "GPU-82c895ff-d3e8-d420-8ea8-a23ee0ba63ff": 326,
+      "GPU-06a4507a-0d48-0422-520f-93143ce945a1": 27,
+      "GPU-543b3145-8f29-84a9-c3c6-ddfda4327da0": 37
+    }
+  }
+}
