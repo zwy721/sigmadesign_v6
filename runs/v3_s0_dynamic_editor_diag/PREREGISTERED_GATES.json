@@ -1,0 +1,82 @@
+{
+  "version": "v3_s0_preregistered_gates_v1",
+  "sign_convention": {
+    "vina_score": "kcal/mol, more negative is better",
+    "LE": "Vina_Score / heavy, kcal/mol/HA, more negative is better",
+    "SA": "lower is better (SA_norm = (10 - SA)/9)"
+  },
+  "stage1_delete": {
+    "tier1_denominators": {
+      "D1_plus_C2": 18,
+      "D1": 11,
+      "C2": 7,
+      "D2": 54
+    },
+    "go": {
+      "selector": "Rule-Top1",
+      "max_regression_slots": 0,
+      "min_rescued_e2e_pb22_D1_plus_C2": 3,
+      "min_rescued_e2e_pb22_D2": 10,
+      "quality_guard_on_rescued": {
+        "max_median_LE": -0.25,
+        "max_mean_vina_score": -5.0,
+        "min_mean_QED": 0.50,
+        "max_mean_SA": 4.0
+      }
+    },
+    "conditional_selector": {
+      "selector": "Oracle-Leaf",
+      "min_rescued_e2e_pb22_D1_plus_C2": 3,
+      "min_rescued_e2e_pb22_D2": 10,
+      "min_oracle_over_rule_ratio": 2.0,
+      "alt_min_oracle_minus_rule_slots": 5,
+      "require_quality_guard": true
+    },
+    "conditional_high_k_only": {
+      "min_rescued_e2e_pb22_D2": 10,
+      "require_quality_guard": true
+    },
+    "no_go_floor": {
+      "oracle_D1_plus_C2_lt": 3,
+      "oracle_D2_lt": 8
+    },
+    "tier2_bonus": {
+      "min_net_e2e_pb22_D1_plus_C2": 1,
+      "max_pb22_regressions_D1_plus_C2": 0,
+      "max_delta_mean_LE": 0.01
+    }
+  },
+  "stage2_add": {
+    "primary_panel": "test_dev_C2_e2e_pb22_pass",
+    "primary_n": 73,
+    "true_subpocket_definition": {
+      "probe_radius_A": 2.2,
+      "min_d_clear_eff_A": 4.0,
+      "probe_distances_A": [3.5, 4.5],
+      "min_probe_prot_dist_A": 2.2,
+      "min_probe_lig_dist_A": 2.2,
+      "require_within_pocket_guard": true,
+      "min_unocc_prot_atoms_5A": 5,
+      "min_enclosure_8A": 0.40
+    },
+    "go": {
+      "min_slot_coverage_frac": 0.30,
+      "min_slot_coverage_count": 22,
+      "min_true_over_all_clear4A_port_frac": 0.25,
+      "economic_headroom_any_of": {
+        "max_delta_mean_heavy": -2.0,
+        "max_delta_mean_k": -0.5,
+        "min_delta_mean_vina_score": 0.30,
+        "min_underoccupied_slot_count": 15,
+        "underoccupied_rule": "has_true_subpocket == 1 and (heavy <= 24 or vina_score > -6.5)"
+      }
+    },
+    "conditional": {
+      "slot_coverage_frac_low": 0.15,
+      "slot_coverage_count_low": 11
+    },
+    "no_go": {
+      "max_slot_coverage_count": 10
+    }
+  }
+}
