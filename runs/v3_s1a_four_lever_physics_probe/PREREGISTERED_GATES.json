@@ -1,0 +1,76 @@
+{
+  "version": "v3_s1a_preregistered_gates_v1",
+  "sign_convention": {
+    "vina_score": "kcal/mol, more negative is better (delta < 0 means improved binding)",
+    "LE": "Vina_Score / heavy, kcal/mol/HA, more negative is better",
+    "SA": "lower is better (SA_norm = (10 - SA)/9)"
+  },
+  "lever_a_conflict": {
+    "primary_pool": "C2_conflict_13 (7 Tier-1 + 6 Tier-2)",
+    "secondary_pool": "D1_D2_conflict_76 (11 D1 T1 + 54 D2 T1 + 11 D2 T2)",
+    "delete_min_heavy_guard": 12,
+    "adopt_cascade": {
+      "min_c2_replace_pb22_rescues": 3,
+      "max_c2_pb22_regressions": 0,
+      "require_cascade_c2_e2e_pb22_ge_delete_guarded": true
+    }
+  },
+  "lever_b_deco": {
+    "pool": "C2_pb22_pass_73",
+    "adopt_deco_shift": {
+      "min_pb22_retention_count": 70,
+      "max_pb22_losses": 3,
+      "max_paired_delta_mean_vina_score": -0.25,
+      "require_paired_ci95_upper_lt_0": true,
+      "min_delta_mean_QED": -0.02,
+      "max_delta_mean_SA": 0.20
+    }
+  },
+  "lever_c_replace_expand": {
+    "pool": "C2_underoccupied_true_subpocket_53",
+    "include_in_s2": {
+      "min_accepted_pb22_pass_slots": 15,
+      "min_accepted_pb22_retention_frac": 0.75,
+      "max_accepted_paired_delta_mean_vina_score": -0.40,
+      "max_pool53_delta_mean_vina_score": -0.20,
+      "quality_on_accepted_pb22_pass": {
+        "max_mean_LE": -0.25,
+        "min_mean_QED": 0.50,
+        "max_mean_SA": 3.80
+      }
+    },
+    "conditional_oracle_floor": {
+      "min_oracle_pb22_pass_slots": 15,
+      "max_oracle_paired_delta_mean_vina_score": -0.40,
+      "require_quality_guard": true
+    },
+    "drop_floor": {
+      "max_oracle_pb22_retention_frac_lt": 0.50,
+      "or_oracle_delta_vina_gt": -0.25
+    }
+  },
+  "lever_d_add": {
+    "pool": "C2_underoccupied_true_subpocket_53",
+    "include_in_s2_geom_top1": {
+      "min_accepted_pb22_pass_slots": 15,
+      "min_accepted_pb22_retention_frac": 0.70,
+      "max_accepted_paired_delta_mean_vina_score": -0.50,
+      "max_pool53_delta_mean_vina_score": -0.25,
+      "quality_on_accepted_pb22_pass": {
+        "max_mean_LE": -0.24,
+        "min_mean_QED": 0.50,
+        "max_mean_SA": 3.80
+      }
+    },
+    "conditional_head_needed_oracle6": {
+      "min_oracle6_pb22_pass_slots": 15,
+      "min_oracle6_pb22_retention_frac": 0.70,
+      "max_oracle6_paired_delta_mean_vina_score": -0.50,
+      "require_quality_guard": true
+    },
+    "no_go_add_physics_floor": {
+      "max_oracle6_pb22_retention_frac_lt": 0.50,
+      "or_oracle6_delta_vina_gt": -0.30
+    }
+  }
+}
